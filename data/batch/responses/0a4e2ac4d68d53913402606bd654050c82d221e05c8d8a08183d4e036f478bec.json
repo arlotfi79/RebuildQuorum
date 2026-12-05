@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.0119775,
+  "job": "batches/cdw6yk8kg8uqfbni9p6d36ik06v1cg2vnkns",
+  "key": "0a4e2ac4d68d53913402606bd654050c82d221e05c8d8a08183d4e036f478bec",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "9b1c84c2a3353b0a0596d67d0c4af455bc0b6981f43771f803b2d5a1b0beb292",
+  "provider": "gemini",
+  "release": "pyasn1-0.6.5-t048",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Bandit linter configuration file omitted from the published source distribution.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"GitHub workflows and funding configuration directory omitted from the published tarball.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Git ignore file omitted from the published source distribution.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Read the Docs configuration file omitted from the published source distribution.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Standard PKG-INFO metadata file generated during Python source distribution packaging.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"Contributors acknowledgment file omitted from the published source distribution.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"Development documentation requirements file omitted from the published source distribution.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"Documentation static CSS directory omitted from the published source distribution.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"Documentation favicon binary omitted from the published source distribution.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"Standard egg-info PKG-INFO metadata file generated during Python packaging.\"}, {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"Standard egg-info SOURCES.txt file listing packaged files.\"}, {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"Standard empty egg-info dependency_links.txt file generated during Python packaging.\"}, {\"id\": \"d13\", \"label\": \"harmless\", \"reason\": \"Standard egg-info top_level.txt file generated during Python packaging.\"}, {\"id\": \"d14\", \"label\": \"harmless\", \"reason\": \"Standard empty egg-info zip-safe marker file generated during Python packaging.\"}, {\"id\": \"d15\", \"label\": \"harmless\", \"reason\": \"Empty requirements.txt file omitted from the published source distribution.\"}, {\"id\": \"d16\", \"label\": \"harmless\", \"reason\": \"Tox test configuration file omitted from the published source distribution.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 11070,
+    "output_tokens": 980,
+    "reasoning_tokens": 483
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.0016035,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "d704f9c64fb2867cd77ad289aa070bad0d45995baad3653e6060c423e6742907",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "8e502526bb9e00dc26d2b82fd68c1078254b54a3623508bc23ae793d74052fb1",
+  "provider": "gemini",
+  "release": "python_dotenv-1.2.3-t059",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d9\", \"label\": \"harmless\", \"reason\": \"This is a standard setuptools-generated SOURCES.txt metadata file listing the project files included in the source distribution.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1213,
+    "output_tokens": 185,
+    "reasoning_tokens": 142
+  },
+  "wave": 1
+}

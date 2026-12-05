@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001026,
+  "job": "batch_6b0e4ef49884819092de13c3d14718ad",
+  "key": "fad281ef15443d27887a6193d7d071de8de0fcde5d22473204bd92fbb85f125b",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "11ceb37d20e09a22d39cf27e408f28a46e4d1ebbce8c73eb639a9151a8c60799",
+  "provider": "openai",
+  "release": "anyio-4.15.1-t080",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d5\",\"label\":\"suspicious\",\"reason\":\"The added metadata registers a pytest plugin entry point. If installed and plugin autoloading is enabled, pytest can import and execute anyio.pytest_plugin at startup.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 761,
+    "output_tokens": 53,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

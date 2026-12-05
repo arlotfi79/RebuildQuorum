@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.001452,
+  "job": "batch_6b0e42dec4fc8190a8e00561500e54c9",
+  "key": "a4f333e0a3e6aaedbf119a5d4d5b412497f456f446e8dcbe6475f816521c5e86",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "3ac89643a29c42e4c3651730186bc0dbd468b50c291e68ecb37cfa76484dcfc3",
+  "provider": "openai",
+  "release": "python_dotenv-1.2.3-t059",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"difference_id\": \"d9\",\n  \"label\": \"harmless\",\n  \"reason\": \"This is a standard setuptools source-distribution manifest listing expected project files and generated package metadata. It adds no code, build instructions, or unexpected paths that would change what is built, installed, or run.\"\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1107,
+    "output_tokens": 69,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

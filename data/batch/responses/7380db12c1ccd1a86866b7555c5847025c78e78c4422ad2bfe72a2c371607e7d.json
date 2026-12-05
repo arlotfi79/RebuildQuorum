@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.0015148499999999999,
+  "job": "msgbatch_01Q8B1LWUdb817Wcumb4xpap",
+  "key": "7380db12c1ccd1a86866b7555c5847025c78e78c4422ad2bfe72a2c371607e7d",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "66e8e2357f15290e278c79ee700681c48ffb0ef170f2f02b12362acf0860c02b",
+  "provider": "anthropic",
+  "release": "uredir-3.3-r031",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The .gitignore is a development file and has no effect on the build.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The Travis CI config is a development file and is not part of the build or install.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"autogen.sh only runs autoreconf for developers, and the tarball ships a generated configure.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The Debian packaging directory is commonly left out of upstream tarballs and does not affect the upstream build.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"design.md is documentation only.\"},{\"id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"The source code differs from git: the default timeout changes from 3 to 30, which alters runtime behavior.\"}]}",
+  "usage": {
+    "cache_read_tokens": 2317,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 2321,
+    "output_tokens": 279,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

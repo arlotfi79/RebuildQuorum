@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.0066,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "272b315f83beef37322a835439bf82fca9f6ce466a3d7ca0efd5dd8adc23b944",
+  "model": "claude-fable-5-2",
+  "prompt_key": "284fe05aaadf8acea1e4256a08fc9aa643fec2732f3620f4ad781fa90ab2789a",
+  "provider": "anthropic",
+  "release": "jmespath-1.1.0-t019",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d13\", \"label\": \"harmless\", \"reason\": \"The perf/ directory is a developer-only benchmark script with JSON cases that the sdist simply omits; its absence adds no code and cannot change what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1240,
+    "output_tokens": 82,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

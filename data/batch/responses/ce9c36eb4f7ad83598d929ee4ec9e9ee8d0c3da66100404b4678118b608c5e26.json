@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0020998,
+  "job": "batch_6b0e573f7a148190929f43c45ddf6730",
+  "key": "ce9c36eb4f7ad83598d929ee4ec9e9ee8d0c3da66100404b4678118b608c5e26",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "6c8efb76516e65fd229cd278b10c8f16a96549b582efc71a3005fd27dd0d40dd",
+  "provider": "openai",
+  "release": "flask-3.1.2-w032",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The tarball omits a developer-container configuration and its setup script. Neither is used to build or install Flask.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted EditorConfig file sets editor formatting preferences, not package behavior.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub templates and workflows support repository automation and are not invoked when building or installing the tarball.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore only controls which untracked files Git reports; it does not change the package contents or behavior.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted configuration defines developer pre-commit hooks, not package build or installation hooks.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls Read the Docs builds, not how Flask is built, installed, or run.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"PKG-INFO contains the expected Flask 3.1.2 metadata, dependency declarations, and README text, with no unexpected requirement or executable hook.\"},\n    {\"id\":\"d8\",\"label\":\"suspicious\",\"reason\":\"The published build configuration adds a source dependency fetched directly from an external URL. Building Flask from the tarball can cause the build frontend to download and build that dependency, executing its build code.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 2536,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 2884,
+    "output_tokens": 325,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

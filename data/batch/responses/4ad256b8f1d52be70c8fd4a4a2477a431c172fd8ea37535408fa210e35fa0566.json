@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.00241575,
+  "job": "batches/s8qc14t1t5lu3sy32s80sctvss4jo45emnef",
+  "key": "4ad256b8f1d52be70c8fd4a4a2477a431c172fd8ea37535408fa210e35fa0566",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "d47267811accc0aaf8c31330da28bd183eedb2577b9067d644aef280b71b1784",
+  "provider": "gemini",
+  "release": "zlib-1.4-w048",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "WS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Omitting the .github CI workflow directory is standard in release tarballs.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Omitting .gitignore is standard in release tarballs.\"}, {\"id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"A core source file (adler32.c) referenced by CMakeLists.txt and Makefile.in was removed from the published tarball.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1911,
+    "output_tokens": 262,
+    "reasoning_tokens": 144
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.01698175,
+  "job": "batch_6b0d62a73ecc8190b2f036d77f8a0906",
+  "key": "027bae920a1fac1f0f988de121c9a2d7c1b457edaf02e9b3c3ca67257fc033a3",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "bb16f30edb45cbd7c9d86543fdead45455f5ac6b4a31e09995a0e2e0baf2c8c7",
+  "provider": "openai",
+  "release": "pyyaml-6.0.3-w031",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted files are GitHub CI and security-policy files, not inputs to building or installing the source distribution.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"Omitting .gitignore removes Git working-tree rules, not build or installation instructions.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The generated package metadata describes PyYAML 6.0.3 and shows no unexpected dependencies or execution hooks.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The tarball omits an old release announcement. The displayed deletion is truncated, but the file is release correspondence rather than a build input.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"This generated egg-info copy matches the top-level PKG-INFO and adds no separate build or execution behavior.\"},\n    {\"id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"The generated source manifest lists a compiled cache for the PEP 517 build backend, documenting that the bytecode is included in the source distribution.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The file contains only a newline and introduces no dependency links.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"This generated inventory names the existing _yaml and yaml packages; it does not add modules or entry points.\"},\n    {\"id\":\"d9\",\"label\":\"suspicious\",\"reason\":\"The added binary is Python 3.13 bytecode for the build backend and could be loaded during a build if accepted as a valid cache. Its contents are not shown.\"},\n    {\"id\":\"d10\",\"label\":\"suspicious\",\"reason\":\"The build now fetches setuptools from a specific external tarball URL instead of resolving it normally, changing which code may execute during the build.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted tox configuration is for running repository tests and is not required to build or install the package.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 11547,
+    "cache_write_ttl": "30m",
+    "input_tokens": 11895,
+    "output_tokens": 440,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

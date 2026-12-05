@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00162225,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "96d7d5faa60784b96a7073250193ead920bcc3827cc858eb1c70348cd485b72a",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "18d41cedc18b2b14b6d280ddf8579aa04609ec01b2d18c5ffcf7c75e41a8c09e",
+  "provider": "gemini",
+  "release": "tzdata-2026.5-t024",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The published tarball simply omits bump_version.py, which is a developer version-bumping script not needed in the distributed package.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1038,
+    "output_tokens": 225,
+    "reasoning_tokens": 177
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.00937425,
+  "job": "batches/7q6v5wbxitm1ay1m7quhzjszkanjcj2bucqc",
+  "key": "661e814077518acc9c5aa0a22c1b1cef5b2f68bc8ed146205dd73894349ebf7a",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "644e8909a57f3da14f44e23e9e9920a731962504f6db4d2ed6d4765df2749a10",
+  "provider": "gemini",
+  "release": "aiosignal-1.4.0-t074",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Repository bot configuration file omitted from the source distribution.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Editor configuration file omitted from the source distribution.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"GitHub Actions workflows and templates omitted from the source distribution.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Git ignore file omitted from the source distribution.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Mypy type-checker configuration omitted from the source distribution.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"Pre-commit hook configuration omitted from the source distribution.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"Read the Docs configuration omitted from the source distribution.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"Towncrier changelog fragments directory omitted from the source distribution.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"Code of conduct document omitted from the source distribution.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"Standard Python package metadata file generated during sdist packaging.\"}, {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"Standard egg-info metadata file generated during sdist packaging.\"}, {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"Standard egg-info source manifest generated during sdist packaging.\"}, {\"id\": \"d13\", \"label\": \"harmless\", \"reason\": \"Standard empty egg-info dependency links file generated during sdist packaging.\"}, {\"id\": \"d14\", \"label\": \"harmless\", \"reason\": \"Standard egg-info requirements file generated during sdist packaging.\"}, {\"id\": \"d15\", \"label\": \"harmless\", \"reason\": \"Standard egg-info top-level package file generated during sdist packaging.\"}, {\"id\": \"d16\", \"label\": \"harmless\", \"reason\": \"Repository maintenance scripts omitted from the source distribution.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 7199,
+    "output_tokens": 1060,
+    "reasoning_tokens": 580
+  },
+  "wave": 2
+}

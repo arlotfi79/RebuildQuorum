@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00246185,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "4938288724ab9bb6b8c1fe00879c614c55cb43546b243b9e8cbfdf875b7db9a7",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "f8f3a62ef32bbeff3a5497b76f59161bb152519b55addbc826362f855a087418",
+  "provider": "openai",
+  "release": "tzdata-2026.6-t007",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Omitting Git ignore rules affects repository housekeeping, not package building, installation, or runtime behavior.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The added PKG-INFO records the requested release version and ordinary package metadata, with no dependency declarations, entry points, or build instructions.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The visible portion identifies a maintainer tool for bumping the release version. Although the diff is truncated, it shows the tool was omitted entirely rather than replaced or shipped with altered code.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file lists Sphinx and its theme for building documentation, not dependencies for building or installing tzdata.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted files are individual release-note fragments, not package code or time-zone data.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The added SOURCES.txt is a generated inventory of project files and time-zone data, with no unexpected paths or instructions visible.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The visible portion identifies a maintainer tool for fetching upstream IANA data, not code needed to install or use the bundled data. The diff is truncated but shows the entire tool was omitted.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 11577,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 11925,
+    "output_tokens": 307,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

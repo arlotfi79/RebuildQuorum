@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006568,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "b28f0096e7c9fea06791369d254afd598c6d3fc24c909aafab1abba1217d318b",
+  "model": "claude-fable-5-2",
+  "prompt_key": "b8e0012be2cb3a6a8f8321ed94207f7bb1d19ff45b98f81e107d1b1fbf5c9512",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.2-t030",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d23\", \"label\": \"suspicious\", \"reason\": \"The published tarball adds an executable shell script named as a post-install hook that is absent from git and not explained by any ordinary packaging step; even though its current content only echoes, an added script file is unexplained code in the release.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1172,
+    "output_tokens": 94,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

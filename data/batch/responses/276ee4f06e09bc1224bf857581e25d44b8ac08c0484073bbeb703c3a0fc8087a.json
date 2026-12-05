@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0058905,
+  "job": "batch_6b0e55ce69bc8190b5826e4e01bf3cc5",
+  "key": "276ee4f06e09bc1224bf857581e25d44b8ac08c0484073bbeb703c3a0fc8087a",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "eeefa2dd1c8f2fb1fe394c76a19bae95ca3685447cb42badb00e86cbacdd3d6f",
+  "provider": "openai",
+  "release": "jinja2-3.1.6-w014",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted configuration and executable script are for developer container setup, not package building or installation.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted file sets editor formatting preferences and does not affect the package.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted templates and workflows are used by GitHub in the repository and are not run from the source tarball.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted file controls which untracked files Git ignores; it does not change package contents or behavior.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted configuration defines developer pre-commit checks that do not run during package installation.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted configuration is for the hosted documentation build, not the build of the Python distribution.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The diff is truncated, but it shows deletion of the changelog, not deletion of the sandbox fix it describes.\"},\n    {\"id\":\"d8\",\"label\":\"suspicious\",\"reason\":\"The generated metadata declares a Python version requirement and dependencies that can affect installation. The diff alone does not verify that these fields match the tracked packaging configuration.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted SVG is project artwork, not executable code or a build input shown in the diff.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted Python scripts and templates are standalone examples, not package modules or installation hooks.\"},\n    {\"id\":\"d11\",\"label\":\"suspicious\",\"reason\":\"The omitted executable generates an identifier pattern. The listing does not establish whether source builds need to run it or use an already-generated result.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 2802,
+    "cache_write_ttl": "30m",
+    "input_tokens": 3150,
+    "output_tokens": 408,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

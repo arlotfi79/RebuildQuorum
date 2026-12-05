@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.008378,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "806ad4af866b673e26c9266c2c91ea23f28a763b70c0d42d06dc91d05996b71f",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "b023ce967d881c18e6ba7240101891c932a9874da94d5fead7866fa5d42f0f6f",
+  "provider": "openai",
+  "release": "pyjwt-2.15.0-t032",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and repository administration files are not used to build or install from the source tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore controls Git’s handling of untracked files, not what the published archive builds or installs.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"This is standard generated source-distribution metadata, with dependency declarations that agree with the egg-info requirements and no added build instructions.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"This is the generated egg-info copy of the root PKG-INFO, with no conflicting metadata or extra instructions.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists expected project files and packaging metadata without introducing code or build commands.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file is blank and adds no dependency source.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"This is a standard generated setuptools marker recording that the package is not zip-safe, not an executable hook.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The generated requirements file repeats the same conditional typing_extensions dependency and optional cryptography dependency declared in PKG-INFO.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The generated top-level package listing contains only the expected import name, jwt.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"MANIFEST.in explicitly excludes this coverage-service configuration, which is not needed to build or install the package.\"},\n    {\"id\":\"d11\",\"label\":\"suspicious\",\"reason\":\"An unexplained comment in the build configuration points to an external tarball and presents it as a build helper. TOML parsers ignore the comment, so standard builds would not fetch it, but the reference could mislead a person or tool into using the unverified archive.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4664,
+    "cache_write_ttl": "30m",
+    "input_tokens": 5012,
+    "output_tokens": 440,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

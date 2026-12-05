@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.0021135,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "3471bd7a0fbb0913337a4c7466014fe9567ffb9b5c47139d1902166c8ff9df5f",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "4050a4fe29d36c7a69968c8fda1ad1583d36ee73f9b9454fdbc83c6834d4344f",
+  "provider": "gemini",
+  "release": "pyasn1-0.6.4-t056",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d15\", \"label\": \"suspicious\", \"reason\": \"The published tarball modifies a source code constant (MAX_OID_ARC_CONTINUATION_OCTETS) in pyasn1/codec/ber/decoder.py compared to the git release commit.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 863,
+    "output_tokens": 391,
+    "reasoning_tokens": 329
+  },
+  "wave": 1
+}

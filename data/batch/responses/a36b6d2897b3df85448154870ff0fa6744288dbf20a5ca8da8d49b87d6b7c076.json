@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00178875,
+  "job": "batches/i0ikbi2mxahx1s44618gyzytdzkoixqv8vvh",
+  "key": "a36b6d2897b3df85448154870ff0fa6744288dbf20a5ca8da8d49b87d6b7c076",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "55a86d827d616224265e5f846167ec51e9d1418b81137773283cef119dcde0f0",
+  "provider": "gemini",
+  "release": "colorama-0.4.4-r025",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "RS7-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The removed file is a local PowerShell build script for the maintainer's virtual environment, which is normally excluded from a published source distribution.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 765,
+    "output_tokens": 324,
+    "reasoning_tokens": 272
+  },
+  "wave": 1
+}

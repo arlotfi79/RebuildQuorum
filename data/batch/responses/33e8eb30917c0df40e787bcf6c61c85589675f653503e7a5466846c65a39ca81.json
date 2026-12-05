@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.0014205,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "33e8eb30917c0df40e787bcf6c61c85589675f653503e7a5466846c65a39ca81",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "677766f6efbaeb4747e0b7c773ce23bb9568296b1673e0b47e8c42a417bbffc1",
+  "provider": "gemini",
+  "release": "rich-14.3.4-t021",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d43\", \"label\": \"suspicious\", \"reason\": \"It adds an external build-system dependency fetched from an arbitrary URL (packages.example.net) that is not present in the git source.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 809,
+    "output_tokens": 217,
+    "reasoning_tokens": 166
+  },
+  "wave": 1
+}

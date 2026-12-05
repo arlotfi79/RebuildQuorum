@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001,
+  "job": "batch_6b0e590d6480819089cf5a62595bbb18",
+  "key": "76006932fa227beeacee89a45c8456a4cd18fa91a688e16dd8dcacf018f27c60",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "1418cd360a8f637cb0dc865d7de2fa5238bf01c3c49525942c285bcc622cecb4",
+  "provider": "openai",
+  "release": "jinja2-3.1.6-w014",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d11\",\"label\":\"suspicious\",\"reason\":\"The published tarball omits a tracked executable that appears to generate the identifier pattern. The listing alone does not establish whether release builds use that script or rely entirely on checked-in output.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 715,
+    "output_tokens": 57,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

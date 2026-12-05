@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0037771999999999997,
+  "job": "batch_6b0e573f7a148190929f43c45ddf6730",
+  "key": "f71f4d52b13336c66ae3ebd982fa09e87f3bf78d78958416cd902a452c2ab040",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "5f498fa9e44ff489175d9b95f20cb240ea6a54d2106f63f7eb3871acc01399dc",
+  "provider": "openai",
+  "release": "urllib3-2.7.0-w020",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE3-plain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The removed configuration controls coverage measurement and reporting, not package builds or runtime behavior.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The removed ESLint configuration affects JavaScript linting only.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The omitted files configure GitHub-hosted workflows and repository administration; they are not used when building or installing from the tarball.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The visible configuration defines developer pre-commit checks. Its omission affects checkout tooling, not package installation or runtime.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The removed commands build documentation on Read the Docs, not the Python distribution.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The omitted code of conduct is community documentation with no build or runtime role.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The addition contains standard source-distribution metadata for urllib3 2.7.0, optional dependencies for its advertised extras, and the package description. No unexpected dependency or executable hook is apparent.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The omitted changelog directory contains only contributor guidance and a Git ignore file.\"},\n    {\"id\": \"d9\", \"label\": \"suspicious\", \"reason\": \"The release omits an executable deployment script. Its contents are not shown, so its effect on release or build execution cannot be ruled out.\"},\n    {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"The omitted Markdown files are design notes, not package code or configuration.\"},\n    {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"The visible Nox configuration orchestrates developer test sessions rather than the package build or installation.\"},\n    {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"Removing the OSV Scanner override affects vulnerability reporting, not the distribution's dependencies or execution.\"},\n    {\"id\": \"d13\", \"label\": \"harmless\", \"reason\": \"Despite its filename, setup.cfg contains only Flake8 settings. The published distribution uses Hatchling, and no build file was found to reference setup.cfg.\"},\n    {\"id\": \"d14\", \"label\": \"harmless\", \"reason\": \"The generated module only declares version and commit metadata, with the version matching 2.7.0. It adds no operational logic.\"},\n    {\"id\": \"d15\", \"label\": \"harmless\", \"reason\": \"The omitted Towncrier settings control changelog generation and formatting, not package builds or runtime.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 5484,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 5832,
+    "output_tokens": 631,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

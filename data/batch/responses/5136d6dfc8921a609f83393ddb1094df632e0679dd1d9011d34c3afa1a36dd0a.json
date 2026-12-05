@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0022497,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "5136d6dfc8921a609f83393ddb1094df632e0679dd1d9011d34c3afa1a36dd0a",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "332ae179c5bb8d7a0925aba6399131c4d62aee3ff8c95eddba41b6ffcc3df073",
+  "provider": "openai",
+  "release": "httpx-0.29.0-t049",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows, templates, and configuration are for repository automation, not for building or installing from the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"suspicious\",\"reason\":\"The added metadata declares dependencies and a Python version requirement that can affect installation. Those declarations are not verified against the tracked packaging configuration, and the description advertises Python 3.9+ while the metadata requires 3.10+.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted files are documentation and site assets. The build configuration reference shown is a pattern for matching image links, not a requirement to read the omitted files.\"},\n    {\"id\":\"d4\",\"label\":\"suspicious\",\"reason\":\"The tarball adds an importable Python module absent from the tracked source. Even though it only defines a constant, it changes what can be installed and imported.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted MkDocs configuration controls the documentation website, not the Python package build or installation.\"},\n    {\"id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"The removed requirements file defines a pinned tooling environment and an editable install with extras. Its omission changes how that installation and build environment can be reproduced from the tarball.\"},\n    {\"id\":\"d7\",\"label\":\"suspicious\",\"reason\":\"The omitted executable scripts include build, install, and version-sync helpers. Their removal changes which build and installation procedures can be run from the tarball.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 4034,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4382,
+    "output_tokens": 340,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

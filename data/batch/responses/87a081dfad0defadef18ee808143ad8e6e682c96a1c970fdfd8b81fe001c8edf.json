@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00756925,
+  "job": "batch_6b0d6456c85c81909354b774250f94d1",
+  "key": "87a081dfad0defadef18ee808143ad8e6e682c96a1c970fdfd8b81fe001c8edf",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "926844522c4ded838b61d991380be5274539933d471e6d71e4035c448f56e7ba",
+  "provider": "openai",
+  "release": "markupsafe-3.0.3-w024",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted dev-container configuration and initialization script are used to set up a development environment, not to build or install the package.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted EditorConfig file only defines editor formatting preferences.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub templates and workflows are repository automation and are not used when building or installing from the tarball.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted ignore rules affect Git working-tree bookkeeping, not package behavior.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted pre-commit configuration defines developer checks that do not run during package build or installation.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls Read the Docs builds, not the package build or installation.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The added metadata describes the release and includes documentation examples, with no dependency additions or execution hooks.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The entire standalone benchmark is absent from the tarball; the visible portion times existing implementations, and the truncated portion is also excluded.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"This copy of the release metadata contains the same package description and examples as the root PKG-INFO, with no executable payload or hooks.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The manifest lists expected source, documentation, test, and metadata files, with no unexpected paths or build instructions.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The newline-only file supplies no dependency links and cannot redirect dependency resolution.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The metadata names only the existing markupsafe import package and adds no modules or entry points.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4053,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4401,
+    "output_tokens": 431,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

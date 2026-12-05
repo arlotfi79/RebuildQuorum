@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.002898,
+  "job": "batch_6b0e573f7a148190929f43c45ddf6730",
+  "key": "9414e9c2442b3378df29a226b0cd3e7f01d1a32e13fa2a65e859ad83f768edb7",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "7bf6ca552b44be9e82a1b34b9d92ff7a88b1760eba3359ed78671c4f25a9c6b1",
+  "provider": "openai",
+  "release": "jinja2-3.1.5-w021",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE3-plain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The tarball omits local development-container setup, including its startup script, which is not used to build or install Jinja2.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted file sets editor formatting preferences and does not affect the package build or runtime.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"GitHub templates and workflows are repository automation and are not used when building or installing from the tarball.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted Git ignore rules only affect which local files Git reports as untracked.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted pre-commit configuration controls contributor checks, not package installation or runtime behavior.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted Read the Docs configuration controls a hosted documentation build, not the Jinja2 package build.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The changelog is omitted in full; this removes release documentation, not the fixes it describes.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted contributor guide does not affect what is built, installed, or run.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The added PKG-INFO contains standard source-distribution metadata, with the expected MarkupSafe dependency and optional Babel dependency and no unexpected install directives.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted SVG is project artwork, not an installed runtime asset.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted scripts and templates are standalone examples, not installed package code.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted executable is a developer utility for regenerating identifier patterns, not a step required to build or install the release.\"},\n    {\"id\":\"d13\",\"label\":\"suspicious\",\"reason\":\"The published source changes the bytecode cache version from 5 to 6, causing Jinja2 to reject caches written with version 5 and recompile templates.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 3200,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 3548,
+    "output_tokens": 478,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

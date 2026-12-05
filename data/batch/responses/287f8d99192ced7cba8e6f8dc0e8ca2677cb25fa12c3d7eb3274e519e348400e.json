@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00719425,
+  "job": "batch_6b0d12f460fc8190acbb696e3f92a87f",
+  "key": "287f8d99192ced7cba8e6f8dc0e8ca2677cb25fa12c3d7eb3274e519e348400e",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "1ff99a8d8e99b27efbe5e4dc085134531a91fdd24ae8a31556b2c56b3ead275d",
+  "provider": "openai",
+  "release": "idna-3.7-r028",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The packaging configuration explicitly excludes .github/. Omitting GitHub workflows from the tarball does not change how consumers build or run the package.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The packaging configuration explicitly excludes .gitignore, which controls Git's handling of untracked files rather than package behavior.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"PKG-INFO contains standard distribution metadata and the project description. Its commands are documentation examples, not build or install hooks.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted file documents the vulnerability reporting policy; it does not affect build, installation, or runtime behavior.\"},\n    {\"id\":\"d5\",\"label\":\"suspicious\",\"reason\":\"The published code accepts labels of length 64 that the tracked code would reject, exceeding the DNS limit of 63 octets for an encoded label.\"},\n    {\"id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"Removing setup.cfg can change how setuptools derives package metadata or builds the distribution. The truncated diff does not establish that all of its settings are redundant.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4425,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4773,
+    "output_tokens": 263,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

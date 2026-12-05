@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.00566775,
+  "job": "batches/k7ww0m0dbxna2f160xs9ybnx07yfhpqu2zeb",
+  "key": "7091f9455f1871029b5b958b48ba5fa40240f1fd9e36d353c341a962e028fb9e",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "7df1671edde007fc1b24a6e738967317fa3d9a2427ebc780b29fea3ace798ff7",
+  "provider": "gemini",
+  "release": "jinja2-3.1.6-w002",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Development container configuration is commonly excluded from release tarballs.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Editor configuration is commonly excluded from release tarballs.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"GitHub templates and workflows are commonly excluded from release tarballs.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Git ignore rules are commonly excluded from release tarballs.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Pre-commit configuration is commonly excluded from release tarballs.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"Read the Docs configuration is commonly excluded from release tarballs.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"Changelog documentation is commonly excluded from release tarballs.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is standard package metadata generated during Python sdist creation.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"Artwork files are commonly excluded from release tarballs.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"Example files are commonly excluded from release tarballs.\"}, {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"Helper development scripts are commonly excluded from release tarballs.\"}, {\"id\": \"d12\", \"label\": \"suspicious\", \"reason\": \"An untracked Python source file was added to the package in the release tarball.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 3722,
+    "output_tokens": 767,
+    "reasoning_tokens": 403
+  },
+  "wave": 1
+}

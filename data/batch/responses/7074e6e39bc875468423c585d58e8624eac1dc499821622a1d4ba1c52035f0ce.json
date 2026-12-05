@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.006598,
+  "job": "batch_6b0d62a73ecc8190b2f036d77f8a0906",
+  "key": "7074e6e39bc875468423c585d58e8624eac1dc499821622a1d4ba1c52035f0ce",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "7bf6ca552b44be9e82a1b34b9d92ff7a88b1760eba3359ed78671c4f25a9c6b1",
+  "provider": "openai",
+  "release": "jinja2-3.1.5-w021",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Omitting the dev-container configuration and its setup script affects contributor environments, not package builds or runtime.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted file defines editor formatting preferences only.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted templates and workflows are used by GitHub, not by consumers building or installing the tarball.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted Git ignore rules affect repository bookkeeping, not package behavior.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"Omitting the pre-commit configuration removes contributor checks, not package build or install hooks.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls hosted documentation builds, not package builds or installation.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The change removes the entire changelog, not executable or packaging content.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The change removes the contributor guide, which is not needed to build, install, or run Jinja.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The added PKG-INFO records standard release metadata, including the expected dependencies and optional extra, without adding build or install hooks.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted SVG is project artwork, not a package runtime asset.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted scripts and templates are standalone examples, not installed library code.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted script is a maintainer tool for regenerating the identifier pattern; the diff shows no change to the generated pattern used by the library.\"},\n    {\"id\":\"d13\",\"label\":\"suspicious\",\"reason\":\"Bumping the bytecode cache version changes the runtime cache signature, causing Jinja to reject and regenerate entries written with version 5.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 3200,
+    "cache_write_ttl": "30m",
+    "input_tokens": 3548,
+    "output_tokens": 450,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

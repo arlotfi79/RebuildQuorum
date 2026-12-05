@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.0017535,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "0ef55b7e81e91f03b572d27e3fc0ba4ae0791ca653bd9df80a2d1a92e77eb501",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "16f0b4c9591489c0d0f31ac3527e2d670a0f3cd1fddabc8ffc98573a0f8cfa6e",
+  "provider": "gemini",
+  "release": "jmespath-1.1.0-t094",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d17\", \"label\": \"harmless\", \"reason\": \"The removal of tests/__init__.py is a normal packaging exclusion of test helper code and does not affect the shipped library.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1003,
+    "output_tokens": 267,
+    "reasoning_tokens": 220
+  },
+  "wave": 1
+}

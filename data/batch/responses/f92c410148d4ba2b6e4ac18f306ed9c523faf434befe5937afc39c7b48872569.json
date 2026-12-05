@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007472,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "f92c410148d4ba2b6e4ac18f306ed9c523faf434befe5937afc39c7b48872569",
+  "model": "claude-fable-5-2",
+  "prompt_key": "8c5786e3c2d9bd04a6b3703f2bbab03b88d2cc0ee0eb299eed00e1188ca4cd43",
+  "provider": "anthropic",
+  "release": "pyasn1-0.6.4-t056",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d15\", \"label\": \"suspicious\", \"reason\": \"The published tarball changes a source-code constant in the BER decoder (OID arc continuation limit 20 to 21), altering runtime parsing behaviour in a security-relevant bound; no packaging step explains a source line change absent from git.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1353,
+    "output_tokens": 103,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

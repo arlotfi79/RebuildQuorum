@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.005173,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "0de1fe35421d376dcba6975fa24791b138da88dea9ae068d513ee1f7eb0dd217",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "2cd81f8f52123616c705ffafbffd77f819f49f1720f037c050e5a464d11763bf",
+  "provider": "openai",
+  "release": "iniconfig-2.3.0-t066",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The generated release metadata records the package identity, Python compatibility, and README without adding dependencies or build hooks.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The egg-info metadata duplicates the top-level PKG-INFO and adds no separate dependency or execution directives.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The generated manifest lists the tracked release files and the packaging artifacts shown here, without introducing unexpected build inputs.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The file contains only a blank line and supplies no dependency links.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The generated metadata names the existing top-level package, iniconfig, without adding modules or entry points.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The generated module exposes static version and commit identifiers; it adds no runtime imports or side effects beyond defining those values and their supporting names.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 2824,
+    "cache_write_ttl": "30m",
+    "input_tokens": 3172,
+    "output_tokens": 259,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

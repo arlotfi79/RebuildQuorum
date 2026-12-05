@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.023498,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "72fc67630eaa2ff27b06c1741a60abebfc2e152bd54f29a0ee6a017284d55171",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "9595b74a815722e57213f8f3b92ce1e6b3a0138cd62c55afbf293cd7ae4b5c68",
+  "provider": "openai",
+  "release": "charset_normalizer-3.5.3-t073",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls test coverage measurement and reporting, not the package build or runtime.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"MANIFEST.in explicitly excludes the GitHub directory. Its workflows and repository settings are not used when building or installing from the sdist.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore controls Git working-tree visibility, not the build or installation.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted pre-commit configuration defines contributor checks, not hooks run during package installation.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted Read the Docs configuration applies to hosted documentation builds, not the package build.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted code of conduct is contributor documentation with no build or runtime role.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted contribution guide does not affect the package build, installation, or runtime.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The generated metadata declares no dependency, and the description was verified against tracked documentation and license files.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted script is a standalone Chardet comparison tool, not an installed command or package build input.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted script evaluates detector coverage against a corpus and is not part of the installed package.\"},\n    {\"id\":\"d11\",\"label\":\"suspicious\",\"reason\":\"The omitted script merges architecture-specific wheels, so its absence affects what release artifacts can be built from the tarball.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted script benchmarks detector performance in CI and is not used to build or run the installed package.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The omitted lockfile pins CI tooling rather than package build or runtime dependencies.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The omission removes a vulnerability-scanner ignore rule; it does not alter the package build, installation, or runtime.\"},\n    {\"id\":\"d15\",\"label\":\"suspicious\",\"reason\":\"The visible headers match the root metadata, but the description is truncated and this copy was not independently verified against the tracked files.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists package and ancillary files without introducing an executable hook or an unexpected source path.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file is blank and specifies no installation source.\"},\n    {\"id\":\"d18\",\"label\":\"suspicious\",\"reason\":\"The entry-point metadata instructs installers to create a normalizer command that invokes charset_normalizer.cli:cli_detect.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The generated requirements file declares an empty extra and adds no dependency to install.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The generated file records the existing top-level package name without adding code or changing an installation target.\"},\n    {\"id\":\"d21\",\"label\":\"suspicious\",\"reason\":\"The tarball adds an untracked Python module under the installable package. It exposes a compatibility constant absent from the release commit and is not listed in the generated source inventory.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 15524,
+    "cache_write_ttl": "30m",
+    "input_tokens": 15872,
+    "output_tokens": 749,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

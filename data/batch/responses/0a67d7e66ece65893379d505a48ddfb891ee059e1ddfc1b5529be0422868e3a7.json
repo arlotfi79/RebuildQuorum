@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.00393,
+  "job": "batches/gvlqrby6wqyotaj18u565pzlt0gdhuhlegfo",
+  "key": "0a67d7e66ece65893379d505a48ddfb891ee059e1ddfc1b5529be0422868e3a7",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "dc53833684d49213f6516278efbd8aa442ec62b4e7816239a922585abe12d54e",
+  "provider": "gemini",
+  "release": "uredir-3.3-r040",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "RS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Git ignore files are normally excluded from release tarballs.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"CI configuration files are normally excluded from release tarballs.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"autogen.sh is not needed in a release tarball where configure is already generated.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Debian packaging files are normally excluded from upstream release tarballs.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Internal design documentation is often omitted from release tarballs.\"}, {\"id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"A required C source file referenced in Makefile.am and Makefile.in is missing from the published tarball.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 2500,
+    "output_tokens": 548,
+    "reasoning_tokens": 350
+  },
+  "wave": 1
+}

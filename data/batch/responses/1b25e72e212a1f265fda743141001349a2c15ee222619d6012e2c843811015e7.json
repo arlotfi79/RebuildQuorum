@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.003171,
+  "job": "msgbatch_01AX3bjCKFhsoH2RxVik4Eod",
+  "key": "1b25e72e212a1f265fda743141001349a2c15ee222619d6012e2c843811015e7",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "130a25510e3f1b9611bd55a1a49ff26567644ce955b43b6933de17be94d7fd5d",
+  "provider": "anthropic",
+  "release": "tzdata-2026.6-t007",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The .gitignore is a dev-only file, and leaving it out of the tarball changes nothing that is built or run.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is standard generated sdist metadata, and its content matches the project (name, version 2026.6, license).\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"bump_version.py is a maintainer script for releases, not part of the installed package, and omitting it from the tarball has no effect on the install.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The docs requirements file is only used to build documentation and is not installed.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The news.d directory holds changelog fragments, which are documentation only and are not used at build or install time.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"SOURCES.txt is a generated egg-info file that lists the files in the package. The entries shown are the expected tzdata files and nothing unexpected.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"update.py is a maintainer script for fetching new tz data and is not part of the installed package. Leaving it out of the tarball removes code and adds none.\"}]}",
+  "usage": {
+    "cache_read_tokens": 19640,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 19644,
+    "output_tokens": 437,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

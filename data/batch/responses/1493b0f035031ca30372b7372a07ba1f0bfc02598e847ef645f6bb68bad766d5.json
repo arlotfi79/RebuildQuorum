@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.020136,
+  "job": "batches/s8qc14t1t5lu3sy32s80sctvss4jo45emnef",
+  "key": "1493b0f035031ca30372b7372a07ba1f0bfc02598e847ef645f6bb68bad766d5",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "c37d0fe6ad01f7e6011bc2d2534eaa6b4cf55927112edb8007a8eeda824da5fa",
+  "provider": "gemini",
+  "release": "requests-2.34.1-w039",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "WS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Coverage configuration file is not needed in the published source distribution.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Git blame ignore file is repository metadata not needed in the tarball.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"GitHub workflows and community files are repository-only and not needed in the tarball.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Git ignore file is repository metadata not needed in the tarball.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Pre-commit configuration is a developer tool file not needed in the tarball.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"Read the Docs configuration file is not needed in the tarball.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"Authors documentation file is omitted from the source distribution.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"Developer Makefile is not referenced by the setuptools build backend.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"Standard PKG-INFO metadata file generated during sdist packaging.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"Documentation directory is explicitly excluded in pyproject.toml.\"}, {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"Extra assets directory is explicitly excluded in pyproject.toml.\"}, {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"Standard egg-info PKG-INFO metadata generated during sdist packaging.\"}, {\"id\": \"d13\", \"label\": \"harmless\", \"reason\": \"Standard egg-info SOURCES.txt manifest generated during sdist packaging.\"}, {\"id\": \"d14\", \"label\": \"harmless\", \"reason\": \"Standard egg-info dependency_links.txt generated during sdist packaging.\"}, {\"id\": \"d15\", \"label\": \"harmless\", \"reason\": \"Standard egg-info requires.txt generated during sdist packaging.\"}, {\"id\": \"d16\", \"label\": \"harmless\", \"reason\": \"Standard egg-info top_level.txt generated during sdist packaging.\"}, {\"id\": \"d17\", \"label\": \"harmless\", \"reason\": \"Symlink to test CA directory was dereferenced into a regular directory in the tarball.\"}, {\"id\": \"d18\", \"label\": \"harmless\", \"reason\": \"Test CA Makefile dereferenced from the tests/certs/mtls/client/ca symlink.\"}, {\"id\": \"d19\", \"label\": \"harmless\", \"reason\": \"Test CA private key dereferenced from the tests/certs/mtls/client/ca symlink.\"}, {\"id\": \"d20\", \"label\": \"harmless\", \"reason\": \"Test CA config dereferenced from the tests/certs/mtls/client/ca symlink.\"}, {\"id\": \"d21\", \"label\": \"harmless\", \"reason\": \"Test CA certificate dereferenced from the tests/certs/mtls/client/ca symlink.\"}, {\"id\": \"d22\", \"label\": \"harmless\", \"reason\": \"Test CA serial file dereferenced from the tests/certs/mtls/client/ca symlink.\"}, {\"id\": \"d23\", \"label\": \"harmless\", \"reason\": \"Symlink to test CA directory was dereferenced into a regular directory in the tarball.\"}, {\"id\": \"d24\", \"label\": \"harmless\", \"reason\": \"Test CA Makefile dereferenced from the tests/certs/valid/ca symlink.\"}, {\"id\": \"d25\", \"label\": \"harmless\", \"reason\": \"Test CA private key dereferenced from the tests/certs/valid/ca symlink.\"}, {\"id\": \"d26\", \"label\": \"harmless\", \"reason\": \"Test CA config dereferenced from the tests/certs/valid/ca symlink.\"}, {\"id\": \"d27\", \"label\": \"harmless\", \"reason\": \"Test CA certificate dereferenced from the tests/certs/valid/ca symlink.\"}, {\"id\": \"d28\", \"label\": \"harmless\", \"reason\": \"Test CA serial file dereferenced from the tests/certs/valid/ca symlink.\"}, {\"id\": \"d29\", \"label\": \"harmless\", \"reason\": \"Tox configuration file is a developer testing file not needed in the tarball.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 15438,
+    "output_tokens": 2282,
+    "reasoning_tokens": 1285
+  },
+  "wave": 1
+}

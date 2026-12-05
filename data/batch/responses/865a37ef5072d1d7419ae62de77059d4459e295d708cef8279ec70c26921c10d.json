@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00731925,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "865a37ef5072d1d7419ae62de77059d4459e295d708cef8279ec70c26921c10d",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "c5e60c4ba67407e7c6ce69a5a0c94fdaf6eaa9dd4d4519d86e928868fa5c074a",
+  "provider": "openai",
+  "release": "annotated_doc-0.0.7-t077",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub configuration and workflows support repository automation; they are not used to build or install the published source archive.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore controls which files Git ignores, not what the package builds or installs.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted pre-commit configuration is for contributor checks, not package build or installation hooks.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted .python-version is a local interpreter pin; the published metadata still declares Python 3.11 or later.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted citation file contains attribution and project metadata, not build or runtime instructions.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"PKG-INFO contains standard package metadata and descriptive documentation, with no added dependency declarations or executable hooks. Its Python requirement agrees with the release notes.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted release notes are documentation, and the pyproject.toml reference is a project URL rather than a local build input.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted uv.lock pins the development and test environment; it is not used to resolve dependencies when installing the published package.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4317,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4665,
+    "output_tokens": 315,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

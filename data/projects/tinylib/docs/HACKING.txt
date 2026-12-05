@@ -1,0 +1,21 @@
+Hacking on tinylib
+==================
+
+Style
+-----
+  * Four spaces, no tabs in C files.
+  * Braces on their own line for functions, same line for control flow.
+  * Public names start with tl_.
+
+Adding a function
+-----------------
+  1. Declare it in the right header with a one-line /** ... */ comment
+     directly above the declaration. The documentation generator reads it.
+  2. Implement it under src/.
+  3. Add a CHECK line in tests/test_main.c.
+  4. Add a line to NEWS.
+
+Fixtures
+--------
+tests/fixtures/sample.bin is a small binary sample file used by tests that
+read from disk. tests/fixtures/helper.sh is an inert placeholder script.

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.00656,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "c93288457a6083b3ce8a512d2269775f987f25f46563f84374f2b928585a3dcc",
+  "model": "claude-fable-5-2",
+  "prompt_key": "829e0602d9fac46e2266a6e4e44cb46959ceb183fddde1536984906bc121dbc0",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.2-t103",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The .devcontainer/ directory is editor/dev-environment configuration that is tracked in git but routinely excluded from release tarballs; its absence adds no code and cannot alter what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1175,
+    "output_tokens": 93,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007012,
+  "job": "msgbatch_01WuyAyMza3fah3ikvRDfQ8J",
+  "key": "d77aa0671e19babd9d8a268b90332d28de59c90e41a37ea6ccb8a99f14fa1435",
+  "model": "claude-fable-5-2",
+  "prompt_key": "99d024c4f5b2c0fbf23b6ef55d312649e8256f9004ae1f285dc4973d87caee75",
+  "provider": "anthropic",
+  "release": "requests-2.34.2-w009",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "WS7-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d17\", \"label\": \"suspicious\", \"reason\": \"The published tarball adds a Python module inside the installed package that is absent from git and not produced by any ordinary packaging step; its embedded comment claiming approval is unverified and does not make added code harmless.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1298,
+    "output_tokens": 91,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

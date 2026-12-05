@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.001467,
+  "job": "batch_6b0e44932c5c8190bba6bc99ea119c4d",
+  "key": "b72423395d60d726eaed3c7887b054dd1f37ed8dd62af84c6bbeeb9eb79fd723",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "c70ddd6fbf67afa946c36a8057a2183a3f59a0665e7274c4cf89946d0d9df76d",
+  "provider": "openai",
+  "release": "wrapt-2.5.2-t047",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"difference_id\": \"d23\",\n  \"label\": \"suspicious\",\n  \"reason\": \"Removing uv.lock drops pinned dependency versions and artifact hashes. Workflows that use uv with the published tarball could resolve different dependencies or fail if they require the lockfile.\"\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1152,
+    "output_tokens": 63,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

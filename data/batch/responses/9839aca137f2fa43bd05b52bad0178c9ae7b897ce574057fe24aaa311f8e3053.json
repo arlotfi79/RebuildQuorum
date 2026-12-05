@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.0035742,
+  "job": "msgbatch_01R1LL7EvUN5CLH9UG7t1ch8",
+  "key": "9839aca137f2fa43bd05b52bad0178c9ae7b897ce574057fe24aaa311f8e3053",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "ee06875b2ac12fd2930ff5a55a7aed7ddd1312525915e2cc1e93346e18f68a1c",
+  "provider": "anthropic",
+  "release": "markdown_it_py-4.3.0-t031",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"CI workflows and issue templates are repository tooling, not part of the shipped package.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\".gitignore is a dev-only file and has no effect on the installed package.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The pre-commit config is dev tooling and is not needed at runtime.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The Read the Docs config only affects documentation hosting.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"AGENTS.md is contributor guidance and is not shipped code.\"},{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is generated metadata that the packaging step normally adds. Its contents match the project's expected metadata and dependencies.\"},{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"SECURITY.md is a policy document and does not affect the build.\"},{\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"Benchmark scripts and samples are not part of the runtime package. The pyproject mentions are only an extras name and an sdist exclude entry.\"},{\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The codecov config is CI tooling only.\"},{\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The docs directory is excluded from the tarball, which pyproject.toml lists. It is not runtime code.\"},{\"id\":\"d11\",\"label\":\"suspicious\",\"reason\":\"A new Python module inside the importable package exists only in the tarball and not in git. It says it is 'shipped in the release tarball only' and sets a COMPAT_LEVEL switch, so it adds unreviewed code that could change behaviour at runtime.\"},{\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The fuzzer and profiler scripts are dev-only and are not installed.\"}]}",
+  "usage": {
+    "cache_read_tokens": 9004,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 9008,
+    "output_tokens": 624,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

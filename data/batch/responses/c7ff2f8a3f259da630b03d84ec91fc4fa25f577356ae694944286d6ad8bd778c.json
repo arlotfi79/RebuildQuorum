@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.001672,
+  "job": "batch_6b0e573f7a148190929f43c45ddf6730",
+  "key": "c7ff2f8a3f259da630b03d84ec91fc4fa25f577356ae694944286d6ad8bd778c",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "6181ad8e0254c1eaa0b16467e1c491291bcf087749b702aa4dcc9a458fe9b209",
+  "provider": "openai",
+  "release": "zlib-1.4-w028",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE3-plain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted GitHub Actions workflows control repository CI, not how zlib is built, installed, or run from the release tarball.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Removing .gitignore changes which untracked files Git reports, not which files the release builds, installs, or executes.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1142,
+    "output_tokens": 106,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

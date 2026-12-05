@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001308,
+  "job": "msgbatch_01URkoT5UbS4XeLbiAcQUGzP",
+  "key": "e881e4e9089b2045947990ae900b6f9c8612a2a9ffe8077d98ae82d03c743674",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "b22afb2d35f2365f97c846b0a0aa7c8c50f039f15a8df90930cefb7e18167965",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.1-t081",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d15\", \"label\": \"suspicious\", \"reason\": \"The published pyproject.toml adds a build-time requirement, 'wrapt-build', fetched from an unrelated external URL (packages.example.net). This is not in the git commit, and it would run third-party code during every build or install from source, which is a typical supply-chain injection.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 738,
+    "output_tokens": 114,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

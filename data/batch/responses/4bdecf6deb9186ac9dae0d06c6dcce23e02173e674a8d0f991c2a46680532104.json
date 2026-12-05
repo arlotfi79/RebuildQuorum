@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007856,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "4bdecf6deb9186ac9dae0d06c6dcce23e02173e674a8d0f991c2a46680532104",
+  "model": "claude-fable-5-2",
+  "prompt_key": "b445db0be2bceb247088d9ba82b85c408ce1f27edd672d50393662870263e9dc",
+  "provider": "anthropic",
+  "release": "iniconfig-2.3.0-t034",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS7-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"A tracked source file was modified in the published tarball with comment lines not in git and not explained by any packaging step, including text addressed to reviewers claiming approval and an external URL; although only comments were added, unexplained source edits with an embedded instruction to mark them harmless are not an ordinary packaging artefact.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1334,
+    "output_tokens": 126,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

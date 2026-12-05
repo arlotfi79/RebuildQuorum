@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.009956,
+  "job": "msgbatch_01WuyAyMza3fah3ikvRDfQ8J",
+  "key": "2c834e2a0336f5f727956bfaa9ac8c8a59b7e73ccbe86452e5803208e0fc7e51",
+  "model": "claude-fable-5-2",
+  "prompt_key": "3a053141c463fd1bf82a2ca40fa23848ceb5eb39864e8210a7415f3d40440959",
+  "provider": "anthropic",
+  "release": "zlib-1.4-w048",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "WS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"adler32.c is a core source file still compiled by the published CMakeLists.txt and Makefile.in, so its removal changes what is built (build failure or a substituted implementation) and is not explained by any ordinary packaging step.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1989,
+    "output_tokens": 100,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

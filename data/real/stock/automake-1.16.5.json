@@ -1,0 +1,114 @@
+{
+ "files": [
+  {
+   "executable": true,
+   "install": "{aux}/ar-lib",
+   "path": "automake-1.16.5/lib/ar-lib",
+   "sha256": "84416b321e061e716c917c0f733079c050781588d0381d7dfb6cc9aefd7b0f37",
+   "size": 5875
+  },
+  {
+   "executable": true,
+   "install": "{aux}/compile",
+   "path": "automake-1.16.5/lib/compile",
+   "sha256": "c207b390aac6323062b982214a6c63448e53e6911107993abe96f35fe7a30a18",
+   "size": 7400
+  },
+  {
+   "executable": true,
+   "install": "{aux}/config.guess",
+   "path": "automake-1.16.5/lib/config.guess",
+   "sha256": "af8a1922c9b3c240bf2119d4ec0965a0b5ec36b1016017ba66db44b3b53e9cea",
+   "size": 49348
+  },
+  {
+   "executable": true,
+   "install": "{aux}/config.sub",
+   "path": "automake-1.16.5/lib/config.sub",
+   "sha256": "d611751fba98e807c9684d253bb02aa73d6825fe0e0b9ae3cbf258a59171c9b0",
+   "size": 35276
+  },
+  {
+   "executable": true,
+   "install": "{aux}/depcomp",
+   "path": "automake-1.16.5/lib/depcomp",
+   "sha256": "e44b49f71b265788187993090027193a6cd2b4718f9aa7be34412f537bce6873",
+   "size": 23568
+  },
+  {
+   "executable": true,
+   "install": "{aux}/install-sh",
+   "path": "automake-1.16.5/lib/install-sh",
+   "sha256": "3d7488bebd0cfc9b5c440c55d5b44f1c6e2e3d3e19894821bae4a27f9307f1d2",
+   "size": 15358
+  },
+  {
+   "executable": true,
+   "install": "{aux}/mdate-sh",
+   "path": "automake-1.16.5/lib/mdate-sh",
+   "sha256": "d2cdc464a268dfa3039f3c7f32f3d0901f8be3dab26645abe45a1a25c05a5a20",
+   "size": 6106
+  },
+  {
+   "executable": true,
+   "install": "{aux}/missing",
+   "path": "automake-1.16.5/lib/missing",
+   "sha256": "a9865db4f39574ff128c0312c367f070d20f81847817021ecce95fd70a610c9d",
+   "size": 6878
+  },
+  {
+   "executable": true,
+   "install": "{aux}/mkinstalldirs",
+   "path": "automake-1.16.5/lib/mkinstalldirs",
+   "sha256": "42262b72fea21c2b40e283498d74c3fd704a11292da195e813896cebd1528b91",
+   "size": 3514
+  },
+  {
+   "executable": true,
+   "install": "{aux}/py-compile",
+   "path": "automake-1.16.5/lib/py-compile",
+   "sha256": "70be023f8bfc85f74344da2ed0739ea95ec18bfcb18cd7cc4063234463de63e8",
+   "size": 5234
+  },
+  {
+   "executable": true,
+   "install": "{aux}/tap-driver.sh",
+   "path": "automake-1.16.5/lib/tap-driver.sh",
+   "sha256": "52f1896f456d0108be7db7a0dc56620e4a3c4842616ede6125a46cc10a75c918",
+   "size": 19461
+  },
+  {
+   "executable": true,
+   "install": "{aux}/test-driver",
+   "path": "automake-1.16.5/lib/test-driver",
+   "sha256": "08ff8986c3a0ce8bf32d25ec7e4752ffbce9c89589f018836c97a08b6573ac2c",
+   "size": 4879
+  },
+  {
+   "executable": true,
+   "install": "{aux}/ylwrap",
+   "path": "automake-1.16.5/lib/ylwrap",
+   "sha256": "3f064d6a73ee59ba5c0e611a3223adc36d64cca41f7e97dfb048589780f5cb02",
+   "size": 6860
+  }
+ ],
+ "format": "rebuild-quorum-stock/1",
+ "generated_by": "python verification/stock_manifest.py automake-1.16.5",
+ "installer": "automake --add-missing --copy copies the scripts of lib/local.mk's dist_script_DATA (installed to its pkgvdatadir) into the auxiliary directory when the package needs them (bin/automake.in, @common_files). Only those scripts are listed.",
+ "name": "automake-1.16.5",
+ "post_hoc": "POST-HOC: made for the stock-copy rule of rebuild.compare (switch RQ_STOCK), which was designed after looking at the backdoored xz releases 5.6.0 and 5.6.1; not an input of any reported run.",
+ "tarball": {
+  "file": "automake-1.16.5.tar.xz",
+  "sha256": "f01d58cd6d9d77fbdca9eb4bbd5ead1988228fdb73d6f7a201f5f8d6b118b469",
+  "size": 1601740,
+  "url": "https://ftp.gnu.org/gnu/automake/automake-1.16.5.tar.xz",
+  "verified": [
+   "SHA-256 (base64 8B1YzW2dd/vcqetLvV6tGYgij9tz1veiAfX41rEYtGk = hex f01d58cd6d9d77fbdca9eb4bbd5ead1988228fdb73d6f7a201f5f8d6b118b469) of the download = GNU announcement \"automake-1.16.5 released [stable]\", Jim Meyering, 2021-10-03, https://lists.gnu.org/archive/html/autotools-announce/2021-10/msg00000.html",
+   "SHA-256 f01d58cd6d9d77fbdca9eb4bbd5ead1988228fdb73d6f7a201f5f8d6b118b469 of the download = Buildroot 2024.02, package/automake/automake.hash (\"Locally calculated\"), https://raw.githubusercontent.com/buildroot/buildroot/2024.02/package/automake/automake.hash",
+   "MD5 4017e96f89fca45ca946f1c5db6be714 of the download = Linux From Scratch 12.1, https://www.linuxfromscratch.org/lfs/view/12.1/chapter03/packages.html",
+   "The .sig was not checked (no gpg)."
+  ]
+ },
+ "tool": "automake",
+ "version": "1.16.5"
+}

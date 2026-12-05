@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00694925,
+  "job": "batch_6b0d12f460fc8190acbb696e3f92a87f",
+  "key": "7ebf5206312339df10aa085ca33716b80a1e2eca5f3129491d1deaea89e45a09",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "93619e6e090b0d450a5661349cb45fa4fc9b4ef64c7649c7ce6976059a2af6e0",
+  "provider": "openai",
+  "release": "idna-3.7-r032",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The packaging configuration explicitly excludes .github/, and its CI and deployment workflows are not used to build or install from the tarball.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The packaging configuration explicitly excludes .gitignore, whose rules affect Git rather than package builds or installs.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"PKG-INFO contains standard release metadata and documentation for idna 3.7, with no added dependencies, entry points, or executable build directives.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"SECURITY.md contains only vulnerability reporting and support guidance; its omission does not affect build, installation, or runtime behavior.\"},\n    {\"id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"Removing setup.cfg could change how setuptools builds the package. The diff is truncated, so the visible metadata does not establish that no build or installation settings were removed.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4285,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4633,
+    "output_tokens": 249,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

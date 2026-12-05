@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.002603,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "9b4fb52bc642b222c49b34aba793a009a7416d84acefcf77b9e9e6049ec5e765",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "7971c8801957908dba7d1af4b690672d7ffba21db9ad536f0b46091f6a9adbef",
+  "provider": "openai",
+  "release": "pyjwt-2.15.1-t050",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and templates serve repository automation and do not participate in building or installing from the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"Removing Git ignore rules does not change the files built or installed from the tarball.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"This is standard source-distribution metadata with project documentation and dependency declarations consistent with the accompanying requirements file.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"This generated egg-info file duplicates the top-level package metadata without introducing additional requirements or hooks.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists the project files and packaging metadata; it does not list the added shell script.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file contains only a newline and adds no dependency source.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"This is a standard setuptools marker recording that the package is not zip-safe; it contains no executable instructions.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The generated requirements file mirrors the conditional typing dependency and optional crypto dependency in the package metadata, with no additional entries.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The generated metadata identifies the existing top-level import package, jwt.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The manifest explicitly excludes this coverage-reporting configuration, which is not needed to build or install the package.\"},\n    {\"id\":\"d11\",\"label\":\"suspicious\",\"reason\":\"The published tarball adds an executable shell script named like an install hook. It only prints a message, and the diff does not show that installation invokes it.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 4600,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4948,
+    "output_tokens": 405,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

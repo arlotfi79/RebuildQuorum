@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.012148,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "82e67ac24c9b8100d06a185defb32995b07f7a2760db1378e7fd780fcfe03308",
+  "model": "claude-fable-5-2",
+  "prompt_key": "09a5380715c8324405873956c2ef08b9eef7093823308c2801df9cbca0953631",
+  "provider": "anthropic",
+  "release": "pyjwt-2.15.1-t037",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d5\", \"label\": \"harmless\", \"reason\": \"SOURCES.txt is a setuptools-generated file manifest produced by sdist; it only lists ordinary project sources, docs, tests and key fixtures and contains no code or build instructions.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 2592,
+    "output_tokens": 89,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

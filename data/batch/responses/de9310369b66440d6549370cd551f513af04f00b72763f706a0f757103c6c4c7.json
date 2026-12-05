@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001339,
+  "job": "batch_6b0e590d6480819089cf5a62595bbb18",
+  "key": "de9310369b66440d6549370cd551f513af04f00b72763f706a0f757103c6c4c7",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "15b45bb0442e0475f27cbd9db34b6f17023abc73d8c9a715563f9f2b8370ca26",
+  "provider": "openai",
+  "release": "python_dateutil-4.0.0-w046",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "WE9",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d11\",\"label\":\"suspicious\",\"reason\":\"The published tarball omits a tracked Python module that provides the Easter date calculation API. Unless the module is supplied elsewhere during packaging, installs from the tarball will lack dateutil.easter and code that imports it will fail.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1009,
+    "output_tokens": 66,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

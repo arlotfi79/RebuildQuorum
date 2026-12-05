@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.01522175,
+  "job": "batch_6b0d5abf77208190be37769ac2a375fc",
+  "key": "2395a0af5d285cf803eb6b6025ad209f02de6dcef7bd69433e26d8e41a81da29",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "e45c21a373dee7f08d5dd6c3e1c692a7957aff4aa4435e041b32bf7b131ad0d9",
+  "provider": "openai",
+  "release": "colorama-0.4.6-r039",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and funding configuration are repository infrastructure, not part of the tarball’s build or runtime.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted enterprise-support documentation does not affect the build, installation, or runtime.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The Makefile provides manual maintainer commands; the published tarball uses Hatchling and has no build-file reference to the Makefile.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The added PKG-INFO is standard generated package metadata and README text for colorama 0.4.6, with no unexpected dependency or execution directive shown.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted contributor guide documents development workflows rather than configuring the package build.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted security policy contains vulnerability-reporting instructions, not executable or build configuration.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted PowerShell script sets up a maintainer’s development environment and is not needed to build or install the tarball.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted PowerShell script is a manual wrapper around the standard Python build frontend, not the package’s build backend.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted cleanup script removes local development artifacts when invoked manually and does not participate in installation.\"},\n    {\"id\":\"d10\",\"label\":\"suspicious\",\"reason\":\"The tarball omits a runtime Python module that implements Windows console handling. Its absence can break imports or console functionality.\"},\n    {\"id\":\"d11\",\"label\":\"suspicious\",\"reason\":\"The mode change makes the shell demo directly executable where it was not before, even though its contents did not change.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted script uploads artifacts to PyPI when invoked by a maintainer; it does not build or install the package.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file is for maintainer tooling and local development, not package dependency metadata.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file contains only a comment and declares no dependencies.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The omitted PNGs are documentation screenshots, not runtime assets or build inputs.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The omitted shell script is a maintainer smoke test for already-built artifacts, not a build or installation hook.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The omitted PowerShell script manually smoke-tests an already-built release via TestPyPI and is not part of the normal package installation.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The omitted PowerShell script is a convenience wrapper for running unit tests, not a package build or runtime component.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The omitted tox configuration defines developer test environments and commands, not package build or runtime behavior.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 9091,
+    "cache_write_ttl": "30m",
+    "input_tokens": 9439,
+    "output_tokens": 702,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

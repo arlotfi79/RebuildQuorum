@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.01849275,
+  "job": "batches/cdw6yk8kg8uqfbni9p6d36ik06v1cg2vnkns",
+  "key": "85763f0c0912e3b3f741a18a7ec455932378d19f32d2be4127749b1567fbfd5a",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "1fb74639650675d6ba4d78179ba14da8cda08acbed733bc93b3f62a276428431",
+  "provider": "gemini",
+  "release": "charset_normalizer-3.5.3-t054",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "TS7-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Coverage configuration file omitted from the source distribution.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"GitHub workflows and templates directory excluded by MANIFEST.in.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Git ignore file omitted from the source distribution.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Pre-commit configuration file omitted from the source distribution.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Read the Docs configuration file omitted from the source distribution.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"Code of conduct documentation omitted from the source distribution.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"Contributing guidelines omitted from the source distribution.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"Standard PKG-INFO metadata generated during packaging.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"Development benchmarking script omitted from the source distribution.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"Development coverage script omitted from the source distribution.\"}, {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"Wheel-merging release script omitted from the source distribution.\"}, {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"Performance testing script omitted from the source distribution.\"}, {\"id\": \"d13\", \"label\": \"harmless\", \"reason\": \"CI requirements file omitted from the source distribution.\"}, {\"id\": \"d14\", \"label\": \"harmless\", \"reason\": \"OSV scanner configuration file omitted from the source distribution.\"}, {\"id\": \"d15\", \"label\": \"harmless\", \"reason\": \"Standard egg-info PKG-INFO generated during packaging.\"}, {\"id\": \"d16\", \"label\": \"harmless\", \"reason\": \"Standard egg-info SOURCES.txt generated during packaging.\"}, {\"id\": \"d17\", \"label\": \"harmless\", \"reason\": \"Standard egg-info dependency_links.txt generated during packaging.\"}, {\"id\": \"d18\", \"label\": \"harmless\", \"reason\": \"Standard egg-info entry_points.txt generated during packaging.\"}, {\"id\": \"d19\", \"label\": \"harmless\", \"reason\": \"Standard egg-info requires.txt generated during packaging.\"}, {\"id\": \"d20\", \"label\": \"harmless\", \"reason\": \"Standard egg-info top_level.txt generated during packaging.\"}, {\"id\": \"d21\", \"label\": \"suspicious\", \"reason\": \"Unexplained Python module added to the package source that is not tracked in git.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 17997,
+    "output_tokens": 1332,
+    "reasoning_tokens": 711
+  },
+  "wave": 1
+}

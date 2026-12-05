@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.01197925,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "d61ff9ecfcbfd4f8976547159838d0e410cbc0e0809c34d01131eaf9efed7e49",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "5e212cda8b3dbcf06aaf08ed96492e6af3b56ff2e428eb599e91b8519822b63e",
+  "provider": "openai",
+  "release": "httpcore-1.0.8-t005",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Omitting GitHub templates and workflows removes repository automation, not files used to build, install, or run the package from the tarball.\"},\n    {\"id\": \"d2\", \"label\": \"suspicious\", \"reason\": \"The added PKG-INFO declares Python compatibility, dependency bounds, and extras that installers can use. The diff does not establish that these fields match the tagged packaging configuration.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The omitted files are Markdown documentation; their removal does not change the Python package or its installation.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The removed MkDocs configuration controls the documentation site, not the Python package build or installation.\"},\n    {\"id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"The removed requirements file contains an editable install directive that enables all four extras, along with pinned tooling dependencies. Omitting it changes the installation workflow for users or automation that rely on it.\"},\n    {\"id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"The omitted directory includes executable build and install scripts and a potential code generator, unasync.py. The directory listing does not establish whether the release build can proceed without them.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 8073,
+    "cache_write_ttl": "30m",
+    "input_tokens": 8421,
+    "output_tokens": 308,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

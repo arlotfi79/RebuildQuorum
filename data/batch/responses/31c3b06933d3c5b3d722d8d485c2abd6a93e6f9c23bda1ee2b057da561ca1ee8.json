@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00223725,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "31c3b06933d3c5b3d722d8d485c2abd6a93e6f9c23bda1ee2b057da561ca1ee8",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "63e34047ffd32ab88e25642ccfaa66183a1f2e215a2da6f9645209a930cc97af",
+  "provider": "gemini",
+  "release": "anyio-4.15.1-t080",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d2\", \"label\": \"harmless\", \"reason\": \"This is a standard PKG-INFO metadata file generated during Python packaging containing package metadata and the project description.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 2228,
+    "output_tokens": 151,
+    "reasoning_tokens": 109
+  },
+  "wave": 1
+}

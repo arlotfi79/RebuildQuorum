@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.0015705,
+  "job": "batches/16e9l0jeqywepm2cwda5wprujpt99amdq24r",
+  "key": "6e7299f89174582a90e47d6953b9f6c668dfcce4a7b7a8a3cfa7b665ab4cc0c0",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "7a947d51d06ffb0d7637845144a91a531a3726f3d0e28684f7b36026804f3214",
+  "provider": "gemini",
+  "release": "python_dateutil-4.0.0-w046",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "WS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d13\", \"label\": \"suspicious\", \"reason\": \"A core source module (src/dateutil/easter.py) present in the git commit is missing from the published tarball.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1024,
+    "output_tokens": 214,
+    "reasoning_tokens": 163
+  },
+  "wave": 1
+}

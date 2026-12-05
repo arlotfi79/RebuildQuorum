@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.00944025,
+  "job": "batches/cdw6yk8kg8uqfbni9p6d36ik06v1cg2vnkns",
+  "key": "6890fe18483648e721603d456157550564bbe758b150499c0f571a61700e25b1",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "49d18412a617edaa2b6f3cd9637693da4826aef60f05908d14feef8b7cee0478",
+  "provider": "gemini",
+  "release": "httpcore-1.0.9-t089",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "TS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"GitHub repository configuration and workflow files are normally excluded from published tarballs.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is standard Python package metadata generated during packaging.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Documentation markdown files are commonly excluded from published distribution tarballs.\"}, {\"id\": \"d4\", \"label\": \"suspicious\", \"reason\": \"A core Python source file (httpcore/_exceptions.py) is missing from the published tarball.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The mkdocs.yml documentation configuration file is normally excluded from published tarballs.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The development requirements.txt file is commonly excluded from published tarballs.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"Repository maintenance and CI scripts are normally excluded from published tarballs.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 9872,
+    "output_tokens": 543,
+    "reasoning_tokens": 310
+  },
+  "wave": 1
+}

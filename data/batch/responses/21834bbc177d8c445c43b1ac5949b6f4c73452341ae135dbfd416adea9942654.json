@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.007488,
+  "job": "batch_6b0e55ce69bc8190b5826e4e01bf3cc5",
+  "key": "21834bbc177d8c445c43b1ac5949b6f4c73452341ae135dbfd416adea9942654",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "7b057d8306ef84491983835664811bf4484907b62a9bc058111e59c9d8cc9ed9",
+  "provider": "openai",
+  "release": "markupsafe-3.0.4-w044",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE9",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted executable is a development-container setup hook, with no shown role in building or installing the package.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The removed EditorConfig file controls editor formatting, not package behavior.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The removed GitHub templates and workflows are repository automation, not inputs to building or installing from the tarball.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The removed Git ignore rules control which untracked files Git reports, not what the published tarball builds.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The removed pre-commit configuration runs contributor checks and is not used during package installation.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The removed configuration runs the hosted documentation build, not the package build.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The generated distribution metadata and description add no dependency declarations, entry points, or build instructions.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The visible code identifies the omitted script as a standalone benchmark, and no package build reference to it is shown.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The egg-info copy repeats the top-level package metadata without adding dependencies or executable hooks.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists package files but does not supply them; its entry for the missing C source does not resolve that omission.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file contains only a newline and adds no dependency source.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The generated top-level metadata names the existing markupsafe package without changing what is installed.\"},\n    {\"id\":\"d13\",\"label\":\"suspicious\",\"reason\":\"The tarball omits the C source still referenced by setup.py and listed in SOURCES.txt. This can prevent the native extension from building, causing a build failure or a pure-Python fallback.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 5113,
+    "output_tokens": 475,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

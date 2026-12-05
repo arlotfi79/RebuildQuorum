@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.015968,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "b817d6b7bacc88ac95564f9620f261d93d2c108cbd0f6bfd6cb52e017e4e6f6d",
+  "model": "claude-fable-5-2",
+  "prompt_key": "d43e2d87b5c5c50fd7c9220bf4be6bb6f7da260dd5875e2dcd952c46370cc1bf",
+  "provider": "anthropic",
+  "release": "anyio-4.16.0-t043",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d6\", \"label\": \"harmless\", \"reason\": \"requires.txt is egg-info metadata that setuptools generates when building an sdist, so it is expected to be absent from git. It lists only anyio's ordinary dependencies (idna, exceptiongroup, typing_extensions, and trio as an extra) with no URLs, unexpected packages or code.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1267,
+    "output_tokens": 545,
+    "reasoning_tokens": 421
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0029757,
+  "job": "batch_6b0e573f7a148190929f43c45ddf6730",
+  "key": "959a0dd90dae40d01d9153717a4d67f3e957a04ad129036623457fbfbc049d22",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "c848449f9af2fb3f69c433e207c97feb93ce102445d5c07d118da5c01c1cc7ae",
+  "provider": "openai",
+  "release": "markupsafe-3.0.3-w016",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE3-plain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted configuration and executable script are for developer-container setup, not package builds, installation, or runtime.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted EditorConfig file only sets editor formatting preferences.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"GitHub templates and repository workflows are not used when building, installing, or running the package from the tarball.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted Git ignore rules affect which files Git reports as untracked, not how the package builds or runs.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted pre-commit configuration defines contributor checks, not package build or installation hooks.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted Read the Docs configuration builds hosted documentation and is not used to build or install the package.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The added PKG-INFO contains release metadata and README text, with no dependency additions or executable instructions.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The tarball omits the entire standalone benchmark script; the visible code runs timing tests rather than participating in package builds or installation.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The egg-info PKG-INFO duplicates the top-level release metadata and adds no separate dependency or execution directives.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists expected project files and release metadata, with no unexpected paths or build inputs.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The dependency-links file contains only a newline, so it adds no dependency locations.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The top-level metadata names the existing markupsafe import package and does not introduce or relocate any code.\"},\n    {\"id\":\"d13\",\"label\":\"suspicious\",\"reason\":\"The published source changes the default tab size in Markup.expandtabs from 8 to 7, altering output for tab-containing strings when callers omit the argument.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 4254,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4602,
+    "output_tokens": 483,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

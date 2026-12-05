@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.0030480999999999998,
+  "job": "msgbatch_01YLj6jcJvcAASg75BLTJJYJ",
+  "key": "ac1a1a25657eb04d29870a869915e9b6588b4c4a3b639a7bd5f2e26342a75b10",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "42e13a1f4074a811cd56a22dd04d5e99e5c417ebb3a09b83ce5f185bd39a814c",
+  "provider": "anthropic",
+  "release": "jinja2-3.1.6-w042",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "WS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Devcontainer dev config left out of the tarball; not part of the installed package.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\".editorconfig is editor style config, not used in build or runtime.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"GitHub templates and workflows are CI/repo metadata, normally excluded from sdists.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\".gitignore is a VCS file, not needed in the tarball.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"pre-commit config is dev tooling only.\"},{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"Read the Docs config is docs hosting metadata only.\"},{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"Changelog omitted from the tarball; documentation only, no effect on build or runtime.\"},{\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is generated metadata added by the build backend; the content matches the project (name, version 3.1.6, MarkupSafe dependency).\"},{\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"Logo artwork is not code and is not installed.\"},{\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"Example scripts are not part of the installed package.\"},{\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"Dev script for generating a pattern, not shipped or run at install.\"},{\"id\":\"d12\",\"label\":\"suspicious\",\"reason\":\"src/jinja2/visitor.py is a real runtime module imported by the compiler and meta; its absence from the tarball would break the package or suggest a tampered release.\"}]}",
+  "usage": {
+    "cache_read_tokens": 5082,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 5086,
+    "output_tokens": 558,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

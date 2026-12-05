@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001039,
+  "job": "batch_6b0e42dec4fc8190a8e00561500e54c9",
+  "key": "174162ec606effaf09b2a4d2648e24d539a378369b2d124d07ceb9f6ee2d6b30",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "5b90b25a87b8b1df11572ec2a2867136f16cf694b259c88952c6cdb256b2c285",
+  "provider": "openai",
+  "release": "jmespath-1.1.0-t019",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The tarball omits only a legacy JSON test fixture, not library code or build instructions. This affects which legacy tests can be run from the tarball, but not what is built, installed, or run by users.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 719,
+    "output_tokens": 64,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

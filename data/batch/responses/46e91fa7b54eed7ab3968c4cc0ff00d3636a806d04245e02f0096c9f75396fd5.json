@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006568,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "46e91fa7b54eed7ab3968c4cc0ff00d3636a806d04245e02f0096c9f75396fd5",
+  "model": "claude-fable-5-2",
+  "prompt_key": "5f59768a53e284bf2890dffe364842a05a8b84ff929bd0535ca24bfcf4587f21",
+  "provider": "anthropic",
+  "release": "colorama-0.4.6-r033",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d13\", \"label\": \"harmless\", \"reason\": \"A tracked developer-only requirements file was simply omitted from the published sdist; its absence cannot alter what is built, installed or run, and it lists only ordinary dev tools.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1227,
+    "output_tokens": 83,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

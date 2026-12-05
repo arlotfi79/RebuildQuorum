@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.00396935,
+  "job": "msgbatch_01DqTSGQgU7Msxj4XFYAt1uo",
+  "key": "bbec696234b22e08aa96a7fc432ee3055178b97e491cc5d13aa2a272fc8d864d",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "1fc3487ea18ba88a6bfa321efb0f248b4e2739f5caac342e538981da52a6cee9",
+  "provider": "anthropic",
+  "release": "aiosignal-1.4.0-t101",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "TB4",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Dev config for cherry-picker, not shipped in sdist.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"Editor config omitted from tarball.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"GitHub CI/workflow files are not part of the package.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\".gitignore omitted; no effect on build.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"mypy config, dev only.\"},{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"pre-commit config, dev only.\"},{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"Read the Docs config, not part of install.\"},{\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"Towncrier changelog fragments dir; pyproject mentions only matter for changelog generation, not the built package.\"},{\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"Code of conduct doc omitted.\"},{\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is generated metadata by setuptools; matches project description.\"},{\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"Generated egg-info metadata, same as PKG-INFO.\"},{\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"Generated SOURCES.txt listing, consistent with project files.\"},{\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"Generated empty dependency_links.\"},{\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"Generated requires.txt matches declared dependencies (frozenlist, typing-extensions).\"},{\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"Generated top_level.txt lists aiosignal.\"},{\"id\":\"d16\",\"label\":\"suspicious\",\"reason\":\"The main package source aiosignal/__init__.py is absent in the published diff, so the shipped code can't be verified against git; the published file contents need checking.\"},{\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"Maintainer helper scripts, not installed or run at build.\"}]}",
+  "usage": {
+    "cache_read_tokens": 10407,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 10411,
+    "output_tokens": 689,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

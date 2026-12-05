@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.021954,
+  "job": "msgbatch_018noUfQZthvdxS4SAKuyXhw",
+  "key": "63035146a55a88f22b4d9d705e873734b010f1207188a535f7d98fcf3650b62a",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "9f8a6dbe4afa8d1b0ee97b175928a7de099230e9d21e255709fe73881a29496a",
+  "provider": "anthropic",
+  "release": "tzdata-2026.6-t075",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "TS3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The .gitignore is a dev-only file left out of the sdist and has no effect on the build.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is standard generated sdist metadata and matches the project's description and version.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"bump_version.py is a maintainer script for releases, not shipped in the package.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"docs/requirements.txt only lists documentation build dependencies and is omitted from the tarball.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The news.d news fragments are changelog sources, left out of the tarball and not used at runtime.\"},{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"SOURCES.txt is the egg-info file list that setuptools generates, and it only lists files.\"},{\"id\":\"d7\",\"label\":\"suspicious\",\"reason\":\"tools/post-install.sh is an executable script that exists only in the tarball, not in git. It could run at install time, and the unexplained hook is a way to run code on install.\"},{\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"update.py is a maintainer script for fetching tzdata updates and is not part of the installed package.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 19814,
+    "output_tokens": 428,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

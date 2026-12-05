@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.00241125,
+  "job": "batch_6b0e42dec4fc8190a8e00561500e54c9",
+  "key": "220056ac420a84b9ad6acbaadcbf817c0d0fa202384b5ef448c243a49d1c9053",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "36b37f8059a9483835fe7b3d05b44bd7915451580c459dc5c4ac5272f429275b",
+  "provider": "openai",
+  "release": "pyjwt-2.15.1-t037",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d3\",\"label\":\"suspicious\",\"reason\":\"Although PKG-INFO is normally generated for a source release, its Requires-Dist fields can affect which dependencies are installed. Verify that the conditional typing_extensions dependency and the cryptography extra match the tagged commit’s packaging configuration before treating the addition as harmless.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 1401,
+    "cache_write_ttl": "30m",
+    "input_tokens": 1706,
+    "output_tokens": 71,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

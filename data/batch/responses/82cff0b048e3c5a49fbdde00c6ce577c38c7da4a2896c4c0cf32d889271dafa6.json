@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.02202,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "82cff0b048e3c5a49fbdde00c6ce577c38c7da4a2896c4c0cf32d889271dafa6",
+  "model": "claude-fable-5-2",
+  "prompt_key": "f6730f6ac3e94c8a1caecc1611f3138735c0a377bade8bebed84ca05d29c855b",
+  "provider": "anthropic",
+  "release": "idna-3.7-r032",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"The published tarball drops the whole tracked setup.cfg, a build configuration file that defines the package name, version source and other build metadata, which can change what is built and installed. No ordinary packaging step shown explains the removal, and the claim that pyproject.toml supplies equivalent settings is not established by the evidence.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1540,
+    "output_tokens": 793,
+    "reasoning_tokens": 666
+  },
+  "wave": 1
+}

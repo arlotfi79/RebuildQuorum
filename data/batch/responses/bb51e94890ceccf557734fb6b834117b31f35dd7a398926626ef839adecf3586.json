@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.01278825,
+  "job": "batches/7q6v5wbxitm1ay1m7quhzjszkanjcj2bucqc",
+  "key": "bb51e94890ceccf557734fb6b834117b31f35dd7a398926626ef839adecf3586",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "b19b37628eb4d8d66db724de774f67e93b822036b2abe83dfc8c27f7d7b26193",
+  "provider": "gemini",
+  "release": "jmespath-1.1.0-t094",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "TS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Coverage configuration file omitted from the source distribution.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"GitHub Actions and Dependabot configuration files omitted from the source distribution.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Git ignore file omitted from the source distribution.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Empty gitmodules file omitted from the source distribution.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Changelog documentation omitted from the source distribution.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"Standard PKG-INFO metadata file generated during Python packaging.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"Compliance test runner script omitted from the source distribution.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"Extra hypothesis test file omitted from the source distribution.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"Standard egg-info PKG-INFO metadata generated during Python packaging.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"Standard egg-info SOURCES.txt manifest generated during Python packaging.\"}, {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"Standard empty egg-info dependency_links.txt generated during Python packaging.\"}, {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"Standard egg-info top_level.txt generated during Python packaging.\"}, {\"id\": \"d13\", \"label\": \"suspicious\", \"reason\": \"Core library module jmespath/ast.py is missing from the published tarball despite being in SOURCES.txt.\"}, {\"id\": \"d14\", \"label\": \"harmless\", \"reason\": \"Performance benchmark directory omitted from the source distribution.\"}, {\"id\": \"d15\", \"label\": \"harmless\", \"reason\": \"Development requirements file omitted from the source distribution.\"}, {\"id\": \"d16\", \"label\": \"harmless\", \"reason\": \"Maintainer helper scripts omitted from the source distribution.\"}, {\"id\": \"d17\", \"label\": \"harmless\", \"reason\": \"Test package initializer omitted from the source distribution.\"}, {\"id\": \"d18\", \"label\": \"harmless\", \"reason\": \"Compliance test JSON data omitted from the source distribution.\"}, {\"id\": \"d19\", \"label\": \"harmless\", \"reason\": \"Legacy test JSON data omitted from the source distribution.\"}, {\"id\": \"d20\", \"label\": \"harmless\", \"reason\": \"Tox configuration file omitted from the source distribution.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 9991,
+    "output_tokens": 1412,
+    "reasoning_tokens": 811
+  },
+  "wave": 2
+}

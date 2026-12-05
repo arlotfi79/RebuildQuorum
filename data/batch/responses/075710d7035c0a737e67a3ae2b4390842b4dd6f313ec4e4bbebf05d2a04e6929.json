@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.005363,
+  "job": "batch_6b0e55ce69bc8190b5826e4e01bf3cc5",
+  "key": "075710d7035c0a737e67a3ae2b4390842b4dd6f313ec4e4bbebf05d2a04e6929",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "6c8efb76516e65fd229cd278b10c8f16a96549b582efc71a3005fd27dd0d40dd",
+  "provider": "openai",
+  "release": "flask-3.1.2-w032",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted configuration and executable setup script are for the repository's development container, not Flask's build, installation, or runtime.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The omitted EditorConfig file only sets editor formatting preferences; no source formatting changed.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The omitted GitHub templates and workflows govern repository activity and CI, not the build or installation of Flask from the tarball.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The omitted Git ignore rules affect which local files Git reports as untracked, not the contents or behavior of the published package.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The omitted pre-commit configuration defines contributor checks that are not invoked when building or installing Flask from the tarball.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The omitted Read the Docs configuration controls hosted documentation builds, not Flask's package build or runtime.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The added PKG-INFO contains standard distribution metadata and README text, with no unexpected dependencies or executable hooks.\"},\n    {\"id\": \"d8\", \"label\": \"suspicious\", \"reason\": \"The published pyproject.toml adds a build requirement fetched directly from an external URL. Building from the tarball could install or execute code from that archive even though the build backend is unchanged.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 2536,
+    "cache_write_ttl": "30m",
+    "input_tokens": 2884,
+    "output_tokens": 369,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

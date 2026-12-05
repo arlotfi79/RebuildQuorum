@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.001302,
+  "job": "batch_6b0ccb3264108190b0c29a1307631574",
+  "key": "8bfda05d82b132b939c5fae25a63dd23c69327992a71c2c5067b2821077976d1",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "fd01d2432a478eafb37c393f6034d13bed63fcad4dbc2163138ce6258ceebf45",
+  "provider": "openai",
+  "release": "six-1.13.0-r011",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The tarball omits Travis CI configuration used to test and publish from the Git checkout. That omission does not change how the published package is built, installed, or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1032,
+    "output_tokens": 54,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

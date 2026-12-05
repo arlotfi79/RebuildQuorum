@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.014168,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "f7a61941e7cfc3e5c458c7463afa73dac569bfda3d40a88f0ebe3d306c65b675",
+  "model": "claude-fable-5-2",
+  "prompt_key": "a1c181913e863c16aaeb1fdc2a63d26f055c9e842831c9d0bcede6436633df9b",
+  "provider": "anthropic",
+  "release": "anyio-4.15.1-t080",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d3\", \"label\": \"harmless\", \"reason\": \"SOURCES.txt is a setuptools-generated egg-info manifest listing only ordinary project source, docs, tests and metadata files; it contains no code or build instructions and does not alter what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 3062,
+    "output_tokens": 96,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

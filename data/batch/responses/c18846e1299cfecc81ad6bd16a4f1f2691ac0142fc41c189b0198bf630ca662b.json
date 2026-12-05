@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.0069765,
+  "job": "batches/ngnnhm3tajeiozhc94nti2hlfn4obmzektjk",
+  "key": "c18846e1299cfecc81ad6bd16a4f1f2691ac0142fc41c189b0198bf630ca662b",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "2e96e0ef114c4ffdbbb88eb8b9638d071fd00ed8ce47afe270b1f3b27f4cf5a2",
+  "provider": "gemini",
+  "release": "idna-3.7-r026",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "RS7-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The .github/ directory is explicitly excluded in pyproject.toml.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The .gitignore file is explicitly excluded in pyproject.toml.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is a standard metadata file generated during Python sdist packaging.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"SECURITY.md is a documentation file omitted from the published tarball.\"}, {\"id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"idna/core.py has an unexplained code change to label length validation accompanied by a misleading comment.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"setup.cfg is unused because the project uses flit_core.buildapi as its build backend.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 5162,
+    "output_tokens": 828,
+    "reasoning_tokens": 617
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00938425,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "382dce5e2e2e6ca488a4881b50405124030e973708766a7de66852a37aeed507",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "7d2dd141b5b4150ab899cf9c27a0c31c56cee35e561714afbee56671eee44686",
+  "provider": "openai",
+  "release": "annotated_doc-0.0.7-t098",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and configuration are repository automation, not part of building or installing from the published tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore controls Git's handling of untracked files, not the installed package.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted pre-commit configuration defines contributor checks, not hooks run during package build or installation.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted .python-version is a local interpreter preference; the package's declared Python requirement remains unchanged.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted citation file contains attribution and scholarly metadata, not build or runtime instructions.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"PKG-INFO contains standard distribution metadata and README text, with the expected version and no added dependency declarations.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The build backend and dependencies are unchanged. The remaining edits reformat TOML and record the resolved release version, 0.0.7, as static metadata.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted release notes are documentation; the build configuration references them only through a changelog URL.\"},\n    {\"id\":\"d9\",\"label\":\"suspicious\",\"reason\":\"The tarball omits the source module that defines Doc, which can break package imports and remove the documented API.\"},\n    {\"id\":\"d10\",\"label\":\"suspicious\",\"reason\":\"The published build configuration still references uv.lock. Omitting it removes pinned development and test dependency resolution for workflows run from the tarball.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 5677,
+    "cache_write_ttl": "30m",
+    "input_tokens": 6025,
+    "output_tokens": 388,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

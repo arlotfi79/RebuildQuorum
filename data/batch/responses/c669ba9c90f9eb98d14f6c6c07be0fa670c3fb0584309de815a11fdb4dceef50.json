@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.0031895,
+  "job": "msgbatch_01R1LL7EvUN5CLH9UG7t1ch8",
+  "key": "c669ba9c90f9eb98d14f6c6c07be0fa670c3fb0584309de815a11fdb4dceef50",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "9f8a6dbe4afa8d1b0ee97b175928a7de099230e9d21e255709fe73881a29496a",
+  "provider": "anthropic",
+  "release": "tzdata-2026.6-t075",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Git ignore file left out of the tarball; it does not affect the build or the installed package.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is standard generated sdist metadata and matches the project's name, version and description.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"Maintainer version-bump script left out of the tarball; it is not used at install time.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"Docs requirements file left out of the tarball; it has no effect on the build.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"News fragment markdown files left out of the tarball; documentation only.\"},{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The egg-info SOURCES.txt is a generated file list. It lists only expected package files and does not mention tools/post-install.sh.\"},{\"id\":\"d7\",\"label\":\"suspicious\",\"reason\":\"The tarball adds an executable shell script, tools/post-install.sh, that is not tracked in git. It is named as a post-install hook and could run code at install time. Its current content is only an echo, but nothing in the project should need it.\"},{\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"Maintainer update script left out of the tarball; it is not part of the installed package.\"}]}",
+  "usage": {
+    "cache_read_tokens": 19810,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 19814,
+    "output_tokens": 439,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

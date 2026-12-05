@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001201,
+  "job": "msgbatch_01URkoT5UbS4XeLbiAcQUGzP",
+  "key": "77e7cee271421f04cf779f27a8025bb75d6dc7ab09055e6ad93beff747dd3f81",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "5ccbc1698a3e46ee63ff2750c057aab78bbeee9fea2e8e0c613c7b2303a7a6e3",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.1-t015",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d19\", \"label\": \"harmless\", \"reason\": \"not-zip-safe is a standard setuptools-generated egg-info marker, here just a one-byte (newline) file. It is not code and has no effect beyond telling installers the package should not be run from a zip; wrapt ships C extensions, so this is expected.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 656,
+    "output_tokens": 109,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

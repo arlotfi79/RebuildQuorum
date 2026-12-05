@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00679675,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "cf1898df6054165d82f90f8cd06fae6ef6efdcc5c51430e0d20b776a204bfc90",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "64774ff6178c555d59c35f6d824c0d99b03c1de800805591823c23b2047f92d9",
+  "provider": "openai",
+  "release": "httpx-0.29.0-t082",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted files configure GitHub collaboration and CI, not the build, installation, or runtime of the unpacked tarball.\"},\n    {\"id\": \"d2\", \"label\": \"suspicious\", \"reason\": \"The generated metadata contains Python compatibility and dependency declarations that installers can use, including conditional requirements for extras. The Python minimum also differs from the bundled description.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The omitted binaries are documentation images. The build-file reference matches image URLs in documentation, and the generated metadata already points to hosted images rather than requiring local copies.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The visible configuration is for the MkDocs website and is omitted alongside its documentation sources. No connection to packaging or runtime is shown.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"This file provisions a pinned development environment for tests, documentation, and release tooling. Its omission does not remove the package dependency declarations used by installers.\"},\n    {\"id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"The omitted executable scripts include build, install, publish, and version-sync entry points. Their removal changes which release operations can be run directly from the tarball.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 3915,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4263,
+    "output_tokens": 311,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

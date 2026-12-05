@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001237,
+  "job": "batch_6b0e4ef49884819092de13c3d14718ad",
+  "key": "56511e180de2f357a89ee60b2bfa82f67170f48bad29804b8218d4433d1493b5",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "e35a97eb95962b2d8c16efe46e9c46a62247e4e9ed93c47c8844e40ff76d3526",
+  "provider": "openai",
+  "release": "wrapt-2.5.1-t015",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"difference_id\": \"d13\",\n  \"label\": \"suspicious\",\n  \"reason\": \"The tarball omits not just documentation, but also the documentation Makefile, Sphinx configuration, and benchmark scripts. Their absence changes what can be built or run from the release, even if it does not affect the installed wrapt package.\"\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 847,
+    "output_tokens": 78,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

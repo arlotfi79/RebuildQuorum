@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.02017925,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "322874e277c04c97d9c537f788bd12f5d80789ca757de01cfbb24c66a6eccc8e",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "0c19866ce0fe551129d4a99ad6f8952392222d8af0997f61644a5e68bf96d197",
+  "provider": "openai",
+  "release": "fsspec-2026.9.0-t068",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"suspicious\",\"reason\":\"PKG-INFO declares Python compatibility and optional dependencies that can affect installation. The diff does not establish that these declarations match the tracked project configuration.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The generated module only exposes the release version and a null commit ID through static assignments.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The removal is consistent with the explicit test exclusion in pyproject.toml. The listed files are backend tests and fixtures, so the omission limits testing from the tarball rather than changing backend behavior.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The empty test-package initializer is omitted along with the tests under the configured exclusion.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted conftest.py supplies pytest fixtures for the excluded suite, not build or runtime configuration.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The removed HTML listing is fixture data used by the omitted pytest configuration.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted module tests the filesystem API using the memory backend; it is not the backend implementation.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The configured exclusion removes async test coverage from the tarball without changing the async implementation.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted module registers dummy filesystems in pytest fixtures to test cache behavior across threads.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted module contains cache tests, not the cache implementations it imports.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted module tests callback behavior and does not supply the runtime callback code.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The removed module uses pytest fixtures and dummy classes to test filesystem chaining.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The omission removes compression tests, including test-only codec registration, rather than production compression code.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The omitted module tests configuration parsing with simulated input; it is not the runtime configuration loader.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The excluded module tests core file-opening behavior and uses temporary archives as fixtures.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The omission removes downstream integration tests using optional dependencies and test S3 fixtures.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The omitted module exercises buffered file behavior against a test FTP backend; it is not a runtime FTP component.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The removed module starts a FUSE mount as part of pytest coverage, not as an installation or runtime hook.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The omitted module exercises generic filesystem operations using test fixtures rather than implementing those operations.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The removed module contains GUI smoke tests, not the GUI implementation.\"},\n    {\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"The omitted module tests mapping behavior with temporary and in-memory filesystems.\"},\n    {\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"The configured exclusion removes Parquet tests, not the production Parquet helpers.\"},\n    {\"id\":\"d23\",\"label\":\"harmless\",\"reason\":\"The omitted module tests prefetching with fixtures and mock fetchers; the prefetcher implementation is separate.\"},\n    {\"id\":\"d24\",\"label\":\"harmless\",\"reason\":\"The omitted registry tests use mocks and fixtures to check registration behavior without supplying runtime registry code.\"},\n    {\"id\":\"d25\",\"label\":\"harmless\",\"reason\":\"The omitted module tests the filesystem specification and buffered file behavior rather than implementing them.\"},\n    {\"id\":\"d26\",\"label\":\"harmless\",\"reason\":\"The omitted module contains utility tests; the runtime helpers are imported from a separate module.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 12357,
+    "cache_write_ttl": "30m",
+    "input_tokens": 12705,
+    "output_tokens": 877,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

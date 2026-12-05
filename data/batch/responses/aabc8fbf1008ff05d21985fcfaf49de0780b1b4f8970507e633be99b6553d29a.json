@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.0024163,
+  "job": "msgbatch_01GZuuazy3TMepzn5VyDyNXT",
+  "key": "aabc8fbf1008ff05d21985fcfaf49de0780b1b4f8970507e633be99b6553d29a",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "8738f1a9b33fccfda53ebce25cada6ea7f06919a3d3d64f55b71c3d73ea2b299",
+  "provider": "anthropic",
+  "release": "idna-3.8-r021",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"CI workflow files under .github/ are excluded by pyproject.toml's exclude list and do not affect the built package.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \".gitignore is a dev-only file, explicitly excluded in pyproject.toml, and has no runtime effect.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is generated metadata created by the flit build; the content matches the project's name, version and description.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"SECURITY.md is only a documentation file; its absence from the tarball does not change what is installed or run.\"}, {\"id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"idna/_compat.py is a new Python module that exists only in the tarball, not in git. It is importable code, and the COMPAT_LEVEL value could change behavior. It has no source in the release commit.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"setup.cfg is legacy setuptools metadata. The build backend is flit_core, which reads pyproject.toml, so setup.cfg is unused, and no build file mentions it.\"}]}",
+  "usage": {
+    "cache_read_tokens": 6946,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 6950,
+    "output_tokens": 413,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

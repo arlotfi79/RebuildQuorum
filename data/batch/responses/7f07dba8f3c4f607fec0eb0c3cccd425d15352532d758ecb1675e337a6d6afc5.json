@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.007323,
+  "job": "batches/s8qc14t1t5lu3sy32s80sctvss4jo45emnef",
+  "key": "7f07dba8f3c4f607fec0eb0c3cccd425d15352532d758ecb1675e337a6d6afc5",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "80ceb986481488d17b85c8baab56e6ae82b7d8e7d9259255b289643185fe945c",
+  "provider": "gemini",
+  "release": "markupsafe-3.0.4-w022",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "WS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Devcontainer configuration is a development-only directory commonly excluded from release tarballs.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"EditorConfig is a development-only file commonly excluded from release tarballs.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"GitHub workflows and templates are repository-only files commonly excluded from release tarballs.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Git ignore rules are repository-only and commonly excluded from release tarballs.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Pre-commit configuration is a development-only file commonly excluded from release tarballs.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"ReadTheDocs configuration is a documentation build file commonly excluded from release tarballs.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is a standard metadata file generated during Python source distribution packaging.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The benchmark script is a development-only file excluded from the release tarball.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The egg-info PKG-INFO file is standard metadata generated during Python packaging.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"SOURCES.txt is a standard manifest file generated during Python packaging.\"}, {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"dependency_links.txt is a standard empty metadata file generated during Python packaging.\"}, {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"top_level.txt is a standard metadata file generated during Python packaging.\"}, {\"id\": \"d13\", \"label\": \"suspicious\", \"reason\": \"An unexplained Python source file was added to the package directory in the release tarball without being tracked in git.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 5139,
+    "output_tokens": 925,
+    "reasoning_tokens": 472
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.00087305,
+  "job": "batch_6b0e5a7ea9e48190bac1fc51fb532d4b",
+  "key": "bc2d364355f8cc353c52ce64adcf2059b3b68b7e63dec8af4dc46d2fa747d2d7",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "e157617cd8e9eb0a76fdd4a2d6fde2c8be4cbac94892b83436c1a0e91e90208b",
+  "provider": "openai",
+  "release": "python_dateutil-3.0.0-w008",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"difference_id\": \"d3\",\n  \"label\": \"suspicious\",\n  \"reason\": \"The generated PKG-INFO declares an unconditional dependency on tzdata and sets Python version constraints, so it is not just descriptive text: if consumed by packaging tools, it can affect what gets installed. The diff does not establish that these fields match the release commit’s packaging configuration.\"\n}",
+  "usage": {
+    "cache_read_tokens": 2861,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 3166,
+    "output_tokens": 85,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

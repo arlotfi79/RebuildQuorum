@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.000449,
+  "job": "msgbatch_01FneFiekAehwZSstK7y4QsF",
+  "key": "83ef260f835e3d28664123e251eadda718dcc7a41a3dc445770cad882cb2cadc",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "f586d93f2751714024f37e6d4fcf298cb8eedd2fe8f37408d7784fba18cf814f",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.1-t015",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The file is a standard Read the Docs build config for documentation. Leaving it out of the tarball has no effect on the installed package, and its content has nothing malicious in it.\"}",
+  "usage": {
+    "cache_read_tokens": 900,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 904,
+    "output_tokens": 80,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

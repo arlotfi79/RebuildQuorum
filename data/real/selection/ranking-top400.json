@@ -1,0 +1,2008 @@
+{
+ "source": "https://hugovk.github.io/top-pypi-packages/top-pypi-packages.min.json",
+ "last_update": "2026-11-01 06:41:05",
+ "sha256_of_downloaded_file": "3e958a64ebe1de0b6a4ab4c6b465d481f350fd1dfa926c639add36eb34dabc1e",
+ "bytes_of_downloaded_file": 789174,
+ "rows": [
+  {
+   "rank": 1,
+   "project": "boto3",
+   "download_count": 2672326221
+  },
+  {
+   "rank": 2,
+   "project": "packaging",
+   "download_count": 1804970966
+  },
+  {
+   "rank": 3,
+   "project": "typing-extensions",
+   "download_count": 1703924604
+  },
+  {
+   "rank": 4,
+   "project": "certifi",
+   "download_count": 1630254774
+  },
+  {
+   "rank": 5,
+   "project": "idna",
+   "download_count": 1620688013
+  },
+  {
+   "rank": 6,
+   "project": "urllib3",
+   "download_count": 1563148806
+  },
+  {
+   "rank": 7,
+   "project": "charset-normalizer",
+   "download_count": 1450738525
+  },
+  {
+   "rank": 8,
+   "project": "requests",
+   "download_count": 1442443869
+  },
+  {
+   "rank": 9,
+   "project": "cryptography",
+   "download_count": 1317045984
+  },
+  {
+   "rank": 10,
+   "project": "cffi",
+   "download_count": 1189919852
+  },
+  {
+   "rank": 11,
+   "project": "pluggy",
+   "download_count": 1167881064
+  },
+  {
+   "rank": 12,
+   "project": "pyyaml",
+   "download_count": 1150102481
+  },
+  {
+   "rank": 13,
+   "project": "pycparser",
+   "download_count": 1132465945
+  },
+  {
+   "rank": 14,
+   "project": "pygments",
+   "download_count": 1127020755
+  },
+  {
+   "rank": 15,
+   "project": "python-dateutil",
+   "download_count": 1126142541
+  },
+  {
+   "rank": 16,
+   "project": "six",
+   "download_count": 1096144423
+  },
+  {
+   "rank": 17,
+   "project": "setuptools",
+   "download_count": 1090102299
+  },
+  {
+   "rank": 18,
+   "project": "pydantic",
+   "download_count": 1070556738
+  },
+  {
+   "rank": 19,
+   "project": "pydantic-core",
+   "download_count": 1046454887
+  },
+  {
+   "rank": 20,
+   "project": "click",
+   "download_count": 1027608772
+  },
+  {
+   "rank": 21,
+   "project": "numpy",
+   "download_count": 1025805630
+  },
+  {
+   "rank": 22,
+   "project": "botocore",
+   "download_count": 998168260
+  },
+  {
+   "rank": 23,
+   "project": "anyio",
+   "download_count": 963847386
+  },
+  {
+   "rank": 24,
+   "project": "annotated-types",
+   "download_count": 928756916
+  },
+  {
+   "rank": 25,
+   "project": "pytest",
+   "download_count": 925782795
+  },
+  {
+   "rank": 26,
+   "project": "iniconfig",
+   "download_count": 921191155
+  },
+  {
+   "rank": 27,
+   "project": "typing-inspection",
+   "download_count": 899117357
+  },
+  {
+   "rank": 28,
+   "project": "h11",
+   "download_count": 892310414
+  },
+  {
+   "rank": 29,
+   "project": "attrs",
+   "download_count": 844210094
+  },
+  {
+   "rank": 30,
+   "project": "markupsafe",
+   "download_count": 816280940
+  },
+  {
+   "rank": 31,
+   "project": "httpx",
+   "download_count": 753211440
+  },
+  {
+   "rank": 32,
+   "project": "httpcore",
+   "download_count": 749643859
+  },
+  {
+   "rank": 33,
+   "project": "s3transfer",
+   "download_count": 731152180
+  },
+  {
+   "rank": 34,
+   "project": "protobuf",
+   "download_count": 726176210
+  },
+  {
+   "rank": 35,
+   "project": "python-dotenv",
+   "download_count": 719745460
+  },
+  {
+   "rank": 36,
+   "project": "pyjwt",
+   "download_count": 717632501
+  },
+  {
+   "rank": 37,
+   "project": "jinja2",
+   "download_count": 676105807
+  },
+  {
+   "rank": 38,
+   "project": "pandas",
+   "download_count": 668774916
+  },
+  {
+   "rank": 39,
+   "project": "aiobotocore",
+   "download_count": 661062014
+  },
+  {
+   "rank": 40,
+   "project": "starlette",
+   "download_count": 653661162
+  },
+  {
+   "rank": 41,
+   "project": "opentelemetry-api",
+   "download_count": 649967006
+  },
+  {
+   "rank": 42,
+   "project": "platformdirs",
+   "download_count": 648842912
+  },
+  {
+   "rank": 43,
+   "project": "pillow",
+   "download_count": 643243505
+  },
+  {
+   "rank": 44,
+   "project": "uvicorn",
+   "download_count": 616894956
+  },
+  {
+   "rank": 45,
+   "project": "pathspec",
+   "download_count": 612399445
+  },
+  {
+   "rank": 46,
+   "project": "rpds-py",
+   "download_count": 612139447
+  },
+  {
+   "rank": 47,
+   "project": "fsspec",
+   "download_count": 609030610
+  },
+  {
+   "rank": 48,
+   "project": "jsonschema",
+   "download_count": 598539423
+  },
+  {
+   "rank": 49,
+   "project": "filelock",
+   "download_count": 595937898
+  },
+  {
+   "rank": 50,
+   "project": "jmespath",
+   "download_count": 588581578
+  },
+  {
+   "rank": 51,
+   "project": "tzdata",
+   "download_count": 574947834
+  },
+  {
+   "rank": 52,
+   "project": "referencing",
+   "download_count": 566430819
+  },
+  {
+   "rank": 53,
+   "project": "tomlkit",
+   "download_count": 565037507
+  },
+  {
+   "rank": 54,
+   "project": "jsonschema-specifications",
+   "download_count": 562630693
+  },
+  {
+   "rank": 55,
+   "project": "multidict",
+   "download_count": 556032554
+  },
+  {
+   "rank": 56,
+   "project": "markdown-it-py",
+   "download_count": 546655802
+  },
+  {
+   "rank": 57,
+   "project": "rich",
+   "download_count": 546356936
+  },
+  {
+   "rank": 58,
+   "project": "aiohttp",
+   "download_count": 544736474
+  },
+  {
+   "rank": 59,
+   "project": "yarl",
+   "download_count": 540070946
+  },
+  {
+   "rank": 60,
+   "project": "mdurl",
+   "download_count": 523473477
+  },
+  {
+   "rank": 61,
+   "project": "propcache",
+   "download_count": 519223742
+  },
+  {
+   "rank": 62,
+   "project": "pip",
+   "download_count": 517082117
+  },
+  {
+   "rank": 63,
+   "project": "annotated-doc",
+   "download_count": 508419147
+  },
+  {
+   "rank": 64,
+   "project": "websockets",
+   "download_count": 507255617
+  },
+  {
+   "rank": 65,
+   "project": "fastapi",
+   "download_count": 506417450
+  },
+  {
+   "rank": 66,
+   "project": "googleapis-common-protos",
+   "download_count": 497405873
+  },
+  {
+   "rank": 67,
+   "project": "pytz",
+   "download_count": 495211887
+  },
+  {
+   "rank": 68,
+   "project": "frozenlist",
+   "download_count": 490753544
+  },
+  {
+   "rank": 69,
+   "project": "tqdm",
+   "download_count": 481011472
+  },
+  {
+   "rank": 70,
+   "project": "pyasn1",
+   "download_count": 478530370
+  },
+  {
+   "rank": 71,
+   "project": "aiosignal",
+   "download_count": 476527133
+  },
+  {
+   "rank": 72,
+   "project": "aiohappyeyeballs",
+   "download_count": 474630624
+  },
+  {
+   "rank": 73,
+   "project": "sniffio",
+   "download_count": 474035549
+  },
+  {
+   "rank": 74,
+   "project": "pydantic-settings",
+   "download_count": 463559056
+  },
+  {
+   "rank": 75,
+   "project": "wrapt",
+   "download_count": 455669990
+  },
+  {
+   "rank": 76,
+   "project": "python-multipart",
+   "download_count": 442464422
+  },
+  {
+   "rank": 77,
+   "project": "google-auth",
+   "download_count": 430311083
+  },
+  {
+   "rank": 78,
+   "project": "pyarrow",
+   "download_count": 429406703
+  },
+  {
+   "rank": 79,
+   "project": "trove-classifiers",
+   "download_count": 418058349
+  },
+  {
+   "rank": 80,
+   "project": "zipp",
+   "download_count": 414687330
+  },
+  {
+   "rank": 81,
+   "project": "lxml",
+   "download_count": 413464934
+  },
+  {
+   "rank": 82,
+   "project": "tenacity",
+   "download_count": 407422649
+  },
+  {
+   "rank": 83,
+   "project": "importlib-metadata",
+   "download_count": 399808222
+  },
+  {
+   "rank": 84,
+   "project": "pyasn1-modules",
+   "download_count": 396862529
+  },
+  {
+   "rank": 85,
+   "project": "ruff",
+   "download_count": 396472971
+  },
+  {
+   "rank": 86,
+   "project": "sqlalchemy",
+   "download_count": 394679025
+  },
+  {
+   "rank": 87,
+   "project": "jiter",
+   "download_count": 393416416
+  },
+  {
+   "rank": 88,
+   "project": "greenlet",
+   "download_count": 392191455
+  },
+  {
+   "rank": 89,
+   "project": "hatchling",
+   "download_count": 382322969
+  },
+  {
+   "rank": 90,
+   "project": "wheel",
+   "download_count": 380282133
+  },
+  {
+   "rank": 91,
+   "project": "pyparsing",
+   "download_count": 376798447
+  },
+  {
+   "rank": 92,
+   "project": "grpcio",
+   "download_count": 370169739
+  },
+  {
+   "rank": 93,
+   "project": "regex",
+   "download_count": 367923635
+  },
+  {
+   "rank": 94,
+   "project": "truststore",
+   "download_count": 367414711
+  },
+  {
+   "rank": 95,
+   "project": "scipy",
+   "download_count": 365201508
+  },
+  {
+   "rank": 96,
+   "project": "grpcio-status",
+   "download_count": 362579636
+  },
+  {
+   "rank": 97,
+   "project": "openai",
+   "download_count": 359077600
+  },
+  {
+   "rank": 98,
+   "project": "httpx2",
+   "download_count": 353848370
+  },
+  {
+   "rank": 99,
+   "project": "watchfiles",
+   "download_count": 353451654
+  },
+  {
+   "rank": 100,
+   "project": "httpcore2",
+   "download_count": 353317458
+  },
+  {
+   "rank": 101,
+   "project": "psutil",
+   "download_count": 352457256
+  },
+  {
+   "rank": 102,
+   "project": "google-api-core",
+   "download_count": 347302268
+  },
+  {
+   "rank": 103,
+   "project": "openpyxl",
+   "download_count": 337652656
+  },
+  {
+   "rank": 104,
+   "project": "et-xmlfile",
+   "download_count": 335476325
+  },
+  {
+   "rank": 105,
+   "project": "soupsieve",
+   "download_count": 331809368
+  },
+  {
+   "rank": 106,
+   "project": "distro",
+   "download_count": 331229650
+  },
+  {
+   "rank": 107,
+   "project": "opentelemetry-semantic-conventions",
+   "download_count": 329926089
+  },
+  {
+   "rank": 108,
+   "project": "coverage",
+   "download_count": 328644834
+  },
+  {
+   "rank": 109,
+   "project": "opentelemetry-sdk",
+   "download_count": 323709963
+  },
+  {
+   "rank": 110,
+   "project": "beautifulsoup4",
+   "download_count": 315709564
+  },
+  {
+   "rank": 111,
+   "project": "shellingham",
+   "download_count": 307930732
+  },
+  {
+   "rank": 112,
+   "project": "sse-starlette",
+   "download_count": 302700566
+  },
+  {
+   "rank": 113,
+   "project": "s3fs",
+   "download_count": 302389652
+  },
+  {
+   "rank": 114,
+   "project": "mypy-extensions",
+   "download_count": 299732231
+  },
+  {
+   "rank": 115,
+   "project": "typer",
+   "download_count": 293496192
+  },
+  {
+   "rank": 116,
+   "project": "mcp",
+   "download_count": 293023940
+  },
+  {
+   "rank": 117,
+   "project": "proto-plus",
+   "download_count": 289332986
+  },
+  {
+   "rank": 118,
+   "project": "colorama",
+   "download_count": 288885263
+  },
+  {
+   "rank": 119,
+   "project": "wcwidth",
+   "download_count": 283532049
+  },
+  {
+   "rank": 120,
+   "project": "uvloop",
+   "download_count": 280953133
+  },
+  {
+   "rank": 121,
+   "project": "huggingface-hub",
+   "download_count": 279727374
+  },
+  {
+   "rank": 122,
+   "project": "dnspython",
+   "download_count": 277076453
+  },
+  {
+   "rank": 123,
+   "project": "requests-oauthlib",
+   "download_count": 275636427
+  },
+  {
+   "rank": 124,
+   "project": "httptools",
+   "download_count": 275365180
+  },
+  {
+   "rank": 125,
+   "project": "tomli",
+   "download_count": 273809440
+  },
+  {
+   "rank": 126,
+   "project": "pytest-asyncio",
+   "download_count": 270681184
+  },
+  {
+   "rank": 127,
+   "project": "cachetools",
+   "download_count": 269479664
+  },
+  {
+   "rank": 128,
+   "project": "opentelemetry-proto",
+   "download_count": 268907865
+  },
+  {
+   "rank": 129,
+   "project": "docstring-parser",
+   "download_count": 268509129
+  },
+  {
+   "rank": 130,
+   "project": "editables",
+   "download_count": 267276345
+  },
+  {
+   "rank": 131,
+   "project": "oauthlib",
+   "download_count": 265289924
+  },
+  {
+   "rank": 132,
+   "project": "werkzeug",
+   "download_count": 261531809
+  },
+  {
+   "rank": 133,
+   "project": "more-itertools",
+   "download_count": 256091984
+  },
+  {
+   "rank": 134,
+   "project": "virtualenv",
+   "download_count": 254047981
+  },
+  {
+   "rank": 135,
+   "project": "defusedxml",
+   "download_count": 249444390
+  },
+  {
+   "rank": 136,
+   "project": "sortedcontainers",
+   "download_count": 248428998
+  },
+  {
+   "rank": 137,
+   "project": "opentelemetry-exporter-otlp-proto-common",
+   "download_count": 247189908
+  },
+  {
+   "rank": 138,
+   "project": "networkx",
+   "download_count": 243520420
+  },
+  {
+   "rank": 139,
+   "project": "pytest-cov",
+   "download_count": 242346370
+  },
+  {
+   "rank": 140,
+   "project": "redis",
+   "download_count": 237422918
+  },
+  {
+   "rank": 141,
+   "project": "distlib",
+   "download_count": 237233490
+  },
+  {
+   "rank": 142,
+   "project": "exceptiongroup",
+   "download_count": 235001851
+  },
+  {
+   "rank": 143,
+   "project": "hf-xet",
+   "download_count": 234446922
+  },
+  {
+   "rank": 144,
+   "project": "fonttools",
+   "download_count": 234391052
+  },
+  {
+   "rank": 145,
+   "project": "msgpack",
+   "download_count": 232767718
+  },
+  {
+   "rank": 146,
+   "project": "psycopg2-binary",
+   "download_count": 232463285
+  },
+  {
+   "rank": 147,
+   "project": "itsdangerous",
+   "download_count": 227498826
+  },
+  {
+   "rank": 148,
+   "project": "opentelemetry-exporter-otlp-proto-http",
+   "download_count": 220896653
+  },
+  {
+   "rank": 149,
+   "project": "mako",
+   "download_count": 220871170
+  },
+  {
+   "rank": 150,
+   "project": "alembic",
+   "download_count": 218830049
+  },
+  {
+   "rank": 151,
+   "project": "requests-toolbelt",
+   "download_count": 218747095
+  },
+  {
+   "rank": 152,
+   "project": "orjson",
+   "download_count": 218459023
+  },
+  {
+   "rank": 153,
+   "project": "prompt-toolkit",
+   "download_count": 218302051
+  },
+  {
+   "rank": 154,
+   "project": "tiktoken",
+   "download_count": 212211718
+  },
+  {
+   "rank": 155,
+   "project": "scikit-learn",
+   "download_count": 210511784
+  },
+  {
+   "rank": 156,
+   "project": "tokenizers",
+   "download_count": 205008768
+  },
+  {
+   "rank": 157,
+   "project": "rsa",
+   "download_count": 204478654
+  },
+  {
+   "rank": 158,
+   "project": "cloudpickle",
+   "download_count": 203292046
+  },
+  {
+   "rank": 159,
+   "project": "threadpoolctl",
+   "download_count": 200531158
+  },
+  {
+   "rank": 160,
+   "project": "mypy",
+   "download_count": 198973832
+  },
+  {
+   "rank": 161,
+   "project": "isodate",
+   "download_count": 196267207
+  },
+  {
+   "rank": 162,
+   "project": "flask",
+   "download_count": 195141047
+  },
+  {
+   "rank": 163,
+   "project": "email-validator",
+   "download_count": 194342919
+  },
+  {
+   "rank": 164,
+   "project": "anthropic",
+   "download_count": 193758508
+  },
+  {
+   "rank": 165,
+   "project": "nodeenv",
+   "download_count": 192235504
+  },
+  {
+   "rank": 166,
+   "project": "pyopenssl",
+   "download_count": 191319793
+  },
+  {
+   "rank": 167,
+   "project": "python-discovery",
+   "download_count": 188851405
+  },
+  {
+   "rank": 168,
+   "project": "httpx-sse",
+   "download_count": 188535756
+  },
+  {
+   "rank": 169,
+   "project": "joblib",
+   "download_count": 188397184
+  },
+  {
+   "rank": 170,
+   "project": "psycopg",
+   "download_count": 187854205
+  },
+  {
+   "rank": 171,
+   "project": "blinker",
+   "download_count": 187721278
+  },
+  {
+   "rank": 172,
+   "project": "matplotlib",
+   "download_count": 186363242
+  },
+  {
+   "rank": 173,
+   "project": "zstandard",
+   "download_count": 185684888
+  },
+  {
+   "rank": 174,
+   "project": "tzlocal",
+   "download_count": 185529714
+  },
+  {
+   "rank": 175,
+   "project": "execnet",
+   "download_count": 185140878
+  },
+  {
+   "rank": 176,
+   "project": "pytest-xdist",
+   "download_count": 185028314
+  },
+  {
+   "rank": 177,
+   "project": "h2",
+   "download_count": 184976837
+  },
+  {
+   "rank": 178,
+   "project": "google-cloud-core",
+   "download_count": 184949544
+  },
+  {
+   "rank": 179,
+   "project": "hpack",
+   "download_count": 184671416
+  },
+  {
+   "rank": 180,
+   "project": "websocket-client",
+   "download_count": 184538348
+  },
+  {
+   "rank": 181,
+   "project": "psycopg-binary",
+   "download_count": 183898067
+  },
+  {
+   "rank": 182,
+   "project": "hyperframe",
+   "download_count": 182809313
+  },
+  {
+   "rank": 183,
+   "project": "tabulate",
+   "download_count": 182103979
+  },
+  {
+   "rank": 184,
+   "project": "pynacl",
+   "download_count": 180233524
+  },
+  {
+   "rank": 185,
+   "project": "azure-core",
+   "download_count": 179562555
+  },
+  {
+   "rank": 186,
+   "project": "kiwisolver",
+   "download_count": 177676078
+  },
+  {
+   "rank": 187,
+   "project": "pypdf",
+   "download_count": 176348328
+  },
+  {
+   "rank": 188,
+   "project": "ruamel-yaml",
+   "download_count": 175531520
+  },
+  {
+   "rank": 189,
+   "project": "bcrypt",
+   "download_count": 172781905
+  },
+  {
+   "rank": 190,
+   "project": "opentelemetry-instrumentation",
+   "download_count": 172192752
+  },
+  {
+   "rank": 191,
+   "project": "google-cloud-storage",
+   "download_count": 171954945
+  },
+  {
+   "rank": 192,
+   "project": "google-cloud-bigquery",
+   "download_count": 170471471
+  },
+  {
+   "rank": 193,
+   "project": "chardet",
+   "download_count": 170288347
+  },
+  {
+   "rank": 194,
+   "project": "msal",
+   "download_count": 170049622
+  },
+  {
+   "rank": 195,
+   "project": "google-crc32c",
+   "download_count": 168590029
+  },
+  {
+   "rank": 196,
+   "project": "contourpy",
+   "download_count": 166328131
+  },
+  {
+   "rank": 197,
+   "project": "cycler",
+   "download_count": 165609935
+  },
+  {
+   "rank": 198,
+   "project": "langchain",
+   "download_count": 165175615
+  },
+  {
+   "rank": 199,
+   "project": "prometheus-client",
+   "download_count": 163547202
+  },
+  {
+   "rank": 200,
+   "project": "dill",
+   "download_count": 163296757
+  },
+  {
+   "rank": 201,
+   "project": "librt",
+   "download_count": 162512903
+  },
+  {
+   "rank": 202,
+   "project": "google-resumable-media",
+   "download_count": 161796405
+  },
+  {
+   "rank": 203,
+   "project": "google-genai",
+   "download_count": 161323461
+  },
+  {
+   "rank": 204,
+   "project": "xxhash",
+   "download_count": 160865402
+  },
+  {
+   "rank": 205,
+   "project": "keyring",
+   "download_count": 160595437
+  },
+  {
+   "rank": 206,
+   "project": "xlsxwriter",
+   "download_count": 160022282
+  },
+  {
+   "rank": 207,
+   "project": "langchain-core",
+   "download_count": 159702109
+  },
+  {
+   "rank": 208,
+   "project": "decorator",
+   "download_count": 159071681
+  },
+  {
+   "rank": 209,
+   "project": "identify",
+   "download_count": 158960400
+  },
+  {
+   "rank": 210,
+   "project": "grpcio-tools",
+   "download_count": 157724063
+  },
+  {
+   "rank": 211,
+   "project": "pre-commit",
+   "download_count": 157301242
+  },
+  {
+   "rank": 212,
+   "project": "jaraco-classes",
+   "download_count": 156445476
+  },
+  {
+   "rank": 213,
+   "project": "cfgv",
+   "download_count": 156033859
+  },
+  {
+   "rank": 214,
+   "project": "jaraco-functools",
+   "download_count": 155779829
+  },
+  {
+   "rank": 215,
+   "project": "uv",
+   "download_count": 155606520
+  },
+  {
+   "rank": 216,
+   "project": "jsonpointer",
+   "download_count": 155164497
+  },
+  {
+   "rank": 217,
+   "project": "sentry-sdk",
+   "download_count": 154800633
+  },
+  {
+   "rank": 218,
+   "project": "sympy",
+   "download_count": 153378530
+  },
+  {
+   "rank": 219,
+   "project": "jeepney",
+   "download_count": 153220282
+  },
+  {
+   "rank": 220,
+   "project": "gitpython",
+   "download_count": 152016789
+  },
+  {
+   "rank": 221,
+   "project": "mpmath",
+   "download_count": 151371771
+  },
+  {
+   "rank": 222,
+   "project": "secretstorage",
+   "download_count": 151339462
+  },
+  {
+   "rank": 223,
+   "project": "jaraco-context",
+   "download_count": 151058078
+  },
+  {
+   "rank": 224,
+   "project": "backoff",
+   "download_count": 149912310
+  },
+  {
+   "rank": 225,
+   "project": "asgiref",
+   "download_count": 149176850
+  },
+  {
+   "rank": 226,
+   "project": "docutils",
+   "download_count": 148830014
+  },
+  {
+   "rank": 227,
+   "project": "deprecated",
+   "download_count": 148818658
+  },
+  {
+   "rank": 228,
+   "project": "docker",
+   "download_count": 147284368
+  },
+  {
+   "rank": 229,
+   "project": "asn1crypto",
+   "download_count": 145910030
+  },
+  {
+   "rank": 230,
+   "project": "toml",
+   "download_count": 145068664
+  },
+  {
+   "rank": 231,
+   "project": "uritemplate",
+   "download_count": 144693864
+  },
+  {
+   "rank": 232,
+   "project": "smmap",
+   "download_count": 144368642
+  },
+  {
+   "rank": 233,
+   "project": "webencodings",
+   "download_count": 144270829
+  },
+  {
+   "rank": 234,
+   "project": "ptyprocess",
+   "download_count": 141062368
+  },
+  {
+   "rank": 235,
+   "project": "narwhals",
+   "download_count": 139399049
+  },
+  {
+   "rank": 236,
+   "project": "traitlets",
+   "download_count": 139107534
+  },
+  {
+   "rank": 237,
+   "project": "gitdb",
+   "download_count": 138397566
+  },
+  {
+   "rank": 238,
+   "project": "google-api-python-client",
+   "download_count": 138383232
+  },
+  {
+   "rank": 239,
+   "project": "azure-identity",
+   "download_count": 136835033
+  },
+  {
+   "rank": 240,
+   "project": "asyncpg",
+   "download_count": 136646405
+  },
+  {
+   "rank": 241,
+   "project": "aiofiles",
+   "download_count": 136444831
+  },
+  {
+   "rank": 242,
+   "project": "google-auth-httplib2",
+   "download_count": 134697079
+  },
+  {
+   "rank": 243,
+   "project": "pexpect",
+   "download_count": 134317645
+  },
+  {
+   "rank": 244,
+   "project": "rapidfuzz",
+   "download_count": 133787978
+  },
+  {
+   "rank": 245,
+   "project": "httplib2",
+   "download_count": 133117816
+  },
+  {
+   "rank": 246,
+   "project": "opentelemetry-util-http",
+   "download_count": 132575301
+  },
+  {
+   "rank": 247,
+   "project": "msal-extensions",
+   "download_count": 129128187
+  },
+  {
+   "rank": 248,
+   "project": "authlib",
+   "download_count": 127396955
+  },
+  {
+   "rank": 249,
+   "project": "pytest-json-ctrf",
+   "download_count": 126303333
+  },
+  {
+   "rank": 250,
+   "project": "fastjsonschema",
+   "download_count": 126252437
+  },
+  {
+   "rank": 251,
+   "project": "jsonpatch",
+   "download_count": 126113477
+  },
+  {
+   "rank": 252,
+   "project": "black",
+   "download_count": 125928561
+  },
+  {
+   "rank": 253,
+   "project": "playwright",
+   "download_count": 124971918
+  },
+  {
+   "rank": 254,
+   "project": "executing",
+   "download_count": 124911448
+  },
+  {
+   "rank": 255,
+   "project": "google-auth-oauthlib",
+   "download_count": 124847786
+  },
+  {
+   "rank": 256,
+   "project": "opentelemetry-exporter-otlp-proto-grpc",
+   "download_count": 124377008
+  },
+  {
+   "rank": 257,
+   "project": "sqlparse",
+   "download_count": 123563400
+  },
+  {
+   "rank": 258,
+   "project": "python-docx",
+   "download_count": 122593427
+  },
+  {
+   "rank": 259,
+   "project": "babel",
+   "download_count": 120670678
+  },
+  {
+   "rank": 260,
+   "project": "pyee",
+   "download_count": 119169472
+  },
+  {
+   "rank": 261,
+   "project": "async-timeout",
+   "download_count": 118684437
+  },
+  {
+   "rank": 262,
+   "project": "pymupdf",
+   "download_count": 118343922
+  },
+  {
+   "rank": 263,
+   "project": "gunicorn",
+   "download_count": 117671494
+  },
+  {
+   "rank": 264,
+   "project": "tornado",
+   "download_count": 117669398
+  },
+  {
+   "rank": 265,
+   "project": "markdown",
+   "download_count": 117191491
+  },
+  {
+   "rank": 266,
+   "project": "grpc-google-iam-v1",
+   "download_count": 117051056
+  },
+  {
+   "rank": 267,
+   "project": "joserfc",
+   "download_count": 116945027
+  },
+  {
+   "rank": 268,
+   "project": "python-pptx",
+   "download_count": 116401230
+  },
+  {
+   "rank": 269,
+   "project": "transformers",
+   "download_count": 115116893
+  },
+  {
+   "rank": 270,
+   "project": "tinycss2",
+   "download_count": 114660281
+  },
+  {
+   "rank": 271,
+   "project": "paramiko",
+   "download_count": 114432649
+  },
+  {
+   "rank": 272,
+   "project": "jedi",
+   "download_count": 113854190
+  },
+  {
+   "rank": 273,
+   "project": "structlog",
+   "download_count": 113721656
+  },
+  {
+   "rank": 274,
+   "project": "parso",
+   "download_count": 112988535
+  },
+  {
+   "rank": 275,
+   "project": "snowflake-connector-python",
+   "download_count": 112950671
+  },
+  {
+   "rank": 276,
+   "project": "flatbuffers",
+   "download_count": 112468521
+  },
+  {
+   "rank": 277,
+   "project": "ipython",
+   "download_count": 112433296
+  },
+  {
+   "rank": 278,
+   "project": "asttokens",
+   "download_count": 111262160
+  },
+  {
+   "rank": 279,
+   "project": "xmltodict",
+   "download_count": 110655930
+  },
+  {
+   "rank": 280,
+   "project": "mcp-types",
+   "download_count": 110574490
+  },
+  {
+   "rank": 281,
+   "project": "pyzmq",
+   "download_count": 109881085
+  },
+  {
+   "rank": 282,
+   "project": "pytest-timeout",
+   "download_count": 109815343
+  },
+  {
+   "rank": 283,
+   "project": "brotli",
+   "download_count": 109196691
+  },
+  {
+   "rank": 284,
+   "project": "pyproject-hooks",
+   "download_count": 107653178
+  },
+  {
+   "rank": 285,
+   "project": "onnxruntime",
+   "download_count": 107512090
+  },
+  {
+   "rank": 286,
+   "project": "matplotlib-inline",
+   "download_count": 107476436
+  },
+  {
+   "rank": 287,
+   "project": "pure-eval",
+   "download_count": 106024578
+  },
+  {
+   "rank": 288,
+   "project": "azure-storage-blob",
+   "download_count": 105190981
+  },
+  {
+   "rank": 289,
+   "project": "watchdog",
+   "download_count": 104553967
+  },
+  {
+   "rank": 290,
+   "project": "build",
+   "download_count": 103953161
+  },
+  {
+   "rank": 291,
+   "project": "ast-serialize",
+   "download_count": 103834459
+  },
+  {
+   "rank": 292,
+   "project": "stack-data",
+   "download_count": 103471603
+  },
+  {
+   "rank": 293,
+   "project": "python-json-logger",
+   "download_count": 101812777
+  },
+  {
+   "rank": 294,
+   "project": "aioitertools",
+   "download_count": 101068282
+  },
+  {
+   "rank": 295,
+   "project": "litellm",
+   "download_count": 100336915
+  },
+  {
+   "rank": 296,
+   "project": "isort",
+   "download_count": 100154130
+  },
+  {
+   "rank": 297,
+   "project": "cachecontrol",
+   "download_count": 100087887
+  },
+  {
+   "rank": 298,
+   "project": "griffelib",
+   "download_count": 97136080
+  },
+  {
+   "rank": 299,
+   "project": "google-cloud-aiplatform",
+   "download_count": 94484658
+  },
+  {
+   "rank": 300,
+   "project": "jupyter-core",
+   "download_count": 94049620
+  },
+  {
+   "rank": 301,
+   "project": "typedload",
+   "download_count": 94046169
+  },
+  {
+   "rank": 302,
+   "project": "nbformat",
+   "download_count": 93373663
+  },
+  {
+   "rank": 303,
+   "project": "croniter",
+   "download_count": 93239661
+  },
+  {
+   "rank": 304,
+   "project": "pytest-mock",
+   "download_count": 92537263
+  },
+  {
+   "rank": 305,
+   "project": "debugpy",
+   "download_count": 92347965
+  },
+  {
+   "rank": 306,
+   "project": "marshmallow",
+   "download_count": 91625684
+  },
+  {
+   "rank": 307,
+   "project": "types-pyyaml",
+   "download_count": 91602967
+  },
+  {
+   "rank": 308,
+   "project": "langsmith",
+   "download_count": 91561744
+  },
+  {
+   "rank": 309,
+   "project": "nest-asyncio",
+   "download_count": 90679067
+  },
+  {
+   "rank": 310,
+   "project": "awscli",
+   "download_count": 90387292
+  },
+  {
+   "rank": 311,
+   "project": "poetry-core",
+   "download_count": 90210567
+  },
+  {
+   "rank": 312,
+   "project": "cython",
+   "download_count": 89944668
+  },
+  {
+   "rank": 313,
+   "project": "safetensors",
+   "download_count": 89829015
+  },
+  {
+   "rank": 314,
+   "project": "pypdfium2",
+   "download_count": 89823307
+  },
+  {
+   "rank": 315,
+   "project": "multiprocess",
+   "download_count": 89506527
+  },
+  {
+   "rank": 316,
+   "project": "slack-sdk",
+   "download_count": 88709659
+  },
+  {
+   "rank": 317,
+   "project": "databricks-sdk",
+   "download_count": 88048820
+  },
+  {
+   "rank": 318,
+   "project": "sqlglot",
+   "download_count": 86418312
+  },
+  {
+   "rank": 319,
+   "project": "lz4",
+   "download_count": 86291735
+  },
+  {
+   "rank": 320,
+   "project": "awswrangler",
+   "download_count": 86118778
+  },
+  {
+   "rank": 321,
+   "project": "lark",
+   "download_count": 85866074
+  },
+  {
+   "rank": 322,
+   "project": "kubernetes",
+   "download_count": 85817698
+  },
+  {
+   "rank": 323,
+   "project": "jupyter-client",
+   "download_count": 85460794
+  },
+  {
+   "rank": 324,
+   "project": "beartype",
+   "download_count": 85346409
+  },
+  {
+   "rank": 325,
+   "project": "pytokens",
+   "download_count": 85204152
+  },
+  {
+   "rank": 326,
+   "project": "uuid-utils",
+   "download_count": 84859985
+  },
+  {
+   "rank": 327,
+   "project": "tomli-w",
+   "download_count": 83960080
+  },
+  {
+   "rank": 328,
+   "project": "setuptools-scm",
+   "download_count": 83755222
+  },
+  {
+   "rank": 329,
+   "project": "opentelemetry-instrumentation-asgi",
+   "download_count": 83213492
+  },
+  {
+   "rank": 330,
+   "project": "pycryptodome",
+   "download_count": 82381928
+  },
+  {
+   "rank": 331,
+   "project": "pymysql",
+   "download_count": 81830986
+  },
+  {
+   "rank": 332,
+   "project": "opentelemetry-instrumentation-fastapi",
+   "download_count": 81830686
+  },
+  {
+   "rank": 333,
+   "project": "types-requests",
+   "download_count": 81663220
+  },
+  {
+   "rank": 334,
+   "project": "fastuuid",
+   "download_count": 80477119
+  },
+  {
+   "rank": 335,
+   "project": "reportlab",
+   "download_count": 80170689
+  },
+  {
+   "rank": 336,
+   "project": "termcolor",
+   "download_count": 78674627
+  },
+  {
+   "rank": 337,
+   "project": "loguru",
+   "download_count": 78598000
+  },
+  {
+   "rank": 338,
+   "project": "jsonref",
+   "download_count": 78128832
+  },
+  {
+   "rank": 339,
+   "project": "xlrd",
+   "download_count": 78021941
+  },
+  {
+   "rank": 340,
+   "project": "argon2-cffi-bindings",
+   "download_count": 78009438
+  },
+  {
+   "rank": 341,
+   "project": "cyclopts",
+   "download_count": 77779493
+  },
+  {
+   "rank": 342,
+   "project": "text-unidecode",
+   "download_count": 77637682
+  },
+  {
+   "rank": 343,
+   "project": "pyperclip",
+   "download_count": 77542175
+  },
+  {
+   "rank": 344,
+   "project": "argon2-cffi",
+   "download_count": 76886206
+  },
+  {
+   "rank": 345,
+   "project": "vcs-versioning",
+   "download_count": 76245959
+  },
+  {
+   "rank": 346,
+   "project": "python-slugify",
+   "download_count": 76019419
+  },
+  {
+   "rank": 347,
+   "project": "pathable",
+   "download_count": 75978212
+  },
+  {
+   "rank": 348,
+   "project": "mdit-py-plugins",
+   "download_count": 75790570
+  },
+  {
+   "rank": 349,
+   "project": "jsonschema-path",
+   "download_count": 75712980
+  },
+  {
+   "rank": 350,
+   "project": "rfc3339-validator",
+   "download_count": 75650195
+  },
+  {
+   "rank": 351,
+   "project": "mccabe",
+   "download_count": 75495474
+  },
+  {
+   "rank": 352,
+   "project": "shapely",
+   "download_count": 75346353
+  },
+  {
+   "rank": 353,
+   "project": "faker",
+   "download_count": 75047228
+  },
+  {
+   "rank": 354,
+   "project": "semver",
+   "download_count": 74780659
+  },
+  {
+   "rank": 355,
+   "project": "cbor2",
+   "download_count": 74660938
+  },
+  {
+   "rank": 356,
+   "project": "graphql-core",
+   "download_count": 73398764
+  },
+  {
+   "rank": 357,
+   "project": "opentelemetry-instrumentation-requests",
+   "download_count": 72916069
+  },
+  {
+   "rank": 358,
+   "project": "mistune",
+   "download_count": 72894662
+  },
+  {
+   "rank": 359,
+   "project": "wsproto",
+   "download_count": 72766255
+  },
+  {
+   "rank": 360,
+   "project": "rich-rst",
+   "download_count": 72566987
+  },
+  {
+   "rank": 361,
+   "project": "bleach",
+   "download_count": 72479970
+  },
+  {
+   "rank": 362,
+   "project": "pymongo",
+   "download_count": 72334802
+  },
+  {
+   "rank": 363,
+   "project": "types-protobuf",
+   "download_count": 72328796
+  },
+  {
+   "rank": 364,
+   "project": "deprecation",
+   "download_count": 72318699
+  },
+  {
+   "rank": 365,
+   "project": "linkify-it-py",
+   "download_count": 71406452
+  },
+  {
+   "rank": 366,
+   "project": "duckdb",
+   "download_count": 71401791
+  },
+  {
+   "rank": 367,
+   "project": "typing-inspect",
+   "download_count": 71376355
+  },
+  {
+   "rank": 368,
+   "project": "aiosqlite",
+   "download_count": 71210326
+  },
+  {
+   "rank": 369,
+   "project": "requests-file",
+   "download_count": 71158861
+  },
+  {
+   "rank": 370,
+   "project": "arrow",
+   "download_count": 71087715
+  },
+  {
+   "rank": 371,
+   "project": "py-key-value-aio",
+   "download_count": 70655773
+  },
+  {
+   "rank": 372,
+   "project": "importlib-resources",
+   "download_count": 70586682
+  },
+  {
+   "rank": 373,
+   "project": "datasets",
+   "download_count": 70539055
+  },
+  {
+   "rank": 374,
+   "project": "invoke",
+   "download_count": 70245331
+  },
+  {
+   "rank": 375,
+   "project": "ipython-pygments-lexers",
+   "download_count": 69786101
+  },
+  {
+   "rank": 376,
+   "project": "ruamel-yaml-clib",
+   "download_count": 69533634
+  },
+  {
+   "rank": 377,
+   "project": "toolz",
+   "download_count": 69508227
+  },
+  {
+   "rank": 378,
+   "project": "py4j",
+   "download_count": 69292510
+  },
+  {
+   "rank": 379,
+   "project": "mmh3",
+   "download_count": 69236164
+  },
+  {
+   "rank": 380,
+   "project": "opentelemetry-exporter-otlp-common",
+   "download_count": 69026504
+  },
+  {
+   "rank": 381,
+   "project": "comm",
+   "download_count": 67851954
+  },
+  {
+   "rank": 382,
+   "project": "opentelemetry-exporter-otlp",
+   "download_count": 66813792
+  },
+  {
+   "rank": 383,
+   "project": "scramp",
+   "download_count": 66439219
+  },
+  {
+   "rank": 384,
+   "project": "hypothesis",
+   "download_count": 65857275
+  },
+  {
+   "rank": 385,
+   "project": "pdfminer-six",
+   "download_count": 65770462
+  },
+  {
+   "rank": 386,
+   "project": "llvmlite",
+   "download_count": 65559642
+  },
+  {
+   "rank": 387,
+   "project": "numba",
+   "download_count": 65546083
+  },
+  {
+   "rank": 388,
+   "project": "durationpy",
+   "download_count": 65152932
+  },
+  {
+   "rank": 389,
+   "project": "ipykernel",
+   "download_count": 65015062
+  },
+  {
+   "rank": 390,
+   "project": "psycopg2",
+   "download_count": 64846937
+  },
+  {
+   "rank": 391,
+   "project": "responses",
+   "download_count": 64499948
+  },
+  {
+   "rank": 392,
+   "project": "argcomplete",
+   "download_count": 63980997
+  },
+  {
+   "rank": 393,
+   "project": "caio",
+   "download_count": 63965383
+  },
+  {
+   "rank": 394,
+   "project": "uncalled-for",
+   "download_count": 63871874
+  },
+  {
+   "rank": 395,
+   "project": "pycodestyle",
+   "download_count": 63826591
+  },
+  {
+   "rank": 396,
+   "project": "polars",
+   "download_count": 63582704
+  },
+  {
+   "rank": 397,
+   "project": "torch",
+   "download_count": 63457465
+  },
+  {
+   "rank": 398,
+   "project": "typeguard",
+   "download_count": 62994651
+  },
+  {
+   "rank": 399,
+   "project": "smart-open",
+   "download_count": 62828560
+  },
+  {
+   "rank": 400,
+   "project": "pydantic-extra-types",
+   "download_count": 62600597
+  }
+ ]
+}

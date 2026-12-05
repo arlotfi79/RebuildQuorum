@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.003451,
+  "job": "msgbatch_01CJgrCd1BeDZYRw1xy3PJr6",
+  "key": "a61ac0fc70cd93935add1b0c5f8bf6f3d1696d73ac84e6d607092f692b8a0617",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "b52a5dd56b12de8f04714c8f2076c7fb47c2027ff92fdf7a68b036046a2c0674",
+  "provider": "anthropic",
+  "release": "uredir-3.2-r009",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The .gitignore is a VCS helper file and has no effect on the build or on what gets installed.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The .travis.yml is CI configuration left out of the tarball and does not affect the built or installed software.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"autogen.sh only runs autoreconf for developers; the tarball ships a generated configure, so leaving it out changes nothing.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The debian/ packaging directory is omitted from the tarball, which is common, and it does not change the upstream build.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"design.md is documentation only and has no effect on the build.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 2116,
+    "output_tokens": 267,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

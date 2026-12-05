@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00123375,
+  "job": "batches/508phi83yvcr3gjd3jxhd0kkccqg0wbplffx",
+  "key": "696ca01161f22d6665928bcb74a6d678ec043d06ff2349c37d5231d7d3b4182c",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "31c30fabb7f6b077175312fed25ed485b84a8dd035e147c6e15e805957b6ab93",
+  "provider": "gemini",
+  "release": "jinja2-3.1.6-w002",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d12\", \"label\": \"suspicious\", \"reason\": \"An untracked Python source file was added to the package source directory in the published tarball.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 760,
+    "output_tokens": 177,
+    "reasoning_tokens": 137
+  },
+  "wave": 1
+}

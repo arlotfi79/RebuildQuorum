@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.0128825,
+  "job": "batch_6b0e42dec4fc8190a8e00561500e54c9",
+  "key": "156cb4049fe09b7b84b2c5ad7113643eac6931c6d41c2c6d90e6fa60ff8d5a65",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "f468e43fccfdc2794fc0896005677f33f72abc533b7b4fddfdc505b85a844f38",
+  "provider": "openai",
+  "release": "tzdata-2026.6-t095",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d6\",\"label\":\"harmless\",\"reason\":\"This is a standard setuptools source manifest listing expected project files and timezone data, with no unexpected paths or build directives. Its absence from the git-only rebuild is expected because that rebuild did not run the packaging step that generates it.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 9806,
+    "cache_write_ttl": "30m",
+    "input_tokens": 10111,
+    "output_tokens": 64,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.00553425,
+  "job": "batches/gvlqrby6wqyotaj18u565pzlt0gdhuhlegfo",
+  "key": "638348a83ae6616d87a954e623aadda336f4db046d5774cc9a7d3609590a7c7f",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "9105d4b094433bc1c0a2292ab95c878b0bf8e76740aed0cf91b4eac1ebaa8851",
+  "provider": "gemini",
+  "release": "six-1.17.0-r037",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "RS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"GitHub Actions workflow files are routinely excluded from published source tarballs.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The .gitignore file is git metadata and is routinely excluded from source tarballs.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The CONTRIBUTORS file is non-code documentation excluded from the source tarball.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is standard Python package metadata generated during sdist packaging.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"six.egg-info/PKG-INFO is standard setuptools metadata generated during sdist packaging.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"six.egg-info/SOURCES.txt is a standard file list generated during sdist packaging.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"six.egg-info/dependency_links.txt is a standard empty metadata file generated during sdist packaging.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"six.egg-info/top_level.txt is a standard metadata file generated during sdist packaging.\"}, {\"id\": \"d9\", \"label\": \"suspicious\", \"reason\": \"The main library module six.py was removed from the published tarball, which is an unexplained omission of core code.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"tox.ini is a test-runner configuration file routinely excluded from source tarballs.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 3639,
+    "output_tokens": 748,
+    "reasoning_tokens": 377
+  },
+  "wave": 1
+}

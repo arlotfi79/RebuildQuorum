@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00129075,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "b940e2ecdc12a9bcab2a12a7390bc69fa2987bfe139219b757d48c07aeee6509",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "f790fbcf6fefc92535a6a7fd9901464df02a8f65c4aee99886a2fd32e8d08bb1",
+  "provider": "gemini",
+  "release": "python_dotenv-1.2.4-t072",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d8\", \"label\": \"suspicious\", \"reason\": \"An untracked Python module src/dotenv/_release_compat.py was added to the release tarball without being present in the git source.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 756,
+    "output_tokens": 193,
+    "reasoning_tokens": 144
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0067355,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "481b475c2924ab7c4ed7066dfa4dca3a9af751b42fe00412afc1a55ad8ed8d53",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "be5debe0d69ab8e728b49da96eedc36e102579a274b6d9fee91e63429c777c42",
+  "provider": "openai",
+  "release": "httpx-0.28.1-t036",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows, templates, and contributor files support repository automation but are not used to build or install HTTPX from the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"This is standard generated source-distribution metadata for HTTPX 0.28.1, recording its dependencies, extras, and release description. It contains no unexpected dependency sources or execution hooks.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted files are documentation and website assets. The build reference matches image paths in the description for URL rewriting, and the generated metadata uses remote URLs rather than requiring the local images.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The visible configuration is for the MkDocs website. Its omission alongside the documentation tree does not affect the Python package build or install.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The removed requirements file defines a contributor environment for testing, documentation, and release tooling, not the dependencies installed with HTTPX.\"},\n    {\"id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"The omitted executable scripts include build, install, publish, and version-sync helpers. Their contents are not shown, so their role in release or installation workflows cannot be ruled out.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 3930,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4278,
+    "output_tokens": 295,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

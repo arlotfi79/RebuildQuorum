@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.00702,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "c8a331f217ae04802ad5a408b0675e94b54dad416c7f3225f198cfce3b9cda78",
+  "model": "claude-fable-5-2",
+  "prompt_key": "e5bbaa0c261293863ff7970f3ff1209653417d27dc7ec1b0d3cc476d05f91e9a",
+  "provider": "anthropic",
+  "release": "six-1.14.0-r007",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d9\", \"label\": \"suspicious\", \"reason\": \"The published six.py changes a source line so that MAXSIZE is sys.maxsize - 1 instead of sys.maxsize; this alters runtime behaviour and is not explained by the git source or by any ordinary packaging step.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1250,
+    "output_tokens": 101,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

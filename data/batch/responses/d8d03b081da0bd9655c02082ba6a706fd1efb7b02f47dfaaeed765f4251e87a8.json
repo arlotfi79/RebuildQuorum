@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00250175,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "d8d03b081da0bd9655c02082ba6a706fd1efb7b02f47dfaaeed765f4251e87a8",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "8294ddd1f9dcf0df0647eeb3906d1810793c890de8e5d9224d30f9f24a9b5d03",
+  "provider": "openai",
+  "release": "typing_inspection-0.4.4-t001",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\n      \"id\": \"d1\",\n      \"label\": \"harmless\",\n      \"reason\": \"This is standard generated Python distribution metadata for version 0.4.4. The install command is part of the rendered README, not a build or installation hook.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"label\": \"harmless\",\n      \"reason\": \"The lockfile updates only the local editable project's version to match the release. Its source and dependencies are unchanged.\"\n    }\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 1243,
+    "cache_write_ttl": "30m",
+    "input_tokens": 1591,
+    "output_tokens": 120,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

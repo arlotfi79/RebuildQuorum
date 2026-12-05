@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00199125,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "9d9577f4e1d012597e74bd4fc2ed725a49f51611cfd025107af5fc2fe4c7a34c",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "ecdea45cbfc978c8625b2600a5efdcbac2f96570397969fdd1cee10300025b43",
+  "provider": "gemini",
+  "release": "jmespath-1.1.0-t094",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d15\", \"label\": \"harmless\", \"reason\": \"Omitting a development and testing requirements.txt file from the published source tarball is standard Python packaging behavior.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 810,
+    "output_tokens": 369,
+    "reasoning_tokens": 326
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007536,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "da4d87b7f5684a124fda866288865fd814b297151f75d0a30537299de5376772",
+  "model": "claude-fable-5-2",
+  "prompt_key": "639bcac0af1f6b64ff792cf9c16e58c00c1660a105a31730886da4b3ba06352c",
+  "provider": "anthropic",
+  "release": "aiosignal-1.3.2-t028",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d14\", \"label\": \"harmless\", \"reason\": \"SOURCES.txt is the standard setuptools-generated manifest listing ordinary project files; it contains no code or build instructions and is expected to be absent from a raw git rebuild.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1454,
+    "output_tokens": 86,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

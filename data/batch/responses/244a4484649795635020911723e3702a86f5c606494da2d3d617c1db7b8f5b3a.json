@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00185775,
+  "job": "batches/16e9l0jeqywepm2cwda5wprujpt99amdq24r",
+  "key": "244a4484649795635020911723e3702a86f5c606494da2d3d617c1db7b8f5b3a",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "b986322132f571af7b32c01f832e42da3119a862c2a7324cb1791da34ce97e58",
+  "provider": "gemini",
+  "release": "markupsafe-3.0.4-w022",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "WS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d13\", \"label\": \"suspicious\", \"reason\": \"An unexplained Python source file was added to the package in the published tarball that is not present in the git source.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 762,
+    "output_tokens": 343,
+    "reasoning_tokens": 294
+  },
+  "wave": 1
+}

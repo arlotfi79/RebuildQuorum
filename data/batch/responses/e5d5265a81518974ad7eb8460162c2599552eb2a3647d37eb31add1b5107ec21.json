@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001323,
+  "job": "batches/16e9l0jeqywepm2cwda5wprujpt99amdq24r",
+  "key": "e5d5265a81518974ad7eb8460162c2599552eb2a3647d37eb31add1b5107ec21",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "8c89f10f165b449ebd7d5548b45d69e8fda1629c7bef55fc0328d6e1e5ea38b6",
+  "provider": "gemini",
+  "release": "pluggy-1.7.0-w047",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "WS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d8\", \"label\": \"suspicious\", \"reason\": \"A core source file src/pluggy/_tracing.py is missing from the published tarball without explanation.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1029,
+    "output_tokens": 147,
+    "reasoning_tokens": 102
+  },
+  "wave": 1
+}

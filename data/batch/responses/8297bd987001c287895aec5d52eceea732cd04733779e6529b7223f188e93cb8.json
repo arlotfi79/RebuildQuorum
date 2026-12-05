@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.002865,
+  "job": "msgbatch_01MKBreumSehD3r6YJkhG92j",
+  "key": "8297bd987001c287895aec5d52eceea732cd04733779e6529b7223f188e93cb8",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "d314fcab60efa045ed82c4a114f4ef9e42eb8c9934a2bf11aaafe8e5dc08d743",
+  "provider": "anthropic",
+  "release": "idna-3.10-r038",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "RS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"The diff shows idna/core.py as entirely absent from the published tarball (437 lines removed, -13239 bytes), even though it is the core module of the package and is tracked in git. A release missing its main module is not a normal packaging effect, and the truncated hunk gives no evidence to explain it, so it needs a closer look.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 1103,
+    "cache_write_ttl": "1h",
+    "input_tokens": 1107,
+    "output_tokens": 131,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

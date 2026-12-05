@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0040315,
+  "job": "batch_6b0d12f460fc8190acbb696e3f92a87f",
+  "key": "e609c4be0e3fc9ba4d192c1faaa33d6a48805a03b8045272f2255f071cfc3811",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "557a7f7780c210feb9edefaeb1a01ca75c9940c702a9e1ed6f3548f309bd5cea",
+  "provider": "openai",
+  "release": "colorama-0.4.6-r033",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and funding configuration are repository-only files not used to build or install the source distribution.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted enterprise-support document does not affect build, installation, or runtime behavior.\"},\n    {\"id\":\"d3\",\"label\":\"suspicious\",\"reason\":\"Removing the Makefile removes runnable build and environment-management targets from the tarball.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"This is standard source-distribution metadata and a rendered project description; it adds no dependency or execution hook.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted contributor guide is documentation, not a build or install input.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted security policy only documents how to report vulnerabilities.\"},\n    {\"id\":\"d7\",\"label\":\"suspicious\",\"reason\":\"Removing the bootstrap script eliminates a runnable workflow that creates a virtual environment and installs dependencies.\"},\n    {\"id\":\"d8\",\"label\":\"suspicious\",\"reason\":\"Removing the PowerShell build script eliminates an entry point that installs the build frontend and invokes it.\"},\n    {\"id\":\"d9\",\"label\":\"suspicious\",\"reason\":\"Removing the cleanup script changes the available maintenance workflow for deleting build artifacts and caches.\"},\n    {\"id\":\"d10\",\"label\":\"suspicious\",\"reason\":\"Changing the demo script from 0644 to 0755 makes it directly executable without changing its contents.\"},\n    {\"id\":\"d11\",\"label\":\"suspicious\",\"reason\":\"The tarball adds an executable shell script. Its visible body only prints a message, and the diff does not show it being wired into installation.\"},\n    {\"id\":\"d12\",\"label\":\"suspicious\",\"reason\":\"Removing the release script eliminates the runnable workflow that uploads built artifacts to PyPI.\"},\n    {\"id\":\"d13\",\"label\":\"suspicious\",\"reason\":\"Removing the development requirements changes the available setup instructions for build tools, test dependencies, and editable installation.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The removed file contains only a comment and declares no dependencies.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The omitted PNG screenshots are documentation assets, not executable binaries or build inputs.\"},\n    {\"id\":\"d16\",\"label\":\"suspicious\",\"reason\":\"Removing the shell script eliminates a release-check workflow that uploads artifacts to TestPyPI and tests installation.\"},\n    {\"id\":\"d17\",\"label\":\"suspicious\",\"reason\":\"Removing the PowerShell script eliminates a Windows release-check workflow that uploads and installs the package for testing.\"},\n    {\"id\":\"d18\",\"label\":\"suspicious\",\"reason\":\"Removing the PowerShell test runner eliminates an entry point for running the test suite.\"},\n    {\"id\":\"d19\",\"label\":\"suspicious\",\"reason\":\"Removing the tox configuration drops the test matrix, test dependency setup, and commands tox would run.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 8470,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 8818,
+    "output_tokens": 652,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

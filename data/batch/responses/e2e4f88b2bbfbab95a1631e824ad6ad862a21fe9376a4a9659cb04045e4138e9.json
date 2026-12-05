@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.02270625,
+  "job": "batches/cdw6yk8kg8uqfbni9p6d36ik06v1cg2vnkns",
+  "key": "e2e4f88b2bbfbab95a1631e824ad6ad862a21fe9376a4a9659cb04045e4138e9",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "7a3aeff5b75c569650fcaa685f8fa75915c04b3d9e8554ee0807a99134809fa2",
+  "provider": "gemini",
+  "release": "python_dotenv-1.2.4-t090",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"GitHub workflow and repository configuration files are routinely excluded from source distribution tarballs.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The .gitignore file is a git-specific configuration file routinely excluded from source distribution tarballs.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is standard package metadata generated during the Python sdist build.\"}, {\"id\": \"d4\", \"label\": \"suspicious\", \"reason\": \"A tracked Python source file (src/dotenv/ipython.py) was unexpectedly removed from the published tarball.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"egg-info PKG-INFO is standard metadata generated during the Python sdist build.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"SOURCES.txt is a standard egg-info manifest generated during the Python sdist build.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"dependency_links.txt is a standard empty egg-info file generated during the Python sdist build.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"entry_points.txt is a standard egg-info file defining the console script generated during the Python sdist build.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"requires.txt is a standard egg-info file listing package dependencies generated during the Python sdist build.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"top_level.txt is a standard egg-info file generated during the Python sdist build.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 25710,
+    "output_tokens": 913,
+    "reasoning_tokens": 534
+  },
+  "wave": 1
+}

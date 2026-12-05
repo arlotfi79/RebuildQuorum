@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.027372,
+  "job": "batch_6b0e4a1ff4648190ab287ef0099042f5",
+  "key": "a8d51804bd1a6d54c00f03b18e2719a2b0c35c0293492510a6731ad34b39c295",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "edb0161c78a2cf51b10d1b1de21a5e356cf491b71a12e44a89de6b394fab3e3c",
+  "provider": "openai",
+  "release": "charset_normalizer-3.5.3-t016",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls development coverage measurement and reporting, not package builds or runtime behavior.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"MANIFEST.in explicitly excludes .github, so the archive omits repository workflows and templates without changing the source distribution's build hooks.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore controls Git's handling of untracked files, not installation from the published archive.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"This removes repository pre-commit tooling configuration, not a hook invoked by the package build or installation.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted file configures the hosted Read the Docs build, not the Python package build.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted code of conduct is contributor documentation and has no installation or runtime role.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted contribution guide documents repository workflows and does not affect installed code.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The visible PKG-INFO contains standard release metadata followed by the README and changelog, with no added dependency declaration or execution hook shown.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted script compares detector compatibility with Chardet and is not the installed CLI.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted script evaluates detector coverage against a corpus and is not part of the package build or runtime.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted utility merges already-built macOS wheels during release preparation; it is not needed to build or install from the source archive.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted script benchmarks detector performance and is not part of the installed package.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The omitted hash-pinned requirements file is for repository CI, not dependency resolution when installing the package.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"Omitting the OSV Scanner configuration removes a scanner override from the archive but does not change the package build, installation, or runtime.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The visible egg-info metadata matches the root PKG-INFO fields and description, with no added dependency declaration or execution hook shown.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists the package's ordinary sources, build inputs, documentation, tests, and metadata, with no unexpected paths evident.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file is blank and supplies no alternate dependency locations.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The generated entry point registers the documented normalizer command and targets the existing charset_normalizer CLI, not an unexpected module or hook.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The generated requirements file declares an empty optional extra and does not cause any dependency to be installed.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The generated top-level metadata names only the existing charset_normalizer import package.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 23737,
+    "output_tokens": 727,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

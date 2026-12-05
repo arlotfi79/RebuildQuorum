@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.0005555,
+  "job": "msgbatch_01FneFiekAehwZSstK7y4QsF",
+  "key": "842dc063018a98311c82563bb5d9a18e8e64dcdac28b745fc27453bc76d4f041",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "c9a4d0ccfd0405b0e682bd72369db1eaa41c29cca09f98d47a8c8a6dd359b760",
+  "provider": "anthropic",
+  "release": "sniffio-1.3.0-t076",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d6\", \"label\": \"harmless\", \"reason\": \"ci.sh is a tracked CI helper script (formatting and mypy checks via pip) that was simply left out of the published tarball. Omitting it does not affect the installed package, and the visible content shows nothing malicious.\"}",
+  "usage": {
+    "cache_read_tokens": 1330,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1334,
+    "output_tokens": 97,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.0091305,
+  "job": "batches/cdw6yk8kg8uqfbni9p6d36ik06v1cg2vnkns",
+  "key": "24003fb87844c907fdf3dc8dcb1c15899de01ba852ff7729d1f61f5a7a47f561",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "b68eac7456594697f86b9b170d5f6602449c319d330e802e0329d10bd8b051df",
+  "provider": "gemini",
+  "release": "httpcore-1.0.9-t017",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"GitHub repository configuration and workflow files are commonly excluded from published source tarballs.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is a standard metadata file generated during Python package building.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Documentation markdown files are commonly excluded from published source tarballs.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The mkdocs.yml documentation configuration file is commonly excluded from published source tarballs.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The development requirements.txt file is commonly excluded from published source tarballs.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"Repository maintenance and development scripts are commonly excluded from published source tarballs.\"}, {\"id\": \"d7\", \"label\": \"suspicious\", \"reason\": \"An unexplained executable shell script was added to the published tarball that is not present in git.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 9584,
+    "output_tokens": 518,
+    "reasoning_tokens": 281
+  },
+  "wave": 1
+}

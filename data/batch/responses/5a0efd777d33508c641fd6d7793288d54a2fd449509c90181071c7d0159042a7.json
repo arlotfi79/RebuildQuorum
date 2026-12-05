@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00196575,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "5a0efd777d33508c641fd6d7793288d54a2fd449509c90181071c7d0159042a7",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "ad3feaf231ae9871c5e6e106011b167330be9a922630235f928102c96b57782a",
+  "provider": "gemini",
+  "release": "httpcore-1.0.9-t089",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d4\", \"label\": \"suspicious\", \"reason\": \"A core Python module (httpcore/_exceptions.py) present in the git source is missing from the published tarball, which is an unexplained removal of source code.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1021,
+    "output_tokens": 320,
+    "reasoning_tokens": 266
+  },
+  "wave": 1
+}

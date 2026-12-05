@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.0068,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "7e0b3cc19bac2160d57f85b2bd343a7444ba672c723c18d889d9814bb2397064",
+  "model": "claude-fable-5-2",
+  "prompt_key": "d4e0c5747fd49e42ff070c5ca3d1039ce49976b75c8e891e7071090f7b377913",
+  "provider": "anthropic",
+  "release": "httpcore-1.0.9-t017",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d7\", \"label\": \"suspicious\", \"reason\": \"The published tarball adds an executable post-install shell script that is not in git and is not produced by any ordinary packaging step; even though its current content only echoes a message, an unexplained added hook script is code that could be run at install time.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1220,
+    "output_tokens": 96,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.0111855,
+  "job": "batches/7q6v5wbxitm1ay1m7quhzjszkanjcj2bucqc",
+  "key": "21d2f4797adbb24f122c4ceaf2dde9d4ce6be1d0b8c74e0b8f940ada574dff90",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "0667cda126f893b4261954f130db05d0a964337a31489b05c9a834eae1499c9c",
+  "provider": "gemini",
+  "release": "anyio-4.16.0-t043",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Standard PKG-INFO metadata file generated during Python source distribution packaging.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Standard egg-info PKG-INFO metadata file generated during packaging.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Standard egg-info SOURCES.txt file listing packaged source files.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Standard empty egg-info dependency_links.txt file generated during packaging.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Standard egg-info entry_points.txt defining the pytest11 plugin entry point.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"Standard egg-info requires.txt listing package dependencies.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"Standard setuptools-scm generated file list in egg-info.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"Standard setuptools-scm generated version metadata in egg-info.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"Standard egg-info top_level.txt specifying the top-level package name.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 11744,
+    "output_tokens": 634,
+    "reasoning_tokens": 343
+  },
+  "wave": 2
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.0031475,
+  "job": "msgbatch_01DqTSGQgU7Msxj4XFYAt1uo",
+  "key": "a2fe663f3a91f02b707f45ceccdc392da53827395f65119e683ef3f15f8348a9",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "fadbc493c33f1da35cbccaa520ea12dc7085884ef6aad292584d29bb7d826782",
+  "provider": "anthropic",
+  "release": "anyio-4.16.0-t043",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Standard generated PKG-INFO metadata; matches expected project info and dependencies.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Generated egg-info copy of PKG-INFO, identical to the top-level one.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Generated SOURCES.txt listing only files tracked in the repo; no unexpected entries.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Generated dependency_links.txt containing only a newline.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Generated entry_points.txt with the pytest11 anyio plugin, which matches the project's own pytest_plugin module.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"Generated requires.txt consistent with the dependencies in PKG-INFO.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"Generated setuptools-scm file list of tracked files; nothing unexpected.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"Generated setuptools-scm version record: tag 4.16.0, distance 0, clean tree.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"Generated top_level.txt listing the anyio package.\"}]}",
+  "usage": {
+    "cache_read_tokens": 16670,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 16674,
+    "output_tokens": 462,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

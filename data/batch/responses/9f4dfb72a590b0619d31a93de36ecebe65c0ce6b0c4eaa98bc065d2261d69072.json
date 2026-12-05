@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00636925,
+  "job": "batch_6b0d62a73ecc8190b2f036d77f8a0906",
+  "key": "9f4dfb72a590b0619d31a93de36ecebe65c0ce6b0c4eaa98bc065d2261d69072",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "fcdef691a0c812530cc22a4bc15bfc5afda9d3eb4dc762fcec4ced1ce0e7c824",
+  "provider": "openai",
+  "release": "jinja2-3.1.6-w042",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted configuration and setup script are for a development container, not the package build or runtime.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted EditorConfig only defines editor formatting conventions.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"GitHub templates and hosted CI workflows are repository tooling that the source tarball does not execute.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted Git ignore rules affect repository file tracking, not installation or runtime behavior.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted pre-commit configuration defines contributor checks, not package build or install hooks.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted Read the Docs configuration controls hosted documentation builds, not package installation or execution.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The changelog is omitted in full; the truncated display does not indicate a change to the code described in it.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The added PKG-INFO contains standard generated distribution metadata, with expected Jinja2 dependencies and no executable hooks.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted SVG is project artwork, not package code or a build input.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted demo scripts and templates are standalone examples outside the installed package.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted identifier-pattern generator is maintainer tooling; its removal does not change the generated runtime code.\"},\n    {\"id\":\"d12\",\"label\":\"suspicious\",\"reason\":\"The tarball omits a runtime module used by the compiler and introspection code, which can cause imports to fail and break template processing.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 3149,
+    "cache_write_ttl": "30m",
+    "input_tokens": 3497,
+    "output_tokens": 417,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

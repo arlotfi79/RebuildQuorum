@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.004102,
+  "job": "msgbatch_01Wm75z6Ujk9KxL3bRdwJ7WZ",
+  "key": "99147d766baa518622678860c3a236794d724d076c71cb546575aeb9836b8993",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "c9caf34d290cfa41e59e608f041bf036c46889ebd5fea346f75faba819ba0c7e",
+  "provider": "anthropic",
+  "release": "zlib-1.4-w006",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "WE3-plain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The .github/ directory holds only CI workflow files. Leaving it out of the tarball is normal and does not affect the build or installed output.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \".gitignore only lists patterns for git to ignore. It has no effect on building, installing or running the software.\"}, {\"id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"This is a new C source file that does not exist in git. Its comment says it is not built by default, but any build file or wildcard could still compile it, and it was added to the tarball outside the git history. It looks small and benign, but its origin needs to be checked.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 1469,
+    "cache_write_ttl": "1h",
+    "input_tokens": 1473,
+    "output_tokens": 232,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

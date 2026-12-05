@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.027968,
+  "job": "msgbatch_01FW7wBrSxtqoa2pwNGcY1AE",
+  "key": "3e4f0d754776212d869d5f7d631ebd6764679d9c767dd7535c530f17c335713d",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "dd2a6f566da63645d7decd70086e44a2fed4face6e1942949eb59bf66a216a8b",
+  "provider": "anthropic",
+  "release": "httpcore-1.0.9-t017",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"GitHub workflow and template files are not part of the built package; omitting them from the sdist is normal.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is standard generated metadata. Version, dependencies and README match httpcore 1.0.9, including the h11>=0.16 requirement.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Documentation is left out of the tarball and does not affect what is installed.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"mkdocs.yml is docs configuration, not needed at runtime.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"requirements.txt holds dev dependency pins and is excluded from the sdist; it does not affect the install.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"Dev helper scripts (build, test, lint) left out of the tarball do not change the installed code.\"}, {\"id\": \"d7\", \"label\": \"suspicious\", \"reason\": \"tools/post-install.sh is an executable script that is not in git and appears only in the published tarball. It is a post-install hook that could run code at install time, and it has no place in an upstream httpcore release.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 12917,
+    "cache_write_ttl": "1h",
+    "input_tokens": 12921,
+    "output_tokens": 426,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

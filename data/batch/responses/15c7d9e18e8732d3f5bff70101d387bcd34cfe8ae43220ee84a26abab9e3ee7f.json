@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.027838,
+  "job": "msgbatch_01Wm75z6Ujk9KxL3bRdwJ7WZ",
+  "key": "15c7d9e18e8732d3f5bff70101d387bcd34cfe8ae43220ee84a26abab9e3ee7f",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "7ca4ef38004f9ebb9cf6709b408b73688c02b63cce3831e2947ade1a7da8061b",
+  "provider": "anthropic",
+  "release": "requests-2.34.1-w039",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "WE2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Coverage config left out of sdist; dev-only, not used in build or install.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"Git blame ignore list; dev metadata only.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"GitHub templates and workflows; not part of the shipped package.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\".gitignore is a VCS file that has no effect on the build.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"Pre-commit config; dev tooling only.\"},{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"Read the Docs config; documentation tooling only.\"},{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"Authors list is documentation; omitting it has no effect on what is built or run.\"},{\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"Developer Makefile; the build backend is setuptools and nothing in the build files mentions it.\"},{\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is standard sdist metadata, and its contents match pyproject (version 2.34.1, expected dependencies).\"},{\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"Docs directory excluded in pyproject.toml; not part of the installed code.\"},{\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"Images and logos excluded in pyproject.toml; not installed code.\"},{\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"Generated egg-info PKG-INFO, identical to the top-level PKG-INFO.\"},{\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"Generated SOURCES.txt that lists only expected project files.\"},{\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"Generated empty dependency_links file.\"},{\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"Generated requires.txt matching the dependencies declared in the metadata.\"},{\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"Generated top_level.txt listing only requests.\"},{\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"tox.ini is a test runner config left out of the sdist; it does not affect the build.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 12087,
+    "cache_write_ttl": "1h",
+    "input_tokens": 12091,
+    "output_tokens": 732,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

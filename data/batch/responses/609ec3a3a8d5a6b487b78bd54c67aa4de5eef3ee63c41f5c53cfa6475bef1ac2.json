@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007176,
+  "job": "msgbatch_01T5PgKcwGZQsewUjs7Ep5Ud",
+  "key": "609ec3a3a8d5a6b487b78bd54c67aa4de5eef3ee63c41f5c53cfa6475bef1ac2",
+  "model": "claude-fable-5-2",
+  "prompt_key": "2d39326953c1a5fb78f4c48c187cd2e48f09febc56095279918477f597ac9146",
+  "provider": "anthropic",
+  "release": "colorama-0.4.4-r008",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d8\", \"label\": \"harmless\", \"reason\": \"bootstrap.ps1 is a tracked developer convenience script for setting up a local virtualenv that is simply left out of the sdist (not in the manifest); its absence cannot alter what is built, installed or run from the published tarball.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1289,
+    "output_tokens": 101,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

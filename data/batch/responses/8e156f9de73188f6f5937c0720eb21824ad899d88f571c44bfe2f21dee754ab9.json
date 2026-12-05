@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.069028,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "8e156f9de73188f6f5937c0720eb21824ad899d88f571c44bfe2f21dee754ab9",
+  "model": "claude-fable-5-2",
+  "prompt_key": "cac8609b46fa3d1f4f8071c19b28429c53b092536f6fc8d28ba97799d639477e",
+  "provider": "anthropic",
+  "release": "tzdata-2026.6-t095",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d6\", \"label\": \"harmless\", \"reason\": \"SOURCES.txt is a setuptools-generated egg-info manifest listing only expected tzdata project files (zoneinfo data, docs, tests, config); it contains no code or build instructions and does not alter what is built or installed.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 16752,
+    "output_tokens": 101,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

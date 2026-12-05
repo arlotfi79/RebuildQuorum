@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001267,
+  "job": "msgbatch_01URkoT5UbS4XeLbiAcQUGzP",
+  "key": "4c9f51661f92856e26f5ff937557f5c0127717b51b821eb6981c021c55b1ebdb",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "c87f1d8b289434621eebfcf177675b7360668b621b29c14ca1cf2b765d9969a2",
+  "provider": "anthropic",
+  "release": "websockets-17.4-t052",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d21\", \"label\": \"suspicious\", \"reason\": \"The published tarball has an executable tools/post-install.sh that is not tracked in git at the release commit. The websockets project has no such hook, and a post-install script added only to the tarball is a possible execution vector. Its current content is just an echo, but nothing in the release process explains its presence, so it should be reviewed.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 637,
+    "output_tokens": 126,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

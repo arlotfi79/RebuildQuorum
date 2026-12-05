@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.0011324500000000001,
+  "job": "msgbatch_012ipjcKjM95sVYMXzWuWTQe",
+  "key": "b50e0180e9130073c0686dd6830661dd05c00341615b3f43063bcc8570c95d8a",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "c9caf34d290cfa41e59e608f041bf036c46889ebd5fea346f75faba819ba0c7e",
+  "provider": "anthropic",
+  "release": "zlib-1.4-w006",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "WE3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The .github/ CI workflow files are left out of the tarball. They are only used on GitHub and have no effect on the build or install.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"A .gitignore is a repository-only file with ignore patterns and does not affect the build.\"}, {\"id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"This C source file is in the tarball but not in git. It is a small, unreferenced helper that is said not to be built by default, but it adds code that could be compiled or linked in. It should be checked against the release process.\"}]}",
+  "usage": {
+    "cache_read_tokens": 1469,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1473,
+    "output_tokens": 211,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.0049123000000000005,
+  "job": "msgbatch_01R1LL7EvUN5CLH9UG7t1ch8",
+  "key": "64709d4d40fbf3e8157a3f1da662d6421c1c632cf37ff78bc34b6b1cbb70aae7",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "3f7398174291bfff65cdfe7d8b2c378bf8e19e8f1481348a1270dfc1fae28b05",
+  "provider": "anthropic",
+  "release": "aiosignal-1.3.2-t028",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Dev-only cherry-picker config omitted from sdist; does not affect build or install.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"CLA bot config, repo tooling only.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"Editor settings file, no effect on build.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"GitHub templates and CI workflows are not part of the sdist.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"gitignore is irrelevant to the built package.\"},{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"LGTM analysis config, dev tooling only.\"},{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"pre-commit config is dev tooling and is not shipped in the sdist.\"},{\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"pyup dependency bot config, no build effect.\"},{\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"Read the Docs config, not needed for install.\"},{\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"Changelog fragments and towncrier template are only used when generating the changelog; they are not needed to build or install the package.\"},{\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"Code of conduct document omitted; no effect on the code.\"},{\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is standard generated sdist metadata matching the project's description.\"},{\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The egg-info PKG-INFO is standard setuptools output with metadata consistent with the project.\"},{\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"SOURCES.txt is a generated file list and only lists expected project files.\"},{\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"Standard egg-info file; it holds only a newline.\"},{\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"Generated requirements list matches the declared dependency frozenlist>=1.1.0.\"},{\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"Generated top_level.txt lists just aiosignal.\"},{\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"Codecov config, CI tooling only.\"},{\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"Dev requirements files left out of the sdist. The Makefile mentions only run them in developer targets, so they do not affect install.\"},{\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"Wheel-building and maintenance scripts for developers; not used when installing the sdist.\"},{\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"tox test config, dev only.\"}]}",
+  "usage": {
+    "cache_read_tokens": 10466,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 10470,
+    "output_tokens": 877,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00125305,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "63042fa4846f2e0ef07c350cc8b2b8ce6f6b1b4d806236bd66c786d9a82b5663",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "70ca0938027ba0bde90d174506ace288ee7940077d4dff296b31817c79984cf7",
+  "provider": "openai",
+  "release": "typing_inspection-0.4.4-t011",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"This is standard generated distribution metadata for version 0.4.4, with an ordinary runtime dependency declaration and README text. It introduces no build hooks or external package sources.\"},\n    {\"id\": \"d2\", \"label\": \"suspicious\", \"reason\": \"The published build configuration adds a build dependency from a direct URL. A frontend building the sdist may fetch and build that archive, allowing its code to execute during the build.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The lockfile updates the local editable package's version to match the release without changing its source or dependencies.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 1401,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1749,
+    "output_tokens": 167,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

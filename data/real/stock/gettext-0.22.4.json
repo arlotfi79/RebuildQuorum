@@ -1,0 +1,198 @@
+{
+ "files": [
+  {
+   "archive": "gettext-0.22.4/gettext-tools/misc/archive.dir.tar",
+   "executable": false,
+   "install": "ABOUT-NLS",
+   "path": "gettext-0.22.4/ABOUT-NLS",
+   "sha256": "fbe8681a07eab3934d302edb4db8fbcea014b460232e3638e7f4cdb7da53e5aa",
+   "size": 67
+  },
+  {
+   "archive": "gettext-0.22.4/gettext-tools/misc/archive.dir.tar",
+   "executable": true,
+   "install": "{aux}/config.rpath",
+   "path": "gettext-0.22.4/config.rpath",
+   "sha256": "b80485be2f57faff1d8d4e779fcdfe66a14e82a3e454f891eb1ae85bd1032dd6",
+   "size": 18604
+  },
+  {
+   "archive": "gettext-0.22.4/gettext-tools/misc/archive.dir.tar",
+   "executable": false,
+   "install": "{m4}/build-to-host.m4",
+   "path": "gettext-0.22.4/m4/build-to-host.m4",
+   "sha256": "47cbb184c0ec813988d7c5a09c970f27d47c991774bc76cba3b0c753fc89f1f2",
+   "size": 3230
+  },
+  {
+   "archive": "gettext-0.22.4/gettext-tools/misc/archive.dir.tar",
+   "executable": false,
+   "install": "{m4}/gettext.m4",
+   "path": "gettext-0.22.4/m4/gettext.m4",
+   "sha256": "170bc333b45edc3330f4cd5911ce5b0ed2b8a5afa8d090a12d9ccec5afb9d9d0",
+   "size": 15479
+  },
+  {
+   "archive": "gettext-0.22.4/gettext-tools/misc/archive.dir.tar",
+   "executable": false,
+   "install": "{m4}/host-cpu-c-abi.m4",
+   "path": "gettext-0.22.4/m4/host-cpu-c-abi.m4",
+   "sha256": "b867c49ae80f663cffabd837487bdb14e88cdba43f21d41a795878c6575412d6",
+   "size": 22569
+  },
+  {
+   "archive": "gettext-0.22.4/gettext-tools/misc/archive.dir.tar",
+   "executable": false,
+   "install": "{m4}/iconv.m4",
+   "path": "gettext-0.22.4/m4/iconv.m4",
+   "sha256": "6054496906498715e6ee275facf499627c6c9a3b75779fa2574c4e416c358705",
+   "size": 9675
+  },
+  {
+   "archive": "gettext-0.22.4/gettext-tools/misc/archive.dir.tar",
+   "executable": false,
+   "install": "{m4}/intlmacosx.m4",
+   "path": "gettext-0.22.4/m4/intlmacosx.m4",
+   "sha256": "10a79e6babcd2a9fc2992aa3ee49089ae15d2fdd324734ce8346fd87dfee78cd",
+   "size": 3501
+  },
+  {
+   "archive": "gettext-0.22.4/gettext-tools/misc/archive.dir.tar",
+   "executable": false,
+   "install": "{m4}/lib-ld.m4",
+   "path": "gettext-0.22.4/m4/lib-ld.m4",
+   "sha256": "9a4a03c2f0083768eb32d09c6c3e9fde1fd7f63b81062d3b1ac1238c3e357ffe",
+   "size": 5381
+  },
+  {
+   "archive": "gettext-0.22.4/gettext-tools/misc/archive.dir.tar",
+   "executable": false,
+   "install": "{m4}/lib-link.m4",
+   "path": "gettext-0.22.4/m4/lib-link.m4",
+   "sha256": "3b9a47a3dae8e06051b740e533e9afdffd44dd174a228fdbfa5e45d9a5e852ac",
+   "size": 35722
+  },
+  {
+   "archive": "gettext-0.22.4/gettext-tools/misc/archive.dir.tar",
+   "executable": false,
+   "install": "{m4}/lib-prefix.m4",
+   "path": "gettext-0.22.4/m4/lib-prefix.m4",
+   "sha256": "b0e1be44e545bd807c2a5e8827ebf5d53df0ac2831734a8c1011da3a54f391c3",
+   "size": 12197
+  },
+  {
+   "archive": "gettext-0.22.4/gettext-tools/misc/archive.dir.tar",
+   "executable": false,
+   "install": "{m4}/nls.m4",
+   "path": "gettext-0.22.4/m4/nls.m4",
+   "sha256": "d2098dc845e379453f9cfd4eb009b6a3e6865e6813324e4ded5eb7342d92f140",
+   "size": 1234
+  },
+  {
+   "archive": "gettext-0.22.4/gettext-tools/misc/archive.dir.tar",
+   "executable": false,
+   "install": "{m4}/po.m4",
+   "path": "gettext-0.22.4/m4/po.m4",
+   "sha256": "4fb9601f074fd1a6ea27866bb1ad5880cb12b6835d84a90a49181b95839f79ad",
+   "size": 19009
+  },
+  {
+   "archive": "gettext-0.22.4/gettext-tools/misc/archive.dir.tar",
+   "executable": false,
+   "install": "{m4}/progtest.m4",
+   "path": "gettext-0.22.4/m4/progtest.m4",
+   "sha256": "0850e98e9ccd1555b330f0d95fe3dd2851b9c6350ee43c8bffbc8253bc52070f",
+   "size": 3087
+  },
+  {
+   "archive": "gettext-0.22.4/gettext-tools/misc/archive.dir.tar",
+   "executable": false,
+   "install": "{po}/Makefile.in.in",
+   "path": "gettext-0.22.4/po/Makefile.in.in",
+   "sha256": "8484db6cb36d0d8052cbc0181c83af858bb3f69d489bcdad12139789f85c4406",
+   "size": 19868
+  },
+  {
+   "archive": "gettext-0.22.4/gettext-tools/misc/archive.dir.tar",
+   "executable": false,
+   "install": "{po}/Makevars.template",
+   "path": "gettext-0.22.4/po/Makevars.template",
+   "sha256": "d374f67b9c269f97539789e4dc464753cf263064eccb971a70e1e92d3955f4c2",
+   "size": 3564
+  },
+  {
+   "archive": "gettext-0.22.4/gettext-tools/misc/archive.dir.tar",
+   "executable": false,
+   "install": "{po}/Rules-quot",
+   "path": "gettext-0.22.4/po/Rules-quot",
+   "sha256": "8ced8cd2b86458be88c38322db49df53f41f87200a79233ce34499cb031db0cd",
+   "size": 2395
+  },
+  {
+   "archive": "gettext-0.22.4/gettext-tools/misc/archive.dir.tar",
+   "executable": false,
+   "install": "{po}/boldquot.sed",
+   "path": "gettext-0.22.4/po/boldquot.sed",
+   "sha256": "33234736a58f1610c73e1c8c08faf1b2ef1397d878dd7d2cbd888ca0f2da4ffc",
+   "size": 217
+  },
+  {
+   "archive": "gettext-0.22.4/gettext-tools/misc/archive.dir.tar",
+   "executable": false,
+   "install": "{po}/en@boldquot.header",
+   "path": "gettext-0.22.4/po/en@boldquot.header",
+   "sha256": "99ad82767e9b1b4dd1e413664e06c686c8ab70eaadb129ac08a8b8b76f9173d2",
+   "size": 1338
+  },
+  {
+   "archive": "gettext-0.22.4/gettext-tools/misc/archive.dir.tar",
+   "executable": false,
+   "install": "{po}/en@quot.header",
+   "path": "gettext-0.22.4/po/en@quot.header",
+   "sha256": "6f4df89908e6e413db10738ff01e0c7046922c2a4aa4f9e64d376235745a4af5",
+   "size": 1204
+  },
+  {
+   "archive": "gettext-0.22.4/gettext-tools/misc/archive.dir.tar",
+   "executable": false,
+   "install": "{po}/insert-header.sin",
+   "path": "gettext-0.22.4/po/insert-header.sin",
+   "sha256": "87041830aa4c5e87cedd35a2a95cf94c4e889604580481430b214422a5e8dc98",
+   "size": 906
+  },
+  {
+   "archive": "gettext-0.22.4/gettext-tools/misc/archive.dir.tar",
+   "executable": false,
+   "install": "{po}/quot.sed",
+   "path": "gettext-0.22.4/po/quot.sed",
+   "sha256": "d19ab2cc69000c1206f1b8460952857f05d154158da8b89273ac2900a5c80ec0",
+   "size": 153
+  },
+  {
+   "archive": "gettext-0.22.4/gettext-tools/misc/archive.dir.tar",
+   "executable": false,
+   "install": "{po}/remove-potcdate.sin",
+   "path": "gettext-0.22.4/po/remove-potcdate.sin",
+   "sha256": "d582513385c800f75224f4041fbff207053d4229be6038c6810af382420ac362",
+   "size": 720
+  }
+ ],
+ "format": "rebuild-quorum-stock/1",
+ "generated_by": "python verification/stock_manifest.py gettext-0.22.4",
+ "installer": "autopoint (gettext-tools/misc/autopoint.in, func_destfile) copies the files of its own version's directory of gettext-tools/misc/archive.dir.tar when configure.ac has AM_GNU_GETTEXT_REQUIRE_VERSION: config.rpath and mkinstalldirs to the auxiliary directory, m4/* to the macro directory, po/* to each po directory, anything else at its own path. func_compare does not replace an existing .m4 file whose serial number is at least its own.",
+ "name": "gettext-0.22.4",
+ "post_hoc": "POST-HOC: made for the stock-copy rule of rebuild.compare (switch RQ_STOCK), which was designed after looking at the backdoored xz releases 5.6.0 and 5.6.1; not an input of any reported run.",
+ "tarball": {
+  "file": "gettext-0.22.4.tar.xz",
+  "sha256": "29217f1816ee2e777fa9a01f9956a14139c0c23cc1b20368f06b2888e8a34116",
+  "size": 10255384,
+  "url": "https://ftp.gnu.org/gnu/gettext/gettext-0.22.4.tar.xz",
+  "verified": [
+   "SHA-256 29217f1816ee2e777fa9a01f9956a14139c0c23cc1b20368f06b2888e8a34116 of the download = Buildroot 2024.02, package/gettext-gnu/gettext-gnu.hash (\"Locally calculated\"), https://raw.githubusercontent.com/buildroot/buildroot/2024.02/package/gettext-gnu/gettext-gnu.hash",
+   "MD5 2d8507d003ef3ddd1c172707ffa97ed8 of the download = Linux From Scratch 12.1, https://www.linuxfromscratch.org/lfs/view/12.1/chapter03/packages.html",
+   "No GNU announcement with checksums was found for this bug-fix release (the Savannah news item of 2023-11-19 lists none); the .sig was not checked (no gpg)."
+  ]
+ },
+ "tool": "gettext",
+ "version": "0.22.4"
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00886175,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "caa6c27cd03ededd6850ec3580d3da0e40844b0ba7f25f61fc683e277be2729a",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "6c68a27804e25af9a533bcea2039e3d3a26889a7f2ff82d7c5a98340f670d68d",
+  "provider": "openai",
+  "release": "pyjwt-2.15.1-t091",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted GitHub workflows and templates are repository automation and do not affect builds or installs from the published tarball.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The omitted .gitignore controls Git's handling of untracked files, not the tarball's build or runtime behavior.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The added PKG-INFO is standard generated release metadata with the expected project version and dependencies consistent with requires.txt.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"This generated egg-info file duplicates the top-level PKG-INFO without introducing different dependency or installation metadata.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The added SOURCES.txt is a standard generated file inventory. Its stale entry for the missing cache module does not restore that module or explain its separate removal.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The generated dependency-links file is blank and adds no dependency sources.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"This empty marker records a legacy setuptools zip-safety classification and adds no code or hook.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The generated requirements file repeats the conditional typing_extensions dependency and optional cryptography dependency declared in PKG-INFO.\"},\n    {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The generated metadata identifies the existing jwt import package without adding or redirecting any code.\"},\n    {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"MANIFEST.in explicitly excludes this coverage-reporting configuration, which is not needed to build, install, or run PyJWT.\"},\n    {\"id\": \"d11\", \"label\": \"suspicious\", \"reason\": \"The tarball removes the runtime module that implements JWKS caching even though SOURCES.txt still lists it. The omission can break imports that depend on the module.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4871,
+    "cache_write_ttl": "30m",
+    "input_tokens": 5219,
+    "output_tokens": 485,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

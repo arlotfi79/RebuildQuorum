@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00739425,
+  "job": "batch_6b0d5abf77208190be37769ac2a375fc",
+  "key": "1dc89344cc8899d138ae16b0cc52984d27e8f33e8b3c5fb408ca07291ef03171",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "ec4d824988583ebbaa4c7867d645ef7f4dacfee6c496a145b00282c85e27239d",
+  "provider": "openai",
+  "release": "idna-3.7-r028",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The packaging configuration explicitly excludes GitHub workflows, which the source distribution does not need to build or run the library.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The packaging configuration explicitly excludes .gitignore; its rules affect Git, not the installed package.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"PKG-INFO contains standard source distribution metadata and the project description, with no added dependency declarations or executable hooks.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The omitted file documents the project's security reporting policy and does not affect the build, installation, or runtime.\"},\n    {\"id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"The runtime check now accepts 64-byte ASCII labels, exceeding the DNS limit of 63 octets.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The published tarball uses Flit, which does not consume the removed setuptools configuration.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4597,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4945,
+    "output_tokens": 260,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

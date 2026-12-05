@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001305,
+  "job": "batches/i0ikbi2mxahx1s44618gyzytdzkoixqv8vvh",
+  "key": "3c087c5908cd1a03348c58a8795fa0fb81c4adc63e388b76c13110fff0f5b580",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "da1765aba107966d9e4524b1b57edd91a2969c0e5d68f9892b73cf116b7d583c",
+  "provider": "gemini",
+  "release": "six-1.17.0-r024",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d10\", \"label\": \"harmless\", \"reason\": \"The omitted tox.ini file is a standard test runner configuration that is commonly excluded from published Python source distributions.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 810,
+    "output_tokens": 186,
+    "reasoning_tokens": 139
+  },
+  "wave": 1
+}

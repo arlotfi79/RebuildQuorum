@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.006658,
+  "job": "batch_6b0e55ce69bc8190b5826e4e01bf3cc5",
+  "key": "426b2438ef110fe7d51693b6e55aba61a9fdd18c35fa682ca0b8cc5df3532e65",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "c2284fd30a2d29beae0cb378c6887377b1390999148c3b9a9bf3542514d7d59a",
+  "provider": "openai",
+  "release": "jinja2-3.1.5-w013",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"suspicious\", \"reason\": \"The omission removes an executable devcontainer setup hook, changing what runs when that environment is initialized.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The omitted EditorConfig file only specifies editor formatting conventions.\"},\n    {\"id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"The omitted GitHub directory includes publishing and test workflows, not just issue templates. Those workflows control what runs in GitHub Actions.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The omitted Git ignore rules affect which local files Git reports as untracked, not how the package builds or runs.\"},\n    {\"id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"Removing the pre-commit configuration removes executable linting, formatting, and validation hooks from the checkout workflow.\"},\n    {\"id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"The omitted Read the Docs configuration specifies dependency installation and documentation build steps.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The diff records deletion of the changelog, not a change to the code described in its release notes.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The omitted contributor guide is documentation, not a build or runtime input.\"},\n    {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The added PKG-INFO contains standard metadata for Jinja2 3.1.5, including the expected MarkupSafe dependency and optional Babel dependency, with no unexpected install directives.\"},\n    {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"The omitted file is a project logo, not a package build or runtime input.\"},\n    {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"The omitted Python files and templates are standalone examples, not installed library code.\"},\n    {\"id\": \"d12\", \"label\": \"suspicious\", \"reason\": \"The omission removes an executable identifier-pattern generator, so that code-generation step cannot be run from the tarball as shipped.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 3040,
+    "cache_write_ttl": "30m",
+    "input_tokens": 3388,
+    "output_tokens": 502,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

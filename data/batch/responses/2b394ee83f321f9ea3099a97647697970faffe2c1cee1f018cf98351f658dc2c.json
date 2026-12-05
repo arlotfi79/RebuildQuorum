@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00149025,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "2b394ee83f321f9ea3099a97647697970faffe2c1cee1f018cf98351f658dc2c",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "49ad8e93d568d8c10752e891ba33df969c9b2f0512072795f53a5e681d4b831e",
+  "provider": "gemini",
+  "release": "charset_normalizer-3.5.3-t016",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d11\", \"label\": \"harmless\", \"reason\": \"Omitting a CI wheel-merging helper script from the published release tarball is normal packaging behavior and poses no security risk.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1037,
+    "output_tokens": 190,
+    "reasoning_tokens": 144
+  },
+  "wave": 1
+}

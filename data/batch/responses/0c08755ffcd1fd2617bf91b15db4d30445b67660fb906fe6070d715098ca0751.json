@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0022698,
+  "job": "batch_6b0e573f7a148190929f43c45ddf6730",
+  "key": "0c08755ffcd1fd2617bf91b15db4d30445b67660fb906fe6070d715098ca0751",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "6c8efb76516e65fd229cd278b10c8f16a96549b582efc71a3005fd27dd0d40dd",
+  "provider": "openai",
+  "release": "flask-3.1.2-w032",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted executable is a devcontainer setup script, not a script used to build or install Flask from the tarball.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The omitted EditorConfig file only sets editor formatting preferences.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The omitted templates and GitHub Actions workflows are repository tooling and are not run when consumers build or install the tarball.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The omitted Git ignore rules control which files Git reports as untracked, not what the package builds or installs.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The omitted pre-commit configuration controls contributor checks, not package build or installation hooks.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The omitted configuration controls the hosted documentation build on Read the Docs, not the Flask package build.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The added file contains standard source-distribution metadata for Flask 3.1.2, including its declared dependencies and project description, with no unexpected install directives apparent.\"},\n    {\"id\": \"d8\", \"label\": \"suspicious\", \"reason\": \"The published build configuration adds a URL-sourced build dependency absent from the release commit. Building from the tarball can fetch that archive and potentially execute code from it.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 2536,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 2884,
+    "output_tokens": 359,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

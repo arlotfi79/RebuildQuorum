@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006836,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "b52d7e64bbbc305d2e484f104a5d593cf9b7b76120275e54cb08401255652bf7",
+  "model": "claude-fable-5-2",
+  "prompt_key": "eb2815a9d97fc85a0334d5e5ba5b8c06b473aa85295d5aebe087aba6d5821e46",
+  "provider": "anthropic",
+  "release": "httpcore-1.0.8-t005",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The scripts/ directory contains developer-only helper scripts (test, lint, publish, unasync) that are routinely excluded from Python sdists; their omission adds no code and does not alter what is built, installed or run from the tarball.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1209,
+    "output_tokens": 100,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

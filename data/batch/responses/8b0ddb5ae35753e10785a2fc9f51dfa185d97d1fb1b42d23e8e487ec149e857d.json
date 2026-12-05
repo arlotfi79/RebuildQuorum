@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.003158,
+  "job": "batch_6b0e573f7a148190929f43c45ddf6730",
+  "key": "8b0ddb5ae35753e10785a2fc9f51dfa185d97d1fb1b42d23e8e487ec149e857d",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "7bf6ca552b44be9e82a1b34b9d92ff7a88b1760eba3359ed78671c4f25a9c6b1",
+  "provider": "openai",
+  "release": "jinja2-3.1.5-w021",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted configuration and executable setup script are for developer containers, not package builds or installation.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The omitted EditorConfig file only sets editor formatting preferences.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The omitted templates and workflows are used by GitHub in the source repository, not by consumers building or installing the tarball.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The omitted Git ignore rules only affect which files Git reports or tracks.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The omitted pre-commit configuration controls contributor checks, not package build, installation, or runtime behavior.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The omitted configuration controls hosted documentation builds, not builds or installation of the package itself.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The changelog is omitted in its entirety; this removes release notes, not the code changes they describe.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The contribution guide is omitted in its entirety, removing contributor documentation without changing package behavior.\"},\n    {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"This is standard generated source-distribution metadata declaring Jinja2 3.1.5, its MarkupSafe dependency, and the optional Babel dependency for i18n.\"},\n    {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"The omitted SVG is project artwork, not an installed runtime asset.\"},\n    {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"The omitted scripts and templates are standalone examples, not package modules or installation hooks.\"},\n    {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"The omitted executable is a source-maintenance generator for identifier patterns, not a build or installation hook.\"},\n    {\"id\": \"d13\", \"label\": \"suspicious\", \"reason\": \"The source edit changes the bytecode-cache magic value, causing the published package to reject version-5 cache entries and recompile templates.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 3200,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 3548,
+    "output_tokens": 530,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

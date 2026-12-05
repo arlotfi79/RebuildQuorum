@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.010589,
+  "job": "batch_6b0e5ea7ac048190aaab131a0ce5b451",
+  "key": "1e913f92a1f2202da3445382e392e02cdfd75e2b00d1a356fe3b1f88e7909c13",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "c1380c4b40260df7e79da44890e6d8d0ac369446e95783ab0d369320855243b1",
+  "provider": "openai",
+  "release": "aiosignal-1.3.2-t028",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted cherry-picking configuration is for repository maintenance, not package builds or installs.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted CLA bot configuration only controls contributor checks in the repository.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"Editor preferences do not affect how the published package is built or installed.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and templates are repository automation, not inputs to a local build or install of the tarball.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted Git ignore rules control working-tree visibility, not what the published tarball installs.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted LGTM configuration controls a static-analysis query, not package behavior.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted pre-commit configuration controls contributor Git hooks rather than package build or install hooks.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted PyUp configuration schedules dependency-update pull requests; it does not declare installed dependencies.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted Read the Docs configuration controls hosted documentation builds, not distribution builds or installs.\"},\n    {\"id\":\"d10\",\"label\":\"suspicious\",\"reason\":\"The retained pyproject.toml references the omitted changelog directory and template, so changelog generation from the tarball could fail.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted code of conduct is contributor documentation, not a build or runtime input.\"},\n    {\"id\":\"d12\",\"label\":\"suspicious\",\"reason\":\"This metadata declares installer-facing Python and dependency minimums that are stricter than the accompanying description. Those fields affect installation eligibility and dependency resolution.\"},\n    {\"id\":\"d13\",\"label\":\"suspicious\",\"reason\":\"The egg-info metadata repeats the installer-facing constraints of Python >=3.9 and frozenlist >=1.1.0, despite the lower minimums stated in its description.\"},\n    {\"id\":\"d14\",\"label\":\"suspicious\",\"reason\":\"This generated source manifest can influence which files setuptools includes when repackaging the distribution; it is not merely a build stamp.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The generated file contains only a blank line and supplies no dependency links.\"},\n    {\"id\":\"d16\",\"label\":\"suspicious\",\"reason\":\"This generated requirements file declares a frozenlist version constraint that can affect dependency resolution.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The generated index merely names the existing aiosignal top-level package and adds no code or install directives.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The omitted Codecov configuration controls coverage reporting, not package contents or execution.\"},\n    {\"id\":\"d19\",\"label\":\"suspicious\",\"reason\":\"The retained Makefile invokes pip with the omitted requirements/dev.txt, so the affected targets can fail when run from the tarball.\"},\n    {\"id\":\"d20\",\"label\":\"suspicious\",\"reason\":\"The omitted directory includes executable wheel-building and Docker helpers, so those workflows cannot run from the tarball as tracked.\"},\n    {\"id\":\"d21\",\"label\":\"suspicious\",\"reason\":\"The omitted tox configuration defines executable test and packaging checks, including building the distribution and validating it with Twine.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 6794,
+    "output_tokens": 759,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

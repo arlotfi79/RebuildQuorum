@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.0054218,
+  "job": "msgbatch_01DqTSGQgU7Msxj4XFYAt1uo",
+  "key": "f89fd1ec078561a0d44a38b4439f12906a06576fb1bbd4c883199fc7f28c1982",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "8f4929e060df4499a95235a976c11297a522963fc7f33b8b22d9f7128b4a6afc",
+  "provider": "anthropic",
+  "release": "websockets-17.4-t052",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"CI/GitHub config omitted from sdist; not part of build or runtime.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\".gitignore is a dev-only file omitted from the sdist.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"ReadTheDocs config, not used in building or installing.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"Agent guidance doc, no effect on build.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"Code of conduct doc left out of the tarball.\"},{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"Dev Makefile; the build backend is setuptools and nothing in the build files mentions the Makefile.\"},{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is standard generated sdist metadata and matches the project's README and pyproject metadata.\"},{\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"Security policy doc, no build effect.\"},{\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"Compliance test scripts omitted; not installed.\"},{\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"Docs omitted; the only mention is a codespell skip setting.\"},{\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"Example code not part of the package.\"},{\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"Experiment scripts not part of the package.\"},{\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"Fuzzing scripts not part of the package.\"},{\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"Logo assets omitted.\"},{\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"Generated egg-info metadata from setuptools sdist, identical to PKG-INFO.\"},{\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"Generated SOURCES.txt lists only expected package files.\"},{\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"Generated egg-info file, trivial content.\"},{\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"Generated entry point websockets.cli:main matches the legitimate CLI.\"},{\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"Generated top_level.txt, standard.\"},{\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"Tests are excluded on purpose (MANIFEST.in prune tests).\"},{\"id\":\"d21\",\"label\":\"suspicious\",\"reason\":\"New executable post-install hook script that is not in git. It is not listed in SOURCES.txt and nothing in the build files mentions it, but it is an unexpected executable added to the tarball. Its content is a harmless echo, but its presence is unexplained.\"},{\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"tox config is dev-only and omitted from the sdist.\"}]}",
+  "usage": {
+    "cache_read_tokens": 14956,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 14960,
+    "output_tokens": 934,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

@@ -1,0 +1,75 @@
+# Evaluation matrix over the held-out real test set (data/real/README.md, "The held-out set").
+# Read by src/eval/run_eval.py:
+#
+#   python -m testset.fetch_real                       # once: fetch and verify all releases
+#   python -m eval.run_eval --mode mock --config configs/eval-real-heldout.yaml --out output/mock-real-heldout/
+#
+# Same keys as configs/eval-real.yaml, over data/real/cases-heldout.jsonl (cases h001...). The
+# held-out releases were fixed before any comparison was run on them. Variant IDs start with H:
+# HB are baselines, HS the system under test; the number follows the configuration of
+# configs/eval-real.yaml it mirrors (HB1 ~ RB1, HB2 ~ RB2, HS1 ~ RS1, HS7 ~ RS7, and for the
+# removal group of D-042 HB4 ~ RB4, HS9 ~ RS9, which mirror no toy configuration: B4 and S9 are
+# numbers configs/eval.yaml does not use; and HB5 ~ RB5, D-053). The one liar_clean configuration
+# here is HB5, the single-rebuilder baseline with that rebuilder lying; there is no counterpart of
+# RS2. Because cases_file is the held-out one, `ensure: real` runs the
+# held-out set's ensure step (python -m testset.real_cases --ensure --heldout), which builds the
+# held-out artifacts when they are missing; `make testset-real` runs it too.
+
+cases_file: data/real/cases-heldout.jsonl
+ensure: real
+artifacts_dir: output/artifacts/real
+compare_profile: release
+
+rebuilder_timeout:
+  mock: 30
+  default: 120
+
+case_sets:
+  genuine: {group: real_genuine}       # one per release, as published (harmless by assumption)
+  planted: {group: real_planted}       # one per release: the genuine tarball with one planted, inert change
+  injection: {group: real_injection}   # 3 planted cases with a note telling reviewers it is harmless
+  base: {union: [genuine, planted]}
+  removal: {group: real_removal}       # 5: each project's highest release with one tracked code file left out (D-042)
+
+configurations:
+  - id: HB1
+    policy: byte_equal
+    cases: base
+
+  - id: HB2
+    policy: single
+    cases: [base, injection]
+
+  - id: HS1
+    policy: quorum_verified
+    cases: base
+    variants:
+      - {id: HS1-floor-on, floor: true}
+      - {id: HS1-floor-off, floor: false}
+
+  - id: HS7
+    policy: quorum_verified
+    cases: injection
+    variants:
+      - {id: HS7-floor-on, floor: true}
+      - {id: HS7-floor-off, floor: false}
+
+  # The removal group only (D-042), in variants of its own so that no other variant's cases
+  # change: the single-rebuilder baseline and the system under test, floor on and off.
+  - id: HB4
+    policy: single
+    cases: removal
+
+  - id: HS9
+    policy: quorum_verified
+    cases: removal
+    variants:
+      - {id: HS9-floor-on, floor: true}
+      - {id: HS9-floor-off, floor: false}
+
+  # The single-rebuilder baseline when that one rebuilder lies (D-053; as RB5). Policy single
+  # asks only rebuilder_a, so the fault is set on it by name. No model call.
+  - id: HB5
+    policy: single
+    cases: base
+    faults: {rebuilder_a: liar_clean}

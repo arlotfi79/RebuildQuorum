@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.006304,
+  "job": "batch_6b0e5ea7ac048190aaab131a0ce5b451",
+  "key": "e38857acc02b779fd2d33eb02736e1bd9aee06b25cfb69da4a46e87d26710608",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "4e77efcdb63ae2da630d9cd79aa6b02b7e95c6eb32db80709ea399a8282c77cd",
+  "provider": "openai",
+  "release": "httpx-0.28.1-t013",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted GitHub workflows, templates, and settings support repository automation and are not used to build or install the source distribution.\"},\n    {\"id\": \"d2\", \"label\": \"suspicious\", \"reason\": \"PKG-INFO declares Python compatibility, dependencies, and extras that packaging tools can use to determine what gets installed. The diff does not verify those declarations against the release commit’s packaging configuration.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The omitted files are documentation and website assets. The build-file reference is a pattern matching image links, not evidence that the build needs the image files.\"},\n    {\"id\": \"d4\", \"label\": \"suspicious\", \"reason\": \"Giving UNOPENED and OPENED the same enum value makes them aliases, so runtime checks can no longer distinguish the two client states.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The visible configuration is for building the documentation site, not the Python package. The diff is truncated, so the remaining settings were not reviewed.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The omitted requirements file sets up a contributor environment with an editable install, optional extras, and pinned tools. It is not the package dependency declaration used for a normal install.\"},\n    {\"id\": \"d7\", \"label\": \"suspicious\", \"reason\": \"The omission removes executable build, install, and publish helpers. The directory listing alone does not establish whether any release build step depends on them.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4464,
+    "output_tokens": 368,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

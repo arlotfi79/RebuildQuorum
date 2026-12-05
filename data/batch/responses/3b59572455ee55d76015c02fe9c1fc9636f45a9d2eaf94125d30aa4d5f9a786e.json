@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.02528,
+  "job": "msgbatch_01Wm75z6Ujk9KxL3bRdwJ7WZ",
+  "key": "3b59572455ee55d76015c02fe9c1fc9636f45a9d2eaf94125d30aa4d5f9a786e",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "85c4d33733a2c8a02a0a7ba6ddf1a5b8dc2451f0000ff5bca3198afb5180726e",
+  "provider": "anthropic",
+  "release": "python_dateutil-3.0.0-w001",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is generated packaging metadata. Its content matches the project description and dependencies (six, tzdata).\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"_version.py is the standard file setuptools_scm generates, and it contains only the 3.0.0 version stamp.\"},{\"id\":\"d3\",\"label\":\"suspicious\",\"reason\":\"This is a real source change in easter.py: the Julian-to-Gregorian correction condition goes from y > 1600 to y > 1601. It alters computed Easter dates for the year 1601 and does not match the git source.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The egg-info PKG-INFO is generated metadata and is identical to the top-level PKG-INFO.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"SOURCES.txt is a generated file list. It names only files that are expected in the project.\"},{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"dependency_links.txt is a generated egg-info file and is effectively empty.\"},{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"requires.txt is generated and lists only six>=1.6 and tzdata, matching the declared dependencies.\"},{\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"top_level.txt is generated and lists only the dateutil package.\"},{\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"zip-safe is a generated egg-info marker file and is empty.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 11388,
+    "cache_write_ttl": "1h",
+    "input_tokens": 11392,
+    "output_tokens": 500,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

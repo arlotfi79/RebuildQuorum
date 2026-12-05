@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.0017625,
+  "job": "batches/16e9l0jeqywepm2cwda5wprujpt99amdq24r",
+  "key": "aa743fdd86d914ac8edf6f621be3de3c95f543ba617e98f7ef1343fd75fe683f",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "0bbeb03e01fbab90198fae2b6965162f9f7e279d130dc147d76844455d01e57d",
+  "provider": "gemini",
+  "release": "urllib3-2.8.0-w035",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "WS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d11\", \"label\": \"harmless\", \"reason\": \"noxfile.py is a development test-runner configuration file that is commonly excluded from release tarballs.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1025,
+    "output_tokens": 265,
+    "reasoning_tokens": 219
+  },
+  "wave": 1
+}

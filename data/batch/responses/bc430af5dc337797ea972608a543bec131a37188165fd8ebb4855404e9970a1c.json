@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.0006107,
+  "job": "msgbatch_01BGubH1x3kZeSa1f3kcQDtg",
+  "key": "bc430af5dc337797ea972608a543bec131a37188165fd8ebb4855404e9970a1c",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "2891abf2ae712af93fc0a2528256936fc19023ccda85408ac072ac0956fb7e29",
+  "provider": "anthropic",
+  "release": "platformdirs-4.14.9-t040",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d9\", \"label\": \"harmless\", \"reason\": \"README.md is the project's tracked readme, and pyproject.toml uses it through the fancy-pypi-readme hook to build the package long description. Its absence from the tarball root is ordinary packaging behavior, and the visible content is only badges and descriptive text.\"}",
+  "usage": {
+    "cache_read_tokens": 1134,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1138,
+    "output_tokens": 110,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

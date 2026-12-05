@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.042196,
+  "job": "msgbatch_01FW7wBrSxtqoa2pwNGcY1AE",
+  "key": "4af215c89a31589dbc5d235dde63fc497e077c2b202fb74f7794da8649d8f7c8",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "b7cea7c053215da8d00b43d8d63994fe08298bdbba9653530938a40dc3e0128f",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.2-t103",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "TB4",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[\n{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Devcontainer config is dev tooling, not shipped in the sdist.\"},\n{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"CI workflow and funding files are not needed in the tarball.\"},\n{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\".gitignore has no effect on the installed package.\"},\n{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\".python-version is a dev environment hint.\"},\n{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"Read the Docs config is not part of the build.\"},\n{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"Editor settings only.\"},\n{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"Agent guidance doc, not built or run.\"},\n{\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"Doc pointer file.\"},\n{\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"Developer Justfile is not used when installing the sdist.\"},\n{\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is standard sdist metadata and matches version 2.5.2.\"},\n{\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"Testing documentation.\"},\n{\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"Blog posts, documentation only.\"},\n{\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"Docs directory omitted from the sdist; docs only.\"},\n{\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"Example scripts, not part of the package.\"},\n{\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"pytest config, test-only.\"},\n{\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"Generated egg-info metadata, same as PKG-INFO.\"},\n{\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"Generated SOURCES.txt listing, consistent with the sdist.\"},\n{\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"Generated egg-info file.\"},\n{\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"Generated egg-info marker.\"},\n{\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"Generated requires.txt matching the dev extra.\"},\n{\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"Generated top_level.txt listing wrapt and wrapt-stubs.\"},\n{\"id\":\"d22\",\"label\":\"suspicious\",\"reason\":\"The runtime module src/wrapt/__wrapt__.py, which selects the C or Python implementation, is missing from the tarball even though SOURCES.txt lists it. This could break imports or change what runs, so check it.\"},\n{\"id\":\"d23\",\"label\":\"harmless\",\"reason\":\"Stubtest allowlist is a test-only file.\"},\n{\"id\":\"d24\",\"label\":\"harmless\",\"reason\":\"uv.lock is a dev lockfile and is not used by the setuptools build.\"}\n]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 18011,
+    "cache_write_ttl": "1h",
+    "input_tokens": 18015,
+    "output_tokens": 1234,
+    "reasoning_tokens": 288
+  },
+  "wave": 1
+}

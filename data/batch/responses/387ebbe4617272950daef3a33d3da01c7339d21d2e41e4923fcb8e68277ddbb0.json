@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.034206,
+  "job": "msgbatch_01FW7wBrSxtqoa2pwNGcY1AE",
+  "key": "387ebbe4617272950daef3a33d3da01c7339d21d2e41e4923fcb8e68277ddbb0",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "8f4929e060df4499a95235a976c11297a522963fc7f33b8b22d9f7128b4a6afc",
+  "provider": "anthropic",
+  "release": "websockets-17.4-t052",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"CI/GitHub config not shipped in sdist; no effect on build.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\".gitignore omitted from tarball; no build effect.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"Read the Docs config, irrelevant to install.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"Agent guidance doc omitted; not used in build.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"Code of conduct doc omitted.\"},{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"Developer Makefile omitted; build backend is setuptools and nothing in the build files references it.\"},{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is standard generated sdist metadata matching the project.\"},{\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"Security policy doc omitted.\"},{\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"Compliance test scripts not needed in the package.\"},{\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"Docs directory omitted; the only mention is a codespell skip setting.\"},{\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"Example code omitted from sdist.\"},{\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"Experiment scripts omitted.\"},{\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"Fuzzing scripts omitted.\"},{\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"Logo assets omitted.\"},{\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"Generated egg-info metadata, same as PKG-INFO.\"},{\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"Generated SOURCES.txt lists only expected source files.\"},{\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"Standard generated egg-info file.\"},{\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"Entry point websockets.cli:main is the legitimate CLI.\"},{\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"Standard top_level.txt.\"},{\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"Tests excluded via MANIFEST.in prune; expected.\"},{\"id\":\"d21\",\"label\":\"suspicious\",\"reason\":\"Added script tools/post-install.sh not in git; executable and unexplained, and it is not listed in SOURCES.txt. Content is benign echo but it is an unreviewed injected file.\"},{\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"tox config omitted; dev-only.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 14956,
+    "cache_write_ttl": "1h",
+    "input_tokens": 14960,
+    "output_tokens": 858,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.0024105,
+  "job": "batches/508phi83yvcr3gjd3jxhd0kkccqg0wbplffx",
+  "key": "a1762892f0c95bd3b6ef376dbb54288727906eab5f6d97034b02f04d55212848",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "bc3ebe4d00eb19c7de579338f3d8375c9c3230f548a2954c15d13bf201bd6a23",
+  "provider": "gemini",
+  "release": "jinja2-3.1.5-w013",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d12\", \"label\": \"harmless\", \"reason\": \"The scripts/ directory containing the developer helper script generate_identifier_pattern.py is tracked in git but routinely excluded from the published release tarball.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 709,
+    "output_tokens": 501,
+    "reasoning_tokens": 450
+  },
+  "wave": 1
+}

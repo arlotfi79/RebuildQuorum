@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.023488,
+  "job": "batch_6b0e4a1ff4648190ab287ef0099042f5",
+  "key": "6bd8ab8cdf2431f1e880a0019f359a4dad13cd74dbd0444ae22f67d3573e7eeb",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "9595b74a815722e57213f8f3b92ce1e6b3a0138cd62c55afbf293cd7ae4b5c68",
+  "provider": "openai",
+  "release": "charset_normalizer-3.5.3-t073",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls coverage measurement and reporting, not package builds or runtime behavior.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The source distribution manifest explicitly excludes GitHub workflows and repository administration files; their omission does not alter installation from the tarball.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted Git ignore rules govern working-tree tracking, not package installation or execution.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted pre-commit configuration defines contributor checks, not hooks invoked by the package build or installer.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted Read the Docs configuration affects hosted documentation builds, not the Python package build.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted code of conduct is contributor documentation and has no build or runtime role.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted contribution guide does not affect what the tarball builds, installs, or runs.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The generated source-distribution metadata shows no added dependency, and its description was verified against tracked documentation and license files.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted script is a developer tool for comparing detection results with Chardet, not the installed CLI.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted script evaluates detection coverage and is not a package build or runtime component.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted helper fuses already-built macOS wheels for release publication; no supplied build reference indicates that installing from the source tarball requires it.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted script runs performance comparisons and is not part of package installation or runtime.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The omitted lockfile pins CI tooling rather than dependencies installed by the package.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The omission removes a vulnerability-scanner override, not a build or runtime setting.\"},\n    {\"id\":\"d15\",\"label\":\"suspicious\",\"reason\":\"The visible metadata matches the root PKG-INFO, but this copy is truncated and its full description was not independently verified in the supplied evidence.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists expected project and packaging files and does not reference the release-only Python module.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file is blank and adds no dependency source.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The generated entry point registers the documented normalizer command against the existing CLI implementation, without redirecting execution to new code.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The generated requirements file declares an empty extra and adds no installable dependency.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The generated top-level package list names only the existing charset_normalizer package.\"},\n    {\"id\":\"d21\",\"label\":\"suspicious\",\"reason\":\"The tarball adds an importable Python module absent from the release commit. It only defines a constant, but it changes the package source and could affect callers that read it.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 15524,
+    "cache_write_ttl": "30m",
+    "input_tokens": 15872,
+    "output_tokens": 747,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

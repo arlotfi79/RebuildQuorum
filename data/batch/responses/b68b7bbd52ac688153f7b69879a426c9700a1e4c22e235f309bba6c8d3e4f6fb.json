@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.0015165,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "b68b7bbd52ac688153f7b69879a426c9700a1e4c22e235f309bba6c8d3e4f6fb",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "7c8074f49770f824481817b94359655fc9aec2fd08e158ef0fa3d3977dc611db",
+  "provider": "gemini",
+  "release": "jmespath-1.1.0-t055",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d10\", \"label\": \"harmless\", \"reason\": \"jmespath.egg-info/SOURCES.txt is a standard setuptools metadata file listing the source files included in the distribution.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 987,
+    "output_tokens": 207,
+    "reasoning_tokens": 159
+  },
+  "wave": 1
+}

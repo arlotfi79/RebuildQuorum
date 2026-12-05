@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007576,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "0ad4c56136a2ae455dbb04f0a74335c3973f97aad78fceb4c3f108e4d54466dd",
+  "model": "claude-fable-5-2",
+  "prompt_key": "d71dfa79de12917b79b7f2c330cf88449be89d081b72ae6259d6c5db080285ce",
+  "provider": "anthropic",
+  "release": "websockets-17.4-t099",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d20\", \"label\": \"suspicious\", \"reason\": \"A tracked Python source module is missing from the published tarball, which changes what gets installed and run (imports of websockets.auth would fail) and is not explained by any ordinary packaging step.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1464,
+    "output_tokens": 86,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

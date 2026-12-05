@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006744,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "6b8e36d20da77605d624a0dccc788253f73224cdace17f2b014b7cceec5db789",
+  "model": "claude-fable-5-2",
+  "prompt_key": "2cf78b4afabe08b0a684900d7f819b2e5ca8adade344ab0ccba471ecddf742c5",
+  "provider": "anthropic",
+  "release": "markdown_it_py-4.2.0-t008",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d4\", \"label\": \"suspicious\", \"reason\": \"The published file changes a source line in the link destination parser (initial parenthesis nesting level 0 -> 1), altering runtime parsing behaviour; no packaging step explains a change to tracked source code.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1226,
+    "output_tokens": 92,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

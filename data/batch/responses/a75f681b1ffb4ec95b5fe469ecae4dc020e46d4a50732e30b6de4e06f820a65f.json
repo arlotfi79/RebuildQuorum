@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006688,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "a75f681b1ffb4ec95b5fe469ecae4dc020e46d4a50732e30b6de4e06f820a65f",
+  "model": "claude-fable-5-2",
+  "prompt_key": "66622473a91497e11ea12abf056db0a1759c980e1131e222be1472df6d14142e",
+  "provider": "anthropic",
+  "release": "colorama-0.4.6-r033",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d8\", \"label\": \"harmless\", \"reason\": \"A tracked developer helper script (build.ps1) is merely omitted from the published sdist, which is ordinary packaging exclusion; its absence adds no code and cannot alter what is built, installed or run from the tarball.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1187,
+    "output_tokens": 97,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

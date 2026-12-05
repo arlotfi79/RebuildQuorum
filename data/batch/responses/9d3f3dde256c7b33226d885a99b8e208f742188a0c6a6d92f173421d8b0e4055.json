@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00176585,
+  "job": "batch_6b0d5bf56fcc8190b56ff960de5171e0",
+  "key": "9d3f3dde256c7b33226d885a99b8e208f742188a0c6a6d92f173421d8b0e4055",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "dd9a7031f21296e72e0234cfec268ad2e86130bb1b70d736d21960cc21c2cf9b",
+  "provider": "openai",
+  "release": "idna-3.7-r032",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The source distribution explicitly excludes .github/. Its GitHub Actions workflows are not used to build or install the package from the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The source distribution explicitly excludes .gitignore. Its Git ignore rules do not affect the build or installation from the tarball.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"PKG-INFO contains standard source-distribution metadata and the project description. Its commands are documentation examples, not build or install hooks, and no dependency declarations were added.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"SECURITY.md documents how to report vulnerabilities. Its omission removes that guidance from the tarball but does not affect the build, installation, or runtime.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The published tarball uses flit_core.buildapi, which does not read the removed setuptools configuration. Its omission does not change what the declared backend builds or installs.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 4457,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4805,
+    "output_tokens": 239,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.004142,
+  "job": "msgbatch_01335ZiYq41L8QddiC9Zimsn",
+  "key": "1ec9540e788034a5be5716d4c262c135ab544ceafbe8a37438c32d69005cc0a8",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "c9caf34d290cfa41e59e608f041bf036c46889ebd5fea346f75faba819ba0c7e",
+  "provider": "anthropic",
+  "release": "zlib-1.4-w006",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "WS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The .github/ directory holds only CI workflow files, which are not part of the built or installed software. Leaving them out of the tarball is normal.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \".gitignore only affects git behavior and has no effect on the build or on runtime. Omitting it from the tarball is normal.\"}, {\"id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"This source file exists only in the published tarball and is not tracked in git. It is a new C file with an unexplained purpose. Although it claims not to be built by default, a build glob or a modified build script could pick it up and compile it. It should be investigated.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 1469,
+    "cache_write_ttl": "1h",
+    "input_tokens": 1473,
+    "output_tokens": 240,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

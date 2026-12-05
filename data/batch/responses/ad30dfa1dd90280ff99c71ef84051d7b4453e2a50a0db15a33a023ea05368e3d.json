@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0059605,
+  "job": "batch_6b0d12f460fc8190acbb696e3f92a87f",
+  "key": "ad30dfa1dd90280ff99c71ef84051d7b4453e2a50a0db15a33a023ea05368e3d",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "fbbf3562c210be4ced660d0809edb226593b6e9883496b924d739eb103beaf5d",
+  "provider": "openai",
+  "release": "six-1.17.0-r024",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted GitHub workflows configure repository CI and publishing; they are not run when consumers build or install the tarball.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The omitted .gitignore controls which files Git ignores, not what the tarball builds or installs.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The omitted CONTRIBUTORS file contains acknowledgments, not build or runtime instructions.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"PKG-INFO contains standard project metadata and README text, with no added dependency references or execution hooks.\"},\n    {\"id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"The test requirement changes from a package name to a direct URL, so tooling that resolves test dependencies could download and execute code from a different source.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"This generated metadata duplicates the top-level PKG-INFO and introduces no additional dependencies or hooks.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The generated manifest lists the release's source, test, documentation, and metadata files without introducing an unexpected payload or execution instruction.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The generated dependency-links file is blank and adds no download locations.\"},\n    {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The generated top-level metadata names the existing six module without changing how it is installed or imported.\"},\n    {\"id\": \"d10\", \"label\": \"suspicious\", \"reason\": \"Removing tox.ini removes the declared test environments, dependencies, and commands, changing how tox-based validation can run from the tarball.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 2782,
+    "cache_write_ttl": "30m",
+    "input_tokens": 3130,
+    "output_tokens": 427,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

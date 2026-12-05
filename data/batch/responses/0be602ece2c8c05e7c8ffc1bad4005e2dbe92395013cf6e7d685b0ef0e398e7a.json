@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.01183375,
+  "job": "batch_6b0d6635c4c88190b36df05de09cfa14",
+  "key": "0be602ece2c8c05e7c8ffc1bad4005e2dbe92395013cf6e7d685b0ef0e398e7a",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "ab71a573d8a08cd127cedb18dc8c0b52be414d4ae82f1fb8a3e45c04f84e0dff",
+  "provider": "openai",
+  "release": "pyyaml-6.0.3-w031",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "WS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"difference_id\": \"d6\",\n  \"label\": \"suspicious\",\n  \"reason\": \"This generated manifest controls which files go into the source distribution and lists a Python bytecode cache for the PEP 517 build backend. The listing does not execute the bytecode, but it can cause that build artifact to be shipped, so this is not merely metadata noise.\"\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 8887,
+    "cache_write_ttl": "30m",
+    "input_tokens": 9192,
+    "output_tokens": 84,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

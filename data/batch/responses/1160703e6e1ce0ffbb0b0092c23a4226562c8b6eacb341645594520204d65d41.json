@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.011659,
+  "job": "batch_6b0e5ea7ac048190aaab131a0ce5b451",
+  "key": "1160703e6e1ce0ffbb0b0092c23a4226562c8b6eacb341645594520204d65d41",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "6debd5c74827b557b7190a9b7c8519d4856fbf8c076c0476ee399e76103897c4",
+  "provider": "openai",
+  "release": "jmespath-1.1.0-t019",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls development coverage collection and reporting, not the package build or runtime.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and configuration are repository automation, not part of the source distribution's build or installation.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted ignore rules affect Git working-tree reporting, not the packaged files or runtime behavior.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted .gitmodules file is empty and contains no submodule configuration.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The changelog is release documentation; its omission does not change the build, installation, or runtime.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The generated package metadata reports the expected version and Python requirement and adds no dependencies or execution hooks.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted executable is a standalone compliance test runner, not the CLI that setup.py installs.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted extra directory contains a development-only Hypothesis test, not installed code.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"This is the egg-info copy of the package metadata, with no added dependencies or execution hooks.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists ordinary package files, tests, and metadata, with no unexpected code or paths.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file contains only a blank line and introduces no dependency sources.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The generated top-level package listing names only the expected jmespath package.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The omitted benchmark runner and fixtures are performance-testing tools, not build or runtime inputs.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file pins tools for development and testing; it is not the package's install dependency metadata.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The omitted scripts are repository maintenance tools; the cited setup.py line installs bin/jp.py, not anything from scripts/.\"},\n    {\"id\":\"d16\",\"label\":\"suspicious\",\"reason\":\"The tarball retains test modules but removes their package initializer and AST assertion helper, which can break test imports or execution.\"},\n    {\"id\":\"d17\",\"label\":\"suspicious\",\"reason\":\"The tarball retains the compliance test module but omits its JSON fixtures, which can prevent the tests from running or reduce the cases exercised.\"},\n    {\"id\":\"d18\",\"label\":\"suspicious\",\"reason\":\"The omitted legacy JSON fixture may be used by the retained tests, so its removal could reduce or break test coverage.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The omitted tox configuration defines a development test matrix and does not control the distribution build or installation.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 8279,
+    "output_tokens": 676,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

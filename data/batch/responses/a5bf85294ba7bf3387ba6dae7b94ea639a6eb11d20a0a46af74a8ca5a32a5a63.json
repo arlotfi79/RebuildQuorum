@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.04455175,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "a5bf85294ba7bf3387ba6dae7b94ea639a6eb11d20a0a46af74a8ca5a32a5a63",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "8fe01d9656fcc29ec5d58a75e843ef702cedeb3a3740952c98f32b81c03350cc",
+  "provider": "openai",
+  "release": "python_dotenv-1.2.4-t072",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows, Dependabot configuration, and security policy are repository files not used to build, install, or run the package from the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The truncated diff shows a complete omission of .gitignore, which controls Git's handling of untracked files rather than package behavior.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The generated PKG-INFO contains release metadata and documentation, with Click declared only for the optional CLI extra and no unexpected dependency or hook shown.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The changelog symlink is replaced by a regular Markdown copy of its target, with no build or runtime effect.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The contributing symlink is replaced by a regular documentation file; its example commands are not packaging hooks.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The documentation index symlink is replaced by a regular copy of the README, not executable package content.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The license symlink is replaced by a regular copy of the license text, with no effect on execution.\"},\n    {\"id\":\"d8\",\"label\":\"suspicious\",\"reason\":\"The tarball adds an importable module that defines a release-only compatibility constant. No consumer is shown, but the module changes the package contents and is absent from the source inventory.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The egg-info PKG-INFO duplicates the top-level release metadata and documentation without introducing a different dependency or hook.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists the expected project files and does not instruct packaging tools to include the unexpected compatibility module.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The dependency-links file is blank and adds no dependency source or URL.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The generated entry-point metadata records the expected dotenv console command targeting the package's existing CLI, with no unexpected target or hook.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The generated requirements file repeats the optional Click dependency already declared for the CLI extra.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The generated metadata names the existing dotenv top-level package and adds no code or install instruction.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 33159,
+    "cache_write_ttl": "30m",
+    "input_tokens": 33507,
+    "output_tokens": 551,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

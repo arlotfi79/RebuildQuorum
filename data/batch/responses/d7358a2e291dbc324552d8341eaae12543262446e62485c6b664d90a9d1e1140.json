@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001043,
+  "job": "batch_6b0e4ef49884819092de13c3d14718ad",
+  "key": "d7358a2e291dbc324552d8341eaae12543262446e62485c6b664d90a9d1e1140",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "92c2bd186a6b4387c4783ce2cd283055489c74f45207da2b9c8113295e3db4f9",
+  "provider": "openai",
+  "release": "annotated_doc-0.0.7-t025",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d8\",\"label\":\"suspicious\",\"reason\":\"The published tarball adds an importable Python module that defines COMPAT_LEVEL = 3. This changes the package contents and could affect runtime behavior if code uses that constant.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 768,
+    "output_tokens": 55,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

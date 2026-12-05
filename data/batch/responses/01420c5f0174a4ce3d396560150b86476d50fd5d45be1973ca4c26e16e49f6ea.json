@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.0006141,
+  "job": "msgbatch_01P9oK6gJNqeWVDNRiPPcTc8",
+  "key": "01420c5f0174a4ce3d396560150b86476d50fd5d45be1973ca4c26e16e49f6ea",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "fe5e0ca14734d104a972eb0c1bc4076b65e498d9b49205d869897010f3b5282d",
+  "provider": "anthropic",
+  "release": "jmespath-1.1.0-t055",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d17\", \"label\": \"harmless\", \"reason\": \"The tracked tests/__init__.py is just a test helper that builds s-expressions of the AST for assertions. It has no network, exec, or install-time behavior. Leaving it out of the published tarball is a normal packaging omission, since the tests directory is not shipped.\"}",
+  "usage": {
+    "cache_read_tokens": 1002,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1006,
+    "output_tokens": 112,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

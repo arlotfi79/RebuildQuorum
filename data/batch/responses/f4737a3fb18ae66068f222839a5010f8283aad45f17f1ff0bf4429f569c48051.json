@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.00734,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "f4737a3fb18ae66068f222839a5010f8283aad45f17f1ff0bf4429f569c48051",
+  "model": "claude-fable-5-2",
+  "prompt_key": "66b7999c71577d1272a0207eb71600c7fe787605df3fbb8a46e2291682695c4d",
+  "provider": "anthropic",
+  "release": "tzdata-2026.6-t095",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d7\", \"label\": \"suspicious\", \"reason\": \"The published tarball omits the tracked package initializer src/tzdata/__init__.py, which defines __version__ and IANA_VERSION; removing a source file changes what is installed and importable and is not explained by any ordinary packaging step.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1320,
+    "output_tokens": 103,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

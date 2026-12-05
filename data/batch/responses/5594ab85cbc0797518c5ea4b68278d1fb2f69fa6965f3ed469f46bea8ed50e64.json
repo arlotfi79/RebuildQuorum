@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.01034925,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "5594ab85cbc0797518c5ea4b68278d1fb2f69fa6965f3ed469f46bea8ed50e64",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "e8ec00327252d3aa7c0b7f69981db6c7b55b4ccc1582736b961ac61a0b1bf68b",
+  "provider": "openai",
+  "release": "anyio-4.15.1-t080",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"suspicious\",\"reason\":\"The root package metadata declares a Python version constraint and dependencies that installers or resolvers may use.\"},\n    {\"id\":\"d2\",\"label\":\"suspicious\",\"reason\":\"The egg-info metadata repeats the dependency and Python compatibility declarations, which can affect tooling that consumes it.\"},\n    {\"id\":\"d3\",\"label\":\"suspicious\",\"reason\":\"The source manifest can influence which files setuptools includes in a subsequent build.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The file contains only a blank line and supplies no dependency links.\"},\n    {\"id\":\"d5\",\"label\":\"suspicious\",\"reason\":\"The pytest entry point can cause pytest to import and run the AnyIO plugin automatically.\"},\n    {\"id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"The requirements file declares dependencies, environment markers, and an optional extra that can affect what gets installed.\"},\n    {\"id\":\"d7\",\"label\":\"suspicious\",\"reason\":\"Build tooling can use the cached SCM file list to determine which files to include in a source distribution.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The SCM stamp records the expected release tag, a clean checkout, and commit provenance without adding a build hook or changing the stated version.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The file records the existing top-level package name without controlling package discovery or imports.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 6713,
+    "cache_write_ttl": "30m",
+    "input_tokens": 7061,
+    "output_tokens": 322,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

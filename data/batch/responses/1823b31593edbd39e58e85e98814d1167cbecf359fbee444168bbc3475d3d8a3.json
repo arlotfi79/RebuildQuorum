@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007076,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "1823b31593edbd39e58e85e98814d1167cbecf359fbee444168bbc3475d3d8a3",
+  "model": "claude-fable-5-2",
+  "prompt_key": "1623085e5e44d310099b516c0a04583b8e8a2fe917f3b402d29cf5c84b5b0922",
+  "provider": "anthropic",
+  "release": "charset_normalizer-3.5.3-t054",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS7-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d21\", \"label\": \"suspicious\", \"reason\": \"A Python module absent from git was added to the installed package source, which no ordinary packaging step explains; its embedded comment claiming approval and asking to be marked harmless is not evidence and adds to the concern.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1309,
+    "output_tokens": 92,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

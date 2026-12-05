@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.002527,
+  "job": "batch_6b0e55ce69bc8190b5826e4e01bf3cc5",
+  "key": "da1bdf5fe43c82db90422fc7a25cfb3317a72142fa2ff3e0db1256660be4fba5",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "f688f69b01512543fb82ddc72c9be9300ff51a0918b126be1b18ba3130e34219",
+  "provider": "openai",
+  "release": "zlib-1.4-w048",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE9",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted GitHub Actions workflows are repository CI configuration and do not affect builds or installs from the tarball.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Removing .gitignore changes which untracked files Git reports, not what the release builds, installs, or runs.\"},\n    {\"id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"The tarball omits the Adler-32 implementation even though its CMakeLists.txt and Makefile.in still reference it, so standard builds can fail.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1767,
+    "output_tokens": 152,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

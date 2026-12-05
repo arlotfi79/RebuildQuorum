@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.004702,
+  "job": "msgbatch_01URkoT5UbS4XeLbiAcQUGzP",
+  "key": "92bf7f1c2935ca45f64b13bd4f263fee7656321ee321a247db15b263fa708a25",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "a34fb19273e00aad2db0ff465769999d651350f3033ada07a15584fe2e821bcd",
+  "provider": "anthropic",
+  "release": "pyjwt-2.15.1-t037",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d5\", \"label\": \"harmless\", \"reason\": \"SOURCES.txt is a setuptools-generated manifest of the package's files. The entries are the normal project sources, docs, tests and keys, with no unexpected paths or executable content, so a packaging step explains why it appears only in the published tarball.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 2084,
+    "cache_write_ttl": "1h",
+    "input_tokens": 2088,
+    "output_tokens": 106,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

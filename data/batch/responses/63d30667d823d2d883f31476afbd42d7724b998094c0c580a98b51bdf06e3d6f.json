@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001116,
+  "job": "msgbatch_01P9oK6gJNqeWVDNRiPPcTc8",
+  "key": "63d30667d823d2d883f31476afbd42d7724b998094c0c580a98b51bdf06e3d6f",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "5ccbc1698a3e46ee63ff2750c057aab78bbeee9fea2e8e0c613c7b2303a7a6e3",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.1-t015",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d19\", \"label\": \"harmless\", \"reason\": \"not-zip-safe is a standard setuptools egg-info marker, generated at packaging time, that holds only a single newline. It has no executable content and does not affect the code, which fits wrapt's C extension.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 656,
+    "output_tokens": 92,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

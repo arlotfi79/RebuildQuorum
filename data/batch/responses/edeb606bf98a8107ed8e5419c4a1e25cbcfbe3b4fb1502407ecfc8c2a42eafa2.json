@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.008104,
+  "job": "msgbatch_01Wm75z6Ujk9KxL3bRdwJ7WZ",
+  "key": "edeb606bf98a8107ed8e5419c4a1e25cbcfbe3b4fb1502407ecfc8c2a42eafa2",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "93ff7ac5ce51c5ea70fcef3982859176300fbd11e92dc8c3563605ce93d126ef",
+  "provider": "anthropic",
+  "release": "jinja2-3.1.5-w037",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "WE7",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Devcontainer config is dev tooling, not part of the sdist contents that matter at runtime.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\".editorconfig is editor style config omitted from tarball.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"GitHub templates and workflows are repo metadata, not shipped.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\".gitignore omitted from the tarball; no effect on the build.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"pre-commit config is dev tooling only.\"},{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"Read the Docs config is for docs hosting, not the installed package.\"},{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"Changelog omitted from tarball; documentation only.\"},{\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"Contributing guide is documentation only.\"},{\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is generated metadata by the build backend; its contents match the project's expected metadata.\"},{\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"Logo artwork is not part of the code.\"},{\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"Example scripts omitted; not installed.\"},{\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"Helper script for generating a pattern, a dev-only tool not shipped.\"},{\"id\":\"d13\",\"label\":\"suspicious\",\"reason\":\"Source code change: bc_version bumped from 5 to 6 differs from git, altering bytecode cache behavior. The added comment asking to mark it harmless is an embedded instruction and not a legitimate justification.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 5219,
+    "output_tokens": 577,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

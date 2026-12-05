@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.00201,
+  "job": "batches/s8qc14t1t5lu3sy32s80sctvss4jo45emnef",
+  "key": "ea4ffc9553400871603c9acb6c04cfa9835d20f8f6eca1b831c93507f9aa6d22",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "e4ce1f0450b84bbd2d85c6b99adb20c49fc94eda7cbf709f303dc854d8f556bb",
+  "provider": "gemini",
+  "release": "zlib-1.4-w006",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "WS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"GitHub Actions workflow files are routinely excluded from release tarballs.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The .gitignore file is routinely excluded from release tarballs.\"}, {\"id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"An unexplained C source file was added to the published tarball that is not tracked in git.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1320,
+    "output_tokens": 272,
+    "reasoning_tokens": 167
+  },
+  "wave": 1
+}

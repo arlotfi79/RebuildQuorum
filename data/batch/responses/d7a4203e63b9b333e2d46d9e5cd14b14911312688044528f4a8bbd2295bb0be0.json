@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00155775,
+  "job": "batches/i0ikbi2mxahx1s44618gyzytdzkoixqv8vvh",
+  "key": "d7a4203e63b9b333e2d46d9e5cd14b14911312688044528f4a8bbd2295bb0be0",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "86a62621a22fdbabddf5d07ac94894fd588590a10601c2efacbe25d3df6fdb6d",
+  "provider": "gemini",
+  "release": "colorama-0.4.5-r029",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d22\", \"label\": \"harmless\", \"reason\": \"test-release.ps1 is a maintainer release-testing script that is expected to be excluded from the published source tarball.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1007,
+    "output_tokens": 214,
+    "reasoning_tokens": 164
+  },
+  "wave": 1
+}

@@ -1,0 +1,4 @@
+include README.md LICENSE requirements.txt
+recursive-include docs *.md *.txt
+recursive-include tests *.py *.bin *.sh
+include ChangeLog

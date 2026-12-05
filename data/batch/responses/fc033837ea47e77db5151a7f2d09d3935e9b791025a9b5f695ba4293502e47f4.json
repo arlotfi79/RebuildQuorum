@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00503695,
+  "job": "batch_6b0d5bf56fcc8190b56ff960de5171e0",
+  "key": "fc033837ea47e77db5151a7f2d09d3935e9b791025a9b5f695ba4293502e47f4",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "7266fcbb6fcef5d02b8381c7a34de52ad9c2dbb499f88ec14db520a03665f4c6",
+  "provider": "openai",
+  "release": "colorama-0.4.4-r002",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub funding configuration does not affect package builds or runtime.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted Git ignore rules control repository housekeeping, not package contents or execution.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted Travis configuration runs repository CI tests and is not used to build or install the sdist.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted enterprise support document is not part of the build or runtime.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted Makefile wraps maintainer commands, including invoking setup.py to create release artifacts. The published build files do not reference it, so its omission does not change the sdist build.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The top-level PKG-INFO contains release metadata and documentation, with no dependency additions or executable hooks.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted security policy provides reporting instructions and does not affect installation or runtime.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted PowerShell script bootstraps a maintainer's development environment rather than installing the published package.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted PowerShell wrapper invokes setup.py to create release artifacts but is not needed to build from the published sdist.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted cleanup script removes local development artifacts and is not an installation hook.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"This egg-info copy repeats the top-level release metadata and adds no separate dependencies, hooks, or executable code.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The source inventory lists the package modules, demos, packaging files, and metadata without introducing an unexpected source path.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The blank dependency-links file supplies no dependency URLs.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The top-level package metadata names only the expected colorama import package.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The omitted directory contains the repository's unit tests and test helpers, not the runtime modules.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The omitted script uploads already-built artifacts to PyPI and is not used by package consumers.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file configures a development environment, not the published package's runtime dependencies.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file contains only a comment and declares no dependencies.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The omitted PNG screenshots are documentation assets; no binary was added or modified in the published tarball.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The removed script is a maintainer-side TestPyPI smoke test, not an install hook. Its diff is truncated, but the entire script is absent from the published tarball.\"},\n    {\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"The omitted PowerShell script uploads and smoke-tests a release on TestPyPI rather than participating in normal builds or installs.\"},\n    {\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"The omitted PowerShell wrapper only launches repository unit tests.\"},\n    {\"id\":\"d23\",\"label\":\"harmless\",\"reason\":\"The omitted tox configuration selects test environments and test dependencies, not package build or runtime settings.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 13679,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 14027,
+    "output_tokens": 801,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

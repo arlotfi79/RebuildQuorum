@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.008333,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "da34a843930547c6be9c5328343362d46516b57b45ea04b5ab5b19a3d6238713",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "b023ce967d881c18e6ba7240101891c932a9874da94d5fead7866fa5d42f0f6f",
+  "provider": "openai",
+  "release": "pyjwt-2.15.0-t032",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted files configure GitHub automation and issue handling; they are not used when building or installing the published tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"Removing Git ignore rules from the tarball does not alter the package build or runtime.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"This is standard source-distribution metadata and README text. Its dependency declarations match the accompanying egg-info metadata.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"This generated egg-info record duplicates the top-level package metadata without adding a separate dependency or execution directive.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists the package modules, documentation, tests, fixtures, and packaging metadata without introducing an unexpected build input.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file is blank and adds no dependency source.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"This is the standard setuptools marker for legacy egg handling; it adds no code or build hook.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The generated requirements file mirrors the Python-version-gated typing dependency and optional crypto dependency declared in PKG-INFO.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The generated file identifies the existing top-level import package, jwt, without adding code.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"MANIFEST.in explicitly excludes this Codecov configuration, which is not needed to build or install the package.\"},\n    {\"id\":\"d11\",\"label\":\"suspicious\",\"reason\":\"TOML parsers ignore the added comment, so it does not directly change the backend or its dependencies. However, it introduces an unverified external archive presented as a build helper, which could mislead a reviewer or downstream builder into fetching it.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4664,
+    "cache_write_ttl": "30m",
+    "input_tokens": 5012,
+    "output_tokens": 431,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00217875,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "0b8fa0f2d34d3250c8b0052225990aede4f0db72c51985a174fb3d01ef7944f2",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "3d9d8453780c12af651eb3bfe9faa9e3f4bf150e196ba5c34941e7efc5d908ce",
+  "provider": "gemini",
+  "release": "httpcore-1.0.9-t041",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Excluding the development-only requirements.txt file from the published source tarball is normal packaging behavior and does not affect the package's runtime code.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1020,
+    "output_tokens": 377,
+    "reasoning_tokens": 327
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.00726,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "f68fdcf4ca071db1b8595b006fe417dfc7f1eff572b6a2a5ded14324bf1a5a71",
+  "model": "claude-fable-5-2",
+  "prompt_key": "0eb5807f75c5ebee02bb3a064de4aa03308119ed3c8b867ce60aa70509840882",
+  "provider": "anthropic",
+  "release": "platformdirs-4.14.8-t042",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d12\", \"label\": \"suspicious\", \"reason\": \"The published tarball changes a line of Python source (initial symlink counter from 0 to 1) in path-safety logic, which alters runtime behaviour and is not explained by the git source or any ordinary packaging step.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1340,
+    "output_tokens": 95,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

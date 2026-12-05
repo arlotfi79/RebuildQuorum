@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.00696,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "126ed669bbc79fb6b0143ccf0f2d3ad0610b284a7af944c1a32fa10a629cad5a",
+  "model": "claude-fable-5-2",
+  "prompt_key": "468f4d0f932890b8415e934f62d4ced714b248a08793d3f8ded3bf2e40dd035c",
+  "provider": "anthropic",
+  "release": "jmespath-1.1.0-t019",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d17\", \"label\": \"harmless\", \"reason\": \"The removed directory contains only JSON compliance test fixtures omitted from the published tarball; this is an ordinary packaging exclusion that adds no code and cannot change what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1295,
+    "output_tokens": 89,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

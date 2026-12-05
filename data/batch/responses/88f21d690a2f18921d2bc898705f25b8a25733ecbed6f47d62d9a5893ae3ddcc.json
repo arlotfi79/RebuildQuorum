@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00624175,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "88f21d690a2f18921d2bc898705f25b8a25733ecbed6f47d62d9a5893ae3ddcc",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "1a42d50b9a18f0a66facdbece361cc7114d7f9203d94044c105f14165792103a",
+  "provider": "openai",
+  "release": "markdown_it_py-4.2.0-t008",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"This appears to be standard generated distribution metadata and README content, with no visible unexpected dependency, install hook, or executable code.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted files are benchmark scripts and sample inputs, and the packaging configuration references the directory. Their omission does not affect the installed parser.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted Makefile and configuration are for building documentation, not the Python package. The packaging configuration references the docs directory.\"},\n    {\"id\":\"d4\",\"label\":\"suspicious\",\"reason\":\"The published parser initializes the link destination nesting counter to 1 instead of 0, which can change where parsing stops or which destinations are accepted.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The packaging configuration references the omitted test directory, and the visible files are tests, fuzzing tools, and fixtures rather than installed parser code.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 3819,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4167,
+    "output_tokens": 224,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

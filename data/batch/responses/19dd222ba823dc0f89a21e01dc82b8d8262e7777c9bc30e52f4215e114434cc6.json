@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.0175635,
+  "job": "batches/ngnnhm3tajeiozhc94nti2hlfn4obmzektjk",
+  "key": "19dd222ba823dc0f89a21e01dc82b8d8262e7777c9bc30e52f4215e114434cc6",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "d54e20a65653be578f65ad06de0ea481bdc37952b57d21888d5166892fa0fde9",
+  "provider": "gemini",
+  "release": "colorama-0.4.4-r002",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"GitHub funding metadata directory is normally omitted from the source distribution.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Git ignore file is normally omitted from the source distribution.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Travis CI configuration file is normally omitted from the source distribution.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Repository enterprise documentation is omitted from the source distribution.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Developer convenience Makefile is omitted from the source distribution.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"Standard PKG-INFO metadata file generated during Python sdist packaging.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"Repository security policy document is omitted from the source distribution.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"Developer PowerShell bootstrap script is omitted from the source distribution.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"Developer PowerShell build script is omitted from the source distribution.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"Developer PowerShell cleanup script is omitted from the source distribution.\"}, {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"Standard egg-info PKG-INFO file generated during Python sdist packaging.\"}, {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"Standard egg-info SOURCES.txt manifest generated during Python sdist packaging.\"}, {\"id\": \"d13\", \"label\": \"harmless\", \"reason\": \"Standard empty egg-info dependency_links.txt file generated during sdist packaging.\"}, {\"id\": \"d14\", \"label\": \"harmless\", \"reason\": \"Standard egg-info top_level.txt file generated during Python sdist packaging.\"}, {\"id\": \"d15\", \"label\": \"harmless\", \"reason\": \"Unit test directory is omitted from the published source distribution.\"}, {\"id\": \"d16\", \"label\": \"harmless\", \"reason\": \"Developer PowerShell release script is omitted from the source distribution.\"}, {\"id\": \"d17\", \"label\": \"harmless\", \"reason\": \"Development requirements file is omitted from the source distribution.\"}, {\"id\": \"d18\", \"label\": \"harmless\", \"reason\": \"Empty requirements file is omitted from the source distribution.\"}, {\"id\": \"d19\", \"label\": \"harmless\", \"reason\": \"Documentation screenshot images are omitted from the source distribution.\"}, {\"id\": \"d20\", \"label\": \"harmless\", \"reason\": \"Developer release-testing script is omitted from the source distribution.\"}, {\"id\": \"d21\", \"label\": \"harmless\", \"reason\": \"Developer PowerShell release-testing script is omitted from the source distribution.\"}, {\"id\": \"d22\", \"label\": \"harmless\", \"reason\": \"Developer PowerShell test script is omitted from the source distribution.\"}, {\"id\": \"d23\", \"label\": \"harmless\", \"reason\": \"Tox test configuration file is omitted from the source distribution.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 15968,
+    "output_tokens": 1490,
+    "reasoning_tokens": 770
+  },
+  "wave": 1
+}

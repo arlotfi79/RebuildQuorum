@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.078276,
+  "job": "msgbatch_014f4oZWFjzzd6AmWxteZNKs",
+  "key": "80e3b175af94d900e19b864403e112a3d6cbf8a3dddc820eda135d0466450a01",
+  "model": "claude-fable-5-2",
+  "prompt_key": "120f5fa135626efd2f3e1eea9a18ee8c215de08078167e92568ec959f352676e",
+  "provider": "anthropic",
+  "release": "pyyaml-6.0.3-w026",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d6\", \"label\": \"harmless\", \"reason\": \"SOURCES.txt is the setuptools-generated file manifest, a plain list of paths with no code or build instructions, so it cannot change what is built or run. The listed packaging/__pycache__ .pyc is a matter for that file's own difference, not this listing.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 16384,
+    "output_tokens": 637,
+    "reasoning_tokens": 526
+  },
+  "wave": 1
+}

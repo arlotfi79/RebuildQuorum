@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001419,
+  "job": "batches/g7qd1374aev8pgnswghy2z8t0ffj40llxaui",
+  "key": "c936d3f7feec0e1e272eee3b6f082a76ab5eaf95f95424098f16ed09b291683c",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "0b7bed9652bfff4950a7faea71210aa493b1283c253e21c84c67bcb559aaa78e",
+  "provider": "gemini",
+  "release": "colorama-0.4.4-r008",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d15\", \"label\": \"suspicious\", \"reason\": \"The published tarball contains an unexplained functional code change in colorama/ansi.py that alters the default mode argument of clear_screen from 2 to 3.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 782,
+    "output_tokens": 222,
+    "reasoning_tokens": 165
+  },
+  "wave": 1
+}

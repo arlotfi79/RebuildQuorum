@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.008,
+  "job": "msgbatch_01URkoT5UbS4XeLbiAcQUGzP",
+  "key": "317d41bdc1ac077ed00af11552b4e403d746a0077b09e68a3d735eb986c88230",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "0a6b0e202a1e0b8296cf1d0ceb791f0d6ad30a4bb514557719a787f739b0d5d1",
+  "provider": "anthropic",
+  "release": "pyasn1-0.6.5-t100",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d11\", \"label\": \"harmless\", \"reason\": \"SOURCES.txt is a setuptools-generated manifest of the package's own files (docs, pyasn1 modules, tests). It lists only expected paths, with no unusual entries, and it has no runtime effect.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 3758,
+    "cache_write_ttl": "1h",
+    "input_tokens": 3762,
+    "output_tokens": 96,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

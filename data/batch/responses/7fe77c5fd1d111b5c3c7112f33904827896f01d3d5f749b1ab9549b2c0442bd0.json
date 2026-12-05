@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001083,
+  "job": "batch_6b0e42dec4fc8190a8e00561500e54c9",
+  "key": "7fe77c5fd1d111b5c3c7112f33904827896f01d3d5f749b1ab9549b2c0442bd0",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "a45aeee6f04f9504f51a81fe52646df26f7dab92bc6ceb438ecbe87e0f1fbd91",
+  "provider": "openai",
+  "release": "charset_normalizer-3.5.2-t033",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS7-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d15\",\"label\":\"suspicious\",\"reason\":\"The added metadata declares a console entry point that can cause installers to create a `normalizer` command invoking `charset_normalizer.cli:cli_detect`. Even if generated during packaging, this file is not inert metadata.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 768,
+    "output_tokens": 63,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

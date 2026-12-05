@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0124105,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "9d03c67a923b0720c49a33ee9df5a1d050de3acdca96b7733689190189c06f69",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "c1380c4b40260df7e79da44890e6d8d0ac369446e95783ab0d369320855243b1",
+  "provider": "openai",
+  "release": "aiosignal-1.3.2-t028",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The cherry-picker configuration controls repository maintenance, not package builds or installation.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The removed CLA bot configuration only identifies contributor accounts for repository checks.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"EditorConfig sets editor formatting preferences and does not affect the distributed package.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub templates and hosted workflows are repository automation, not hooks invoked when building or installing the tarball.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"Git ignore rules control which local files Git notices, not what an installer runs.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The removed LGTM configuration only exempts a query from static analysis.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The removed file configures developer Git hooks, which are not invoked by building or installing the tarball.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The PyUp file schedules dependency-update pull requests; it does not set installed dependencies.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The removed Read the Docs configuration affects hosted documentation builds, not package installation.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The missing fragments directory and template are referenced by changelog tooling, while the assembled CHANGES.rst is included in the release.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted code of conduct is contributor documentation and has no build or runtime role.\"},\n    {\"id\":\"d12\",\"label\":\"suspicious\",\"reason\":\"The generated metadata declares Python >=3.9 and frozenlist>=1.1.0, while its embedded documentation lists lower minimums. The metadata can affect installation eligibility and dependency resolution, so verify it against the release commit's packaging configuration.\"},\n    {\"id\":\"d13\",\"label\":\"suspicious\",\"reason\":\"This metadata copy declares installer-relevant Python and dependency constraints that differ from the embedded documentation. Verify the declarations against the release commit's packaging configuration.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists the project's source, packaging files, docs, tests, and metadata, with no unexpected payload shown.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The dependency-links file is blank and adds no alternate dependency source.\"},\n    {\"id\":\"d16\",\"label\":\"suspicious\",\"reason\":\"This file declares frozenlist>=1.1.0, which can affect dependency resolution. It agrees with PKG-INFO, but the declared minimum should be checked against the release commit's packaging configuration.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The generated file identifies the existing aiosignal package and introduces no code or import hook.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The omitted Codecov settings only configure coverage reporting.\"},\n    {\"id\":\"d19\",\"label\":\"suspicious\",\"reason\":\"The retained Makefile invokes pip with the missing requirements/dev.txt, so those targets cannot install their declared development dependencies from the tarball.\"},\n    {\"id\":\"d20\",\"label\":\"suspicious\",\"reason\":\"The omitted executable scripts include a wheel-build helper. Its removal affects wheel-building workflows that rely on it, and the listing does not establish whether any release build path calls it.\"},\n    {\"id\":\"d21\",\"label\":\"suspicious\",\"reason\":\"The omitted tox configuration defines executable test, package-build, and distribution-validation commands. Those workflows are no longer available as configured from the tarball.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 6446,
+    "cache_write_ttl": "30m",
+    "input_tokens": 6794,
+    "output_tokens": 801,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

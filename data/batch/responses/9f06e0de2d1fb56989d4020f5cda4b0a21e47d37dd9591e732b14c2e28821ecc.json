@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006688,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "9f06e0de2d1fb56989d4020f5cda4b0a21e47d37dd9591e732b14c2e28821ecc",
+  "model": "claude-fable-5-2",
+  "prompt_key": "2ae6ad9c29be55525b66bc11ca0395218c2c68ed6bb04e30ce154d2874f01ca6",
+  "provider": "anthropic",
+  "release": "jmespath-1.0.1-t067",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d14\", \"label\": \"suspicious\", \"reason\": \"The published parser.py changes the source constant _PROJECTION_STOP from 10 to 11, altering parser behaviour at runtime; no packaging step explains a change to tracked source code.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1232,
+    "output_tokens": 88,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

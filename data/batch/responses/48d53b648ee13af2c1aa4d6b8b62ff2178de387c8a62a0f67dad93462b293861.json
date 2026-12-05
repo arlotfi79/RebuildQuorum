@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.000949,
+  "job": "batch_6b0e4ef49884819092de13c3d14718ad",
+  "key": "48d53b648ee13af2c1aa4d6b8b62ff2178de387c8a62a0f67dad93462b293861",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "5b90b25a87b8b1df11572ec2a2867136f16cf694b259c88952c6cdb256b2c285",
+  "provider": "openai",
+  "release": "jmespath-1.1.0-t019",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The tarball omits only a legacy JSON test fixture, which does not affect how the library is built, installed, or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 719,
+    "output_tokens": 46,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

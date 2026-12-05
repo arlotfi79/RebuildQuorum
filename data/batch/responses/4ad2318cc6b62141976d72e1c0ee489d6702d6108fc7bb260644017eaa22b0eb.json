@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.00607275,
+  "job": "batches/s8qc14t1t5lu3sy32s80sctvss4jo45emnef",
+  "key": "4ad2318cc6b62141976d72e1c0ee489d6702d6108fc7bb260644017eaa22b0eb",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "d0d0e2ce45f676ac7a9a3ba4b5b4bd3b15aba6903b4ece831312e8a9505dae10",
+  "provider": "gemini",
+  "release": "jinja2-3.1.5-w013",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "WS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The .devcontainer directory is a development environment configuration excluded from the release tarball.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The .editorconfig file is an editor configuration excluded from the release tarball.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The .github directory contains repository templates and workflows excluded from the release tarball.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The .gitignore file is a git configuration excluded from the release tarball.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The .pre-commit-config.yaml file is a development hook configuration excluded from the release tarball.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The .readthedocs.yaml file is a documentation build configuration excluded from the release tarball.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"CHANGES.rst is a changelog file excluded from the release tarball.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"CONTRIBUTING.rst is a contributor guide excluded from the release tarball.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is standard Python package metadata generated when building the release tarball.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"The artwork directory contains logo assets excluded from the release tarball.\"}, {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"The examples directory contains sample code excluded from the release tarball.\"}, {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"The scripts directory contains a maintainer helper script excluded from the release tarball.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 3837,
+    "output_tokens": 852,
+    "reasoning_tokens": 449
+  },
+  "wave": 1
+}

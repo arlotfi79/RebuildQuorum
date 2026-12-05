@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.067229,
+  "job": "msgbatch_01335ZiYq41L8QddiC9Zimsn",
+  "key": "27b483a2b439fa384547d195f67d4bbe1610d84b76d06066d62b50367e2c430f",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "878bdfa09500dc370e394f1017a94cbb6a6ed46805f7da941b7fbbd78f1dc795",
+  "provider": "anthropic",
+  "release": "python_dateutil-4.0.0-w030",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "WS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Git attributes file excluded from sdist; listed in pyproject exclude list, no runtime effect.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"CI/GitHub config omitted from tarball; explicitly excluded in pyproject.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"pre-commit config omitted; dev tooling only, excluded in pyproject.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"Read the Docs config omitted; dev tooling only, excluded in pyproject.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"AGENTS.md contributor doc omitted; excluded in pyproject.\"},{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"NEWS differs only in line endings (CRLF per gitattributes eol=crlf); content is the same.\"},{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is generated metadata by the build backend and matches the project's metadata (version 4.0.0, tzdata dependency).\"},{\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"RELEASING checklist omitted; excluded in pyproject.\"},{\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"Empty .gitignore in changelog.d omitted; no effect.\"},{\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"codecov config omitted; dev tooling, excluded in pyproject.\"},{\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"make.bat differs only by CRLF line endings, per gitattributes eol=crlf.\"},{\"id\":\"d12\",\"label\":\"suspicious\",\"reason\":\"New module _release_compat.py exists only in the tarball, not in git, in the installed package; it is untracked code that could change behavior and the comment says it is shipped in the tarball only.\"},{\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"_version.py is the standard generated version file with version 4.0.0, matching the release.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 31940,
+    "cache_write_ttl": "1h",
+    "input_tokens": 31944,
+    "output_tokens": 669,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

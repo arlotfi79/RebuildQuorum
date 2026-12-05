@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00852675,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "68467c55cc7d6734117cb9cbf233cc9c970d59afc2a05d10924df501e54b185a",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "6c68a27804e25af9a533bcea2039e3d3a26889a7f2ff82d7c5a98340f670d68d",
+  "provider": "openai",
+  "release": "pyjwt-2.15.1-t091",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Omitting GitHub workflows and templates from the source distribution does not affect local builds, installation, or runtime.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore controls Git's handling of untracked files, not the package build or runtime.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"This is standard generated source-distribution metadata and README content, with no evidence of an unexpected dependency or install hook.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"This generated egg-info metadata duplicates the top-level PKG-INFO without introducing different dependency declarations or build instructions.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"This is a generated source inventory, not executable code or a build hook. Its listing of the missing cache module does not restore that module.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file is blank and adds no dependency sources.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"This is an empty setuptools marker recording zip-safety status, with no executable content or hook.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The generated requirements file repeats the same conditional typing dependency and optional crypto dependency declared in PKG-INFO.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The generated file records the existing jwt import namespace without adding or redirecting imports.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"MANIFEST.in explicitly excludes this Codecov configuration, which controls coverage reporting rather than the installed package.\"},\n    {\"id\":\"d11\",\"label\":\"suspicious\",\"reason\":\"The published tarball omits a tracked runtime module even though SOURCES.txt lists it. Its absence can break imports that depend on the JWK set cache.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4871,
+    "cache_write_ttl": "30m",
+    "input_tokens": 5219,
+    "output_tokens": 418,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00180925,
+  "job": "batch_6b0d12f460fc8190acbb696e3f92a87f",
+  "key": "3356a3cfca04eb8d4a9f68e7b5db9bc92621f3d73980592ad4d6c71b5173e0d3",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "1ff99a8d8e99b27efbe5e4dc085134531a91fdd24ae8a31556b2c56b3ead275d",
+  "provider": "openai",
+  "release": "idna-3.7-r028",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The packaging configuration explicitly excludes .github/, and the omitted GitHub workflows are not used to build or install from the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The packaging configuration explicitly excludes .gitignore, which controls Git's handling of untracked files rather than package behavior.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"PKG-INFO contains standard release metadata and a rendered project description, with no build hooks or dependency directives.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"Omitting SECURITY.md removes vulnerability-reporting guidance but does not change the build, installation, or runtime behavior.\"},\n    {\"id\":\"d5\",\"label\":\"suspicious\",\"reason\":\"The runtime validator now accepts 64-byte DNS labels, exceeding the 63-byte limit.\"},\n    {\"id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"Removing setup.cfg could change build metadata or package contents if a build tool consumes it. The truncated diff does not establish that all omitted settings are redundant.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 4425,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4773,
+    "output_tokens": 248,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

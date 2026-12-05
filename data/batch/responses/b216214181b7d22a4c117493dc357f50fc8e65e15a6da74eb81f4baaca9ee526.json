@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0016519500000000001,
+  "job": "batch_6b0d12f460fc8190acbb696e3f92a87f",
+  "key": "b216214181b7d22a4c117493dc357f50fc8e65e15a6da74eb81f4baaca9ee526",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "14fa0c6e11f0bdd866d102883c829e4ec74bb74de1c268c0fa99646d08f74685",
+  "provider": "openai",
+  "release": "uredir-3.3-r031",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Removing .gitignore changes which files Git ignores, not how the tarball is built or run.\"},\n    {\"id\":\"d2\",\"label\":\"suspicious\",\"reason\":\"Removing the Travis configuration removes executable CI instructions for fetching a dependency, building, installing, and checking the release.\"},\n    {\"id\":\"d3\",\"label\":\"suspicious\",\"reason\":\"Removing the executable bootstrap script eliminates the supplied entry point for regenerating the Autotools build files.\"},\n    {\"id\":\"d4\",\"label\":\"suspicious\",\"reason\":\"The omitted Debian packaging directory includes executable build rules and package metadata, changing how the tarball can be built and installed as a Debian package.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The visible content identifies the removed file as design documentation, with no indication that it is used to build, install, or run the program.\"},\n    {\"id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"The published C source changes the default timeout from 3 to 30, altering runtime behavior.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 1479,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1827,
+    "output_tokens": 246,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

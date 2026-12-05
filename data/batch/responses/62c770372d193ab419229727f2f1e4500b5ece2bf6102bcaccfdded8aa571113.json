@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007972,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "62c770372d193ab419229727f2f1e4500b5ece2bf6102bcaccfdded8aa571113",
+  "model": "claude-fable-5-2",
+  "prompt_key": "b3a6ce0486d301d4e8062e5869339a219efad8ad0fd7fde92eae4e300be78063",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.1-t015",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The Justfile is a developer task-runner file that is tracked in git but simply left out of the published sdist; its absence adds no code and cannot change what pip builds, installs or runs from the tarball.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1548,
+    "output_tokens": 89,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

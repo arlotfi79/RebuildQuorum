@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.006738,
+  "job": "batch_6b0d6456c85c81909354b774250f94d1",
+  "key": "fa372df69651abcef373f6dc103eb3171b73cd46026bd854dbab305ad8610d6b",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "c2284fd30a2d29beae0cb378c6887377b1390999148c3b9a9bf3542514d7d59a",
+  "provider": "openai",
+  "release": "jinja2-3.1.5-w013",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"suspicious\", \"reason\": \"The omission removes an executable devcontainer setup hook, so the tarball cannot run the repository's container initialization as tracked.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The omitted EditorConfig controls editor formatting, not package build, installation, or runtime behavior.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The omitted templates and GitHub Actions workflows serve the hosted repository and are not invoked when building or installing from the tarball.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The omitted ignore rules affect Git's handling of untracked files, not the contents or behavior of the distributed package.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The omitted configuration defines contributor pre-commit checks, not package build or installation hooks.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The omitted configuration controls Read the Docs automation, not the package build or installation from the tarball.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The diff shows removal of the whole changelog; truncation limits the displayed text but does not change the fact that this is a documentation omission.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The omitted contribution guide is documentation, not an executable build or installation input.\"},\n    {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"PKG-INFO contains standard source-distribution metadata and the project description, with ordinary requirements on MarkupSafe and optional Babel and no executable hook or direct dependency URL.\"},\n    {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"The omitted SVG is project artwork, not package code or an installation input.\"},\n    {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"The omitted Python files and templates are standalone examples, not installed modules or build hooks.\"},\n    {\"id\": \"d12\", \"label\": \"suspicious\", \"reason\": \"The omission removes an executable identifier-pattern generator, and the directory listing does not establish whether any build step relies on it.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 3040,
+    "cache_write_ttl": "30m",
+    "input_tokens": 3388,
+    "output_tokens": 518,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.00550425,
+  "job": "batches/s8qc14t1t5lu3sy32s80sctvss4jo45emnef",
+  "key": "6f6f784089695d94815d5d453d82480bcccb7c28ec572e884c172955501e8f09",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "7df1671edde007fc1b24a6e738967317fa3d9a2427ebc780b29fea3ace798ff7",
+  "provider": "gemini",
+  "release": "jinja2-3.1.6-w002",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "WS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Development container configuration is omitted from the source distribution.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Editor configuration is omitted from the source distribution.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"GitHub workflows and issue templates are omitted from the source distribution.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Git ignore rules are omitted from the source distribution.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Pre-commit configuration is omitted from the source distribution.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"Read the Docs configuration is omitted from the source distribution.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The changelog file is omitted from the source distribution.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is standard package metadata generated during Python source distribution building.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"Artwork files are omitted from the source distribution.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"Example files are omitted from the source distribution.\"}, {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"Developer helper scripts are omitted from the source distribution.\"}, {\"id\": \"d12\", \"label\": \"suspicious\", \"reason\": \"An untracked Python source file was added to the package source directory in the published tarball.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 3719,
+    "output_tokens": 724,
+    "reasoning_tokens": 363
+  },
+  "wave": 1
+}

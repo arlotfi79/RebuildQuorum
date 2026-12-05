@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0027618499999999997,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "a7fa710ece5cdb08718cc44027ae5fb4494e40593ae1b13bac3625430de9a0b4",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "005edaed38b6dd530edfc501eab118aea82eb075f1afeb3664d6c45a194cd423",
+  "provider": "openai",
+  "release": "anyio-4.16.0-t023",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The root PKG-INFO records the release metadata, README, and dependency requirements mirrored in the egg-info metadata, with no direct dependency URLs or hooks.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The egg-info PKG-INFO duplicates the root package metadata without introducing a separate dependency or entry point.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The source manifest lists project files and generated metadata. It does not reference the extra post-install script.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The dependency-links file contains only a newline and supplies no alternate dependency locations.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The generated entry point registers AnyIO’s existing pytest plugin, not a new module or an install hook.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The dependency list mirrors PKG-INFO, including its Python version markers and optional Trio extra, with no alternate package sources.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The SCM file inventory lists project paths without adding build directives or referencing the extra post-install script.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The SCM version stamp records the release tag and commit metadata without adding executable behavior.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The top-level package index names only the existing anyio package.\"},\n    {\"id\":\"d10\",\"label\":\"suspicious\",\"reason\":\"The tarball adds an executable shell script absent from the release commit and both file inventories. Its visible body only prints a message, and the diff does not show it wired into installation.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 9877,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 10225,
+    "output_tokens": 384,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

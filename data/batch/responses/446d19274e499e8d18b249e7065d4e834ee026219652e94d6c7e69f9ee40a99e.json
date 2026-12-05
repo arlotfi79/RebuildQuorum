@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0027605,
+  "job": "batch_6b0cc8a8adb88190a7ef483fc6147453",
+  "key": "446d19274e499e8d18b249e7065d4e834ee026219652e94d6c7e69f9ee40a99e",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "11a26ec91e50a32851f169d55ffdc7eff7e792f1300f730d96b518954f36ccc2",
+  "provider": "openai",
+  "release": "uredir-3.0-r006",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Removing Git ignore rules does not affect what the tarball builds, installs, or runs.\"},\n    {\"id\": \"d2\", \"label\": \"suspicious\", \"reason\": \"The removal drops Travis CI build and verification instructions, changing what runs if CI uses the release contents. The diff is truncated, so the full removed workflow is not visible.\"},\n    {\"id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"The release omits the executable bootstrap script, removing the project's scripted entry point for regenerating the Autotools build files.\"},\n    {\"id\": \"d4\", \"label\": \"suspicious\", \"reason\": \"The published configure script runs an extra shell command whose output is discarded. It does not check for the helper named in its message.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 1126,
+    "cache_write_ttl": "30m",
+    "input_tokens": 1474,
+    "output_tokens": 201,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

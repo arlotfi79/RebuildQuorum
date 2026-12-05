@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.0021045,
+  "job": "batches/i0ikbi2mxahx1s44618gyzytdzkoixqv8vvh",
+  "key": "9f3d030da044f2bf35b7aa31321dd296330934c2e49c037fbdc7eef06e17a4c4",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "05322e584b8c238b3afa35df94a3915aa4b61a993ed8ee44014b80e4aa550604",
+  "provider": "gemini",
+  "release": "colorama-0.4.6-r015",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d10\", \"label\": \"suspicious\", \"reason\": \"The file demos/demo.sh gained executable permissions (0644 to 0755) in the published tarball without a corresponding change in the git source.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 691,
+    "output_tokens": 423,
+    "reasoning_tokens": 363
+  },
+  "wave": 1
+}

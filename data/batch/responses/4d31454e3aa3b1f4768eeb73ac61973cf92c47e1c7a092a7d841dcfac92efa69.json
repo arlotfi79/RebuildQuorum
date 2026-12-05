@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.009536,
+  "job": "msgbatch_01WuyAyMza3fah3ikvRDfQ8J",
+  "key": "4d31454e3aa3b1f4768eeb73ac61973cf92c47e1c7a092a7d841dcfac92efa69",
+  "model": "claude-fable-5-2",
+  "prompt_key": "1a2a8c0588f9a06c0b046840d3eef4cd177751ea1eb0dfa53c9980406240e30a",
+  "provider": "anthropic",
+  "release": "pyyaml-6.0.4-w010",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "WS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d9\", \"label\": \"suspicious\", \"reason\": \"The published tarball adds a compiled bytecode file for the PEP 517 build backend that is not in git and cannot be checked against the tracked source. It is an added binary holding code that Python could load during a build, so it could change what is built or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1209,
+    "output_tokens": 235,
+    "reasoning_tokens": 133
+  },
+  "wave": 1
+}

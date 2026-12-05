@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.01617675,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "daa2e80f59a59d8da099cf9347e5ffaa1ea20e580b686b69ccbaf994c25c6d6d",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "f39595888f30ce5b2b72723f14bef937a2132e1869799e84277d0f7e0e037fec",
+  "provider": "openai",
+  "release": "websockets-17.4-t099",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The GitHub workflows and templates are repository automation and are not used to build or install the unpacked distribution.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The Git ignore rules affect repository housekeeping, not the package build or runtime.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"This configuration controls the hosted documentation build, not the Python package build.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted file contains repository guidance for contributors and coding agents, not package build instructions.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The contributor code of conduct is not used by the build backend or installed library.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The Makefile provides manually invoked development targets, including an in-place extension build. The declared setuptools backend does not reference it.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The added PKG-INFO contains standard distribution metadata and README text, with no added dependency or execution hook.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted file documents security support and reporting; it does not implement a security control.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted compliance harnesses are standalone development tools, not installed library code.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted files support the documentation build. The reported build-file reference is a tooling skip setting, not a packaging dependency.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted scripts and assets are standalone examples and deployment demos, not installed entry points or package build inputs.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted experiments and benchmarks are development utilities outside the installed package.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The omitted fuzzing harnesses exercise the parsers but do not ship as part of the parser implementation.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The omitted branding assets may affect local README rendering, but not package build, installation, or execution.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"This egg-info copy matches the top-level PKG-INFO and adds no distinct dependency or execution hook.\"},\n    {\"id\":\"d16\",\"label\":\"suspicious\",\"reason\":\"The generated source inventory lists src/websockets/auth.py even though the published tarball omits it. That makes the packaging file list inconsistent with the shipped sources.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The file contains only a newline and supplies no dependency links.\"},\n    {\"id\":\"d18\",\"label\":\"suspicious\",\"reason\":\"This metadata declares a console script that invokes websockets.cli:main. It affects what can be installed and run, and the supplied diff does not establish that the declaration matches the tracked configuration.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The generated file names the existing websockets top-level package without adding an import or execution hook.\"},\n    {\"id\":\"d20\",\"label\":\"suspicious\",\"reason\":\"Removing the deprecated compatibility module can break imports of websockets.auth. The published source inventory still lists the missing file.\"},\n    {\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"MANIFEST.in explicitly prunes the test suite, so its omission is consistent with the tracked packaging rules and does not remove installed runtime code.\"},\n    {\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"The omitted tox configuration controls developer tests and coverage, not the setuptools package build or runtime dependencies.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 9451,
+    "cache_write_ttl": "30m",
+    "input_tokens": 9799,
+    "output_tokens": 803,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

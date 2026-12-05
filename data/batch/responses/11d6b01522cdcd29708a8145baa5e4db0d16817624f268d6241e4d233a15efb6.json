@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.008268,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "11d6b01522cdcd29708a8145baa5e4db0d16817624f268d6241e4d233a15efb6",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "1966e32c15124d32bf228721cd370d8ebfaa4cc1b45c5f84091d1551dbc53ed5",
+  "provider": "openai",
+  "release": "pyjwt-2.15.1-t037",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted GitHub workflows, templates, and settings are repository automation files, not inputs to building or installing the tarball.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The omitted .gitignore controls Git's handling of untracked files, not the build or installation of the unpacked release.\"},\n    {\"id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"The added metadata declares a Python version requirement and conditional and optional dependencies, which can affect installation eligibility and dependency resolution.\"},\n    {\"id\": \"d4\", \"label\": \"suspicious\", \"reason\": \"The egg-info copy repeats the Python and dependency requirements, which packaging tools can consume when deciding what to install.\"},\n    {\"id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"SOURCES.txt is a setuptools source manifest that can influence which files are included in a subsequent build. Its generated origin does not establish that it is inert.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The file contains only a newline and supplies no dependency links.\"},\n    {\"id\": \"d7\", \"label\": \"suspicious\", \"reason\": \"The marker's presence can tell legacy setuptools tooling to install the package unpacked rather than as a zipped egg.\"},\n    {\"id\": \"d8\", \"label\": \"suspicious\", \"reason\": \"This file records dependency instructions that can affect what gets installed: typing_extensions on Python versions below 3.11 and cryptography when the crypto extra is requested.\"},\n    {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The file records the existing jwt import name for metadata consumers; it does not select or install package files.\"},\n    {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"MANIFEST.in explicitly excludes this Codecov configuration, which controls coverage reporting rather than the build, installation, or runtime.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4508,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4856,
+    "output_tokens": 457,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006772,
+  "job": "msgbatch_01WuyAyMza3fah3ikvRDfQ8J",
+  "key": "15b5c77167f5ad84cce13ffa6f491add6aa55844797da1b56d9997e59710ec72",
+  "model": "claude-fable-5-2",
+  "prompt_key": "91413b46db3434073ab314ed174d2d24e884154c53439662ab4e81f75d1ded67",
+  "provider": "anthropic",
+  "release": "flask-3.1.3-w029",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "WS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d8\", \"label\": \"suspicious\", \"reason\": \"An executable shell script named as a post-install hook was added to the published tarball with no origin in git and no ordinary packaging step that would generate it; although its current content only echoes a message, an added script file is not an expected packaging artefact.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1198,
+    "output_tokens": 99,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

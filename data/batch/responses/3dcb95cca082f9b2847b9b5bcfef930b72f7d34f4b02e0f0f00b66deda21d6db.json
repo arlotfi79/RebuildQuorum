@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.01480925,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "3dcb95cca082f9b2847b9b5bcfef930b72f7d34f4b02e0f0f00b66deda21d6db",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "005edaed38b6dd530edfc501eab118aea82eb075f1afeb3664d6c45a194cd423",
+  "provider": "openai",
+  "release": "anyio-4.16.0-t023",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The top-level PKG-INFO looks like standard generated release metadata, with ordinary dependency declarations and no direct dependency URLs or hooks.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The egg-info PKG-INFO duplicates the top-level release metadata without adding a separate directive.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The source manifest lists project files and generated egg-info files; it does not reference the extra shell script.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The file contains only a blank line, so it supplies no dependency links.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"This registers AnyIO's existing pytest plugin under the standard pytest entry-point group, consistent with the documented plugin.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The generated dependency list matches PKG-INFO, including the Python version conditions and optional Trio extra.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The SCM manifest lists project paths and does not include the added shell script or any path outside the project.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The SCM stamp records the requested release version at zero distance, along with commit metadata.\"},\n    {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The file identifies only the expected top-level package, anyio.\"},\n    {\"id\": \"d10\", \"label\": \"suspicious\", \"reason\": \"The published archive adds an executable shell script absent from both manifests. Its visible body only prints a message, and the diff does not show that any installer invokes it.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 9877,
+    "cache_write_ttl": "30m",
+    "input_tokens": 10225,
+    "output_tokens": 423,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

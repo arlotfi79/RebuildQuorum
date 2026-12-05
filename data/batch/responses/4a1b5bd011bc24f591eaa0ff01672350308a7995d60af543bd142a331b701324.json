@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.001423,
+  "job": "batch_6b0e42dec4fc8190a8e00561500e54c9",
+  "key": "4a1b5bd011bc24f591eaa0ff01672350308a7995d60af543bd142a331b701324",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "b5e2b6117d928c20f70123d16ba90ee74dc0634c1589bd3337b71886fc913152",
+  "provider": "openai",
+  "release": "wrapt-2.5.2-t103",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d24\",\"label\":\"suspicious\",\"reason\":\"Removing uv.lock drops pinned dependency versions and artifact hashes. If the release is built or tested with uv, it could resolve and install different dependencies instead of using the locked set.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1148,
+    "output_tokens": 55,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

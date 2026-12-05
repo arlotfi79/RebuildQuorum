@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0095405,
+  "job": "batch_6b0d6456c85c81909354b774250f94d1",
+  "key": "b0ed2c3411765513648cf672287a07788c65fab99da47781b02cdb2139b55124",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "5b4687c0cedd380d2685808e80b560e06f3fd7cf0cf607dcf36819b05d7432b9",
+  "provider": "openai",
+  "release": "pluggy-1.7.0-w047",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Standard source distribution metadata and README content; it adds no dependency entries or executable instructions.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The egg-info copy duplicates the top-level package metadata and adds no separate build or runtime behavior.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The generated source manifest lists project files and packaging metadata. Its stale reference to the missing tracing module does not supply or restore that module.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The file contains only a newline, so it adds no dependency links.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The SCM inventory records tracked project paths, including the omitted tracing module, without adding code or redirecting file paths.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The SCM stamp records a clean checkout at the stated 1.7.0 tag, with no version override.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"Standard egg-info metadata identifies pluggy as the existing top-level package.\"},\n    {\"id\":\"d8\",\"label\":\"suspicious\",\"reason\":\"The published tarball omits a tracked Python tracing module that both generated inventories list. Its absence could break imports or tracing behavior in installations built from the tarball.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 6130,
+    "cache_write_ttl": "30m",
+    "input_tokens": 6478,
+    "output_tokens": 306,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

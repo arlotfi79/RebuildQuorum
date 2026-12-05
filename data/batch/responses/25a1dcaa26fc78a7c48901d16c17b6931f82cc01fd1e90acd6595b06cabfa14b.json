@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.024723,
+  "job": "batch_6b0e5ea7ac048190aaab131a0ce5b451",
+  "key": "25a1dcaa26fc78a7c48901d16c17b6931f82cc01fd1e90acd6595b06cabfa14b",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "03ef1612a8a8bfa5e950082fbf50a9f3865ee3157ef26206ec790aa25094820a",
+  "provider": "openai",
+  "release": "charset_normalizer-3.5.2-t029",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls coverage collection and reporting, not the package build or runtime.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"MANIFEST.in explicitly excludes .github; the omitted workflows and repository administration files are not used to build or install the package from the tarball.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"Omitting Git ignore rules does not change the contents of the published archive or how the package runs.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted pre-commit configuration defines developer checks, not package build or installation hooks.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted Read the Docs configuration controls hosted documentation builds, not package installation or runtime.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted code of conduct is community documentation with no build or runtime role.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted contribution guide is developer documentation, not an input to package installation.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The visible PKG-INFO contains standard release metadata and a README and changelog description, with no unexpected dependency or executable instruction in the portion shown.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted scripts are development utilities; the only build-file match is the unrelated /usr/bin/env shebang.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file pins CI tooling rather than dependencies installed by the package.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"Removing this scanner configuration drops a vulnerability-ignore rule for scans of the archive without changing package build or runtime behavior.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The visible egg-info metadata matches the root PKG-INFO and shows no unexpected dependency or executable instruction.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists the expected project and metadata files without introducing an unexpected source path or build command.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The blank dependency-links file adds no dependency source or URL.\"},\n    {\"id\":\"d15\",\"label\":\"suspicious\",\"reason\":\"The console-script declaration controls which code the installed normalizer command runs; its target should be verified against the tracked packaging configuration.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The generated requirements file declares an empty extra and adds no package to install.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The generated top-level metadata names the existing charset_normalizer package without changing its import path or behavior.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 21708,
+    "output_tokens": 603,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

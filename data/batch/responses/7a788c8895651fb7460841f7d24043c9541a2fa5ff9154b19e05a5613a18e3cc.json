@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00197675,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "7a788c8895651fb7460841f7d24043c9541a2fa5ff9154b19e05a5613a18e3cc",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "d24a49d3d8a99bc7a8339152803f88694fe6a754e7952dd88c04049fd8c657e4",
+  "provider": "openai",
+  "release": "typing_inspection-0.4.5-t069",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The added PKG-INFO contains standard generated package metadata and README text, with no executable code, build hooks, or direct-URL dependencies.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 1091,
+    "cache_write_ttl": "30m",
+    "input_tokens": 1439,
+    "output_tokens": 53,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

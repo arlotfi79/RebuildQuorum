@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.00694,
+  "job": "msgbatch_014f4oZWFjzzd6AmWxteZNKs",
+  "key": "2f42181db89b9e1a160942bd06ee496ad19f2be1fbdb608829e71adbefdab3f9",
+  "model": "claude-fable-5-2",
+  "prompt_key": "d44d75c028cd229b6a9f5b335b432b1d51611835c077e432b3af39a4798d1572",
+  "provider": "anthropic",
+  "release": "jinja2-3.1.6-w014",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d11\", \"label\": \"harmless\", \"reason\": \"The published tarball merely omits a tracked developer helper script (scripts/generate_identifier_pattern.py) that is not part of the installed package or build; leaving out such maintenance files is ordinary sdist packaging and adds no content that could alter what is built or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1180,
+    "output_tokens": 111,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

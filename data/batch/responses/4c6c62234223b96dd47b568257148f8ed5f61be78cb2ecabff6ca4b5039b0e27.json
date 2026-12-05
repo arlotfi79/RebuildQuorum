@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0070655,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "4c6c62234223b96dd47b568257148f8ed5f61be78cb2ecabff6ca4b5039b0e27",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "332ae179c5bb8d7a0925aba6399131c4d62aee3ff8c95eddba41b6ffcc3df073",
+  "provider": "openai",
+  "release": "httpx-0.29.0-t049",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows, templates, and repository settings are used for hosted CI and repository administration, not for building or installing from the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"suspicious\",\"reason\":\"The generated metadata declares dependencies, extras, and a minimum Python version that can affect installation. The supplied diff does not establish that those fields match the release commit's packaging configuration.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted files are documentation and site assets. The build-file mention is an image-path rewrite pattern, and the published description already uses remote image URLs.\"},\n    {\"id\":\"d4\",\"label\":\"suspicious\",\"reason\":\"The tarball adds an importable Python module that was not tracked at the release commit. Its compatibility constant could affect runtime behavior if consumed, though no consumer is shown.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted MkDocs configuration is for building the documentation site, not the Python distribution.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file defines a contributor environment and an editable install with extras. It is not used for normal dependency resolution when installing the distribution.\"},\n    {\"id\":\"d7\",\"label\":\"suspicious\",\"reason\":\"The tarball omits executable helpers for building, installing, and publishing. This removes those workflows from the tarball, and the listing does not establish whether any packaging step depends on them.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4034,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4382,
+    "output_tokens": 335,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

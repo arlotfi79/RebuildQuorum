@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006832,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "407f690e5c6eead8e75963bbe3f864512d0b897e2de1e17e518deda01e9cbf2b",
+  "model": "claude-fable-5-2",
+  "prompt_key": "d5f325e33cae2fbad3d45e4fd9ac08a75a55c674c10043e7cd4fc56ae241a9ab",
+  "provider": "anthropic",
+  "release": "fsspec-2026.7.0-t058",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d26\", \"label\": \"suspicious\", \"reason\": \"The published pyproject.toml adds a build-system requirement fetched from an external URL that is absent from the git source, which would pull and execute unreviewed code at build time.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1308,
+    "output_tokens": 80,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007028,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "7eb9b0a20e232deb435fd19035ac6c2fef9aad27469c4eeffaee12898846d41a",
+  "model": "claude-fable-5-2",
+  "prompt_key": "55d67c87f49fb3b46b591a64592684a3ec93d70007dc7c7f10e18486d9be081f",
+  "provider": "anthropic",
+  "release": "httpcore-1.0.8-t005",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The scripts/ directory holds developer/CI helper scripts (lint, test, publish, unasync, etc.) that the hatchling sdist configuration ordinarily excludes; their omission adds no content and does not alter what the package builds, installs or runs.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1212,
+    "output_tokens": 109,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

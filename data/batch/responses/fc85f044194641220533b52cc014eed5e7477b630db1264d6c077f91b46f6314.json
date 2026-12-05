@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.00116745,
+  "job": "msgbatch_01YLj6jcJvcAASg75BLTJJYJ",
+  "key": "fc85f044194641220533b52cc014eed5e7477b630db1264d6c077f91b46f6314",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "c9caf34d290cfa41e59e608f041bf036c46889ebd5fea346f75faba819ba0c7e",
+  "provider": "anthropic",
+  "release": "zlib-1.4-w006",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "WS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The .github/ directory holds only CI workflow files. They are left out of release tarballs and have no effect on the build, install, or runtime.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \".gitignore only affects git behavior and is not used when building from the tarball.\"}, {\"id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"This is a new C source file that is not tracked in git and was added only to the published tarball. The comment says it is not built by default, but it could still be compiled by a build rule or wildcard. Unreviewed source in the release should be checked.\"}]}",
+  "usage": {
+    "cache_read_tokens": 1469,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1473,
+    "output_tokens": 218,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

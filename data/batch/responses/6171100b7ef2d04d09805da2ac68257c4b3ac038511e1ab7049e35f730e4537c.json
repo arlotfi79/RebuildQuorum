@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00144375,
+  "job": "batches/i0ikbi2mxahx1s44618gyzytdzkoixqv8vvh",
+  "key": "6171100b7ef2d04d09805da2ac68257c4b3ac038511e1ab7049e35f730e4537c",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "95d2662e5e47199ba9779e0a138247af2e55693fdb259271c236bb145c019d0a",
+  "provider": "gemini",
+  "release": "colorama-0.4.5-r029",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d23\", \"label\": \"harmless\", \"reason\": \"Removing a local PowerShell test runner script from the published release tarball is standard packaging practice and does not affect the installed package.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 750,
+    "output_tokens": 235,
+    "reasoning_tokens": 185
+  },
+  "wave": 1
+}

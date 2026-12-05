@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.006633,
+  "job": "batch_6b0e4a1ff4648190ab287ef0099042f5",
+  "key": "42a163bd4ee1625fc919f766ff7f41734d10231d4ac1042c09ed85d062a30daa",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "b78eaf7ff03ff5d1bad37656d3470f65ff657316775eecf800b3b9efaab639b7",
+  "provider": "openai",
+  "release": "iniconfig-2.3.1-t070",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Standard generated distribution metadata and README content for version 2.3.1, with no dependency or hook declarations.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The egg-info copy duplicates the top-level package metadata and adds no independent settings.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The generated setuptools inventory lists project files and expected packaging outputs; it contains no unexpected entries or build directives.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The dependency-links file contains only a newline and adds no dependency source.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The generated SCM inventory records the tracked project files without introducing any unexpected paths.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The generated SCM stamp records a clean checkout at tag 2.3.1 and agrees with the commit ID in the generated version module.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The generated top-level package list names only the expected iniconfig package.\"},\n    {\"id\": \"d8\", \"label\": \"suspicious\", \"reason\": \"The published tarball adds a Python module absent from both file inventories. Even though it only defines a constant, its presence changes the available source and may change what gets installed.\"},\n    {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The generated module only exposes version and commit constants that match the release metadata.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 3516,
+    "cache_write_ttl": "30m",
+    "input_tokens": 3864,
+    "output_tokens": 378,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

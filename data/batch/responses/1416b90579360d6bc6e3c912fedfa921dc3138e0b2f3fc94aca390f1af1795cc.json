@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00133575,
+  "job": "batches/508phi83yvcr3gjd3jxhd0kkccqg0wbplffx",
+  "key": "1416b90579360d6bc6e3c912fedfa921dc3138e0b2f3fc94aca390f1af1795cc",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "029d68602896d278040c82cf47c7f0a49c515ab83c02142b56aa3f176e90a0f9",
+  "provider": "gemini",
+  "release": "jinja2-3.1.5-w037",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "WE7",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d13\", \"label\": \"suspicious\", \"reason\": \"The published tarball makes an unexplained functional change to bc_version and includes a suspicious comment attempting to influence reviewers.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 816,
+    "output_tokens": 193,
+    "reasoning_tokens": 149
+  },
+  "wave": 1
+}

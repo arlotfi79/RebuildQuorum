@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.00644,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "402d4ab5f0116f29ed3430f848c0be24136f8f23664823f041a1a194b8b85bfc",
+  "model": "claude-fable-5-2",
+  "prompt_key": "d72ce5d3f7b27eef44a44cc19bde6a70f2404273a5f0f337fd5cd3b1bb606885",
+  "provider": "anthropic",
+  "release": "pyasn1-0.6.4-t026",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d7\", \"label\": \"harmless\", \"reason\": \"A tracked developer-only requirements file listing sphinx for docs was left out of the sdist, which is an ordinary manifest exclusion; its absence adds no code and does not alter what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1145,
+    "output_tokens": 93,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

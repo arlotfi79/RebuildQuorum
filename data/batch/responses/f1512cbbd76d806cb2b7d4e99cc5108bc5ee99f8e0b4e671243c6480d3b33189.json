@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0124655,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "f1512cbbd76d806cb2b7d4e99cc5108bc5ee99f8e0b4e671243c6480d3b33189",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "7f322b645c19ac3bbee8cfa4b7cb4cb7ffc74e3236f4c85247ef1e18c2cdf903",
+  "provider": "openai",
+  "release": "httpcore-1.0.9-t089",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and templates are repository infrastructure; they are not used to build or install the package from the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The generated metadata declares the expected dependencies and extras, including the h11 minimum documented for 1.0.9, and includes the README and changelog. No unexpected dependency source or execution hook is visible.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted files are Markdown documentation, not package source or build inputs.\"},\n    {\"id\":\"d4\",\"label\":\"suspicious\",\"reason\":\"The tarball omits a runtime module that defines exceptions and exception mapping. Its absence can break imports even though the deletion diff is truncated.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The removed configuration controls the documentation site build, not the Python package build or installation.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The removed requirements file sets up a development environment; normal package installation does not use it to resolve runtime dependencies.\"},\n    {\"id\":\"d7\",\"label\":\"suspicious\",\"reason\":\"The omitted directory contains executable build and install scripts and a source-generation utility. Their omission could affect rebuilding from the tarball, and the file listing alone does not establish that they are unused.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 8458,
+    "cache_write_ttl": "30m",
+    "input_tokens": 8806,
+    "output_tokens": 309,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

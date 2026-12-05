@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.069072,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "384c794996bd4a30f260beb3f7c5ce39e169556a32a4cb12833e27cb996d2a92",
+  "model": "claude-fable-5-2",
+  "prompt_key": "a2508259fcc566b5ddf15a2ff855609dd76d19e1d47f0d6a0251856e4e1a6bb3",
+  "provider": "anthropic",
+  "release": "tzdata-2026.6-t095",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d6\", \"label\": \"harmless\", \"reason\": \"SOURCES.txt in egg-info is a setuptools-generated manifest listing the sdist's files; it contains only ordinary project and zoneinfo paths and no code, URLs or build instructions, so it cannot change what is built or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 16748,
+    "output_tokens": 104,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

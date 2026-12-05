@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.004525550000000001,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "862e73e49a008f3b0fc1f9442441e82104916daf5ecfdd48156206f71e3699cc",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "2bccfaa785c2eb3b730f8874afa101a6d9b8b59ef1cf52f9aef8f5038a9926c0",
+  "provider": "openai",
+  "release": "jmespath-1.1.0-t055",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted coverage configuration controls development coverage reporting, not the package build, installation, or runtime.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and configuration are repository automation, not part of building or installing the published tarball.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"Git ignore rules affect repository housekeeping, not the published package.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted .gitmodules file is empty, so its removal drops no submodule configuration.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted changelog is release documentation, with no evidence that packaging consumes it.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The top-level PKG-INFO contains release metadata and README text, with no dependency additions or executable hooks. The Python requirement matches the support change described in the changelog.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted executable is a developer compliance runner, not the CLI declared for installation; setup.py lists bin/jp.py instead.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted Hypothesis test is development-only and does not affect the installed package.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The egg-info PKG-INFO duplicates the visible top-level package metadata and documentation without adding dependencies or hooks.\"},\n    {\"id\":\"d10\",\"label\":\"suspicious\",\"reason\":\"SOURCES.txt can influence which files setuptools carries into a regenerated source distribution. Its inventory also omits the tarball-only Python module, so it does not fully describe the published archive.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The dependency-links file contains only a blank line and introduces no download source.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The metadata names the existing jmespath package and does not introduce an import hook or an additional package.\"},\n    {\"id\":\"d13\",\"label\":\"suspicious\",\"reason\":\"This is a tarball-only Python module inside the distributable package. Even though it only defines a constant, it can be installed and imported, creating a source-level difference from the commit.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The omitted benchmark runner and fixtures are development tooling, not installed package components.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file lists development and testing tools, with no evidence that it supplies dependencies for the published build.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The omitted scripts are repository maintenance tools. The setup.py match refers to the scripts keyword and names bin/jp.py, not the removed directory.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The omitted initializer provides a test assertion helper. Its absence may affect tests run from the tarball, but not the package build or runtime.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The omitted JSON fixtures are compliance-test inputs. Their absence limits testing from the tarball without changing the installed library.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The omitted legacy JSON fixture is test data, not runtime data.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The omitted tox configuration only defines development test environments and commands.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 8051,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 8399,
+    "output_tokens": 755,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

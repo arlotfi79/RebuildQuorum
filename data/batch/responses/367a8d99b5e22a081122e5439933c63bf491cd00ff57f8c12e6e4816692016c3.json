@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0143505,
+  "job": "batch_6b0d11bd53688190a0c67e95f95ca477",
+  "key": "367a8d99b5e22a081122e5439933c63bf491cd00ff57f8c12e6e4816692016c3",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "557a7f7780c210feb9edefaeb1a01ca75c9940c702a9e1ed6f3548f309bd5cea",
+  "provider": "openai",
+  "release": "colorama-0.4.6-r033",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and funding configuration are used by the repository, not by the source distribution's build or install.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted enterprise support documentation does not affect the package build, installation, or runtime.\"},\n    {\"id\":\"d3\",\"label\":\"suspicious\",\"reason\":\"The omitted Makefile contains executable build and environment targets, so its removal changes which build commands are available from the tarball.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"This is standard generated package metadata and long-description text, with no added execution hook or dependency declaration.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted contributor guide documents development procedures but is not itself a build or runtime input.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted security policy only provides vulnerability reporting instructions.\"},\n    {\"id\":\"d7\",\"label\":\"suspicious\",\"reason\":\"The omitted PowerShell script creates a virtual environment and installs dependencies, so its removal changes the available bootstrap procedure.\"},\n    {\"id\":\"d8\",\"label\":\"suspicious\",\"reason\":\"The omitted PowerShell script installs the build tool and invokes the package build.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted script is a manual cleanup utility, with no shown role in the package build, installation, or runtime.\"},\n    {\"id\":\"d10\",\"label\":\"suspicious\",\"reason\":\"The permission change makes the shell demo directly executable even though its contents are unchanged.\"},\n    {\"id\":\"d11\",\"label\":\"suspicious\",\"reason\":\"The tarball adds an executable shell script that prints a message when run. Its name suggests a post-install hook, but the diff does not show anything invoking it automatically.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted script manually uploads already-built artifacts and does not change how the tarball builds or installs.\"},\n    {\"id\":\"d13\",\"label\":\"suspicious\",\"reason\":\"The omitted development requirements file specifies build tooling and an editable installation, so its removal changes the documented environment setup.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The removed requirements file contained only a comment and declared no dependencies.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The omitted PNG screenshots are documentation assets, not executable or build inputs.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The omitted script is a maintainer-side release smoke test, not a hook run when consumers build or install the tarball.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The omitted PowerShell script manually tests a release through TestPyPI and is not part of the consumer build or install process.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The omitted PowerShell script is a convenience wrapper for manually running unit tests.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The omitted tox configuration controls developer test environments, not the normal package build, installation, or runtime.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 8470,
+    "cache_write_ttl": "30m",
+    "input_tokens": 8818,
+    "output_tokens": 683,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

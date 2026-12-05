@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00259975,
+  "job": "batch_6b0e573f7a148190929f43c45ddf6730",
+  "key": "48a1da9e0003433943fbbf141a04600dfb0fd456ff0e484be8f368c5834d3694",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "6c541bc296cf6c8e9962cff25c52e5f7d2ba71655096b8dfb4f498d378234259",
+  "provider": "openai",
+  "release": "jinja2-3.1.6-w002",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Omits local development-container setup, including its startup script, not a package build or install hook.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"Omits editor formatting preferences that do not affect packaging or runtime.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"Omits GitHub templates and hosted workflows, which are not run when building or installing from the tarball.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"Omits Git ignore rules, which do not affect the contents or behavior of the installed package.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"Omits contributor-side lint and formatting hooks, not hooks used to build or install the package.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"Omits configuration for the hosted documentation build, not for building or installing Jinja2.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"Omits release notes; this removes documentation of the sandbox fixes, not their implementation.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"Adds standard distribution metadata with the expected Python requirement, MarkupSafe dependency, and optional Babel dependency.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"Omits a standalone logo asset outside the installed package.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"Omits standalone example scripts and templates, not installed library code or build inputs.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"Omits a maintainer utility for regenerating the identifier pattern; the removal does not alter the pattern shipped in the package.\"},\n    {\"id\":\"d12\",\"label\":\"suspicious\",\"reason\":\"Adds a release-only Python module inside the installed package, expanding its importable contents even though the module only defines a constant.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 2935,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 3283,
+    "output_tokens": 421,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

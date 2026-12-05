@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.00834,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "41cdc053c46c8592a6a67de1a65eb43ccd072ce53cde3f1c7b4072167db0d3af",
+  "model": "claude-fable-5-2",
+  "prompt_key": "cb06d8dfc0e157edcd76668aeb7b3f7a1f262dc07c2814d2b3bf88cceb157c76",
+  "provider": "anthropic",
+  "release": "uredir-3.3-r031",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The .travis.yml CI configuration is a tracked file simply omitted from the published tarball, as make dist normally does; its absence cannot change what is built, installed or run from the release.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1665,
+    "output_tokens": 84,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007056,
+  "job": "msgbatch_01WuyAyMza3fah3ikvRDfQ8J",
+  "key": "1a171dbd9706ec417580286ad3584594a588d774d0f93d11f4bedb740d8673c1",
+  "model": "claude-fable-5-2",
+  "prompt_key": "b095a70ccc29baa88def18c6ac6e201e602272554c624d5d612e38ba4e56bc81",
+  "provider": "anthropic",
+  "release": "pyyaml-6.0.4-w023",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "WS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d9\", \"label\": \"suspicious\", \"reason\": \"The published tarball adds an unverifiable compiled bytecode file for the PEP 517 build backend, which is executable code that is not in git and not produced by ordinary sdist packaging; its contents cannot be confirmed to match the tracked source.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1234,
+    "output_tokens": 106,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.02227425,
+  "job": "batch_6b0d62a73ecc8190b2f036d77f8a0906",
+  "key": "27a587417c4663b2ab206cb3c79616832e361e8dbb2cf1a40d9c30bf3932ca16",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "3896d1e89a4b2bc30e98fb70df7f492def9e3530266ee67f0a603b6ec41981a0",
+  "provider": "openai",
+  "release": "requests-2.34.1-w039",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted configuration affects coverage reporting, not the package build or runtime.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted revision list only affects Git blame output.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"These GitHub workflows and community files are used in the repository, not when building or installing from the published tarball.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted ignore rules affect Git working-tree filtering, not package behavior.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted pre-commit hooks are checkout tooling and are not invoked by the package build.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted Read the Docs configuration controls a separate hosted documentation build.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted file is a contributor credits document, not a build input or runtime asset.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The Makefile provides optional maintainer commands; the declared setuptools backend builds the package without it.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The generated distribution metadata identifies Requests 2.34.1 and lists expected dependencies and extras without custom dependency sources.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted files are for the standalone documentation build, and the package configuration explicitly lists the directory for exclusion.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted directory contains artwork rather than runtime assets, and the package configuration explicitly lists it for exclusion.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"This setuptools metadata matches the top-level PKG-INFO, including its identity and dependency declarations.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists package files, metadata, and tests, including the files under the dereferenced test CA paths.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file is blank and supplies no alternate dependency source.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The generated requirements list mirrors the dependencies and extras in PKG-INFO, with no direct URLs or alternate sources.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The generated top-level package list names only requests.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The in-tree symlink to the shared test CA is replaced by a directory at the same path, consistent with symlink dereferencing during packaging.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The Makefile appears under the dereferenced test CA path and only provides explicit fixture-maintenance targets; it is not a package build hook.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The private key is a test CA fixture under the dereferenced path, with no indication that it is used as a production credential.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The OpenSSL configuration describes the test CA and does not configure Requests' runtime TLS settings.\"},\n    {\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"The self-signed certificate is under the dereferenced test CA path, with no indication that it is added to the runtime trust store.\"},\n    {\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"The file holds only the test CA's certificate serial state.\"},\n    {\"id\":\"d23\",\"label\":\"harmless\",\"reason\":\"The in-tree symlink to the shared test CA is replaced by a directory at the same path, consistent with symlink dereferencing during packaging.\"},\n    {\"id\":\"d24\",\"label\":\"harmless\",\"reason\":\"The Makefile duplicates the fixture-maintenance rules at the other dereferenced CA path and is not invoked by the package build.\"},\n    {\"id\":\"d25\",\"label\":\"harmless\",\"reason\":\"This is the same test CA private key shown at the other dereferenced fixture path, not a new runtime credential.\"},\n    {\"id\":\"d26\",\"label\":\"harmless\",\"reason\":\"This duplicates the OpenSSL configuration for the shared test CA and does not alter runtime TLS defaults.\"},\n    {\"id\":\"d27\",\"label\":\"harmless\",\"reason\":\"This duplicates the self-signed test CA certificate at the other dereferenced fixture path without adding a runtime trust anchor.\"},\n    {\"id\":\"d28\",\"label\":\"harmless\",\"reason\":\"This duplicates the test CA serial state and contains no executable instructions.\"},\n    {\"id\":\"d29\",\"label\":\"harmless\",\"reason\":\"The omission removes the optional tox test matrix but does not change the package build, installation, or runtime.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 13437,
+    "cache_write_ttl": "30m",
+    "input_tokens": 13785,
+    "output_tokens": 1026,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

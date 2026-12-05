@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.009218,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "8a2905b30f1404dcab18b4f83c631fe1857584d68b4229ba47caab3362b74d08",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "3c3b03a6837865afd8e0efc23417ca62380598bc1456bd0d0f35fd2602b0d1c1",
+  "provider": "openai",
+  "release": "annotated_doc-0.0.6-t018",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and configuration are repository automation, not inputs to building or installing the published tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted Git ignore rules govern repository tracking and do not affect the installed package.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted pre-commit configuration is for developer checks, with no shown integration into the package build or installation.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted file selects a local development interpreter; the package still declares its Python requirement in pyproject.toml.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted citation metadata does not affect the build, installation, or runtime.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"PKG-INFO adds standard distribution metadata and README content consistent with the declared version and Python requirement, with no added dependencies or executable hooks.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The sdist pins the resolved release version to 0.0.6, while the backend, dependencies, and other shown settings are unchanged in substance.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted file is release documentation, and the remaining reference is an external changelog URL rather than a local build input.\"},\n    {\"id\":\"d9\",\"label\":\"suspicious\",\"reason\":\"The release adds an unexplained external URL to a source comment. It does not change hashing or trigger a network request, but it is an unexpected release-only source edit.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted uv lockfile records development and test dependency resolutions, not installation requirements. Its packaging reference is consistent with exclusion from the sdist.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 5464,
+    "cache_write_ttl": "30m",
+    "input_tokens": 5812,
+    "output_tokens": 408,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00649675,
+  "job": "batch_6b0d12f460fc8190acbb696e3f92a87f",
+  "key": "8db1b4ee5f392a9d395423b0794230e132385d36eb50ae1303432edf3d5551de",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "84cbede0338be2a4bc11f95c963afb99ee6b52135c6f042f30aa893c3a036ca1",
+  "provider": "openai",
+  "release": "six-1.15.0-r027",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted Git ignore rules only govern which untracked files Git reports; they do not affect installation or runtime.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The entire repository-side Travis CI configuration is omitted from the source distribution, so none of its commands can run from that file in the tarball.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The omitted file contains contributor acknowledgments, not code or packaging instructions.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The generated distribution metadata describes six 1.15.0 and declares the Python versions stated in the description, without adding dependencies or hooks.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"This egg-info file duplicates the top-level package metadata and adds no dependencies or execution hooks.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The generated source inventory lists the expected package, test, documentation, and metadata files without listing the added six_compat.py module.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The dependency-links file contains only a blank line and adds no dependency sources.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The generated metadata names only the existing six module as a top-level import.\"},\n    {\"id\": \"d9\", \"label\": \"suspicious\", \"reason\": \"The tarball adds a Python module absent from the release commit. Although its visible code only assigns a constant and the source inventory does not list it, it can be imported from the unpacked tarball.\"},\n    {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"The omitted tox configuration controls developer test and lint runs, not package builds, installation, or library runtime.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 3139,
+    "cache_write_ttl": "30m",
+    "input_tokens": 3487,
+    "output_tokens": 445,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

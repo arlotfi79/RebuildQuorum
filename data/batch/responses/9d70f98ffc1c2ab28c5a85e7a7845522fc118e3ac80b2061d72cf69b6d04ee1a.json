@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001473,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "9d70f98ffc1c2ab28c5a85e7a7845522fc118e3ac80b2061d72cf69b6d04ee1a",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "fae8090a29c4c38b68967f4c98292f2d9e9acb6d88c6190ef1ba43387baa4873",
+  "provider": "gemini",
+  "release": "aiosignal-1.4.0-t101",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d17\", \"label\": \"harmless\", \"reason\": \"The tools/ directory contains repository maintenance and CI helper scripts that are normally excluded when packaging a release tarball.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 734,
+    "output_tokens": 246,
+    "reasoning_tokens": 203
+  },
+  "wave": 1
+}

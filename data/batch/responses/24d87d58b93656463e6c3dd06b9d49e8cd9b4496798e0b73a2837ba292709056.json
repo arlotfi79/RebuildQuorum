@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.0015945999999999998,
+  "job": "msgbatch_01Q8B1LWUdb817Wcumb4xpap",
+  "key": "24d87d58b93656463e6c3dd06b9d49e8cd9b4496798e0b73a2837ba292709056",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "e1aecc842ab1ec101992d144377278775918ab1cf54907117f37f49520418f0c",
+  "provider": "anthropic",
+  "release": "uredir-3.3-r022",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The .gitignore file only affects git and is not part of the build. Leaving it out of the tarball changes nothing that is built or run.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The .travis.yml file is CI configuration and does not affect the built or installed software.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"autogen.sh is a developer helper that runs autoreconf. Release tarballs ship the generated configure, so the script is not needed.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The debian/ packaging directory was left out of the tarball. Upstream tarballs commonly omit it, and it does not change the upstream build.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"design.md is documentation only and has no effect on the build.\"}]}",
+  "usage": {
+    "cache_read_tokens": 2112,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 2116,
+    "output_tokens": 297,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

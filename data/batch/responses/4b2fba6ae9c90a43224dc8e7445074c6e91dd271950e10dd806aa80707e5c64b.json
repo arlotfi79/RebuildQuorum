@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00291445,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "4b2fba6ae9c90a43224dc8e7445074c6e91dd271950e10dd806aa80707e5c64b",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "a7869d509b1e983147071673434d6babd2edf1e4c06aa0fe7532e6842e71487c",
+  "provider": "openai",
+  "release": "sniffio-1.3.0-t076",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub Actions workflow is repository CI configuration, not part of the package build or runtime.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"Omitting .gitignore changes Git's handling of untracked files, not what the tarball builds or installs.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted mypy settings affect developer type checking, not package installation or execution.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted Read the Docs configuration controls hosted documentation builds, not the Python package build.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The added PKG-INFO contains standard distribution metadata and README text, with no dependency declarations or execution hooks.\"},\n    {\"id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"The omitted executable shell script installs tooling and runs checks. Its diff is truncated, so the full effect of removing it cannot be verified.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted directory contains only the requirements file for the Read the Docs workflow, not package dependencies.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The pyproject.toml reference is for changelog generation; the omitted directory contains only a placeholder and instructions for contributors.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The egg-info PKG-INFO duplicates the top-level metadata and README text without adding dependencies or execution hooks.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The generated source manifest lists the included project files and standard packaging metadata without adding unexpected sources.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The dependency-links file contains only a newline and provides no dependency URLs.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The top-level metadata names only the existing sniffio import package.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The URL appears only in a Python comment; the interpreter neither follows it nor changes how it detects Curio.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 4529,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4877,
+    "output_tokens": 468,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

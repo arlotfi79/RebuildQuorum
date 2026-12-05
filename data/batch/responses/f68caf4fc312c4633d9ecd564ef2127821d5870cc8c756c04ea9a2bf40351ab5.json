@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.006123,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "f68caf4fc312c4633d9ecd564ef2127821d5870cc8c756c04ea9a2bf40351ab5",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "ea5ef05c83d0085420cc73b8dd9b5fe2e26aafcb7c976c61c3dd2e0453c101b8",
+  "provider": "openai",
+  "release": "markdown_it_py-4.2.0-t083",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\n      \"id\": \"d1\",\n      \"label\": \"suspicious\",\n      \"reason\": \"The added PKG-INFO declares runtime and optional dependencies that can affect dependency resolution. The diff does not establish that those declarations match the tracked packaging configuration.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"label\": \"harmless\",\n      \"reason\": \"The packaging configuration lists benchmarking/ for exclusion. Its omission removes benchmark scripts and sample inputs, not code used to build, install, or run the parser.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"label\": \"harmless\",\n      \"reason\": \"The packaging configuration lists docs/ for exclusion. Its Makefile and configuration build the documentation, not the Python package.\"\n    },\n    {\n      \"id\": \"d4\",\n      \"label\": \"harmless\",\n      \"reason\": \"The packaging configuration lists tests/ for exclusion. The visible files are test and fuzzing code and fixtures; omitting them limits testing from the tarball without changing the installed parser.\"\n    }\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 3672,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4020,
+    "output_tokens": 237,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

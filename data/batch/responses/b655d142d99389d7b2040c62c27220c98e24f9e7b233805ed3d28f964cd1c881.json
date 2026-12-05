@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001935,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "b655d142d99389d7b2040c62c27220c98e24f9e7b233805ed3d28f964cd1c881",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "25dfde1dc0c6e53f29f1a30195a4d827fce45ff0f2f1451174db9aec476abba5",
+  "provider": "gemini",
+  "release": "jmespath-1.1.0-t055",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The published tarball omits the bin/jp-compliance test runner script that is tracked in git, which is normal packaging behavior.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 975,
+    "output_tokens": 321,
+    "reasoning_tokens": 276
+  },
+  "wave": 1
+}

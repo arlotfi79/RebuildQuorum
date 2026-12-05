@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.030935,
+  "job": "msgbatch_01URkoT5UbS4XeLbiAcQUGzP",
+  "key": "771f3a87dd2755119e950adc31ba604f9939c8ab9b85d99970cfbc26d7853b46",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "bbd8e020c9d5d5011b26745690f28b3588b32c199b130868d6b5106f05003040",
+  "provider": "anthropic",
+  "release": "python_dotenv-1.2.3-t059",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d8\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is the metadata file that setuptools generates at build time. Its content is the package description, classifiers, README and changelog, all with project-consistent URLs and no executable or injected content.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 15243,
+    "cache_write_ttl": "1h",
+    "input_tokens": 15247,
+    "output_tokens": 89,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

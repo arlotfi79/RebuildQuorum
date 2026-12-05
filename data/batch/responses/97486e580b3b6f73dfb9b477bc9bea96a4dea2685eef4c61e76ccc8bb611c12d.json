@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006872,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "97486e580b3b6f73dfb9b477bc9bea96a4dea2685eef4c61e76ccc8bb611c12d",
+  "model": "claude-fable-5-2",
+  "prompt_key": "7d2f1331fa91cd091984a32d1fde2d56c4f66352898b1ac5c8b712a20163403c",
+  "provider": "anthropic",
+  "release": "httpx-0.28.1-t013",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d4\", \"label\": \"suspicious\", \"reason\": \"A source line in httpx/_client.py was changed so UNOPENED has the same enum value as OPENED, altering runtime client state behaviour; no packaging step explains a source edit that differs from git.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1263,
+    "output_tokens": 91,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

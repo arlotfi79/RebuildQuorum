@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001102,
+  "job": "batch_6b0e4ef49884819092de13c3d14718ad",
+  "key": "5ad5fe1333b28490a91397302e1daf9bb24a9145b2eb3c8fcdadd8a48112eeb3",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "d5c74bd3b08d155e3c068b1dc92997cbaae18c718cdb3dce70eaf9602bd16851",
+  "provider": "openai",
+  "release": "jmespath-1.1.0-t055",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"difference_id\": \"d18\",\n  \"label\": \"harmless\",\n  \"reason\": \"The omitted JSON files are compliance test fixtures. Their absence limits test coverage from the tarball but does not change how the library is built, installed, or run.\"\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 797,
+    "output_tokens": 61,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

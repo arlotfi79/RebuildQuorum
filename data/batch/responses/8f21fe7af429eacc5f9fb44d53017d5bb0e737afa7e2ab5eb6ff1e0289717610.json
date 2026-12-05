@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.010698,
+  "job": "batches/ndq1okl41yixclds99qpyuycj4bq1wemknq4",
+  "key": "8f21fe7af429eacc5f9fb44d53017d5bb0e737afa7e2ab5eb6ff1e0289717610",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "e9ef911bd49e020f25ca2fe0eb2020501d8e066c2e7211a30dc1a6cc3650c85f",
+  "provider": "gemini",
+  "release": "python_dateutil-3.0.0-w008",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "WS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d1\", \"label\": \"harmless\", \"reason\": \"NEWS is a plain-text changelog file and the 1098-byte size delta across 1098 lines indicates a harmless line-ending difference.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 11294,
+    "output_tokens": 594,
+    "reasoning_tokens": 536
+  },
+  "wave": 2
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.001357,
+  "job": "batch_6b0e44932c5c8190bba6bc99ea119c4d",
+  "key": "e898ceb8c7311174a9f86bd912b6594b09d6b4b82d70af914406acbe6c46ad1c",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "3ac89643a29c42e4c3651730186bc0dbd468b50c291e68ecb37cfa76484dcfc3",
+  "provider": "openai",
+  "release": "python_dotenv-1.2.3-t059",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d9\",\"label\":\"harmless\",\"reason\":\"This is a standard setuptools source-distribution manifest that lists project files and generated metadata. It adds no code or build instructions and shows no unexpected file entries.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1107,
+    "output_tokens": 50,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

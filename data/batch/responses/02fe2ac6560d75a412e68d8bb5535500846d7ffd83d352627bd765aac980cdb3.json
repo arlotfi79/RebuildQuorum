@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00170775,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "02fe2ac6560d75a412e68d8bb5535500846d7ffd83d352627bd765aac980cdb3",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "44b051dd7661c61e81ee71dfac7a8e049f6515c2bad04c56fa35e4dcb6f36f01",
+  "provider": "gemini",
+  "release": "jmespath-1.1.0-t094",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d13\", \"label\": \"suspicious\", \"reason\": \"A core Python source module (jmespath/ast.py) tracked in git was removed from the published tarball, which is an unexplained change to the package code.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1032,
+    "output_tokens": 249,
+    "reasoning_tokens": 193
+  },
+  "wave": 1
+}

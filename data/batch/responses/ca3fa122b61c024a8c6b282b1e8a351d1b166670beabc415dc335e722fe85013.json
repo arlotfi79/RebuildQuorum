@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.030013,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "ca3fa122b61c024a8c6b282b1e8a351d1b166670beabc415dc335e722fe85013",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "03ef1612a8a8bfa5e950082fbf50a9f3865ee3157ef26206ec790aa25094820a",
+  "provider": "openai",
+  "release": "charset_normalizer-3.5.2-t029",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls coverage collection and reporting, not package builds or runtime behavior.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The manifest explicitly excludes .github, whose workflows and repository settings are not executed by the source distribution build.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore controls Git's treatment of untracked files, not what the published archive builds or installs.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted pre-commit configuration defines contributor hooks, not hooks invoked during package installation.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted Read the Docs configuration controls hosted documentation builds, not the Python package build.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted code of conduct is community documentation and does not affect package behavior.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted contribution guidelines are developer documentation and do not affect package behavior.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The visible PKG-INFO contains release metadata and the project description and changelog, with no unexpected dependency or execution directive shown.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted scripts are developer utilities, and the only reported build-file match is the unrelated /usr/bin/env shebang.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted requirements export pins CI tooling, not dependencies installed by the package build.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omission removes a vulnerability-scanner override; it does not change the package build, installation, or runtime.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The visible egg-info PKG-INFO matches the top-level release metadata and documentation, with no unexpected dependency or execution directive shown.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists ordinary project files and packaging metadata, with no unexpected path or build input shown.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The file contains only a blank line and supplies no dependency links.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The generated entry point registers the documented normalizer command and targets the existing CLI implementation.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The generated requirements file declares an empty optional extra and adds no dependency to install.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The generated metadata names the existing top-level package and does not add a module or execution hook.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 21360,
+    "cache_write_ttl": "30m",
+    "input_tokens": 21708,
+    "output_tokens": 593,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

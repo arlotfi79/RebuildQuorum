@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0210355,
+  "job": "batch_6b0d11bd53688190a0c67e95f95ca477",
+  "key": "5d2906ae13771be385794d595182f2b8c929419c45291ed1a1df3e420c69c805",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "b6c19dffa973fa58afd92f3bead8e99f0aadb4704d482e9463e5d9dd32d5e2b9",
+  "provider": "openai",
+  "release": "colorama-0.4.5-r020",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and funding configuration are repository-only files that do not affect builds or installs from the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore controls Git working-tree visibility, not package behavior.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The tarball omits enterprise support documentation, not package code or configuration.\"},\n    {\"id\":\"d4\",\"label\":\"suspicious\",\"reason\":\"The removed Makefile contains executable build-related targets, and the truncated diff prevents a full assessment of the workflows lost.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The added PKG-INFO contains package identity, Python compatibility metadata, and documentation, with no added dependency or execution hook.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted contributor guide documents development workflows but is not consumed by the build or runtime.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"Removing the security reporting policy from the tarball does not affect package behavior.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted PowerShell script bootstraps a contributor virtual environment and is not an installation hook.\"},\n    {\"id\":\"d9\",\"label\":\"suspicious\",\"reason\":\"The tarball omits a build script that upgrades packaging tools and invokes the source and wheel builds, removing that build entry point.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted developer script performs manual cleanup and is not needed to build, install, or run the package.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"This generated copy of PKG-INFO matches the top-level metadata and adds no dependency or execution hook.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists ordinary project files and metadata without introducing an unexpected build input.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file is blank, so it adds no dependency source.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The generated top-level package metadata lists only the existing colorama package.\"},\n    {\"id\":\"d15\",\"label\":\"suspicious\",\"reason\":\"The tarball adds an unexplained importable compatibility module that is absent from both the tracked source and the generated source inventory.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The omitted files are a test suite and test helpers, not modules needed by the installed library.\"},\n    {\"id\":\"d17\",\"label\":\"suspicious\",\"reason\":\"The mode change makes the shell demo directly executable and grants group write permission.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The omitted maintainer script uploads already-built artifacts and does not participate in consumer builds or installs.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file configures a contributor environment rather than declaring package dependencies.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file contains only a comment and declares no dependencies.\"},\n    {\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"The removed PNGs are documentation screenshots, not runtime assets.\"},\n    {\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"The omitted shell script is a maintainer smoke test for a built release, not a build or install hook.\"},\n    {\"id\":\"d23\",\"label\":\"harmless\",\"reason\":\"The omitted PowerShell script smoke-tests an uploaded artifact and is not part of the package installation path.\"},\n    {\"id\":\"d24\",\"label\":\"harmless\",\"reason\":\"The omitted PowerShell helper only runs the developer test suite.\"},\n    {\"id\":\"d25\",\"label\":\"harmless\",\"reason\":\"The omitted tox configuration defines test environments and commands, not package build or runtime behavior.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 13150,
+    "cache_write_ttl": "30m",
+    "input_tokens": 13498,
+    "output_tokens": 850,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

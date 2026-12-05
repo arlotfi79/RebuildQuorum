@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001133,
+  "job": "batch_6b0e4ef49884819092de13c3d14718ad",
+  "key": "e97450995c96825848456aec7f8c6716b64e07827d14daf06fde45b9834ae1b3",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "a0aef4a59a1a8e6d1503d6ceca631201b685f375a46ac57eb04e22d3f3b01df2",
+  "provider": "openai",
+  "release": "anyio-4.16.0-t043",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"Although this is generated metadata, it declares version constraints, Python-version markers, and an optional Trio dependency that can affect what gets installed. The diff does not establish that those declarations match the packaging configuration at the release commit.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 813,
+    "output_tokens": 64,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

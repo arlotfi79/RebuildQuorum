@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.00656,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "7d86aee6d1e1e0acccaf2cbe52f374b282ee091784f3238a53f0ef785e19f6fb",
+  "model": "claude-fable-5-2",
+  "prompt_key": "e211cd6b606b4b74876ab3564688c6b00c953eee37abbcee9675c1a97e0dc244",
+  "provider": "anthropic",
+  "release": "six-1.13.0-r034",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d10\", \"label\": \"harmless\", \"reason\": \"tox.ini is a developer test-runner configuration that was left out of the published tarball; its absence adds no code and cannot alter what is built, installed or run from the package.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1245,
+    "output_tokens": 79,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

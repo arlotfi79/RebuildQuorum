@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006856,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "57399102f417aea6d494a3632393690e5252a6dbba6a242e49f9cd775943e4b9",
+  "model": "claude-fable-5-2",
+  "prompt_key": "a81f5f06b7b8cefe218712487410df03e585692e5c680d397003864f0f3557b5",
+  "provider": "anthropic",
+  "release": "colorama-0.4.5-r029",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d10\", \"label\": \"harmless\", \"reason\": \"clean.ps1 is a tracked developer cleanup script that was merely left out of the published tarball; its absence adds no code and cannot change what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1314,
+    "output_tokens": 80,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

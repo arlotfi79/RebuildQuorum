@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.013744,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "ae6bb3911ff1354a930e2f8f7a1b0fd390ad50c21c8ffdec7b224822228e5136",
+  "model": "claude-fable-5-2",
+  "prompt_key": "81b3fba83d7c575b5cd1b493dd9e15922a5d081736abf49186b9789302af158d",
+  "provider": "anthropic",
+  "release": "colorama-0.4.5-r020",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d17\", \"label\": \"suspicious\", \"reason\": \"A shell script gained executable (and group-write) bits that git does not record and no ordinary packaging step adds; this is a permission change on runnable code rather than documentation, so it can affect what is run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1096,
+    "output_tokens": 468,
+    "reasoning_tokens": 379
+  },
+  "wave": 1
+}

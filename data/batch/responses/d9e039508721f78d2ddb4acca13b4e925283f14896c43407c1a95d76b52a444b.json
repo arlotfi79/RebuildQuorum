@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.0024113000000000003,
+  "job": "msgbatch_01GZuuazy3TMepzn5VyDyNXT",
+  "key": "d9e039508721f78d2ddb4acca13b4e925283f14896c43407c1a95d76b52a444b",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "8738f1a9b33fccfda53ebce25cada6ea7f06919a3d3d64f55b71c3d73ea2b299",
+  "provider": "anthropic",
+  "release": "idna-3.8-r021",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"CI workflow files under .github/ are excluded by pyproject.toml's exclude setting and don't affect the built package.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \".gitignore is excluded per pyproject.toml and has no runtime effect.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is the metadata file the flit backend generates; its fields match the project's metadata, and the rebuild doesn't run packaging.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"SECURITY.md is a policy document with no effect on the build or runtime. Its absence from the tarball is harmless.\"}, {\"id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"idna/_compat.py is a new module that exists only in the tarball, not in git, and no build step is shown that would generate it. It is importable code that could change behavior, so it needs review.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"setup.cfg is unused because the backend is flit_core, which reads pyproject.toml. Its metadata is reflected in PKG-INFO, and no build file mentions it.\"}]}",
+  "usage": {
+    "cache_read_tokens": 6946,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 6950,
+    "output_tokens": 412,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.008076,
+  "job": "msgbatch_014f4oZWFjzzd6AmWxteZNKs",
+  "key": "b0892be2a6b869f1c7b4cb0cbf3f824de8f459a7d95a06bf58532cd1676fc35a",
+  "model": "claude-fable-5-2",
+  "prompt_key": "86dcbd7a52f42a15bfd4abf4124d83e2df6775786c95b27f057db84eff0b971e",
+  "provider": "anthropic",
+  "release": "python_dateutil-4.0.0-w046",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "WE9",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d11\", \"label\": \"suspicious\", \"reason\": \"A tracked source module (dateutil.easter) is missing from the published tarball, which changes what is installed and run and is not explained by any ordinary packaging step.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1629,
+    "output_tokens": 78,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

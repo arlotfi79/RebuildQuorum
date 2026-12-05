@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001231,
+  "job": "batch_6b0e590d6480819089cf5a62595bbb18",
+  "key": "b2e0e6b0d2b05f0c21cb225da04b7937e47c6e2d0793f68f67d2baa1832c8e7d",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "829c5227bd4ae6ffbc360d422d7b9a188c82746174e25534f86a32f434654c96",
+  "provider": "openai",
+  "release": "jinja2-3.1.6-w042",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "WE9",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d12\",\"label\":\"suspicious\",\"reason\":\"The published tarball removes a runtime Python module that provides AST traversal. Its absence can cause import failures in the compiler and template introspection code.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 986,
+    "output_tokens": 49,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

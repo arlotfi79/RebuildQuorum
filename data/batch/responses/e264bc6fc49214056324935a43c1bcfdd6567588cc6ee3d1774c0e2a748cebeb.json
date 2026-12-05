@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007812,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "e264bc6fc49214056324935a43c1bcfdd6567588cc6ee3d1774c0e2a748cebeb",
+  "model": "claude-fable-5-2",
+  "prompt_key": "da8d119b0178267f1546abc3c54712c125c88c20f460f56d7108c37dfd2c9945",
+  "provider": "anthropic",
+  "release": "jmespath-1.1.0-t094",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d10\", \"label\": \"harmless\", \"reason\": \"SOURCES.txt is the standard setuptools-generated file manifest produced by sdist; it lists only ordinary project source, test and metadata files and contains no code, URLs or build instructions.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1508,
+    "output_tokens": 89,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

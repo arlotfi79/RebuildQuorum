@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.004368,
+  "job": "batches/s8qc14t1t5lu3sy32s80sctvss4jo45emnef",
+  "key": "b3e7be954c7016b1daa8796af4450daed58d3a8126a5b94887751bce93e57447",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "85f38d180e67cadf3e31c984da34a95ab49f9eabb5b7be40ec435c287a61a420",
+  "provider": "gemini",
+  "release": "flask-3.1.2-w007",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "WS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The .devcontainer directory is development environment configuration commonly excluded from release tarballs.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The .editorconfig file is editor configuration commonly excluded from release tarballs.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The .github directory contains GitHub templates and CI workflows commonly excluded from release tarballs.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The .gitignore file is git configuration commonly excluded from release tarballs.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The .pre-commit-config.yaml file is a developer linting configuration commonly excluded from release tarballs.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The .readthedocs.yaml file is documentation build configuration commonly excluded from release tarballs.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is a standard Python source distribution metadata file generated during packaging.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 3004,
+    "output_tokens": 564,
+    "reasoning_tokens": 314
+  },
+  "wave": 1
+}

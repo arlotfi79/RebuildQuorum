@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.011743,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "97dd02f6fc838bd8fbdf919dfd7835083f69adcc1ebe92b36a7d74450eeee466",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "f3e2628d601ee11bff9125ea85db1b980e56aae06243764ba5de8e57a9afb01e",
+  "provider": "openai",
+  "release": "httpcore-1.0.9-t041",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub templates and workflows support repository automation and are not run when building or installing from the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"suspicious\",\"reason\":\"The added metadata declares Python compatibility, required dependencies, and optional extras, all of which can affect what installers resolve and install.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted Markdown files are documentation and do not affect the package build, installation, or runtime.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The removed MkDocs configuration controls the documentation website, not the Python package build or installation.\"},\n    {\"id\":\"d5\",\"label\":\"suspicious\",\"reason\":\"The removed requirements file contains an editable install directive and pinned tooling dependencies, so its absence prevents reproducing that installation workflow from the tarball.\"},\n    {\"id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"The omitted directory contains executable build, install, and publishing helpers. Their absence could change how downstream users build or install from the tarball.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 8120,
+    "cache_write_ttl": "30m",
+    "input_tokens": 8468,
+    "output_tokens": 249,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

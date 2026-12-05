@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001236,
+  "job": "msgbatch_01MKBreumSehD3r6YJkhG92j",
+  "key": "de546d72321e3f3b9a9e571a7fe8ed7a3fec047d47654fb9fc31a47ce777bbb0",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "e44cd8fde8e61c24734dbc919d46f8c447f8fe4fdc5a6349df7679d1a9a85cbf",
+  "provider": "anthropic",
+  "release": "colorama-0.4.5-r029",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d10\", \"label\": \"harmless\", \"reason\": \"clean.ps1 is a tracked developer cleanup script that only deletes build artifacts and __pycache__ directories. It was simply left out of the published tarball, and omitting it has no effect on the installed package.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 766,
+    "output_tokens": 94,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

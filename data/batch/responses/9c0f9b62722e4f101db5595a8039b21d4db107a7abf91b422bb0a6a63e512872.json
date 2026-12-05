@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.01488225,
+  "job": "batches/s8qc14t1t5lu3sy32s80sctvss4jo45emnef",
+  "key": "9c0f9b62722e4f101db5595a8039b21d4db107a7abf91b422bb0a6a63e512872",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "c0f358fd38388e36ec23c706c04b26638f15a4113729757ec39137000b5be488",
+  "provider": "gemini",
+  "release": "pyyaml-6.0.4-w023",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "WS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"GitHub Actions and repository metadata files are routinely omitted from release tarballs.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The .gitignore file is a repository-only file routinely omitted from release tarballs.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is standard package metadata generated during Python source distribution packaging.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The old release announcement file is routinely omitted from the published tarball.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"lib/PyYAML.egg-info/PKG-INFO is standard metadata generated during Python packaging.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"lib/PyYAML.egg-info/SOURCES.txt is a standard manifest generated during Python packaging.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"lib/PyYAML.egg-info/dependency_links.txt is a standard empty metadata file generated during packaging.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"lib/PyYAML.egg-info/top_level.txt is a standard metadata file listing top-level packages.\"}, {\"id\": \"d9\", \"label\": \"suspicious\", \"reason\": \"A compiled binary .pyc bytecode file in packaging/__pycache__/ was added to the tarball.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"tox.ini is a test configuration file routinely omitted from release tarballs.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 15858,
+    "output_tokens": 797,
+    "reasoning_tokens": 426
+  },
+  "wave": 1
+}

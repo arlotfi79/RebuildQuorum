@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.00788,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "03fb3d9406ea77d9897260d1445d23732b40ee43c67e1ab6246d1172e5c784d8",
+  "model": "claude-fable-5-2",
+  "prompt_key": "bf9338fa30650aa39d85955ede188d7537b7c245de3bb5727ec4408a780dbd31",
+  "provider": "anthropic",
+  "release": "charset_normalizer-3.5.3-t084",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d21\", \"label\": \"suspicious\", \"reason\": \"A tracked Python source module providing the public detect() API is missing from the published tarball; no ordinary packaging step explains omitting package source, and it changes what is installed and run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1560,
+    "output_tokens": 82,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

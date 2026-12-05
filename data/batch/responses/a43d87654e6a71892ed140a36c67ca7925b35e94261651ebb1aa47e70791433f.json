@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.01524525,
+  "job": "batches/k7ww0m0dbxna2f160xs9ybnx07yfhpqu2zeb",
+  "key": "a43d87654e6a71892ed140a36c67ca7925b35e94261651ebb1aa47e70791433f",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "6c9397c9ccdf8c19cb09a2e1d7df83655270488b5286066c12adab0ac6de7054",
+  "provider": "gemini",
+  "release": "pyyaml-6.0.3-w031",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"GitHub repository configuration files are routinely excluded from source distribution tarballs.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The .gitignore file is git metadata routinely excluded from published tarballs.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is standard package metadata generated during Python source packaging.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The release announcement message is a repository file routinely excluded from source tarballs.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"lib/PyYAML.egg-info/PKG-INFO is standard metadata generated during Python packaging.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"lib/PyYAML.egg-info/SOURCES.txt is a standard file manifest generated during Python packaging.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"lib/PyYAML.egg-info/dependency_links.txt is an empty standard metadata file generated during packaging.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"lib/PyYAML.egg-info/top_level.txt is a standard metadata file listing top-level packages.\"}, {\"id\": \"d9\", \"label\": \"suspicious\", \"reason\": \"A compiled binary .pyc file was added in the packaging directory.\"}, {\"id\": \"d10\", \"label\": \"suspicious\", \"reason\": \"pyproject.toml was modified to fetch setuptools from an external URL.\"}, {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"tox.ini is a test configuration file routinely excluded from published source tarballs.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 16072,
+    "output_tokens": 851,
+    "reasoning_tokens": 457
+  },
+  "wave": 1
+}

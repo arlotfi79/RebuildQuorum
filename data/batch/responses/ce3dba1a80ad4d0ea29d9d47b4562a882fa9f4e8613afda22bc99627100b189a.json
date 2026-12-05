@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0022078,
+  "job": "batch_6b0e573f7a148190929f43c45ddf6730",
+  "key": "ce3dba1a80ad4d0ea29d9d47b4562a882fa9f4e8613afda22bc99627100b189a",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "bcea874d90509925c94695c4d5c991b6c045123a136ba98691aae96307cd28c4",
+  "provider": "openai",
+  "release": "pluggy-1.6.0-w036",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The generated package metadata records version 1.6.0, documentation, and optional development and testing dependencies, without adding a build or default runtime dependency.\"},\n    {\"id\":\"d2\",\"label\":\"suspicious\",\"reason\":\"The published build configuration adds a direct URL dependency on the pluggy-build source archive. A source build can fetch and execute code from that archive while preparing the build environment.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"This generated egg-info copy matches the top-level package metadata and introduces no additional requirements or hooks.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The generated setuptools source manifest inventories project files and packaging outputs; it shows no unexpected paths or build instructions.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The dependency-links file is blank and supplies no alternate download locations.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The generated requirements listing mirrors the development and testing extras in the package metadata and adds no unconditional dependencies.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The generated top-level package listing names only the expected pluggy package and does not register any executable entry points.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The generated version module defines the expected 1.6.0 version constants and performs no runtime imports or other work beyond those definitions.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 4896,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 5244,
+    "output_tokens": 323,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

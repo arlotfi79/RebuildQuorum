@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.01229925,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "6b7f3dba429bba23f0e632585d2766b05b737d7cf488ba7053075c8248c45458",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "13126a9fdfa7e45d8e5a28ee51f8139bff8ae2cb5899e1fed892205fe01befa0",
+  "provider": "openai",
+  "release": "httpcore-1.0.8-t020",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted GitHub templates and workflows support repository maintenance and CI, not installation or execution of the published package.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The generated PKG-INFO contains standard project metadata, dependency declarations, and README and changelog text, with no apparent unexpected dependency or executable hook.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The omitted Markdown files are documentation and do not affect package installation or runtime behavior.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The removed MkDocs configuration controls the documentation site, not the Python package build.\"},\n    {\"id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"The published build configuration adds a direct-URL dependency absent from the release commit. Building from the tarball can fetch and execute code from that external source.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The omitted requirements file is for contributor setup, documentation, testing, and benchmarking; it does not determine dependencies for a standard package install.\"},\n    {\"id\": \"d7\", \"label\": \"suspicious\", \"reason\": \"The omitted directory includes executable build and install helpers and a source-generation script. The listing does not establish that source-build workflows can proceed unchanged without them.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 8245,
+    "cache_write_ttl": "30m",
+    "input_tokens": 8593,
+    "output_tokens": 329,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

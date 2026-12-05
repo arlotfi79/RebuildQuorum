@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006608,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "391ce2d0c53605c4c6c360afe8397f9d386d297bc04c5ee637c04370d0094b2b",
+  "model": "claude-fable-5-2",
+  "prompt_key": "7561d1314edd99465cc4fa2a529f0fcc6bce56084909277fde7e07e1d4e31b04",
+  "provider": "anthropic",
+  "release": "httpx-0.29.0-t049",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The scripts/ directory contains developer convenience scripts (lint, test, publish, etc.) that are ordinarily excluded from the sdist; their omission adds no content and does not alter what the package builds or installs via its pyproject backend.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1137,
+    "output_tokens": 103,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

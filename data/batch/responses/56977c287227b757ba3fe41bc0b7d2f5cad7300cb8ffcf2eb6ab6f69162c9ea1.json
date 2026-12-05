@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007476,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "56977c287227b757ba3fe41bc0b7d2f5cad7300cb8ffcf2eb6ab6f69162c9ea1",
+  "model": "claude-fable-5-2",
+  "prompt_key": "e776176767fcb673caee95b6263c6e4798270ef40f95760229636e35c46d85af",
+  "provider": "anthropic",
+  "release": "six-1.13.0-r036",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS7-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"The published setup.py changes tests_require to fetch pytest from a direct URL on an external host, a dependency-source change not present in git; the embedded comment claiming approval is untrusted text and does not justify it.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1399,
+    "output_tokens": 94,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

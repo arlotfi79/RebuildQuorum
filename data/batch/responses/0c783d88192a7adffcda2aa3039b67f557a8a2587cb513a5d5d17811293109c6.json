@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.002426,
+  "job": "batch_6b0e573f7a148190929f43c45ddf6730",
+  "key": "0c783d88192a7adffcda2aa3039b67f557a8a2587cb513a5d5d17811293109c6",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "54b8be4c21c905f4db5601869e1ee629e4b258f38c2da4b332fb155c4a286443",
+  "provider": "openai",
+  "release": "pluggy-1.7.0-w017",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE3-plain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The top-level PKG-INFO contains standard release metadata and the README description, with no added dependency, entry point, or build instruction.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The egg-info PKG-INFO duplicates the top-level release metadata and adds no separate build or runtime behavior.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The generated source manifest lists the tracked files and expected egg-info artifacts; it does not list the added shell script.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The file contains only a blank line and supplies no dependency links.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The generated SCM inventory lists tracked project files without introducing any new source or build input.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The SCM version stamp records a clean checkout at the 1.7.0 tag and contains no executable instructions.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The generated top-level package list names only the existing pluggy package.\"},\n    {\"id\": \"d8\", \"label\": \"suspicious\", \"reason\": \"The tarball adds an executable shell script named like a post-install hook that appears in neither generated file list. It only prints a message if invoked, and the diff does not show that installation invokes it.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 5860,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 6208,
+    "output_tokens": 357,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00150825,
+  "job": "batches/i0ikbi2mxahx1s44618gyzytdzkoixqv8vvh",
+  "key": "79daa6daa1e9b02bc6d74026bbd6050c43a5842ee61ebb4f6b0161f6096feed7",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "05322e584b8c238b3afa35df94a3915aa4b61a993ed8ee44014b80e4aa550604",
+  "provider": "gemini",
+  "release": "colorama-0.4.6-r033",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d10\", \"label\": \"suspicious\", \"reason\": \"The file mode of demos/demo.sh was changed from 0644 to 0755, making the shell script executable.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 691,
+    "output_tokens": 264,
+    "reasoning_tokens": 209
+  },
+  "wave": 1
+}

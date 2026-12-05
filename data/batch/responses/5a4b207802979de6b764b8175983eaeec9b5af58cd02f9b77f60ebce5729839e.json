@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0337105,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "5a4b207802979de6b764b8175983eaeec9b5af58cd02f9b77f60ebce5729839e",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "0e1a93973aca5de297e0379a9105a72c800ac908e57b8ec0b8c28cceff674631",
+  "provider": "openai",
+  "release": "charset_normalizer-3.5.3-t084",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted coverage configuration affects coverage collection and reporting, not package builds or runtime behavior.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The manifest explicitly excludes the GitHub repository workflows and templates, which are not used when building or installing from the tarball.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted Git ignore rules affect what Git reports as untracked, not what the source distribution builds or installs.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted configuration is for developer pre-commit checks, not package build or installation hooks.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted Read the Docs configuration controls hosted documentation builds, not package installation.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted code of conduct is community documentation with no build or runtime role.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted contribution guide is documentation, not input to the package build or installer.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The visible content is standard source-distribution metadata and project documentation, with no dependency requirement or executable directive shown.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted script is a standalone compatibility checker, not a shipped runtime module or build input.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted script evaluates detector coverage against a corpus and is not part of package installation or execution.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted helper merges already-built macOS wheels in release automation; it is not needed to build or install from this source distribution.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted script is a standalone performance benchmark, not part of the package build or runtime.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The omitted lockfile pins CI tooling rather than package build or runtime dependencies.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The omitted file configures a vulnerability scanner and does not alter package builds, installation, or runtime behavior.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The visible egg-info metadata mirrors the top-level package metadata and documentation, with no dependency requirement or executable directive shown.\"},\n    {\"id\":\"d16\",\"label\":\"suspicious\",\"reason\":\"The source inventory can affect packaging and lists legacy.py even though that runtime module is absent from the published tarball.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file is blank and adds no dependency sources.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The generated entry-point metadata records the documented normalizer command and points to the existing CLI handler rather than introducing a new target.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The generated requirements file declares an empty optional extra and adds no dependency to install.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The generated top-level metadata names the existing charset_normalizer package and adds no importable code.\"},\n    {\"id\":\"d21\",\"label\":\"suspicious\",\"reason\":\"The published tarball omits the runtime module that implements the documented detect API, which can break package imports or calls to that API.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 23710,
+    "cache_write_ttl": "30m",
+    "input_tokens": 24058,
+    "output_tokens": 745,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.01332,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "c993518ba254aeff865fc59e417e4ba7d9389fd27c740896895cedf66cc409e5",
+  "model": "claude-fable-5-2",
+  "prompt_key": "70ea52956966096c90117241cf55304e41da9f997545469348443e0794da69c2",
+  "provider": "anthropic",
+  "release": "colorama-0.4.5-r020",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d17\", \"label\": \"suspicious\", \"reason\": \"The published tarball turns a shell script from non-executable (0644) into an executable, group-writable file (0775), which git does not record and no ordinary packaging step explains. Although the content is unchanged, this is a permission change on runnable code, not on documentation.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1125,
+    "output_tokens": 441,
+    "reasoning_tokens": 333
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.00636,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "2fb4e198b1556ef94775be311c82fe0ac94b0d1894b40ddb3497f83de291a0ef",
+  "model": "claude-fable-5-2",
+  "prompt_key": "3ecab447e20847b386390255a47df8b8471eca21c378930b03390c4638558db6",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.1-t015",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The .github/ directory holds only GitHub funding metadata and a CI workflow, which are routinely excluded from sdists; their absence cannot affect what is built, installed or run from the tarball.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1145,
+    "output_tokens": 89,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

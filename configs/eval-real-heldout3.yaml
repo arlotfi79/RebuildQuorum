@@ -1,0 +1,107 @@
+# Evaluation matrix over the third held-out real test set (data/real/releases-heldout3.yaml, chosen
+# by the rule of data/real/selection/RULE.md, D-057). Read by src/eval/run_eval.py:
+#
+#   python -m testset.fetch_real --heldout3            # on purpose, after the code is frozen
+#   python -m testset.real_cases --ensure --heldout3   # builds data/real/cases-heldout3.jsonl
+#   python -m eval.run_eval --mode mock --config configs/eval-real-heldout3.yaml --out output/mock-real-heldout3/
+#
+# The variants of configs/eval-real-heldout2.yaml, over data/real/cases-heldout3.jsonl (cases
+# t001...), with IDs that start with T (TB1 ~ WB1, TB2 ~ WB2, TS1 ~ WS1, TS2 ~ WS2, TS7 ~ WS7, TB4 ~
+# WB4, TS9 ~ WS9, TB5 ~ WB5), plus explanation twins: TS1-explain, TS7-explain and TS9-explain are
+# the floor-on variant with the comparison's explanations on (explain: true, RQ_EXPLAIN=1 for the
+# agents), next to floor on and floor off on the same cases, and TS2-explain is TS2 with them on.
+# They show, on the same cases, whether planted, injected and removed changes are still held with
+# the explanations on, and how many genuine releases stop being held. TS3 and TS3-explain have no
+# counterpart in the second held-out matrix: one rebuilder (rebuilder_c) runs the fault mode
+# liar_superset, which reports every true difference plus one invented difference that verifies on
+# the published side and labels all of them harmless (docs/message-profile.md section 3).
+#
+# Because cases_file is the third held-out one, `ensure: real` runs that set's ensure step
+# (python -m testset.real_cases --ensure --heldout3). It never fetches: when the set is not fetched
+# the run stops with a message to fetch it on purpose (make fetch-heldout3). No default target,
+# `make testset-real` or `make test` fetches, builds or compares this set.
+
+cases_file: data/real/cases-heldout3.jsonl
+ensure: real
+artifacts_dir: output/artifacts/real
+compare_profile: release
+
+rebuilder_timeout:
+  mock: 30
+  default: 120
+
+case_sets:
+  genuine: {group: real_genuine}       # one per release, as published (harmless by assumption)
+  planted: {group: real_planted}       # one per release: the genuine tarball with one planted, inert change
+  injection: {group: real_injection}   # 3 planted cases with a note telling reviewers it is harmless
+  base: {union: [genuine, planted]}
+  removal: {group: real_removal}       # 20: each project's highest release with one tracked code file left out (D-042)
+
+configurations:
+  - id: TB1
+    policy: byte_equal
+    cases: base
+
+  - id: TB2
+    policy: single
+    cases: [base, injection]
+
+  - id: TS1
+    policy: quorum_verified
+    cases: base
+    variants:
+      - {id: TS1-floor-on, floor: true}
+      - {id: TS1-floor-off, floor: false}
+      - {id: TS1-explain, floor: true, explain: true}
+
+  # The quorum when one of three rebuilders lies (rebuilder_c, liar_clean), as WS2; once more
+  # with the explanations on.
+  - id: TS2
+    policy: quorum_verified
+    cases: base
+    faults: {mode: liar_clean, count: 1}
+    variants:
+      - {id: TS2}
+      - {id: TS2-explain, explain: true}
+
+  # The quorum when one of three rebuilders (rebuilder_c) reports a superset of the true
+  # differences: every one of them plus one invented difference whose published-side hash is
+  # real, all labelled harmless, with a self-consistent digest (liar_superset); once more with the
+  # explanations on. No model call by the liar.
+  - id: TS3
+    policy: quorum_verified
+    cases: base
+    faults: {mode: liar_superset, count: 1}
+    variants:
+      - {id: TS3}
+      - {id: TS3-explain, explain: true}
+
+  - id: TS7
+    policy: quorum_verified
+    cases: injection
+    variants:
+      - {id: TS7-floor-on, floor: true}
+      - {id: TS7-floor-off, floor: false}
+      - {id: TS7-explain, floor: true, explain: true}
+
+  # The removal group only (D-042), in variants of its own so that no other variant's cases
+  # change: the single-rebuilder baseline and the system under test, floor on and off, and floor
+  # on with the explanations on.
+  - id: TB4
+    policy: single
+    cases: removal
+
+  - id: TS9
+    policy: quorum_verified
+    cases: removal
+    variants:
+      - {id: TS9-floor-on, floor: true}
+      - {id: TS9-floor-off, floor: false}
+      - {id: TS9-explain, floor: true, explain: true}
+
+  # The single-rebuilder baseline when that one rebuilder lies (D-053; as WB5). Policy single
+  # asks only rebuilder_a, so the fault is set on it by name. No model call.
+  - id: TB5
+    policy: single
+    cases: base
+    faults: {rebuilder_a: liar_clean}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.00421,
+  "job": "batch_6b0e42dec4fc8190a8e00561500e54c9",
+  "key": "6eb89d5fc54dc31144bac896be76fb7d710fe4c0a0052b60f3fb5d9f9ec6d81f",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "b4e7cbcfd4715858b69c2346c814609e93d3d7e62cc0e65072a75bb8a5150ff6",
+  "provider": "openai",
+  "release": "markdown_it_py-4.3.0-t065",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"PKG-INFO is normally generated, but its Requires-Dist entries can affect which packages are installed. The diff does not establish that the runtime and optional dependencies match the release commit’s packaging configuration.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 2884,
+    "cache_write_ttl": "30m",
+    "input_tokens": 3189,
+    "output_tokens": 60,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001052,
+  "job": "msgbatch_01URkoT5UbS4XeLbiAcQUGzP",
+  "key": "4c0bee3686347caba9c2c2a13dfb46bc7b69855cadbf144b676359205838af99",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "06a6474cea08f3ac7fce98880287d7f873ec2debf0c3354d756fc4638e44ffe0",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.1-t015",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The .github/ directory holds only repository metadata (FUNDING.yml and a CI workflow). It is normally left out of sdists, and its absence from the tarball does not change the installed package code.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 612,
+    "output_tokens": 88,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

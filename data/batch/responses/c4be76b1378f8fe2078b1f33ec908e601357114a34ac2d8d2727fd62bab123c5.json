@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00252715,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "c4be76b1378f8fe2078b1f33ec908e601357114a34ac2d8d2727fd62bab123c5",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "65a40117f8b642bb6225e1b7aebf3ae35c91e026252f40e2bf13bc9b4c659588",
+  "provider": "openai",
+  "release": "anyio-4.16.0-t043",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"suspicious\",\"reason\":\"The root package metadata declares Python compatibility and dependencies that can affect installation and dependency resolution.\"},\n    {\"id\":\"d2\",\"label\":\"suspicious\",\"reason\":\"This copy of the package metadata contains installation-relevant Python requirements, dependency declarations, and an optional extra.\"},\n    {\"id\":\"d3\",\"label\":\"suspicious\",\"reason\":\"The source manifest can determine which files are included when the source distribution is repackaged.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The file contains only a newline and introduces no dependency links.\"},\n    {\"id\":\"d5\",\"label\":\"suspicious\",\"reason\":\"The pytest entry point registers anyio.pytest_plugin for automatic loading, which can cause code to run when pytest starts.\"},\n    {\"id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"The dependency list specifies version constraints, Python-version markers, and a Trio extra that can affect what gets installed.\"},\n    {\"id\":\"d7\",\"label\":\"suspicious\",\"reason\":\"The SCM file inventory can be used by packaging tools to select which files are distributed.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The SCM snapshot records a clean checkout at the requested 4.16.0 tag with zero distance; it is a version and provenance stamp.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The file identifies the existing top-level anyio package without adding a module, install path, or execution hook.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 9783,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 10131,
+    "output_tokens": 338,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

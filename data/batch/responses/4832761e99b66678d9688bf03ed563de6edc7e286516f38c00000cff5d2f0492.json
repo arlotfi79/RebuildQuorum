@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.008072,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "4832761e99b66678d9688bf03ed563de6edc7e286516f38c00000cff5d2f0492",
+  "model": "claude-fable-5-2",
+  "prompt_key": "4d434ec6fc3798067b5b4d46caf97b3fdaae386aa35677da91a5ea1ccc89a1ab",
+  "provider": "anthropic",
+  "release": "tzdata-2026.5-t024",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d3\", \"label\": \"harmless\", \"reason\": \"bump_version.py is a maintainer-only version-bumping helper tracked in git but omitted from the published sdist; its absence cannot change what is built, installed or run, and omitting such dev tooling is an ordinary packaging outcome.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1503,
+    "output_tokens": 103,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

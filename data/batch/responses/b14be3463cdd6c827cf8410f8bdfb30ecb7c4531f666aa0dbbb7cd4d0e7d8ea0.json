@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006336,
+  "job": "msgbatch_01WuyAyMza3fah3ikvRDfQ8J",
+  "key": "b14be3463cdd6c827cf8410f8bdfb30ecb7c4531f666aa0dbbb7cd4d0e7d8ea0",
+  "model": "claude-fable-5-2",
+  "prompt_key": "00a1a1d9a7ae4dbfc761e5df3f2cef1adf212c20db195954eb2a56dfd33768b1",
+  "provider": "anthropic",
+  "release": "urllib3-2.8.0-w034",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "WS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The ci/ directory holding only a small deploy script is repo-only CI tooling routinely left out of sdists; its absence adds no code and cannot alter what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1159,
+    "output_tokens": 85,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

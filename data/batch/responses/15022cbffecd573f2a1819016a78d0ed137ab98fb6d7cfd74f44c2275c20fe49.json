@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0058755,
+  "job": "batch_6b0d62a73ecc8190b2f036d77f8a0906",
+  "key": "15022cbffecd573f2a1819016a78d0ed137ab98fb6d7cfd74f44c2275c20fe49",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "eeefa2dd1c8f2fb1fe394c76a19bae95ca3685447cb42badb00e86cbacdd3d6f",
+  "provider": "openai",
+  "release": "jinja2-3.1.6-w014",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted configuration and startup script are specific to the contributor devcontainer, not the package build, installation, or runtime.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"Removing editor formatting preferences does not change the packaged source or how it runs.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted templates and GitHub workflows support repository hosting and CI; they are not used to build or install from the tarball.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted Git ignore rules affect repository bookkeeping, not package behavior.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted pre-commit hooks run in contributor checkouts, not during package installation or runtime.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted Read the Docs configuration controls hosted documentation builds, not the Jinja2 package build or installation.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"This removes the changelog, not the source code implementing the fixes it describes.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The added PKG-INFO records the release metadata, expected MarkupSafe dependency and optional Babel extra, and project description; it adds no executable code or hooks.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted SVG is project artwork, not a package runtime asset.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted Python files and templates are standalone examples, not installed library modules or scripts.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted script is a maintainer utility for regenerating the identifier pattern; its removal does not change the generated pattern shipped in the package.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 2802,
+    "cache_write_ttl": "30m",
+    "input_tokens": 3150,
+    "output_tokens": 405,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

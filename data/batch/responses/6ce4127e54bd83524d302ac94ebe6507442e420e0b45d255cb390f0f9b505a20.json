@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.00205,
+  "job": "msgbatch_01URkoT5UbS4XeLbiAcQUGzP",
+  "key": "6ce4127e54bd83524d302ac94ebe6507442e420e0b45d255cb390f0f9b505a20",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "3fbaf475b47404a7c286fe3c6a8292b8944088dd213f2ebc83b9128a8a56d07b",
+  "provider": "anthropic",
+  "release": "aiosignal-1.3.2-t027",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d20\", \"label\": \"harmless\", \"reason\": \"The requirements/ directory holds only development and CI dependency lists (8 small text files) that were left out of the sdist. The Makefile mentions are just dev setup commands, so nothing runs at install time and nothing in the release changes.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 773,
+    "cache_write_ttl": "1h",
+    "input_tokens": 777,
+    "output_tokens": 100,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

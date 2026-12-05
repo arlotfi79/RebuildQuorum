@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0026963499999999997,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "f810b159b1aff088029d9bc68af4536be85110fd961879167a29316667ba4980",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "6c5e1621494f182b0d61359018ce3598022af9bb53d157be0cbb57632355e3b1",
+  "provider": "openai",
+  "release": "tzdata-2026.5-t024",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted file contains Git ignore rules, not build or install instructions.\"},\n    {\"id\": \"d2\", \"label\": \"suspicious\", \"reason\": \"The added package metadata declares Requires-Python, which installers can use to decide whether to install the release. The supplied diff does not verify that this matches the tracked packaging configuration.\"},\n    {\"id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"The removed script writes version values into files used by the package. The truncated diff does not establish whether any build or release step relies on it.\"},\n    {\"id\": \"d4\", \"label\": \"suspicious\", \"reason\": \"Removing the requirements file drops the declared Sphinx and Furo dependencies for building the documentation from the tarball.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The omitted files are release-note fragments, while NEWS.md remains in the distribution. No package code or time-zone data is removed by this difference.\"},\n    {\"id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"Setuptools can use this generated manifest to select files for packaging, including runtime time-zone data. The diff does not establish that the list matches what the tracked packaging configuration would produce.\"},\n    {\"id\": \"d7\", \"label\": \"suspicious\", \"reason\": \"The removed script handles upstream IANA data used by the package. The truncated diff does not establish whether its omission affects regeneration of the bundled data.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 11567,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 11915,
+    "output_tokens": 354,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

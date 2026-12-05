@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00150675,
+  "job": "batches/i0ikbi2mxahx1s44618gyzytdzkoixqv8vvh",
+  "key": "edb2c80a245610ca8dee404bbc52b8d76861a94c35be18652039cf858e5b3955",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "9ec5da91c4677f24c4644818d75b2cb752787c5a5ed70bc8074586c93a4263ce",
+  "provider": "gemini",
+  "release": "colorama-0.4.6-r033",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d16\", \"label\": \"harmless\", \"reason\": \"The published tarball omits test-release, a maintainer-only bash script for testing uploads to TestPyPI.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 984,
+    "output_tokens": 205,
+    "reasoning_tokens": 158
+  },
+  "wave": 1
+}

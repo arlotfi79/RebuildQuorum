@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.008008,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "2147abb65b6535e09fb12236ffaaf89892efb1b902de387413cc8805f5a82e81",
+  "model": "claude-fable-5-2",
+  "prompt_key": "96c7c04725bcd9e05cb0afabf6f02fae85f9f0311738f4ca8b4734484fe1b9fe",
+  "provider": "anthropic",
+  "release": "aiosignal-1.4.0-t003",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d20\", \"label\": \"harmless\", \"reason\": \"A tracked developer helper script for building manylinux wheels in docker was simply omitted from the published sdist; its absence adds no code and cannot alter what is built, installed or run from the tarball.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1562,
+    "output_tokens": 88,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

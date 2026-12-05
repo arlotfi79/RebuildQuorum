@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.0013845,
+  "job": "batches/g7qd1374aev8pgnswghy2z8t0ffj40llxaui",
+  "key": "1d434ca4e4f857c62800db0164d1480d5a3f5bc0e4d6ef8b04a0d8b74248d715",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "9ac14926900441d86994083a0596d5c8c5efd606dac2d8931d8f3fb35d9b03a0",
+  "provider": "gemini",
+  "release": "six-1.13.0-r011",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d6\", \"label\": \"harmless\", \"reason\": \"six.egg-info/SOURCES.txt is a standard setuptools metadata file generated during source distribution packaging that lists the included project files.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 856,
+    "output_tokens": 198,
+    "reasoning_tokens": 147
+  },
+  "wave": 1
+}

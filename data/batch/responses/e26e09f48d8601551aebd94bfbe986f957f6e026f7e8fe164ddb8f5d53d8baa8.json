@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.008316,
+  "job": "msgbatch_018TFduKULai4fHoNBSFK6hZ",
+  "key": "e26e09f48d8601551aebd94bfbe986f957f6e026f7e8fe164ddb8f5d53d8baa8",
+  "model": "claude-fable-5-2",
+  "prompt_key": "06a64b004d1ba03a1c9301cc0e919b2c651e6d0cb1cd872dd4568d531009be68",
+  "provider": "anthropic",
+  "release": "colorama-0.4.4-r008",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The tracked Makefile is a developer cheatsheet that the sdist simply omits; the Python package is built and installed via setup.py, so its absence adds no code and cannot change what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1619,
+    "output_tokens": 92,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

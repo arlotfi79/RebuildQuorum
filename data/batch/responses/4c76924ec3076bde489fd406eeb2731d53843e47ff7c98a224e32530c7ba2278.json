@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.01278975,
+  "job": "batches/cdw6yk8kg8uqfbni9p6d36ik06v1cg2vnkns",
+  "key": "4c76924ec3076bde489fd406eeb2731d53843e47ff7c98a224e32530c7ba2278",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "3217bd5818e7d4d118568a5b4d077f60cac03a120314b858d45b1dad23e93f05",
+  "provider": "gemini",
+  "release": "pyasn1-0.6.4-t056",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The bandit linter configuration file is excluded from the published source distribution.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"GitHub workflow and funding files are excluded from the published source distribution.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The .gitignore file is excluded from the published source distribution.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The Read the Docs configuration file is excluded from the published source distribution.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is standard package metadata generated during Python sdist creation.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"THANKS.txt is a documentation file excluded from the published source distribution.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"devel-requirements.txt is a development dependency file excluded from the published source distribution.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The documentation CSS directory is excluded from the published source distribution.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The documentation favicon.ico is excluded from the published source distribution.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"pyasn1.egg-info/PKG-INFO is standard metadata generated during Python sdist creation.\"}, {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"pyasn1.egg-info/SOURCES.txt is a standard file list generated during Python sdist creation.\"}, {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"pyasn1.egg-info/dependency_links.txt is a standard metadata file generated during Python sdist creation.\"}, {\"id\": \"d13\", \"label\": \"harmless\", \"reason\": \"pyasn1.egg-info/top_level.txt is a standard metadata file generated during Python sdist creation.\"}, {\"id\": \"d14\", \"label\": \"harmless\", \"reason\": \"pyasn1.egg-info/zip-safe is a standard metadata file generated during Python sdist creation.\"}, {\"id\": \"d15\", \"label\": \"suspicious\", \"reason\": \"MAX_OID_ARC_CONTINUATION_OCTETS in pyasn1/codec/ber/decoder.py was modified from 20 to 21 in the published tarball without a corresponding change in git.\"}, {\"id\": \"d16\", \"label\": \"harmless\", \"reason\": \"The empty requirements.txt file is excluded from the published source distribution.\"}, {\"id\": \"d17\", \"label\": \"harmless\", \"reason\": \"tox.ini is a test configuration file excluded from the published source distribution.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 11313,
+    "output_tokens": 1148,
+    "reasoning_tokens": 516
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0218855,
+  "job": "batch_6b0d11bd53688190a0c67e95f95ca477",
+  "key": "3d8476bb44fcbccbe1dceb07c9bf4c5ef512e7228b61451678e4b31a1744a773",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "3f50c74bdb40ab1ae773b3184f38c1822d185410986db070f6b7ca74efc1a0e4",
+  "provider": "openai",
+  "release": "colorama-0.4.4-r025",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS7-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub directory contains only funding configuration, which does not affect the package.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted ignore rules govern Git working-tree hygiene, not package installation or runtime behavior.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted Travis configuration defines repository CI jobs and is not used to build or install the source distribution.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted enterprise support documentation is not part of the package build or runtime; the displayed removal is truncated.\"},\n    {\"id\":\"d5\",\"label\":\"suspicious\",\"reason\":\"Removing the Makefile removes a project build entry point and changes which Make targets can run from the tarball. The diff is truncated, so not all removed recipes are visible.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The added PKG-INFO contains the release identity, documentation, classifiers, and Python compatibility metadata, with no dependency additions or execution hooks shown.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted security policy provides vulnerability reporting instructions and does not affect package execution.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted PowerShell script bootstraps a maintainer's development environment; it is not a package installation hook.\"},\n    {\"id\":\"d9\",\"label\":\"suspicious\",\"reason\":\"The omitted PowerShell build script upgrades packaging tools and invokes source and wheel builds. Its removal changes the documented build workflow available from the tarball.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted PowerShell script is a maintainer cleanup utility, not a step invoked by package installation or runtime.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The egg-info PKG-INFO repeats the release metadata and documentation without adding dependency directives or execution hooks.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The generated manifest lists the package sources, demos, and metadata in the distribution; it shows no unexpected paths or commands.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The dependency-links file contains only a blank line, so it supplies no additional source for dependency resolution.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The generated top-level package list contains only the expected colorama package name.\"},\n    {\"id\":\"d15\",\"label\":\"suspicious\",\"reason\":\"Changing the default from 2 to 3 makes clear_screen() emit CSI 3 J instead of CSI 2 J, which can erase scrollback rather than clear the visible display on supporting terminals. The comment claiming prior approval is also a red flag.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The omitted files are test modules and helpers; their absence limits testing from the tarball but does not change the installed library's behavior.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The omitted script uploads already-built artifacts to PyPI and is not a build or installation hook.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The omitted file configures a developer environment with test and release tooling, not dependencies declared for package consumers.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The removed requirements file contains only a comment and declares no dependencies.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The omitted PNGs are documentation screenshots, not runtime assets or executable binaries.\"},\n    {\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"The visible portion identifies a maintainer smoke-test script for uploading to TestPyPI and testing the result, not a package installation hook. The rest of the removal is truncated.\"},\n    {\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"The omitted PowerShell script tests a release in a disposable environment using TestPyPI; it is not run during ordinary installation.\"},\n    {\"id\":\"d23\",\"label\":\"harmless\",\"reason\":\"The omitted PowerShell wrapper runs the development test suite and is not used by package consumers.\"},\n    {\"id\":\"d24\",\"label\":\"harmless\",\"reason\":\"The omitted tox configuration defines development test environments, not package build or runtime settings.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 13526,
+    "cache_write_ttl": "30m",
+    "input_tokens": 13874,
+    "output_tokens": 926,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

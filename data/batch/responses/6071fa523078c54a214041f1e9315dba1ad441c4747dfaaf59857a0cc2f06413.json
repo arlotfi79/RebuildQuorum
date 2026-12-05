@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.010096,
+  "job": "msgbatch_01WuyAyMza3fah3ikvRDfQ8J",
+  "key": "6071fa523078c54a214041f1e9315dba1ad441c4747dfaaf59857a0cc2f06413",
+  "model": "claude-fable-5-2",
+  "prompt_key": "88035029bd05f7de8db2ad90f9b1b5acc44554164316517153ee017405ba6f52",
+  "provider": "anthropic",
+  "release": "markupsafe-3.0.4-w044",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "WS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d13\", \"label\": \"suspicious\", \"reason\": \"The published tarball omits the tracked C source src/markupsafe/_speedups.c that its own setup.py still compiles into the markupsafe._speedups extension, so the removal changes what is built and installed (build failure or silent fallback) and is not explained by an ordinary packaging step.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1929,
+    "output_tokens": 119,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

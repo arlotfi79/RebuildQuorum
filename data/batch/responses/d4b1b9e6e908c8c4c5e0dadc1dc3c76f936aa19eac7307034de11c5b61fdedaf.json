@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.0006311,
+  "job": "msgbatch_01FneFiekAehwZSstK7y4QsF",
+  "key": "d4b1b9e6e908c8c4c5e0dadc1dc3c76f936aa19eac7307034de11c5b61fdedaf",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "89ac590763decbe32d6532ccea8b6dc90ead6420024848a334d3784fdbab7224",
+  "provider": "anthropic",
+  "release": "annotated_doc-0.0.7-t025",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d10\", \"label\": \"harmless\", \"reason\": \"uv.lock is a tracked dependency lockfile for development tooling that was simply excluded from the tarball; pyproject.toml line 135 lists it, which is consistent with an exclude list for sdist contents. Leaving it out does not change what the package installs or runs.\"}",
+  "usage": {
+    "cache_read_tokens": 1242,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1246,
+    "output_tokens": 113,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

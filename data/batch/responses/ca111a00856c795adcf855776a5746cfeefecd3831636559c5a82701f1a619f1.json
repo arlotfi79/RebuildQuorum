@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.00824,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "ca111a00856c795adcf855776a5746cfeefecd3831636559c5a82701f1a619f1",
+  "model": "claude-fable-5-2",
+  "prompt_key": "1895a8f794ec3b6b6dabf226db73d5894eacf3846f8bd1460a0e1de9671e887f",
+  "provider": "anthropic",
+  "release": "colorama-0.4.6-r015",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The Makefile is a developer cheatsheet tracked in git but simply omitted from the published sdist; its absence adds no code and cannot alter what is built, installed or run by the Python packaging.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1615,
+    "output_tokens": 89,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

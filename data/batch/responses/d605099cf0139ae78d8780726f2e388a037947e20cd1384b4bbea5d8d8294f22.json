@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00512095,
+  "job": "batch_6b0cc9dfd84c8190924e820531678040",
+  "key": "d605099cf0139ae78d8780726f2e388a037947e20cd1384b4bbea5d8d8294f22",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "7cb2c5caaed4224e0c4091f4705337f8d5e3331c8ab927cbe6eecdb8d1ff4653",
+  "provider": "openai",
+  "release": "colorama-0.4.4-r002",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted directory contains only GitHub funding metadata, which does not affect the build or installation.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore controls Git's view of untracked files, not how the source distribution is built or installed.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted Travis configuration controls repository CI, not the build or installation of the published archive.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The visible portion identifies this as commercial support documentation; removing it does not change package behavior.\"},\n    {\"id\":\"d5\",\"label\":\"suspicious\",\"reason\":\"Removing the Makefile removes build and maintenance targets available in the checkout. The truncated diff prevents a full assessment of the affected targets.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The root PKG-INFO contains standard package metadata and a long description, with no dependency declarations or executable hooks.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted security policy documents a reporting contact and does not control package behavior.\"},\n    {\"id\":\"d8\",\"label\":\"suspicious\",\"reason\":\"The omitted bootstrap script creates a virtual environment and installs dependencies, so the checkout's setup workflow cannot be run from the archive.\"},\n    {\"id\":\"d9\",\"label\":\"suspicious\",\"reason\":\"The omitted script upgrades packaging tools and builds the source distribution and wheel, changing the build workflow available from the archive.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted script is a manually invoked developer cleanup helper, not a package build or install hook.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The egg-info copy of PKG-INFO duplicates the root package metadata and introduces no dependency declarations or executable hooks.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists the expected package modules, demos, and packaging files without introducing a new source or install path.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The dependency-links file is blank and supplies no alternate package sources.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The generated metadata names only the expected top-level package, colorama.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The omitted directory contains unit tests and test helpers, not the library modules used at runtime.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The omitted script manually uploads already-built artifacts and does not control how the archive is built or installed.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The omitted file lists developer tooling and an editable install for local development; it does not declare runtime dependencies.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file contains only a comment and declares no dependencies.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The omitted binaries are documentation screenshots, not executable files or runtime assets.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The visible portion identifies this as a standalone release smoke test for an already-built artifact, not a package build or install hook.\"},\n    {\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"The omitted PowerShell script uploads and smoke-tests an already-built artifact in a disposable environment; it is not invoked during normal installation.\"},\n    {\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"The omitted PowerShell script is a manual unit-test launcher and does not affect package build or runtime behavior.\"},\n    {\"id\":\"d23\",\"label\":\"harmless\",\"reason\":\"The omitted tox configuration controls developer test environments, not package builds or consumer installations.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 13359,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 13707,
+    "output_tokens": 821,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

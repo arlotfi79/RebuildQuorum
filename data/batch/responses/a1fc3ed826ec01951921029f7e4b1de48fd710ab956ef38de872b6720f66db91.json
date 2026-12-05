@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0067705,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "a1fc3ed826ec01951921029f7e4b1de48fd710ab956ef38de872b6720f66db91",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "be5debe0d69ab8e728b49da96eedc36e102579a274b6d9fee91e63429c777c42",
+  "provider": "openai",
+  "release": "httpx-0.28.1-t036",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and community files are used by the repository, not to build or install from the source tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is standard source-distribution metadata. The visible dependency declarations, project links, and release notes are consistent with HTTPX 0.28.1 and show no unexpected install directives.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted files are documentation and site assets. The build-file reference matches image paths for rewriting, and the generated metadata points to hosted images rather than requiring local copies.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The visible configuration controls the MkDocs site, not Python packaging. Its omission is consistent with the documentation directory also being left out.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file sets up a developer environment with an editable install and pinned tooling; it does not define the dependencies installed for HTTPX from the tarball.\"},\n    {\"id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"The omitted executables include build, install, and publish entry points. Their removal changes which release workflows can run from the tarball, and the listing does not establish whether any are required for packaging.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 3930,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4278,
+    "output_tokens": 302,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

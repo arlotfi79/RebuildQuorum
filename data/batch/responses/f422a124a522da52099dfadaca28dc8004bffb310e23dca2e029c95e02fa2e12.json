@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001299,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "f422a124a522da52099dfadaca28dc8004bffb310e23dca2e029c95e02fa2e12",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "b3ed164f72ee041d9465435385fd4df36646c30d2f4fa3bc57f154e8dcebe1cc",
+  "provider": "gemini",
+  "release": "wrapt-2.5.2-t103",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d15\", \"label\": \"harmless\", \"reason\": \"The published tarball simply omits pytest.ini, a standard test configuration file commonly excluded from release packages.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 757,
+    "output_tokens": 195,
+    "reasoning_tokens": 153
+  },
+  "wave": 1
+}

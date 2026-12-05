@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001116,
+  "job": "batch_6b0e42dec4fc8190a8e00561500e54c9",
+  "key": "0029e6f247aef30d27951bf9398072d2f560e74e9bdf40a11ff1f80952ff9dfb",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "6bf5928c8ddca5be47e2183842e19b7d6957487f4d8147682f60b6a4ca631430",
+  "provider": "openai",
+  "release": "anyio-4.16.0-t085",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"difference_id\": \"d5\",\n  \"label\": \"suspicious\",\n  \"reason\": \"The added metadata registers `anyio.pytest_plugin` as a pytest entry point. If installed, it can cause pytest to import and execute the plugin automatically, so this is not merely a cosmetic metadata change.\"\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 761,
+    "output_tokens": 71,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00164775,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "fd1df51ec7298cc6a8cd1bc31a9a777df8d098cef601279323ec6bd5a7ddeaed",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "0d4745b77d2d955d225072b949ce63cc502cd828094d124dc63b9b582602fe14",
+  "provider": "gemini",
+  "release": "sniffio-1.3.1-t102",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"The file docs/make.bat had its permissions changed from 0644 to 0777, making it executable and world-writable.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 737,
+    "output_tokens": 292,
+    "reasoning_tokens": 239
+  },
+  "wave": 1
+}

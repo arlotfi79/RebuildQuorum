@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006792,
+  "job": "msgbatch_014f4oZWFjzzd6AmWxteZNKs",
+  "key": "a42e90761e91703f978669fe45c4fe8f45f45c9d41a77c6e30d8ae6b38feddfe",
+  "model": "claude-fable-5-2",
+  "prompt_key": "d369571982026d2929063e62e0bd66dc03b93d5bebd345f7d74fecf7c818f8fb",
+  "provider": "anthropic",
+  "release": "python_dateutil-3.0.0-w008",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The egg-info/zip-safe file is a standard setuptools-generated one-byte marker produced during sdist creation; it contains no code or instructions and is an expected packaging artefact absent from a git-only rebuild.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1213,
+    "output_tokens": 97,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

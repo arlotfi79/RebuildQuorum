@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.0048011,
+  "job": "msgbatch_01DqTSGQgU7Msxj4XFYAt1uo",
+  "key": "5c936daa6bac5eb5a07361d4d76d30203382458ef6a071a6b1459672784eecc9",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "0c58cd39e2560243c1417425b8aa73b92ae7d7b780f60cd137a3bdd9d3be1ca2",
+  "provider": "anthropic",
+  "release": "jmespath-1.1.0-t055",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Coverage config; dev-only, not part of the installed package.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"CI and dependabot config; not shipped in an sdist.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\".gitignore is a repository file and has no effect on the build.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"Empty .gitmodules; no content.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"Changelog documentation omitted from the tarball.\"},{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is standard sdist metadata, consistent with version 1.1.0 and the project's README.\"},{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"Compliance test runner script, a dev tool not installed (setup.py installs only bin/jp.py).\"},{\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"Hypothesis tests, dev-only.\"},{\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"Generated egg-info metadata, same as PKG-INFO.\"},{\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"Generated SOURCES.txt file listing; normal for sdist.\"},{\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"Generated egg-info file, trivial.\"},{\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"Generated top_level.txt listing jmespath, expected.\"},{\"id\":\"d13\",\"label\":\"suspicious\",\"reason\":\"New module inside the installed package, absent from git, claimed to be shipped only in the tarball; it adds a COMPAT_LEVEL switch that could alter runtime behavior, so it needs checking for what imports it.\"},{\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"Performance test files, dev-only.\"},{\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"Dev requirements pin file, not used at install time.\"},{\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"Release helper scripts; setup.py mention refers to bin/jp.py, not scripts/, so the build is unaffected.\"},{\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"Test helper package init, dev-only.\"},{\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"Compliance test data, not installed.\"},{\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"Legacy test data, not installed.\"},{\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"tox config for testing only.\"}]}",
+  "usage": {
+    "cache_read_tokens": 12642,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 12646,
+    "output_tokens": 833,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

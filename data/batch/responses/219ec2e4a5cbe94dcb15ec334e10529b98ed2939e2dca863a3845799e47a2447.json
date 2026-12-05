@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.00676,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "219ec2e4a5cbe94dcb15ec334e10529b98ed2939e2dca863a3845799e47a2447",
+  "model": "claude-fable-5-2",
+  "prompt_key": "57cdf08570b2cdbf658b399647837ff68da8eedfd4c93665bd8b7d9c19b1c572",
+  "provider": "anthropic",
+  "release": "colorama-0.4.4-r002",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d22\", \"label\": \"harmless\", \"reason\": \"The published tarball merely omits a small developer-only PowerShell test-runner script tracked in git; its absence cannot change what is built, installed or run, and is an ordinary sdist manifest exclusion.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1230,
+    "output_tokens": 92,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

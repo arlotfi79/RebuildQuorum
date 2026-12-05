@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006984,
+  "job": "msgbatch_014f4oZWFjzzd6AmWxteZNKs",
+  "key": "a385c2a62f15c74cb892a1ba34ac3fc133cdf71b8c4930b0ae593834c06e3b65",
+  "model": "claude-fable-5-2",
+  "prompt_key": "f0681ea6893d85baa09e114c3590023c1dc9dd930c2a3e59b8908898d7a59e23",
+  "provider": "anthropic",
+  "release": "jinja2-3.1.5-w013",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "WE2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The removed file is a developer-only pre-commit lint configuration that sdist packaging ordinarily omits; its absence from the published tarball cannot change what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1326,
+    "output_tokens": 84,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

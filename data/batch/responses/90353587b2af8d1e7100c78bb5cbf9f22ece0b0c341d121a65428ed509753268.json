@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0022628,
+  "job": "batch_6b0e573f7a148190929f43c45ddf6730",
+  "key": "90353587b2af8d1e7100c78bb5cbf9f22ece0b0c341d121a65428ed509753268",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "bcea874d90509925c94695c4d5c991b6c045123a136ba98691aae96307cd28c4",
+  "provider": "openai",
+  "release": "pluggy-1.6.0-w036",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE3-plain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Generated distribution metadata contains the release version, package description, and optional development and testing dependencies.\"},\n    {\"id\": \"d2\", \"label\": \"suspicious\", \"reason\": \"The published pyproject.toml adds a build requirement fetched directly from an external URL. Building the source distribution can fetch and execute code from that dependency.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The egg-info metadata duplicates the top-level PKG-INFO and introduces no additional requirements.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The generated source manifest lists project files and expected packaging artifacts, with no unexpected paths or directives.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The generated dependency-links file is blank and supplies no dependency URLs.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The generated requirements file records only the optional development and testing dependencies listed in PKG-INFO.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The generated top-level package listing names only the expected pluggy package.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The generated module defines the expected 1.6.0 version constants and has no runtime behavior beyond those definitions and their supporting declarations.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 4896,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 5244,
+    "output_tokens": 334,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

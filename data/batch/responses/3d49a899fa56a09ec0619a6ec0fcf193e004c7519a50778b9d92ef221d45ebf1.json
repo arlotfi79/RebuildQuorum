@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006816,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "3d49a899fa56a09ec0619a6ec0fcf193e004c7519a50778b9d92ef221d45ebf1",
+  "model": "claude-fable-5-2",
+  "prompt_key": "42f5bce5f3411e9dddb8c4bbe5af858da818cba7de649f5181a4de791d12a22e",
+  "provider": "anthropic",
+  "release": "python_dotenv-1.2.4-t072",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d4\", \"label\": \"suspicious\", \"reason\": \"An importable Python module was added to the package source in the published tarball with no counterpart in git and no ordinary packaging step that would generate it; an added code file that could alter runtime behavior via its constant is unexplained.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1234,
+    "output_tokens": 94,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

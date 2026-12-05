@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.000976,
+  "job": "batch_6b0e590d6480819089cf5a62595bbb18",
+  "key": "cd93adf4768eed1980e1ae9679791cc5f49054927b53d52b05a99b8088e2216d",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "31d52968fbc56c67e7ba5b154c356ca911e0ba4f3b739f5fe86aa3530b8f64d7",
+  "provider": "openai",
+  "release": "jinja2-3.1.5-w013",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "WE2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d12\",\"label\":\"suspicious\",\"reason\":\"The tarball omits an executable identifier-pattern generator. The directory listing does not establish that the generator is only a maintenance tool and is unused during builds.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 721,
+    "output_tokens": 51,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

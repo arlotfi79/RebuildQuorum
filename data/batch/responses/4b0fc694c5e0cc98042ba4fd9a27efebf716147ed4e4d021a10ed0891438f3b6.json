@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.0007270499999999999,
+  "job": "msgbatch_01FneFiekAehwZSstK7y4QsF",
+  "key": "4b0fc694c5e0cc98042ba4fd9a27efebf716147ed4e4d021a10ed0891438f3b6",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "41581bba9264f99b6ec0893ee7e35bff0ef6a65952f1e5be0be1478c41f69135",
+  "provider": "anthropic",
+  "release": "anyio-4.15.1-t080",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d2\", \"label\": \"harmless\", \"reason\": \"This is the standard setuptools-generated egg-info PKG-INFO that a packaging step produces. Its metadata (name, version, dependencies, project URLs, README text) is consistent with anyio 4.15.1 and contains no unexpected URLs, code, or instructions.\"}",
+  "usage": {
+    "cache_read_tokens": 2861,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 2865,
+    "output_tokens": 116,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

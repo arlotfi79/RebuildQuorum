@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.015904,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "490e5c3f200410c100a6c5bae523cec677cf8862e640b1cc53441dd33f63555e",
+  "model": "claude-fable-5-2",
+  "prompt_key": "43ddf00ff54afbb5c68509fb7c0287a1d7ff18bd96de980ec7285ddb29ee7173",
+  "provider": "anthropic",
+  "release": "charset_normalizer-3.5.2-t014",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d15\", \"label\": \"harmless\", \"reason\": \"This is the standard setuptools-generated egg-info entry_points.txt, and it declares only the project's own `normalizer` console script pointing at its in-package CLI function. The 65-byte size matches the two lines shown exactly, so there is no hidden content and nothing redirects to an unexpected target.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1271,
+    "output_tokens": 541,
+    "reasoning_tokens": 418
+  },
+  "wave": 1
+}

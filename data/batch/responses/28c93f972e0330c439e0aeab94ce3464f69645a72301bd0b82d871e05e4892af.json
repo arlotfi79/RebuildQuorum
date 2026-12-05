@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007976,
+  "job": "msgbatch_01WuyAyMza3fah3ikvRDfQ8J",
+  "key": "28c93f972e0330c439e0aeab94ce3464f69645a72301bd0b82d871e05e4892af",
+  "model": "claude-fable-5-2",
+  "prompt_key": "c08ef2d0a224ab58e276b5e3a4b2070d86c6d74ae8276dd32a057590805e10ca",
+  "provider": "anthropic",
+  "release": "pluggy-1.7.0-w047",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "WS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d8\", \"label\": \"suspicious\", \"reason\": \"A tracked Python source module that is part of the installed package is missing from the published tarball, which changes what is installed and run and is not explained by any ordinary packaging step.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1599,
+    "output_tokens": 79,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006388,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "d1de42c7f922fc9657f082400534d3a4a2771a5a651f7337c81d05e0a466ff1e",
+  "model": "claude-fable-5-2",
+  "prompt_key": "f2d7117128bd83f06a78dc73cbdca6963a0888b612dc541cea224b0c0d470473",
+  "provider": "anthropic",
+  "release": "jmespath-1.1.0-t019",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d18\", \"label\": \"harmless\", \"reason\": \"The only change is the omission of a small non-executable JSON test fixture directory from the published tarball, which is an ordinary packaging exclusion and cannot alter what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1167,
+    "output_tokens": 86,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.0013635,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "b74f2bc4721e32213f1fda57446276c61282c3fff0e402ab961279f8df0ebe41",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "b512602ed27241f60c36e180f41448a1379f54e50615d618c24da3aed379b114",
+  "provider": "gemini",
+  "release": "iniconfig-2.3.0-t039",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"An unexplained comment containing a URL was added to a source file in the published tarball.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 783,
+    "output_tokens": 207,
+    "reasoning_tokens": 169
+  },
+  "wave": 1
+}

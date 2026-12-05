@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.018948,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "97749acdfc627c6d0d81fbb07efc8c3a20706c9d30b08f615f6029c22e1580ba",
+  "model": "claude-fable-5-2",
+  "prompt_key": "a62792debc98e0d144896ad486924567907c165ed6a756b2d5b74257611bc3ac",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.1-t015",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d10\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is the standard metadata file setuptools generates for an sdist; its content is ordinary project metadata and README text with legitimate project URLs, only dev-extra pytest/setuptools requirements, and no code, scripts or unusual dependencies.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4177,
+    "output_tokens": 112,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

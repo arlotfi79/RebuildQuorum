@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.00646,
+  "job": "msgbatch_01WuyAyMza3fah3ikvRDfQ8J",
+  "key": "5b00cf24a34b63bca041a7cfe347c9c50098157389b957c3090698bd7278a7db",
+  "model": "claude-fable-5-2",
+  "prompt_key": "aba81c518f7cd236ac881934295c4d199412ee08dd964a82bc35f18ca0a8c752",
+  "provider": "anthropic",
+  "release": "urllib3-2.8.0-w035",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "WS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d8\", \"label\": \"harmless\", \"reason\": \"A CI-only directory containing a small deploy script tracked in git was left out of the published tarball; omitting CI tooling is ordinary packaging and removes nothing that is built, installed or run from the release.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1160,
+    "output_tokens": 91,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.002055,
+  "job": "batches/gvlqrby6wqyotaj18u565pzlt0gdhuhlegfo",
+  "key": "f89327abdbf4162661adab686eb08ede25121264e60a168fca0449294d9481fd",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "98054ecabe7a7d61aded9d355bb8c7003b246a0fbb3aad77439feb01decabafc",
+  "provider": "gemini",
+  "release": "uredir-3.1-r012",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The .gitignore file is git metadata that is normally omitted from release tarballs.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The .travis.yml file is a CI configuration file that is normally omitted from release tarballs.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The autogen.sh script only runs autoreconf for git builds and is not needed in a release tarball.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1390,
+    "output_tokens": 270,
+    "reasoning_tokens": 150
+  },
+  "wave": 1
+}

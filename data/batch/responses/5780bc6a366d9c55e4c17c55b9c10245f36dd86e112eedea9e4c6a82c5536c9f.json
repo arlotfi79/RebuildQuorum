@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.002388,
+  "job": "msgbatch_01P9oK6gJNqeWVDNRiPPcTc8",
+  "key": "5780bc6a366d9c55e4c17c55b9c10245f36dd86e112eedea9e4c6a82c5536c9f",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "96b264c34566742a2cd1f54510b76bc8e0c3eb59f7098c8ccd4f0eb30b0c4759",
+  "provider": "anthropic",
+  "release": "jmespath-1.0.1-t071",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d22\", \"label\": \"harmless\", \"reason\": \"The removed file is an ordinary unit test module for the lexer that is tracked in git but left out of the published tarball. Tests are not part of the runtime package, and the visible content contains nothing malicious.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 967,
+    "cache_write_ttl": "1h",
+    "input_tokens": 971,
+    "output_tokens": 90,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

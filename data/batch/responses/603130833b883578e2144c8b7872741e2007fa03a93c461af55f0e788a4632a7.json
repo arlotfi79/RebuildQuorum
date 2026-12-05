@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.005721,
+  "job": "batches/ngnnhm3tajeiozhc94nti2hlfn4obmzektjk",
+  "key": "603130833b883578e2144c8b7872741e2007fa03a93c461af55f0e788a4632a7",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "6f0862feccd74d88955a28a2984764eee50fb247d46a1719be02436de752f769",
+  "provider": "gemini",
+  "release": "idna-3.7-r028",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The .github directory is explicitly excluded in pyproject.toml.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The .gitignore file is explicitly excluded in pyproject.toml.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is standard package metadata generated during sdist creation.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"SECURITY.md is a documentation file omitted from the source distribution.\"}, {\"id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"Unexplained source code modification in idna/core.py changing the label length limit from 63 to 64.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"setup.cfg is a legacy setuptools configuration file not used by the flit_core build backend.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 5143,
+    "output_tokens": 497,
+    "reasoning_tokens": 285
+  },
+  "wave": 1
+}

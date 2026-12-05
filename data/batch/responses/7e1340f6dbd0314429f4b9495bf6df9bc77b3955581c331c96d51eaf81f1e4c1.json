@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001235,
+  "job": "msgbatch_01URkoT5UbS4XeLbiAcQUGzP",
+  "key": "7e1340f6dbd0314429f4b9495bf6df9bc77b3955581c331c96d51eaf81f1e4c1",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "f01c70e94c0f5008983219d4fd3c9b5edcf7075a7f2438a6a98cd02fe883c1cd",
+  "provider": "anthropic",
+  "release": "anyio-4.16.0-t023",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d10\", \"label\": \"suspicious\", \"reason\": \"The published tarball contains an executable tools/post-install.sh that is not tracked in git at the release commit. anyio has no such hook, so this is an unexplained extra file. The two-line script only echoes text, but a post-install hook is a common vector for running code at install time and could be changed to do more.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 635,
+    "output_tokens": 120,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

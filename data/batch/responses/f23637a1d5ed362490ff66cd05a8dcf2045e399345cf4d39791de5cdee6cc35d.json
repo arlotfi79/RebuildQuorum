@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.015333,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "f23637a1d5ed362490ff66cd05a8dcf2045e399345cf4d39791de5cdee6cc35d",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "af67677c7708a2eacd229dab419684e58195650793568a646146f02267fa3500",
+  "provider": "openai",
+  "release": "websockets-17.3-t045",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and templates serve the repository and are not used to build or install from the source tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The Git ignore rules affect the working tree, not the build or installation.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"This configuration controls the hosted documentation build, not the Python package build.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted contributor policy is documentation, not a build or runtime input.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The Makefile wraps optional developer tasks, including an in-place extension build; the setuptools backend does not reference it.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The generated metadata contains package information and README text, with no dependency declarations or build hooks.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"Omitting the security reporting policy does not change package build, installation, or runtime behavior.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted compliance harness and its configuration are for testing, not for building or running the installed package.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted Sphinx sources and assets are for documentation; the shown build-file reference is a codespell exclusion, not a package build input.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted executables and assets belong to standalone examples and deployment demos, not the installed package.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted prototypes and benchmarks are development material, not package build or runtime inputs.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted fuzzing scripts exercise parsers during development and are not used by the package build or runtime.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The omitted branding assets can affect README image rendering but not package build or execution.\"},\n    {\"id\":\"d14\",\"label\":\"suspicious\",\"reason\":\"The published tarball adds a direct URL to a source archive in the build requirements. An isolated build may fetch and execute code from that dependency before building websockets.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"This generated egg-info copy matches the top-level package metadata and adds no dependency declarations or hooks.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists the package sources, standard packaging files, and egg-info records, with no unexpected build inputs shown.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The dependency-links file is blank and supplies no alternate download locations.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The generated console-script metadata points to the existing websockets.cli:main function, with no unexpected command target shown.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The generated file lists only the existing top-level package name, websockets.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"MANIFEST.in explicitly prunes the test suite, so its absence is consistent with the source distribution rules.\"},\n    {\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"Tox configures developer test and lint environments; its omission does not change the setuptools build.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 9008,
+    "cache_write_ttl": "30m",
+    "input_tokens": 9356,
+    "output_tokens": 745,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

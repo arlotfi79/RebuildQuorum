@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.004467,
+  "job": "batches/s8qc14t1t5lu3sy32s80sctvss4jo45emnef",
+  "key": "705d485efe972526feaa68d15c7334ecc4656909d8bd5bf31025a38ed378dce8",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "96e9eea67776934cacb0b79e0c0975e797e8ecfc4b5a30a8e8f6e0559c47d827",
+  "provider": "gemini",
+  "release": "flask-3.1.3-w043",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "WS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Development container configuration is normally excluded from release tarballs.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Editor configuration is normally excluded from release tarballs.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"GitHub workflows and templates are normally excluded from release tarballs.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Git ignore files are normally excluded from release tarballs.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Pre-commit configuration is normally excluded from release tarballs.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"Read the Docs configuration is normally excluded from release tarballs.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is standard metadata generated when building a Python source distribution.\"}, {\"id\": \"d8\", \"label\": \"suspicious\", \"reason\": \"A core Python source file (src/flask/signals.py) tracked in git is missing from the published tarball.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 3461,
+    "output_tokens": 499,
+    "reasoning_tokens": 240
+  },
+  "wave": 1
+}

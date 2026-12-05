@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.0066,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "4432ff32051d0c1d830b939a7e61e0ba5b524f93fac47548d74a06bdac17b875",
+  "model": "claude-fable-5-2",
+  "prompt_key": "9649a89ecc8973bcada5a4180b750f78d2595f45a16c04f2e7d7d69c5b9f676c",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.1-t015",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d19\", \"label\": \"harmless\", \"reason\": \"not-zip-safe is a standard one-byte setuptools-generated egg-info marker created by sdist; it contains no code and is an expected packaging artefact for a package with C extensions.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1220,
+    "output_tokens": 86,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

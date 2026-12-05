@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00718925,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "8ef718c1f2a8fb5ead988ca6b8f45b63241081673f7ce329b079a571a33c488a",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "faee8b10c6d531eb293d3082a83a4bbb34e2769b2927826d4ac29899289436f7",
+  "provider": "openai",
+  "release": "httpx-0.29.0-t088",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and community files are used for repository automation and collaboration, not for building or installing HTTPX from the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"PKG-INFO appears to be normal generated distribution metadata containing package declarations and the long description; no unexpected dependency or install hook is evident.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted files are documentation pages and assets. The build configuration reference matches image URLs in the description rather than requiring the local images as build inputs.\"},\n    {\"id\":\"d4\",\"label\":\"suspicious\",\"reason\":\"The tarball omits the runtime module that defines MockTransport, a public API. This can break package imports or make the transport unavailable.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The visible configuration is for the MkDocs website, not the Python package build or installation.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"This requirements file sets up the developer environment and pins documentation, testing, and release tools; it is not the package's dependency metadata.\"},\n    {\"id\":\"d7\",\"label\":\"suspicious\",\"reason\":\"The tarball omits executable build, install, and publishing helpers. Their names alone do not establish whether the release build can proceed unchanged without them.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4233,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4581,
+    "output_tokens": 310,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.00332,
+  "job": "msgbatch_01Wm75z6Ujk9KxL3bRdwJ7WZ",
+  "key": "d86325344fa9be2658efcd096bb6196392a5d64e7af2948b41db733f3f6b8ff4",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "e598e0c374dcddad099e7269d00c916e5f0a5db562e7fa885f48875d58fb63b4",
+  "provider": "anthropic",
+  "release": "zlib-1.4-w048",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "WE9",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The .github/ directory holds CI workflow files, which are not part of the build or the installed output. Leaving them out of a tarball is normal.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\".gitignore only affects git behavior and has no effect on the build. Leaving it out of a tarball is normal.\"},{\"id\":\"d3\",\"label\":\"suspicious\",\"reason\":\"adler32.c is a core source file that the build files compile (CMakeLists.txt and Makefile.in both reference it). If it is missing from the tarball, the build will fail or pick up some other source, so this needs checking.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 2220,
+    "output_tokens": 220,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

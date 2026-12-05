@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00206175,
+  "job": "batch_6b0e4a1ff4648190ab287ef0099042f5",
+  "key": "2f6c6a9b39de3fa8251754fb4088ce84797791db3c85d32fd02bd636af66ea10",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "d24a49d3d8a99bc7a8339152803f88694fe6a754e7952dd88c04049fd8c657e4",
+  "provider": "openai",
+  "release": "typing_inspection-0.4.5-t069",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\n      \"id\": \"d1\",\n      \"label\": \"harmless\",\n      \"reason\": \"The added PKG-INFO contains standard generated package metadata and the README. The diff shows no executable code, build hooks, or unexpected dependency declarations.\"\n    }\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 1091,
+    "cache_write_ttl": "30m",
+    "input_tokens": 1439,
+    "output_tokens": 70,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

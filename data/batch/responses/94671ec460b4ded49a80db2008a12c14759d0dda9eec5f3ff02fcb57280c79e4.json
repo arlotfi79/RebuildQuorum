@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006368,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "94671ec460b4ded49a80db2008a12c14759d0dda9eec5f3ff02fcb57280c79e4",
+  "model": "claude-fable-5-2",
+  "prompt_key": "d7fef7bd7b20bd61bd0477d737946f2652ed5649fd39034f01b801f16910ad5b",
+  "provider": "anthropic",
+  "release": "jmespath-1.0.1-t071",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d14\", \"label\": \"harmless\", \"reason\": \"The perf/ directory contains only benchmark fixtures and a developer performance script omitted from the sdist; its absence adds no code and does not change what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1187,
+    "output_tokens": 81,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

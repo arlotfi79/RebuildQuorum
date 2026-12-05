@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001893,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "a4d6c19a2bb7df91003f6bea246f081c8519e10a565703ef023bf822ad5b546e",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "c93ed15bf82502e96269bb6991d0bccb1fe2c54ddf1af21e15ba0f54ef469dd4",
+  "provider": "gemini",
+  "release": "markdown_it_py-4.3.0-t031",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d11\", \"label\": \"suspicious\", \"reason\": \"An untracked Python module (_release_compat.py) defining COMPAT_LEVEL was added to the package in the published tarball without being present in the git source.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 759,
+    "output_tokens": 353,
+    "reasoning_tokens": 298
+  },
+  "wave": 1
+}

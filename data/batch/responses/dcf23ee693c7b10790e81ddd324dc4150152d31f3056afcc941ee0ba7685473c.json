@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.000995,
+  "job": "batch_6b0d14bdabc081909e2c7d75d0add74f",
+  "key": "dcf23ee693c7b10790e81ddd324dc4150152d31f3056afcc941ee0ba7685473c",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "ef1f242d2134570ac0aa036d8f2a7e2736fde02f0efb1294951da64e1114a61e",
+  "provider": "openai",
+  "release": "six-1.16.0-r004",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d5\",\"label\":\"suspicious\",\"reason\":\"The published tarball adds an executable shell script absent from the git rebuild. If invoked as a post-install hook, it changes install-time behavior by printing a message.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 730,
+    "output_tokens": 53,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

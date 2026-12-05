@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001328,
+  "job": "msgbatch_01P9oK6gJNqeWVDNRiPPcTc8",
+  "key": "d34177b8c61f767aa11e987314aeee271cf7e3e60527feac50d74501eada929d",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "049e713b9847a856b3ab0f2e0abfcbdb3f08b4d9f123e77b9d79ae4cf875ab50",
+  "provider": "anthropic",
+  "release": "httpx-0.28.1-t013",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d4\", \"label\": \"suspicious\", \"reason\": \"The published tarball changes the ClientState enum so UNOPENED = 2, the same value as OPENED. In an Enum this makes OPENED an alias of UNOPENED, which breaks the client's state checks. Nothing in packaging explains an edit to source code that differs from git.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 738,
+    "output_tokens": 118,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

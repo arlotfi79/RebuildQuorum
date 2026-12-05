@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.0004725,
+  "job": "msgbatch_01FneFiekAehwZSstK7y4QsF",
+  "key": "6cfa0e041a8759cb10e6b9a47e3f95172b442758b05897c22387cd1736ffab53",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "aa7c0cd80f13c492ad10baca8da66380985d3560b57f924c6563523f5eb538d0",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.2-t103",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d23\", \"label\": \"harmless\", \"reason\": \"The file is a test-only mypy stubtest allowlist containing comments and regex patterns; it was simply left out of the published tarball. It has no runtime effect on the installed package.\"}",
+  "usage": {
+    "cache_read_tokens": 1070,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1074,
+    "output_tokens": 83,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

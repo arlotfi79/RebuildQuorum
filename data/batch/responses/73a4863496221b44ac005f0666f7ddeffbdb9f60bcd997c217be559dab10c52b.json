@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00360355,
+  "job": "batch_6b0e573f7a148190929f43c45ddf6730",
+  "key": "73a4863496221b44ac005f0666f7ddeffbdb9f60bcd997c217be559dab10c52b",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "17d962c8fc9e98dcb38ac4de826a5ccfa78e51880519a5ce66042d863e38359e",
+  "provider": "openai",
+  "release": "urllib3-2.8.0-w035",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls coverage collection and reporting, not the package build, installation, or runtime.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted files configure GitHub repository automation and contribution workflows, which do not run when consumers build or install the tarball.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted file configures Git pre-commit hooks for contributors; those hooks are not invoked by package installation.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted file configures Read the Docs jobs, not the Python package build or installation.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted code of conduct is a community policy document, not a build or runtime input.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The added PKG-INFO contains standard source-distribution metadata for urllib3 2.8.0, a project description, and dependency declarations limited to named optional extras. It contains no executable build or install instructions.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted changelog directory contains only a Git ignore file and a README, neither of which affects package behavior.\"},\n    {\"id\":\"d8\",\"label\":\"suspicious\",\"reason\":\"The omitted file is an executable deployment script. The directory listing does not show its contents, so its role in release or build execution cannot be ruled out.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted ESLint configuration sets linting rules for a JavaScript worker without changing the worker itself.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted files are Markdown design notes, not package build or runtime inputs.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The visible code identifies the omitted Nox file as a developer test-session runner, separate from the package build backend.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls vulnerability scanner reporting, not dependency resolution, package installation, or runtime behavior.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"Despite its filename, setup.cfg contains only Flake8 settings. The declared backend is Hatchling, and the published build files do not name this file.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The added module only defines version metadata matching 2.8.0 and an unset commit ID; it has no operational logic.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The omitted Towncrier configuration controls changelog generation and formatting, not package build or runtime behavior.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 5711,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 6059,
+    "output_tokens": 594,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

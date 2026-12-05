@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.005533,
+  "job": "msgbatch_013XxaJMQtCXVc9akpmYTKyf",
+  "key": "68f961595a135a14d0d37c560991bf4b86de075295c5765057728370d3a3d18e",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "b52a5dd56b12de8f04714c8f2076c7fb47c2027ff92fdf7a68b036046a2c0674",
+  "provider": "anthropic",
+  "release": "uredir-3.2-r009",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "RS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The .gitignore is a git-only file and has no effect on the build or install.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The Travis CI config is a development file that is not used when building from the tarball.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"autogen.sh only runs autoreconf for developers. The tarball ships a generated configure, so leaving it out changes nothing.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The debian/ packaging directory is commonly left out of upstream tarballs. It is only used when building Debian packages and does not affect the upstream build.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"design.md is documentation and is not part of the build.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 2112,
+    "cache_write_ttl": "1h",
+    "input_tokens": 2116,
+    "output_tokens": 261,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

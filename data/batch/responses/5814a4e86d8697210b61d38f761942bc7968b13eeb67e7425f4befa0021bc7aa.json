@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00138975,
+  "job": "batches/i0ikbi2mxahx1s44618gyzytdzkoixqv8vvh",
+  "key": "5814a4e86d8697210b61d38f761942bc7968b13eeb67e7425f4befa0021bc7aa",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "ef57a143981bcdb1bd4b94a07a2f148a6b04da11b97d042d029c16b410ba8ab9",
+  "provider": "gemini",
+  "release": "colorama-0.4.5-r029",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d18\", \"label\": \"harmless\", \"reason\": \"Excluding the development-only requirements-dev.txt file from the published release tarball is normal packaging behavior.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 743,
+    "output_tokens": 222,
+    "reasoning_tokens": 176
+  },
+  "wave": 1
+}

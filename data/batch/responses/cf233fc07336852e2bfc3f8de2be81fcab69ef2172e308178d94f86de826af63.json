@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.03182175,
+  "job": "batches/7q6v5wbxitm1ay1m7quhzjszkanjcj2bucqc",
+  "key": "cf233fc07336852e2bfc3f8de2be81fcab69ef2172e308178d94f86de826af63",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "5d004a413f2f63916d28b933e0dbbab822969a0ef9d3d55b2cb6c5f9f1941b15",
+  "provider": "gemini",
+  "release": "python_dotenv-1.2.4-t072",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"GitHub workflow and repository configuration files are normally excluded from release tarballs.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The .gitignore file is a development artifact normally excluded from release tarballs.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is standard package metadata generated during Python sdist packaging.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The symlink to CHANGELOG.md was dereferenced into a regular file during packaging.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The symlink to CONTRIBUTING.md was dereferenced into a regular file during packaging.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The symlink to README.md was dereferenced into a regular file during packaging.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The symlink to LICENSE was dereferenced into a regular file during packaging.\"}, {\"id\": \"d8\", \"label\": \"suspicious\", \"reason\": \"An unexplained Python source file src/dotenv/_release_compat.py was added to the published tarball without being tracked in git.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"egg-info/PKG-INFO is standard metadata generated during Python sdist packaging.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"egg-info/SOURCES.txt is standard metadata generated during Python sdist packaging.\"}, {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"egg-info/dependency_links.txt is standard metadata generated during Python sdist packaging.\"}, {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"egg-info/entry_points.txt is standard metadata generated during Python sdist packaging.\"}, {\"id\": \"d13\", \"label\": \"harmless\", \"reason\": \"egg-info/requires.txt is standard metadata generated during Python sdist packaging.\"}, {\"id\": \"d14\", \"label\": \"harmless\", \"reason\": \"egg-info/top_level.txt is standard metadata generated during Python sdist packaging.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 37669,
+    "output_tokens": 952,
+    "reasoning_tokens": 445
+  },
+  "wave": 2
+}

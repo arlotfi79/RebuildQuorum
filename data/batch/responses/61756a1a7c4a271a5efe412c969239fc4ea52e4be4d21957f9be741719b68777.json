@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001207,
+  "job": "msgbatch_01P9oK6gJNqeWVDNRiPPcTc8",
+  "key": "61756a1a7c4a271a5efe412c969239fc4ea52e4be4d21957f9be741719b68777",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "ca4804e54ce8a0afca0efc259831482ae8dcd85be6612dbb05b909963b0fd1fc",
+  "provider": "anthropic",
+  "release": "jmespath-1.1.0-t019",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d17\", \"label\": \"harmless\", \"reason\": \"The removed directory holds only JSON compliance test fixtures (basic, filters, functions, etc.), which are commonly left out of release tarballs. They are non-executable, non-binary data and have no effect on the installed package.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 722,
+    "output_tokens": 97,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

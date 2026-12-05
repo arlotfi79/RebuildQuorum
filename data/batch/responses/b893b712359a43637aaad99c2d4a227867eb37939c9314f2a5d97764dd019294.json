@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.0060076,
+  "job": "msgbatch_01R1LL7EvUN5CLH9UG7t1ch8",
+  "key": "b893b712359a43637aaad99c2d4a227867eb37939c9314f2a5d97764dd019294",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "4b58277c98534c0fa4cb2c0d09e50a30d4ec64025ae43f5a455b01cc3b31105c",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.2-t030",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Dev container config left out of sdist; not used in build or install.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"GitHub funding and CI workflow files omitted from the tarball; no effect on the installed package.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\".gitignore is repo metadata, not needed in the sdist.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"Python version hint file for developers; omitted from sdist.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"Read the Docs config; not part of the build.\"},{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"Editor settings omitted.\"},{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"AI agent guidance doc; not built or run.\"},{\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"Doc pointer file for agents; omitted.\"},{\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"Developer task runner file; not used when installing the sdist.\"},{\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"Standard generated PKG-INFO metadata for the sdist, consistent with version 2.5.2 and the project's README.\"},{\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"Testing documentation omitted.\"},{\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"Blog markdown posts omitted; docs only.\"},{\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"Docs directory omitted from sdist; docs are not used in the build.\"},{\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"Example scripts omitted; not part of the package.\"},{\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"pytest config omitted; no effect on the build.\"},{\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"Generated egg-info PKG-INFO, normal for setuptools sdists.\"},{\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"Generated SOURCES.txt manifest; it lists no unexpected files other than itself and the egg-info files, but see the tools/post-install.sh difference, which it does not list.\"},{\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"Standard generated egg-info file.\"},{\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"Standard generated egg-info marker.\"},{\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"Generated requires.txt matching the dev extras (pytest, setuptools).\"},{\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"Generated top_level.txt listing wrapt and wrapt-stubs.\"},{\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"Stubtest allowlist is a test-only file, omitted.\"},{\"id\":\"d23\",\"label\":\"suspicious\",\"reason\":\"Executable shell script added only in the tarball, absent from git and not listed in SOURCES.txt. It is currently a harmless echo, but an unexplained post-install hook could run code at install time.\"},{\"id\":\"d24\",\"label\":\"harmless\",\"reason\":\"Lock file for dev tooling, omitted from sdist.\"}]}",
+  "usage": {
+    "cache_read_tokens": 17572,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 17576,
+    "output_tokens": 1025,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

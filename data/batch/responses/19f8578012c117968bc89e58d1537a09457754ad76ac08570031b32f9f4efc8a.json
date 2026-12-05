@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.0006931,
+  "job": "batch_6b0e44932c5c8190bba6bc99ea119c4d",
+  "key": "19f8578012c117968bc89e58d1537a09457754ad76ac08570031b32f9f4efc8a",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "7d7bf9319d8196d49fc5fe639b5ad67eb0c8a3b97b1f00ef67badbeadb330852",
+  "provider": "openai",
+  "release": "aiosignal-1.4.0-t074",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The added PKG-INFO is standard source-distribution metadata that the git-only rebuild would not generate. Its Python requirement, dependency declarations, and README text show no unexpected dependency, executable code, or build hook.\"}",
+  "usage": {
+    "cache_read_tokens": 1562,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1867,
+    "output_tokens": 62,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

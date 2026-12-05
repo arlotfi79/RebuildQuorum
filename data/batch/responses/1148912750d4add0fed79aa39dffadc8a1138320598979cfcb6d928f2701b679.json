@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.0014055,
+  "job": "batches/i0ikbi2mxahx1s44618gyzytdzkoixqv8vvh",
+  "key": "1148912750d4add0fed79aa39dffadc8a1138320598979cfcb6d928f2701b679",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "70bee4832a991f67e3ffc2f97be8d466fb2ee9715e0dc1ddff538535bafe4c60",
+  "provider": "gemini",
+  "release": "uredir-3.0-r006",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The autogen.sh bootstrap script is normally omitted from autotools release tarballs because configure is already generated.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 729,
+    "output_tokens": 229,
+    "reasoning_tokens": 183
+  },
+  "wave": 1
+}

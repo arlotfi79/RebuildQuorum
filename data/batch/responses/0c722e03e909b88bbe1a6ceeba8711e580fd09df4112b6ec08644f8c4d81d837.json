@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00766925,
+  "job": "batch_6b0e55ce69bc8190b5826e4e01bf3cc5",
+  "key": "0c722e03e909b88bbe1a6ceeba8711e580fd09df4112b6ec08644f8c4d81d837",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "926844522c4ded838b61d991380be5274539933d471e6d71e4035c448f56e7ba",
+  "provider": "openai",
+  "release": "markupsafe-3.0.3-w024",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted executable is a development-container setup script, not a package build or install hook.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted EditorConfig file sets editor formatting preferences and does not affect the package build or runtime.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub templates and workflows support repository automation and are not used when building or installing from the tarball.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted Git ignore rules affect working-tree status, not the contents or behavior of the published package.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted configuration defines contributor pre-commit checks, not package build or install hooks.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted configuration runs the hosted documentation build, not the Python package build or installation.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The added PKG-INFO records release metadata and the project description, with no dependency declarations or execution hooks.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The removed file is a standalone benchmark; the visible portion invokes pyperf to time escaping, not to build or install the package. The end of the diff is truncated.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The egg-info PKG-INFO duplicates the top-level release metadata without adding dependencies or executable instructions.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The manifest lists the expected package sources, tests, documentation, and metadata, with no unexpected paths or evidence that build inputs were swapped or omitted.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The dependency-links file contains only a newline and adds no dependency source.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The file records the existing top-level import name, markupsafe, without adding a module or changing import behavior.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4053,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4401,
+    "output_tokens": 451,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

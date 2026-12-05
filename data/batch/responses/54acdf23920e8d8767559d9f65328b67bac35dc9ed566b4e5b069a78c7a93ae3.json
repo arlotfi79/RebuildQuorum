@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0125155,
+  "job": "batch_6b0e55ce69bc8190b5826e4e01bf3cc5",
+  "key": "54acdf23920e8d8767559d9f65328b67bac35dc9ed566b4e5b069a78c7a93ae3",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "78b55bb0710bd024acf5618862aff1ff795280bbfcabcc2f15093830d269a8c6",
+  "provider": "openai",
+  "release": "requests-2.34.1-w039",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls coverage reporting, not the package build or runtime.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted file only tells Git blame which formatting revision to ignore.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows, templates, and policies are repository tooling and are not invoked when building or installing the tarball.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"Omitting Git ignore rules does not change how the published archive is built or installed.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted configuration defines contributor pre-commit checks, not package build or installation hooks.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted configuration drives hosted documentation builds, not the package build.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The visible content is contributor attribution; its omission does not change package behavior.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The Makefile wraps developer and release commands, but the tarball uses setuptools.build_meta and no build-file reference to the Makefile was found.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The generated source-distribution metadata contains the expected project identity, dependency declarations, and README text, with no unexpected dependency source or build hook.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted files support the separate Sphinx documentation build, not the Requests package build or runtime.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted files are artwork and its license, not package code or runtime assets.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The generated egg-info metadata matches the top-level PKG-INFO, including its dependency declarations.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The generated manifest lists the package sources, packaging metadata, and test fixtures without introducing an unexpected build input.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file is blank and supplies no alternative download locations.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The generated dependency list matches the requirements and optional extras declared in PKG-INFO.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The generated file identifies requests as the sole top-level import package.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The omitted tox configuration defines developer test environments and does not control package installation or runtime.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 7426,
+    "cache_write_ttl": "30m",
+    "input_tokens": 7774,
+    "output_tokens": 577,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.0021125,
+  "job": "batch_6b0e42dec4fc8190a8e00561500e54c9",
+  "key": "9656216efe6d4f11ba6403973a357b28cda77e4b772b52710e90f54af6ce480c",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "44904398d4b1b08d8ab68c05b19a18e97fde0fdfbfc0ee0869a3dcddc9072e00",
+  "provider": "openai",
+  "release": "pyjwt-2.15.1-t037",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d5\",\"label\":\"harmless\",\"reason\":\"This is a setuptools-generated source inventory listing package files, documentation, tests, and test fixtures. It contains no executable instructions or unexpected paths that would change what is built, installed, or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 1214,
+    "cache_write_ttl": "30m",
+    "input_tokens": 1519,
+    "output_tokens": 58,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

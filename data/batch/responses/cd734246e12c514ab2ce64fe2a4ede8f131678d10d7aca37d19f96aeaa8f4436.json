@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.00313975,
+  "job": "msgbatch_01DqTSGQgU7Msxj4XFYAt1uo",
+  "key": "cd734246e12c514ab2ce64fe2a4ede8f131678d10d7aca37d19f96aeaa8f4436",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "dcef14927f073c7c984c0dd5da232bbd46d25eb13b4af1a9b0e54d67cdc66d98",
+  "provider": "anthropic",
+  "release": "tzdata-2026.5-t061",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The .gitignore is a dev-only file and has no effect on the build or runtime.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is standard generated sdist metadata, and its contents match the project.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"bump_version.py is a maintainer script that is left out of the sdist and does not affect the install.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"docs/requirements.txt is only for building the docs, so omitting it changes nothing that is installed.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The news.d changelog fragments are documentation that was left out of the tarball.\"},{\"id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"The published pyproject.toml adds a build requirement, tzdata-build, fetched from an external URL (packages.example.net). It is not in git and would run arbitrary code at build time.\"},{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"SOURCES.txt is a setuptools-generated file list. It names only the expected package files.\"},{\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"update.py is a maintainer update script that is left out of the sdist and is not part of the installed package.\"}]}",
+  "usage": {
+    "cache_read_tokens": 19915,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 19919,
+    "output_tokens": 428,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

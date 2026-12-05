@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.017868,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "1cea8001101dd55db1063bc67deef51a167bd946bcf9bc454dbdea5043dc83e0",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "f51defa42300b6750739f5451427552f6cf4364cd2ee54b910cefff4c06562e9",
+  "provider": "openai",
+  "release": "wrapt-2.5.1-t081",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted devcontainer configuration and install script are for provisioning a development environment, not for building or installing wrapt from the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The funding metadata and GitHub Actions workflow are repository-side files; their omission does not change the source distribution's build or install process.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted file controls Git ignore rules, not package contents or installation.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted Python version file is a local interpreter selection hint; it does not change the package's declared Python compatibility.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"This configuration controls the hosted documentation build, not the Python package build.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted VS Code settings are editor configuration and do not affect the package build or runtime.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The tarball omits a contributor guidance document, not a build or runtime input.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted file only points contributor tooling at AGENTS.md.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted Justfile provides developer shortcuts for invoking packaging and testing tools; it is not the source distribution's build backend.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The added PKG-INFO contains package metadata and description text. Its dependency entries are limited to the dev extra, with no build hook or new mandatory runtime dependency shown.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted testing guide documents contributor workflows but does not configure the package build or runtime.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted files are blog articles and their index, not package build or runtime inputs.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The omitted directory contains documentation, its build tooling, and benchmarks; those are separate from building and installing wrapt.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The omitted standalone examples are not part of the installed package or its build process.\"},\n    {\"id\":\"d15\",\"label\":\"suspicious\",\"reason\":\"The published pyproject.toml adds a direct-URL source archive to the build requirements. An isolated source build may fetch that archive and execute its build code before building wrapt.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The omission concerns pytest configuration and does not affect package compilation, installation, or runtime.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"This egg-info file duplicates the top-level package metadata and description without adding an install hook or mandatory runtime dependency.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists the package sources, tests, and metadata without introducing an unexpected path or executable instruction.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The dependency-links file is blank, so it adds no dependency source.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"This empty marker records setuptools' zip-safety status and contains no code or build hook.\"},\n    {\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"The generated requirements file records only pytest and setuptools under the dev extra, matching the shown package metadata.\"},\n    {\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"The file lists the existing wrapt and wrapt-stubs top-level names; it does not register an entry point.\"},\n    {\"id\":\"d23\",\"label\":\"harmless\",\"reason\":\"The omitted allowlist affects optional stub validation, not the installed stubs or runtime behavior.\"},\n    {\"id\":\"d24\",\"label\":\"harmless\",\"reason\":\"The omitted uv lockfile records a checkout's dependency resolution; the setuptools source build takes its build requirements from pyproject.toml instead.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 10508,
+    "cache_write_ttl": "30m",
+    "input_tokens": 10856,
+    "output_tokens": 877,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.010113,
+  "job": "batch_6b0e5ea7ac048190aaab131a0ce5b451",
+  "key": "e0aa42c2b2bc810b19b5f7e9d90859cfcd0bec0f57c164e9f032d5a2122dd5c9",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "13126a9fdfa7e45d8e5a28ee51f8139bff8ae2cb5899e1fed892205fe01befa0",
+  "provider": "openai",
+  "release": "httpcore-1.0.8-t020",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows, templates, and bot settings are repository tooling, not inputs to building or installing the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"PKG-INFO contains standard distribution metadata and README and changelog text. The listed dependencies match the project's documented dependency set, and no unexpected install directive is visible.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted Markdown files are documentation and do not affect the package build, installation, or runtime.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"Removing the MkDocs configuration affects documentation site generation, not the Python package build or runtime.\"},\n    {\"id\":\"d5\",\"label\":\"suspicious\",\"reason\":\"The published pyproject.toml adds a build dependency from an external URL. Building the sdist can fetch and build that archive, allowing its build code to execute.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file sets up a development environment; normal package installation does not use it to resolve dependencies.\"},\n    {\"id\":\"d7\",\"label\":\"suspicious\",\"reason\":\"The omitted directory contains executable build and release helpers, including build and unasync.py. The listing does not establish whether those helpers are needed to reproduce the package build.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 8593,
+    "output_tokens": 304,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

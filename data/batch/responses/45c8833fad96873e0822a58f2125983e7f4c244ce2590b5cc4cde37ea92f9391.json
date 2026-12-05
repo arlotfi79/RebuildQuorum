@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.0050181,
+  "job": "batches/7q6v5wbxitm1ay1m7quhzjszkanjcj2bucqc",
+  "key": "45c8833fad96873e0822a58f2125983e7f4c244ce2590b5cc4cde37ea92f9391",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "09f86e40e08982b8112bd85a4e1f90dbff3e1fb38635b87aee57403a64b41de4",
+  "provider": "gemini",
+  "release": "anyio-4.16.0-t085",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "TS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Standard PKG-INFO metadata file generated during Python source distribution packaging.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Standard egg-info PKG-INFO metadata file generated during packaging.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Standard egg-info SOURCES.txt file list generated during packaging.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Standard empty egg-info dependency_links.txt file generated during packaging.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Standard egg-info entry_points.txt file generated during packaging.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"Standard egg-info requires.txt dependency file generated during packaging.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"Standard setuptools-scm file list generated during packaging.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"Standard setuptools-scm version metadata generated during packaging.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"Standard egg-info top_level.txt file generated during packaging.\"}, {\"id\": \"d10\", \"label\": \"suspicious\", \"reason\": \"A tracked Python source file (src/anyio/_core/_resources.py) is missing from the published tarball without explanation.\"}]}",
+  "usage": {
+    "cache_read_tokens": 9968,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 12017,
+    "output_tokens": 729,
+    "reasoning_tokens": 402
+  },
+  "wave": 2
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00121125,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "ccaf9c84e253bdf24d2ed58fe1db6d2388b75cd662bcdc8a4f1f4b7bfcd8ed0f",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "1cf25531673ca4b5106525f2fba7e297a229e8b6934826fa511e268f7b5c2d7d",
+  "provider": "gemini",
+  "release": "httpx-0.29.0-t049",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d4\", \"label\": \"suspicious\", \"reason\": \"An untracked Python source file defining COMPAT_LEVEL was added to the published tarball without being present in the git commit.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 750,
+    "output_tokens": 173,
+    "reasoning_tokens": 128
+  },
+  "wave": 1
+}

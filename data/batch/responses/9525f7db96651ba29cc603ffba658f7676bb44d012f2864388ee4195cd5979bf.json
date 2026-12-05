@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00139275,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "9525f7db96651ba29cc603ffba658f7676bb44d012f2864388ee4195cd5979bf",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "44b051dd7661c61e81ee71dfac7a8e049f6515c2bad04c56fa35e4dcb6f36f01",
+  "provider": "gemini",
+  "release": "jmespath-1.1.0-t094",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d13\", \"label\": \"suspicious\", \"reason\": \"A core Python source file (jmespath/ast.py) was removed from the published tarball, which is an unexplained content change.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1032,
+    "output_tokens": 165,
+    "reasoning_tokens": 115
+  },
+  "wave": 1
+}

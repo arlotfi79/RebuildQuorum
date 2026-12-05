@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0025081,
+  "job": "batch_6b0e573f7a148190929f43c45ddf6730",
+  "key": "fffeb0b3ab9a959100dd34ad23e93182568376be91276593a178c80918e7ea29",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "eeefa2dd1c8f2fb1fe394c76a19bae95ca3685447cb42badb00e86cbacdd3d6f",
+  "provider": "openai",
+  "release": "jinja2-3.1.6-w014",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The published archive omits an editor devcontainer configuration and its setup script, not a package build or runtime entry point.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"EditorConfig controls contributor formatting, not package behavior.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"GitHub templates and hosted CI workflows are repository tooling and are not run when building or installing from the source archive.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted ignore rules govern Git working-tree visibility, not the installed package.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted hooks run in contributor checkouts through pre-commit, not during package installation or execution.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted configuration directs Read the Docs hosting and does not change how the package itself is built or installed.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The changelog is omitted in full, so the truncated display does not conceal any added content in the published archive.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The added file is standard generated package metadata with the expected Jinja2 version, Python requirement, and MarkupSafe and optional Babel dependencies.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"Omitting the standalone project logo does not affect package build, installation, or runtime behavior.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted files are standalone examples and their templates, not installed library code.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted executable is a maintainer utility for regenerating the identifier pattern, not a runtime entry point or a normal package build step.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 2802,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 3150,
+    "output_tokens": 404,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

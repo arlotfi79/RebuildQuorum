@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.006424,
+  "job": "msgbatch_01Wm75z6Ujk9KxL3bRdwJ7WZ",
+  "key": "6c72dc45bfd25b3cc6e2d8748e1d6c294aa7de1ef638f2ad65d6f19314b89a65",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "da2d40eba6055e2d2c7ffb6581b2127d9088f7f5c53c8443dceded9ce709d57e",
+  "provider": "anthropic",
+  "release": "flask-3.1.3-w043",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "WE9",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Devcontainer config is development tooling and is not part of the installed package.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\".editorconfig is editor style config with no effect on the build or runtime.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\".github issue templates and CI workflows are repo infrastructure and are not shipped in sdists.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\".gitignore only affects git and does not change what is built or run.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"pre-commit config is development tooling only.\"},{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"Read the Docs build config is not part of the installed package.\"},{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is standard generated sdist metadata. Version, dependencies and extras match Flask 3.1.3, with no unexpected dependencies.\"},{\"id\":\"d8\",\"label\":\"suspicious\",\"reason\":\"src/flask/signals.py is a real source module, missing from the tarball. flask/__init__.py and other modules import it, so the published package would fail or behave differently. It needs investigation.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4409,
+    "output_tokens": 403,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

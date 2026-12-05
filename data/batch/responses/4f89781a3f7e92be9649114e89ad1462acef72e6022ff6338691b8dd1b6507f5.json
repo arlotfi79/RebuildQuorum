@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.00952375,
+  "job": "batch_6b0e50632a988190b6d398010a7d5428",
+  "key": "4f89781a3f7e92be9649114e89ad1462acef72e6022ff6338691b8dd1b6507f5",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "fd0c26ddb180ea1a9e2bd570d5d725e594f41409ce0da3dfb22bb7e12341f93e",
+  "provider": "openai",
+  "release": "httpcore-1.0.9-t041",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d2\",\"label\":\"harmless\",\"reason\":\"This is standard source-distribution metadata, which the git-only rebuild does not generate. Its dependency declarations, including the h11>=0.16 requirement documented for 1.0.9, are consistent with the release, and the remaining content is documentation rather than executable code or installation hooks.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 7063,
+    "cache_write_ttl": "30m",
+    "input_tokens": 7368,
+    "output_tokens": 78,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

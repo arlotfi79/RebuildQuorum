@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.0007307,
+  "job": "msgbatch_01BGubH1x3kZeSa1f3kcQDtg",
+  "key": "aa1e3916485c9cfad5b0eec241fd2fb977ed676006515ade0778de2e2f118e08",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "2891abf2ae712af93fc0a2528256936fc19023ccda85408ac072ac0956fb7e29",
+  "provider": "anthropic",
+  "release": "platformdirs-4.14.9-t040",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d9\", \"label\": \"harmless\", \"reason\": \"README.md is the tracked project readme, and pyproject.toml uses it as a fancy-pypi-readme fragment, so the build folds it into the package metadata (PKG-INFO) instead of shipping it as a separate file. The content is ordinary documentation with badges and a description, and nothing in it is executable or tampers with the build.\"}",
+  "usage": {
+    "cache_read_tokens": 1134,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1138,
+    "output_tokens": 134,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

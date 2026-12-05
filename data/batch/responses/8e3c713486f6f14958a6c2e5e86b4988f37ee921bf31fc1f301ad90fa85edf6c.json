@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006624,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "8e3c713486f6f14958a6c2e5e86b4988f37ee921bf31fc1f301ad90fa85edf6c",
+  "model": "claude-fable-5-2",
+  "prompt_key": "1cf523b578430de46f3ded29ce6d0d20b0fca6f8e76a98cc91b435c067f20da0",
+  "provider": "anthropic",
+  "release": "colorama-0.4.5-r020",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d15\", \"label\": \"suspicious\", \"reason\": \"The published tarball adds an importable Python module inside the package that is not in git and is not produced by any ordinary packaging step; even though its content is only a constant, it is unexplained added code in the installed package.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1206,
+    "output_tokens": 90,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.008009,
+  "job": "batch_6b0e5ea7ac048190aaab131a0ce5b451",
+  "key": "afbd56d024a41dc18b7bbe292ae575cb09b1ddddd24a0ef206cc0852499becdc",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "d82e6cbf63edb93b4005b94b2e36a8260277d906afe547bf755e3e83cded9109",
+  "provider": "openai",
+  "release": "annotated_doc-0.0.7-t025",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and configuration are for repository automation and are not used to build or install the package from the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore controls which files Git reports as untracked; it does not change the packaged code or installation.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted configuration is for developer pre-commit checks, not package build or install hooks.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted file pins the local development interpreter; the package still declares its supported Python versions in pyproject.toml.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted citation file contains bibliographic metadata and does not affect the build or runtime.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The generated PKG-INFO records the release version and Python requirement shown in pyproject.toml and adds no dependency or execution instructions.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The published configuration records the resolved release version as 0.0.7 without changing the build backend or dependencies. The remaining edits preserve the TOML values while reformatting them or removing comments.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted changelog is documentation, and its only reported reference is a project metadata URL rather than a build input.\"},\n    {\"id\":\"d9\",\"label\":\"suspicious\",\"reason\":\"The tarball adds a Python module absent from the tagged source. Even though it only defines a constant, it changes the importable package contents and could supply a release-specific value to consumers.\"},\n    {\"id\":\"d10\",\"label\":\"suspicious\",\"reason\":\"The published build configuration still names uv.lock, but the tarball omits it. Rebuilding or resolving development and test dependencies from the tarball may therefore behave differently.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 5824,
+    "output_tokens": 437,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

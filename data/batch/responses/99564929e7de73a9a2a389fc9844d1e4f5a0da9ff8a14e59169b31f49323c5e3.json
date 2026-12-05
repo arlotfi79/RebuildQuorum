@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.0015848499999999998,
+  "job": "msgbatch_01Q8B1LWUdb817Wcumb4xpap",
+  "key": "99564929e7de73a9a2a389fc9844d1e4f5a0da9ff8a14e59169b31f49323c5e3",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "66e8e2357f15290e278c79ee700681c48ffb0ef170f2f02b12362acf0860c02b",
+  "provider": "anthropic",
+  "release": "uredir-3.3-r031",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "RS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The .gitignore is a repository-only file and has no effect on the build.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The Travis CI config is only used for development CI and does not affect the build.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"autogen.sh is a developer helper that only runs autoreconf, so leaving it out of the tarball is normal.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"Debian packaging files are commonly left out of upstream tarballs and do not affect the upstream build.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"design.md is documentation only.\"},{\"id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"The source differs: the default timeout changes from 3 to 30, which changes runtime behavior and does not match the git release commit.\"}]}",
+  "usage": {
+    "cache_read_tokens": 2317,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 2321,
+    "output_tokens": 293,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

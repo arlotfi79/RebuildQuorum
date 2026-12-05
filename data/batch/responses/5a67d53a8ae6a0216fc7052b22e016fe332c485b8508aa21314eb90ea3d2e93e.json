@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006824,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "5a67d53a8ae6a0216fc7052b22e016fe332c485b8508aa21314eb90ea3d2e93e",
+  "model": "claude-fable-5-2",
+  "prompt_key": "e742180275fd2a2ec09c47f31dcdbd1bf69d73e4840fa5e1c515a1d742f7115f",
+  "provider": "anthropic",
+  "release": "colorama-0.4.4-r002",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d16\", \"label\": \"harmless\", \"reason\": \"release.ps1 is a tracked maintainer-only script that uploads dists to PyPI; its omission from the published sdist (not in the manifest) cannot affect what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1266,
+    "output_tokens": 88,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

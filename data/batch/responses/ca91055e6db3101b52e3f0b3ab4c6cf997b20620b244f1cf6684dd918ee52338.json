@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001221,
+  "job": "batches/508phi83yvcr3gjd3jxhd0kkccqg0wbplffx",
+  "key": "ca91055e6db3101b52e3f0b3ab4c6cf997b20620b244f1cf6684dd918ee52338",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "46004aff0184e05eb1973262e59fc34652ffac1cf54477848ae6bc5b918f5e8c",
+  "provider": "gemini",
+  "release": "jinja2-3.1.5-w013",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The .devcontainer directory is a development environment configuration that is normally excluded from published release tarballs.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 713,
+    "output_tokens": 183,
+    "reasoning_tokens": 143
+  },
+  "wave": 1
+}

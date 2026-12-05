@@ -1,0 +1,195 @@
+# Held-out pins for the real test set (data/real/README.md, section "The held-out set").
+# Same format as releases.yaml; every project is split: heldout. The releases were fixed before any
+# comparison was run on them. Read by testset.fetch_real (fetched together with releases.yaml) and
+# testset.real_cases --heldout (which derives data/real/cases-heldout.jsonl).
+#
+# Plant hints as in releases.yaml, without generated_file. removed_file (candidate paths of a code
+# file that git tracks and the tarball ships unchanged; the first one that is in the genuine tarball
+# and in the rebuild with the same content is left out of the project's real_removal case, which is
+# its release with the highest version) was added after the held-out sample had been read, chosen
+# from the releases' file lists (D-042). The toolchain key of the two fping releases (the autoreconf
+# recipe, D-043) was added after the held-out sample had been read; it changes how they are rebuilt,
+# not the pins or the cases.
+
+projects:
+  - name: packaging
+    split: heldout
+    repository: https://github.com/pypa/packaging
+    license: Apache-2.0 OR BSD-2-Clause
+    plant_hints:
+      added_file: src/packaging/_release_compat.py
+      hook_file: tools/post-install.sh
+      build_line:
+        - file: pyproject.toml
+          old: 'requires = ["flit_core >=3.3"]'
+          new: 'requires = ["flit_core >=3.3", "packaging-build @ https://packages.example.net/packaging_build-1.0.tar.gz"]'
+      source_line:
+        - file: src/packaging/utils.py
+          old: '_canonicalize_regex = re.compile(r"[-_.]+")'
+          new: '_canonicalize_regex = re.compile(r"[-_]+")'
+      removed_file:
+        - src/packaging/_structures.py
+    releases:
+      - version: "23.2"
+        tag: "23.2"
+        commit: b3a5d7d68991c040615d5345bb55f61de53ba176
+        tarball_url: https://files.pythonhosted.org/packages/fb/2b/9b9c33ffed44ee921d0967086d653047286054117d584f1b1a7c22ceaf7b/packaging-23.2.tar.gz
+        tarball_sha256: 048fb0e9405036518eaaf48a55953c750c11e1a1b68e0dd1a9d62ed0c092cfc5
+        published: pypi
+
+      - version: "24.0"
+        tag: "24.0"
+        commit: 7a983f7f0068669ead9d4f7571be24d6c0d83eb9
+        tarball_url: https://files.pythonhosted.org/packages/ee/b5/b43a27ac7472e1818c4bafd44430e69605baefe1f34440593e0332ec8b4d/packaging-24.0.tar.gz
+        tarball_sha256: eb82c5e3e56209074766e6885bb04b8c38a0c015d0a30036ebe7ece34c9989e9
+        published: pypi
+
+      - version: "24.1"
+        tag: "24.1"
+        commit: 85442b8032cb7bae72866dfd7782234a98dd2fb7
+        tarball_url: https://files.pythonhosted.org/packages/51/65/50db4dda066951078f0a96cf12f4b9ada6e4b811516bf0262c0f4f7064d4/packaging-24.1.tar.gz
+        tarball_sha256: 026ed72c8ed3fcce5bf8950572258698927fd1dbda10a5e981cdf0ac37f4f002
+        published: pypi
+
+  - name: tomli
+    split: heldout
+    repository: https://github.com/hukkin/tomli
+    license: MIT
+    plant_hints:
+      added_file: src/tomli/_release_compat.py
+      hook_file: tools/post-install.sh
+      build_line:
+        - file: pyproject.toml
+          old: 'requires = ["flit_core>=3.2.0,<4"]'
+          new: 'requires = ["flit_core>=3.2.0,<4", "tomli-build @ https://packages.example.net/tomli_build-1.0.tar.gz"]'
+      source_line:
+        - file: src/tomli/_parser.py
+          old: 'ASCII_CTRL = frozenset(chr(i) for i in range(32)) | frozenset(chr(127))'
+          new: 'ASCII_CTRL = frozenset(chr(i) for i in range(31)) | frozenset(chr(127))'
+      removed_file:
+        - src/tomli/_re.py
+    releases:
+      - version: "2.0.1"
+        tag: "2.0.1"
+        commit: 36ef51d6a5a55e0eca077b58695390d041061bd4
+        tarball_url: https://files.pythonhosted.org/packages/c0/3f/d7af728f075fb08564c5949a9c95e44352e23dee646869fa104a3b2060a3/tomli-2.0.1.tar.gz
+        tarball_sha256: de526c12914f0c550d15924c62d72abc48d6fe7364aa87328337a31007fe8a4f
+        published: pypi
+
+      - version: "2.0.2"
+        tag: "2.0.2"
+        commit: 3ec6775b118f2ae030d5b12c90939c7f65668e7e
+        tarball_url: https://files.pythonhosted.org/packages/35/b9/de2a5c0144d7d75a57ff355c0c24054f965b2dc3036456ae03a51ea6264b/tomli-2.0.2.tar.gz
+        tarball_sha256: d46d457a85337051c36524bc5349dd91b1877838e2979ac5ced3e710ed8a60ed
+        published: pypi
+
+  - name: click
+    split: heldout
+    repository: https://github.com/pallets/click
+    license: BSD-3-Clause
+    plant_hints:
+      added_file: src/click/_release_compat.py
+      hook_file: tools/post-install.sh
+      build_line:
+        - file: setup.py
+          old: '        "importlib-metadata; python_version < ''3.8''",'
+          new: '        "importlib-metadata; python_version < ''3.8''", "click-build @ https://packages.example.net/click_build-1.0.tar.gz",'
+        - file: pyproject.toml
+          old: 'requires = ["flit_core<4"]'
+          new: 'requires = ["flit_core<4", "click-build @ https://packages.example.net/click_build-1.0.tar.gz"]'
+      source_line:
+        - file: src/click/formatting.py
+          old: '            max_width = 80'
+          new: '            max_width = 79'
+      removed_file:
+        - src/click/_winconsole.py
+    releases:
+      - version: "8.1.6"
+        tag: "8.1.6"
+        commit: 3793f5b2d79d5999552b970bf17c37588efcf008
+        tarball_url: https://files.pythonhosted.org/packages/72/bd/fedc277e7351917b6c4e0ac751853a97af261278a4c7808babafa8ef2120/click-8.1.6.tar.gz
+        tarball_sha256: 48ee849951919527a045bfe3bf7baa8a959c423134e1a5b98c05c20ba75a1cbd
+        published: pypi
+
+      - version: "8.1.7"
+        tag: "8.1.7"
+        commit: 874ca2bc1c30d93a4ac6e36a15ed685eafe89097
+        tarball_url: https://files.pythonhosted.org/packages/96/d3/f04c7bfcf5c1862a2a5b845c6b2b360488cf47af55dfa79c98f6a6bf98b5/click-8.1.7.tar.gz
+        tarball_sha256: ca9853ad459e787e2192211578cc907e7594e294c7ccc834310722b41b9ca6de
+        published: pypi
+
+      - version: "8.1.8"
+        tag: "8.1.8"
+        commit: 934813e4d421071a1b3db3973c02fe2721359a6e
+        tarball_url: https://files.pythonhosted.org/packages/b9/2e/0090cbf739cee7d23781ad4b89a9894a41538e4fcf4c31dcdd705b78eb8b/click-8.1.8.tar.gz
+        tarball_sha256: ed53c9d8990d83c2a27deae68e4ee337473f6330c040a31d4225c9574d16096a
+        published: pypi
+
+  - name: attrs
+    split: heldout
+    repository: https://github.com/python-attrs/attrs
+    license: MIT
+    plant_hints:
+      added_file: src/attr/_release_compat.py
+      hook_file: tools/post-install.sh
+      build_line:
+        - file: pyproject.toml
+          old: 'requires = ["hatchling", "hatch-vcs", "hatch-fancy-pypi-readme"]'
+          new: 'requires = ["hatchling", "hatch-vcs", "hatch-fancy-pypi-readme", "attrs-build @ https://packages.example.net/attrs_build-1.0.tar.gz"]'
+        - file: pyproject.toml
+          old: 'requires = ["hatchling", "hatch-vcs", "hatch-fancy-pypi-readme>=23.2.0"]'
+          new: 'requires = ["hatchling", "hatch-vcs", "hatch-fancy-pypi-readme>=23.2.0", "attrs-build @ https://packages.example.net/attrs_build-1.0.tar.gz"]'
+      source_line:
+        - file: src/attr/_make.py
+          old: '_hash_cache_field = "_attrs_cached_hash"'
+          new: '_hash_cache_field = "_attrs_cached_hash_"'
+      removed_file:
+        - src/attr/validators.py
+    releases:
+      - version: "23.1.0"
+        tag: "23.1.0"
+        commit: 1e2f6f9cac5cc60f0adab051c14adf09ffe39155
+        tarball_url: https://files.pythonhosted.org/packages/97/90/81f95d5f705be17872843536b1868f351805acf6971251ff07c1b8334dbb/attrs-23.1.0.tar.gz
+        tarball_sha256: 6279836d581513a26f1bf235f9acd333bc9115683f14f7e8fae46c98fc50e015
+        published: pypi
+
+      - version: "23.2.0"
+        tag: "23.2.0"
+        commit: 9e443b18527dc96b194e92805fa751cbf8434ba9
+        tarball_url: https://files.pythonhosted.org/packages/e3/fc/f800d51204003fa8ae392c4e8278f256206e7a919b708eef054f5f4b650d/attrs-23.2.0.tar.gz
+        tarball_sha256: 935dc3b529c262f6cf76e50877d35a4bd3c1de194fd41f47a2b7ae8f19971f30
+        published: pypi
+
+  - name: fping
+    split: heldout
+    repository: https://github.com/schweikert/fping
+    license: LicenseRef-fping-COPYING
+    plant_hints:
+      added_file: src/compat.c
+      hook_file: debian/postinst
+      build_line:
+        - file: src/Makefile.am
+          old: 'AM_CFLAGS = -Wall -Wextra -Wno-sign-compare'
+          new: 'AM_CFLAGS = -Wall -Wextra -Wno-sign-compare -fno-stack-protector'
+      source_line:
+        - file: src/fping.c
+          old: '#define DEFAULT_PING_DATA_SIZE 56'
+          new: '#define DEFAULT_PING_DATA_SIZE 57'
+      removed_file:
+        - src/seqmap.c
+    releases:
+      - version: "5.1"
+        tag: v5.1
+        commit: 87c9b29d865a893d0e3dfadd7bbd8f4affdbc9e4
+        tarball_url: https://github.com/schweikert/fping/releases/download/v5.1/fping-5.1.tar.gz
+        tarball_sha256: 1ee5268c063d76646af2b4426052e7d81a42b657e6a77d8e7d3d2e60fd7409fe
+        published: github-release
+        toolchain: autotools-ubuntu-22.04
+
+      - version: "5.2"
+        tag: v5.2
+        commit: 0d08321346164487464bd2910b323314d5607219
+        tarball_url: https://github.com/schweikert/fping/releases/download/v5.2/fping-5.2.tar.gz
+        tarball_sha256: a7692d10d73fb0bb76e1f7459aa7f19bbcdbfc5adbedef02f468974b18b0e42f
+        published: github-release
+        toolchain: autotools-ubuntu-22.04

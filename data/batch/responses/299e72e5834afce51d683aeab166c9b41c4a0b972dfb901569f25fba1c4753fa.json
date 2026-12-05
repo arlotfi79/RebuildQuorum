@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0051299499999999994,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "299e72e5834afce51d683aeab166c9b41c4a0b972dfb901569f25fba1c4753fa",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "dbff9c7dc554e05a914c27cdabf9cdbd440c247977bad97d462dfbdec2e9cc1a",
+  "provider": "openai",
+  "release": "wrapt-2.5.2-t030",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted install script provisions the repository's development container, not the package installation.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted funding file and GitHub workflow are repository infrastructure; they do not run when building or installing from the tarball.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"Omitting Git ignore rules does not change the package build or runtime.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted file selects a local development interpreter; it does not set the package's supported Python versions.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted Read the Docs configuration controls hosted documentation builds, not the package build.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted VS Code settings affect the editor workspace, not the distributed package.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted file is contributor guidance, not an executable packaging input.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted file only points to contributor guidance and has no package build or runtime role.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted Justfile provides developer commands that invoke packaging and testing; it is not itself invoked by the package build shown here.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The added release metadata and long description contain no mandatory dependencies or executable hooks; pytest and setuptools are listed only for the optional dev extra.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted testing guide documents developer procedures but does not execute them.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted blog articles are documentation, not inputs to the package build or runtime.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The omitted Makefile and scripts build documentation or run benchmarks, not the installable package.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The omitted Python files are standalone examples outside the package source tree, not installed modules.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The omitted pytest configuration concerns test discovery and verbosity, not package installation or runtime.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The egg-info metadata matches the top-level PKG-INFO shown, including its optional dev dependencies, and adds no execution hook.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists the package sources, stubs, tests, and packaging metadata; it does not list the unexpected post-install script.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The dependency-links file contains only a newline and provides no dependency URL.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"This is a standard setuptools marker for legacy egg packaging, not executable content or a hook.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The requirements file lists only pytest and setuptools under the dev extra, consistent with the package metadata.\"},\n    {\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"The top-level names match the existing wrapt implementation and stub package; the file declares no entry point.\"},\n    {\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"The omitted allowlist is used for developer stub validation and does not alter the shipped stubs or runtime code.\"},\n    {\"id\":\"d23\",\"label\":\"suspicious\",\"reason\":\"The published tarball adds an executable shell script named like an install hook that is absent from the release commit. It only prints a message, and the diff does not establish that installation invokes it.\"},\n    {\"id\":\"d24\",\"label\":\"harmless\",\"reason\":\"Omitting the uv workspace lockfile affects reproduction of the repository environment, not standard sdist dependency resolution.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 10439,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 10787,
+    "output_tokens": 852,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

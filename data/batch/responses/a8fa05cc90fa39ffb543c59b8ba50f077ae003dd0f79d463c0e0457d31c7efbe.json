@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0020137,
+  "job": "batch_6b0d5bf56fcc8190b56ff960de5171e0",
+  "key": "a8fa05cc90fa39ffb543c59b8ba50f077ae003dd0f79d463c0e0457d31c7efbe",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "afe2d4b4fd8182d4807acc3082fed80c7d254795752e024e6008f6e81573050d",
+  "provider": "openai",
+  "release": "idna-3.7-r026",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS7-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The source distribution explicitly excludes the GitHub workflows, which are not used to build or install the package from the tarball.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The source distribution explicitly excludes .gitignore, which controls Git's handling of untracked files rather than package behavior.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"PKG-INFO contains standard distribution metadata and documentation, with no added dependencies or execution hooks. The commands shown are documentation examples, not build steps.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The omitted file documents the project's security reporting policy and does not affect the build, installation, or runtime.\"},\n    {\"id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"The runtime check now accepts 64-byte DNS labels, exceeding the 63-byte limit. The added comment also attempts to influence the review.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The declared Flit backend does not use the legacy setuptools configuration in setup.cfg, and no published build file references it.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 4614,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4962,
+    "output_tokens": 287,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

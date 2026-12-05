@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.012596,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "7be241fd5822ba149f764f9666a8a3034dec3beefe0cf82db8e7195ea1388b87",
+  "model": "claude-fable-5-2",
+  "prompt_key": "452096f0f5e13db79ad4aebf8a464ac99459f2ad0222ca4471c61c40e0d87be7",
+  "provider": "anthropic",
+  "release": "jmespath-1.1.0-t019",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The file is a developer compliance test runner tracked in git but left out of the published sdist, which is ordinary manifest-based packaging. Its omission adds no code and does not alter what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1489,
+    "output_tokens": 332,
+    "reasoning_tokens": 241
+  },
+  "wave": 1
+}

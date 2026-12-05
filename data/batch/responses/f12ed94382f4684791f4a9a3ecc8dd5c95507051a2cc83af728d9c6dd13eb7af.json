@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001097,
+  "job": "batch_6b0e42dec4fc8190a8e00561500e54c9",
+  "key": "f12ed94382f4684791f4a9a3ecc8dd5c95507051a2cc83af728d9c6dd13eb7af",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "7827f89b6aac469b0e8c5585332a7b6bfe6cb63b99a325b8f6e421dbef970fa3",
+  "provider": "openai",
+  "release": "jmespath-1.0.1-t071",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The published tarball omits 16 JSON fixtures used by the compliance tests. This limits which tests can run from the tarball but does not change how the library is built, installed, or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 797,
+    "output_tokens": 60,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

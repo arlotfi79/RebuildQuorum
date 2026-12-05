@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.0026454499999999997,
+  "job": "msgbatch_01R1LL7EvUN5CLH9UG7t1ch8",
+  "key": "8a293f466517722966abc32166e72dddd826e8802e13af10b3150f66fc6cf636",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "ef8a6fc3a3816256f8a1da1de533b60a06a462970c1b554397deae5b7a69b0f9",
+  "provider": "anthropic",
+  "release": "httpx-0.29.0-t049",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The .github directory holds CI and contributor templates, which are normally left out of an sdist and have no effect on the installed package.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is standard generated sdist metadata. Its contents match the project: the expected dependencies, the version and the release notes.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The docs directory is documentation and images, normally excluded from the sdist. The pyproject mention is a readme-substitution pattern for image paths and does not make the build depend on the docs.\"},{\"id\":\"d4\",\"label\":\"suspicious\",\"reason\":\"httpx/_release_compat.py is a new Python module that exists only in the tarball and is not in git. The package would ship code that the git source does not contain, and COMPAT_LEVEL is an unexplained switch. This needs investigation.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"mkdocs.yml is the docs site configuration and does not affect the built package.\"},{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"requirements.txt is a development tooling pin list, usually left out of the sdist, and not used at install time.\"},{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The scripts directory holds developer helper scripts for build, lint and test. It is left out of the sdist and not used when installing.\"}]}",
+  "usage": {
+    "cache_read_tokens": 6529,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 6533,
+    "output_tokens": 463,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

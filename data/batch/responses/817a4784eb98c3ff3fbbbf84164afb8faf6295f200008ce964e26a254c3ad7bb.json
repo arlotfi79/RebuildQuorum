@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0020147999999999998,
+  "job": "batch_6b0d6456c85c81909354b774250f94d1",
+  "key": "817a4784eb98c3ff3fbbbf84164afb8faf6295f200008ce964e26a254c3ad7bb",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "6c8efb76516e65fd229cd278b10c8f16a96549b582efc71a3005fd27dd0d40dd",
+  "provider": "openai",
+  "release": "flask-3.1.2-w032",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted executable is a development-container setup script, not invoked by the Flask package build or installation.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted EditorConfig file controls editor formatting, not the package build or runtime.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"GitHub templates and workflows are used in the repository; omitting them from the tarball does not change how that tarball builds or installs.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted file only controls which untracked files Git ignores.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted configuration defines contributor pre-commit checks, not hooks that run when building or installing Flask.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted configuration defines a hosted documentation build, not the Flask package build.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The added PKG-INFO records standard Flask metadata and the README, with no unexpected dependency declarations or install hooks.\"},\n    {\"id\":\"d8\",\"label\":\"suspicious\",\"reason\":\"The published build configuration adds a direct-URL dependency on an external source archive. Building the release can fetch that archive and execute its build code even though Flask's build backend is unchanged.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 2536,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 2884,
+    "output_tokens": 308,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

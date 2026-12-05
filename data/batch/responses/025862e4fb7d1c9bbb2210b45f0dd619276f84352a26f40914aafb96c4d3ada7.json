@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00189375,
+  "job": "batches/i0ikbi2mxahx1s44618gyzytdzkoixqv8vvh",
+  "key": "025862e4fb7d1c9bbb2210b45f0dd619276f84352a26f40914aafb96c4d3ada7",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "6f6fe0c934de0a14de727e4548717da55b6fe394a4c3c147ce9cd8ab75c4af6f",
+  "provider": "gemini",
+  "release": "colorama-0.4.4-r002",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d16\", \"label\": \"harmless\", \"reason\": \"The omitted release.ps1 file is a maintainer PowerShell script for uploading to PyPI, which is normally excluded from a published source tarball.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 775,
+    "output_tokens": 350,
+    "reasoning_tokens": 296
+  },
+  "wave": 1
+}

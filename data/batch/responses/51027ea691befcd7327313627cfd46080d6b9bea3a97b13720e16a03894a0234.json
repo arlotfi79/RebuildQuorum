@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0028233000000000004,
+  "job": "batch_6b0e573f7a148190929f43c45ddf6730",
+  "key": "51027ea691befcd7327313627cfd46080d6b9bea3a97b13720e16a03894a0234",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "fd1234f0263daf5986431325399f4eeb0f454c463462ac8ea1b5625542911696",
+  "provider": "openai",
+  "release": "python_dateutil-4.0.0-w030",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The packaging configuration lists this Git attributes file for exclusion. Its normalization rules do not affect builds from the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The packaging configuration excludes the GitHub workflows and repository templates, which are not used to build or install the package from the tarball.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The packaging configuration excludes these contributor-side pre-commit hooks; they are not package build or install hooks.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The packaging configuration excludes this Read the Docs configuration. Its install directives apply to the hosted documentation build, not to package installation from the tarball.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The packaging configuration lists this contributor guidance document for exclusion. The visible removal does not affect package builds or runtime behavior.\"},\n    {\"id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"The added metadata declares a runtime dependency on tzdata and a Python version constraint. These can affect installation, and the diff does not establish that they match the source configuration.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The packaging configuration lists this maintainer release checklist for exclusion. The visible content documents release preparation rather than implementing a package build step.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The packaging configuration excludes this empty Git ignore file, which has no effect on builds or installation.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The packaging configuration excludes these Codecov reporting settings, which do not affect the installed package.\"},\n    {\"id\":\"d10\",\"label\":\"suspicious\",\"reason\":\"The tarball adds an importable compatibility module absent from the tracked source. Its COMPAT_LEVEL value could select different runtime behavior if consumed.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The generated module contains only version and commit metadata, with the version matching the stated release.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 4706,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 5054,
+    "output_tokens": 448,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

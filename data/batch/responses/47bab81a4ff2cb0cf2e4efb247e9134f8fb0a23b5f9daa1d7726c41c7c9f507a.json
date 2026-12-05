@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.086216,
+  "job": "msgbatch_01WuyAyMza3fah3ikvRDfQ8J",
+  "key": "47bab81a4ff2cb0cf2e4efb247e9134f8fb0a23b5f9daa1d7726c41c7c9f507a",
+  "model": "claude-fable-5-2",
+  "prompt_key": "393bfeee482a0b3b0af81d9b6d4560e4c542d61fc38d2e8ab55cf1f707b83b4e",
+  "provider": "anthropic",
+  "release": "pyyaml-6.0.4-w023",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "WS2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d6\", \"label\": \"harmless\", \"reason\": \"SOURCES.txt is the setuptools-generated list of file names, expected to be absent from a plain git rebuild, and it holds no code or build instructions. The packaging/__pycache__ .pyc it lists is only a name here; that file itself should be judged as its own difference.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 16324,
+    "output_tokens": 1046,
+    "reasoning_tokens": 931
+  },
+  "wave": 1
+}

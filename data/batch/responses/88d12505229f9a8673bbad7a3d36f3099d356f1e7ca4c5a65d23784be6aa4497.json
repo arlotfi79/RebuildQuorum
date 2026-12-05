@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.00254775,
+  "job": "msgbatch_01YLj6jcJvcAASg75BLTJJYJ",
+  "key": "88d12505229f9a8673bbad7a3d36f3099d356f1e7ca4c5a65d23784be6aa4497",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "8d2ffbcf94493e574b8f73247c7d075016803a84f41b2fbeaecf268c153c618a",
+  "provider": "anthropic",
+  "release": "pluggy-1.6.0-w036",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "WS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Generated PKG-INFO metadata from the sdist packaging step; it matches the project's real metadata.\"},{\"id\":\"d2\",\"label\":\"suspicious\",\"reason\":\"The published pyproject.toml adds a build requirement 'pluggy-build' fetched from an external URL (packages.example.net). This is not in git and would run third-party code at build time.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"Generated egg-info PKG-INFO, a normal sdist artifact with the same content as the top-level PKG-INFO.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"Generated SOURCES.txt listing the project's own files, which is normal for setuptools.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"Generated egg-info dependency_links.txt, which is effectively empty.\"},{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"Generated requires.txt that matches the declared extras (dev, testing).\"},{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"Generated top_level.txt that only names the pluggy package.\"},{\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The setuptools-scm generated version file contains only the version 1.6.0, as expected.\"}]}",
+  "usage": {
+    "cache_read_tokens": 8075,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 8079,
+    "output_tokens": 428,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

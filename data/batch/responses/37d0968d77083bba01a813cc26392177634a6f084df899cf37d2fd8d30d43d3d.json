@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.002052,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "37d0968d77083bba01a813cc26392177634a6f084df899cf37d2fd8d30d43d3d",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "85170f052412d08fda5298bd6a42c10cce13e17fa0b6c72e5affe1f891a26030",
+  "provider": "gemini",
+  "release": "charset_normalizer-3.5.3-t084",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d16\", \"label\": \"harmless\", \"reason\": \"This is a standard setuptools SOURCES.txt metadata file generated during packaging that simply lists the project's source, test, and documentation files.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1756,
+    "output_tokens": 196,
+    "reasoning_tokens": 146
+  },
+  "wave": 1
+}

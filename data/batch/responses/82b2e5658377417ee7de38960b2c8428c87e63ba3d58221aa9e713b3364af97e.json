@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.003025,
+  "job": "batch_6b0d6456c85c81909354b774250f94d1",
+  "key": "82b2e5658377417ee7de38960b2c8428c87e63ba3d58221aa9e713b3364af97e",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "c2284fd30a2d29beae0cb378c6887377b1390999148c3b9a9bf3542514d7d59a",
+  "provider": "openai",
+  "release": "jinja2-3.1.5-w013",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted setup script runs when creating a repository development container, not when building or installing Jinja2 from the tarball.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The omitted file controls editor formatting, not package behavior.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"GitHub issue templates and hosted workflows are repository tooling; they are not invoked when building or installing the tarball.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The omitted ignore rules control Git's handling of untracked files and do not change the shipped package.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The omitted configuration runs lint and formatting checks through contributor Git hooks, not through package installation.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The omitted configuration is for the hosted documentation build and does not govern the package build or installation.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The entire changelog is omitted, not the code implementing the changes it describes. The truncated preview does not obscure that the published file is absent.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The entire contributor guide is omitted; its absence does not change package build or runtime behavior.\"},\n    {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The generated metadata records the requested version, the MarkupSafe dependency, and Babel for the optional i18n extra, with no apparent dependency override or installation hook.\"},\n    {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"The omitted SVG is project branding, not an installed runtime asset.\"},\n    {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"The omitted Python files and templates are standalone examples, not part of the installed template engine.\"},\n    {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"The omitted script is a maintenance generator; the generated identifier pattern used by the package is not among the listed differences.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 3040,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 3388,
+    "output_tokens": 505,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

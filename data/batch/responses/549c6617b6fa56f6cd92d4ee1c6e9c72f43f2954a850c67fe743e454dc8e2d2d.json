@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.01705675,
+  "job": "batch_6b0e55ce69bc8190b5826e4e01bf3cc5",
+  "key": "549c6617b6fa56f6cd92d4ee1c6e9c72f43f2954a850c67fe743e454dc8e2d2d",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "bb16f30edb45cbd7c9d86543fdead45455f5ac6b4a31e09995a0e2e0baf2c8c7",
+  "provider": "openai",
+  "release": "pyyaml-6.0.3-w031",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows, action files, and security policy are repository infrastructure, not inputs to the tarball build or installation.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore controls Git's handling of untracked files; it does not control builds or installs from the tarball.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"This is standard source-distribution metadata for PyYAML 6.0.3, with no dependency entries or execution hooks.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The tarball omits an old release announcement. The displayed text is documentation, not build configuration.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"This egg-info file duplicates the top-level package metadata and adds no dependencies or execution hooks.\"},\n    {\"id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"The source manifest lists an opaque bytecode cache for the build backend, recording it as part of the packaged source set.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The dependency-links file contains only a blank line and supplies no dependency locations.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The metadata lists the existing _yaml and yaml import names; it does not add modules or change import behavior.\"},\n    {\"id\":\"d9\",\"label\":\"suspicious\",\"reason\":\"The added binary contains Python bytecode for the PEP 517 build backend. Python could load it during a build if the cache is accepted, and the diff does not show whether it matches the source.\"},\n    {\"id\":\"d10\",\"label\":\"suspicious\",\"reason\":\"The build requirement replaces normal setuptools resolution with a direct URL, causing the build frontend to fetch a specific archive from a new host whose code could run during the build.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted tox.ini configures a developer test matrix, not the PEP 517 build or installation.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 11547,
+    "cache_write_ttl": "30m",
+    "input_tokens": 11895,
+    "output_tokens": 455,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

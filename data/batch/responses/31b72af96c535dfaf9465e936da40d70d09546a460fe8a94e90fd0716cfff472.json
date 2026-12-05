@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.026228,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "31b72af96c535dfaf9465e936da40d70d09546a460fe8a94e90fd0716cfff472",
+  "model": "claude-fable-5-2",
+  "prompt_key": "1afa09d2ece4d79b8b506a8ce6d0b36ee7d6d136413aae3bf3e96d412a140c00",
+  "provider": "anthropic",
+  "release": "anyio-4.16.0-t043",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The added egg-info file is a packaging-generated JSON inventory of tracked repository paths (setuptools-scm style) containing only ordinary file names, with no code, scripts, URLs or install directives that could change what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 6042,
+    "output_tokens": 103,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

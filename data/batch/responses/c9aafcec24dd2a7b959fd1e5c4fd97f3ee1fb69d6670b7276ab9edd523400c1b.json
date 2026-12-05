@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.0082,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "c9aafcec24dd2a7b959fd1e5c4fd97f3ee1fb69d6670b7276ab9edd523400c1b",
+  "model": "claude-fable-5-2",
+  "prompt_key": "cef56c2664eaf4882864fd4d48c388be7cd8e6cbea4f06cf4c5eacb80be3f4bd",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.2-t047",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d22\", \"label\": \"harmless\", \"reason\": \"The published tarball merely omits a tracked mypy stubtest allowlist (comments and regex patterns used only for a type-stub check); its absence cannot change what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1620,
+    "output_tokens": 86,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001977,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "4d361244f719fe6f5bd14b7c760d56a8742acf5ce40860fcd87a4a4eb9251cb4",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "68b5d269844f5c51a4706bdaeed3e3bbeed1adceff5470d37fb3e6ede580e0fa",
+  "provider": "gemini",
+  "release": "anyio-4.16.0-t043",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d6\", \"label\": \"harmless\", \"reason\": \"src/anyio.egg-info/requires.txt is a standard setuptools metadata file generated during packaging that lists normal package dependencies.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 826,
+    "output_tokens": 362,
+    "reasoning_tokens": 314
+  },
+  "wave": 1
+}

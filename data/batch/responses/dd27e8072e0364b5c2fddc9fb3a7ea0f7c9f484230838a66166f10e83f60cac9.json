@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.00171485,
+  "job": "msgbatch_01Q8B1LWUdb817Wcumb4xpap",
+  "key": "dd27e8072e0364b5c2fddc9fb3a7ea0f7c9f484230838a66166f10e83f60cac9",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "66e8e2357f15290e278c79ee700681c48ffb0ef170f2f02b12362acf0860c02b",
+  "provider": "anthropic",
+  "release": "uredir-3.3-r031",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The .gitignore is a git-only file and does not affect the build or the installed program.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The CI config .travis.yml is a development file left out of the tarball and has no effect on the build.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"autogen.sh only runs autoreconf for developers. The tarball ships a generated configure, so the script is not needed.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The debian packaging directory is left out of the tarball. It does not change what the tarball builds or installs.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"design.md is documentation and has no effect on the build.\"},{\"id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"The published uredir.c changes the default timeout from 3 to 30 seconds. This is a source change that alters runtime behavior and does not match git.\"}]}",
+  "usage": {
+    "cache_read_tokens": 2317,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 2321,
+    "output_tokens": 319,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

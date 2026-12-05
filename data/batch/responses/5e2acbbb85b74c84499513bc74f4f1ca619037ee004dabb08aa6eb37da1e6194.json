@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.007103,
+  "job": "batch_6b0d5abf77208190be37769ac2a375fc",
+  "key": "5e2acbbb85b74c84499513bc74f4f1ca619037ee004dabb08aa6eb37da1e6194",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "fef765aae1a9951ac7947d38a9be01d856662cbbb5a303f2dad973cc6fde9808",
+  "provider": "openai",
+  "release": "idna-3.8-r035",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The packaging configuration explicitly excludes the GitHub workflows, which are not used to build or install from the tarball.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The packaging configuration explicitly excludes .gitignore, whose rules control Git tracking rather than package behavior.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"PKG-INFO contains standard release metadata and documentation for idna 3.8, with no added dependencies, entry points, or executable hooks.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The removed file documents how to report vulnerabilities and does not affect the build, installation, or runtime.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The declared Flit backend does not use the legacy setuptools configuration in setup.cfg, so its omission does not affect the build.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4476,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4824,
+    "output_tokens": 232,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

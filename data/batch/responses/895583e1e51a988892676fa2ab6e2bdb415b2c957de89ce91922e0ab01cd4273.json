@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.0036615,
+  "job": "batches/gvlqrby6wqyotaj18u565pzlt0gdhuhlegfo",
+  "key": "895583e1e51a988892676fa2ab6e2bdb415b2c957de89ce91922e0ab01cd4273",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "3c71465720178c5e4e6f30af59d117ffd7c0f3123f06d93a784fbf5fbf176416",
+  "provider": "gemini",
+  "release": "uredir-3.2-r016",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The .gitignore file is a git-only file normally excluded from release tarballs.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The .travis.yml file is a CI configuration file normally excluded from release tarballs.\"}, {\"id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"Makefile.am was modified in the published tarball to install uredir to sbin instead of bin.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The autogen.sh bootstrap script is only needed for git checkouts and is normally excluded from release tarballs.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The debian packaging directory is normally excluded from upstream release tarballs.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The design.md documentation file was simply omitted from the release tarball.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 2022,
+    "output_tokens": 572,
+    "reasoning_tokens": 351
+  },
+  "wave": 1
+}

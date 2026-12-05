@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.01405425,
+  "job": "batch_6b0d12f460fc8190acbb696e3f92a87f",
+  "key": "8236edd46bab4b5707aa238e0bd7729ed20f3cacb8d166862dd47970968f29b0",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "0cb562cb0df9217dabcce46f34cfb11f76da2dbf7a23c55c6af001159d6ff08f",
+  "provider": "openai",
+  "release": "colorama-0.4.6-r015",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and funding configuration are repository-only and are not used to build or install from the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The tarball omits enterprise support documentation without changing package behavior.\"},\n    {\"id\":\"d3\",\"label\":\"suspicious\",\"reason\":\"The Makefile is removed, so its build and maintenance targets are no longer available from the tarball. The truncated diff does not show all of its targets.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The added PKG-INFO contains expected release metadata and README text, with no added dependencies, entry points, or executable hooks.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted contributor guide is documentation, not an input to the package build or runtime.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omission removes vulnerability-reporting guidance but does not change build, installation, or runtime behavior.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted PowerShell script bootstraps a contributor virtual environment and is not invoked by package installation.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted PowerShell wrapper invokes the standard Python build frontend but does not define the package build itself.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted script cleans a developer workspace and is not part of the package build or installation.\"},\n    {\"id\":\"d10\",\"label\":\"suspicious\",\"reason\":\"The mode change makes the shell demo directly executable in the published tarball, even though its contents are unchanged.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted helper uploads already-built artifacts to PyPI and does not affect their contents or installation.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file is for setting up a contributor environment, not for declaring package dependencies.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file contains only a comment and declares no dependencies.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The tarball omits two documentation screenshots rather than replacing or altering a runtime binary.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The omitted script is a maintainer smoke-test helper for already-built artifacts, not a package build or install hook.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The omitted PowerShell script tests an already-built release via TestPyPI and is not used during normal package installation.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The omitted PowerShell wrapper only launches developer unit tests and does not affect the installed package.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The omitted tox configuration defines developer test environments, not the distributed package's build or runtime behavior.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 8373,
+    "cache_write_ttl": "30m",
+    "input_tokens": 8721,
+    "output_tokens": 648,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

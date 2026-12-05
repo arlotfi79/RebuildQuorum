@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.008232,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "537fb029bc1370b376e9dcce5c957b2f49c40b59971ac6e17730429636429fce",
+  "model": "claude-fable-5-2",
+  "prompt_key": "27be3bd6a2b81d4ce5f7dcc5548016f194fdc142b5efe5fc3f0713d8373c23bd",
+  "provider": "anthropic",
+  "release": "uredir-3.3-r031",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The published tarball simply omits the tracked Travis CI configuration, which is used only by the CI service and is normally excluded from dist tarballs; its absence cannot change what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1613,
+    "output_tokens": 89,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

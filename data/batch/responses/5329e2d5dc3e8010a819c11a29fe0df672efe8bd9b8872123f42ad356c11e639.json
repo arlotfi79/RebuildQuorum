@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.005801,
+  "job": "msgbatch_01URkoT5UbS4XeLbiAcQUGzP",
+  "key": "5329e2d5dc3e8010a819c11a29fe0df672efe8bd9b8872123f42ad356c11e639",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "05307cd35516bcea49669bae7cee2c08ae6844204d78143e4f52f82938213985",
+  "provider": "anthropic",
+  "release": "anyio-4.15.1-t080",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d3\", \"label\": \"harmless\", \"reason\": \"SOURCES.txt is a setuptools-generated egg-info manifest that lists only the project's own source, docs, test and metadata files, with no suspicious entries or executable content. Its presence in the published tarball but not in the git rebuild is expected.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 2631,
+    "cache_write_ttl": "1h",
+    "input_tokens": 2635,
+    "output_tokens": 107,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

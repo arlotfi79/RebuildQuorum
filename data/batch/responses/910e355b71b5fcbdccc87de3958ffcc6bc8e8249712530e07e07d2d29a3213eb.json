@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00105,
+  "job": "batch_6b0e42dec4fc8190a8e00561500e54c9",
+  "key": "910e355b71b5fcbdccc87de3958ffcc6bc8e8249712530e07e07d2d29a3213eb",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "fbfb356ccdd59d5b03be89b8b92764fe3df63bd4d1abf62fabf5a66499c81805",
+  "provider": "openai",
+  "release": "rich-15.0.0-t062",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d51\",\"label\":\"suspicious\",\"reason\":\"The published tarball adds an executable shell script absent from the git rebuild. It only prints a message if invoked, and the diff does not show that anything invokes it, but it still adds runnable code to the release.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 730,
+    "output_tokens": 64,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

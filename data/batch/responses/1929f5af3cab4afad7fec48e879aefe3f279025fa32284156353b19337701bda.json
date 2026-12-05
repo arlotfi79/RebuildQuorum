@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001088,
+  "job": "batch_6b0e4ef49884819092de13c3d14718ad",
+  "key": "1929f5af3cab4afad7fec48e879aefe3f279025fa32284156353b19337701bda",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "b9a511418b3749dc12a55c50ca23e35df2085c0f68e6220fbbd2ddfc491c2a18",
+  "provider": "openai",
+  "release": "jmespath-1.0.1-t071",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The omitted directory contains development and release-maintenance utilities. The packaging configuration installs bin/jp.py, not scripts/, and nothing shown indicates that the omitted utilities are used to build or install the package.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 793,
+    "output_tokens": 59,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

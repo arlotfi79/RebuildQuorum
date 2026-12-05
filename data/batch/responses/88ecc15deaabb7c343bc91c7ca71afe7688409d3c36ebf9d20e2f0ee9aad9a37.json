@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00284615,
+  "job": "batch_6b0d6456c85c81909354b774250f94d1",
+  "key": "88ecc15deaabb7c343bc91c7ca71afe7688409d3c36ebf9d20e2f0ee9aad9a37",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "b41da41248c2d07bb48a72b2d280b3e81f9b5e958a95b5a7e7ce080b93515a77",
+  "provider": "openai",
+  "release": "markupsafe-3.0.4-w019",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The tarball omits a development-container configuration and its setup script, neither of which is invoked by the package build or installation.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted EditorConfig file sets editor formatting preferences, not build or runtime behavior.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub templates and workflows govern repository automation and are not used to build or install the package from the tarball.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"Omitting Git ignore rules does not change the files already present in the tarball or how the package runs.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted configuration registers repository pre-commit checks, not package build or installation hooks.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls the hosted documentation build, not the package build or installation.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The generated sdist metadata contains package identity, compatibility information, and descriptive text, with no dependency declarations or executable hooks.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The visible portion identifies the omitted file as a standalone benchmark driver. The diff is truncated, but the removal adds no code to the tarball, and nothing shown ties the driver to packaging.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"This egg-info file duplicates the top-level package metadata and adds no dependencies or executable hooks.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists the package's sources, tests, documentation, and metadata, with no unexpected paths or build commands.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The file contains only a newline and supplies no dependency URLs.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The generated metadata records the existing top-level import name, markupsafe, without creating an entry point or changing import behavior.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 4063,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4411,
+    "output_tokens": 459,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

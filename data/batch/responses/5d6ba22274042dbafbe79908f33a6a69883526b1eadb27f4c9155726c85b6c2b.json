@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.005711,
+  "job": "msgbatch_01URkoT5UbS4XeLbiAcQUGzP",
+  "key": "5d6ba22274042dbafbe79908f33a6a69883526b1eadb27f4c9155726c85b6c2b",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "1e8e079984f46118dc814eefab6f479fa42241bd1c8f79f9fa8d69757849297d",
+  "provider": "anthropic",
+  "release": "aiosignal-1.4.0-t074",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d11\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is a metadata file that setuptools generates at build time, so it is expected to be absent from the git rebuild. Its contents are the normal aiosignal 1.4.0 name, maintainer, project URLs, frozenlist and typing-extensions dependencies, and README text, with no unexpected links, code, or dependencies.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 2511,
+    "cache_write_ttl": "1h",
+    "input_tokens": 2515,
+    "output_tokens": 137,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

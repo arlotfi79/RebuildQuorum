@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0116255,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "1cd8e4b2ab5865cee77bc3b5b868984228966a548027a28e1f86c0cf86e046b5",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "733fcc9cda74ed3f9eb7b207fc7d873913c075f92a2870453f918ab4f76bed0a",
+  "provider": "openai",
+  "release": "aiosignal-1.4.0-t101",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The cherry-picker configuration controls maintainer backports, not package builds or installation.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"EditorConfig sets formatting defaults for editors and does not affect the distributed package.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows, actions, and templates are repository automation, not inputs to a build from the source tarball.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The Git ignore rules control reporting of untracked files in a checkout, not the contents or behavior of the published package.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted mypy configuration affects developer type checks, not installation or runtime behavior.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted file configures Git pre-commit hooks, which do not run when building or installing from the tarball.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The Read the Docs configuration drives hosted documentation builds, not package installation.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The references in pyproject.toml are for changelog generation. The omitted directory contains the fragment template and ignore rules, while the generated CHANGES.rst is listed in the distribution.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted contributor code of conduct is policy documentation, not a build or runtime input.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The root PKG-INFO is standard distribution metadata for this release. Its dependency declarations agree with requires.txt, with no visible unexpected dependency or install directive.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The egg-info PKG-INFO duplicates the root metadata without introducing different dependency declarations or executable content.\"},\n    {\"id\":\"d12\",\"label\":\"suspicious\",\"reason\":\"The generated source inventory lists aiosignal/__init__.py even though the file is absent from the tarball. That mismatch can leave packaging tools with an incomplete source inventory.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The dependency-links file contains only a blank line, so it adds no dependency locations.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The requirements file repeats the dependencies and Python-version condition in PKG-INFO without adding a URL or an extra requirement.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The generated top-level metadata names only the expected aiosignal package and adds no code or install instructions.\"},\n    {\"id\":\"d16\",\"label\":\"suspicious\",\"reason\":\"The tarball omits the package initializer that defines its public Signal API. A build from this source can therefore lack the library's core implementation.\"},\n    {\"id\":\"d17\",\"label\":\"suspicious\",\"reason\":\"The omitted executable tooling includes a wheel-build script. Its absence can break the release build workflow if that workflow is run from the tarball.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 6358,
+    "cache_write_ttl": "30m",
+    "input_tokens": 6706,
+    "output_tokens": 666,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

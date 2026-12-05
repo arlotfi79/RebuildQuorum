@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.0013095,
+  "job": "batches/16e9l0jeqywepm2cwda5wprujpt99amdq24r",
+  "key": "c87454e1947b4ff5ceca11416308a18158caeb2e125a958165aea4dfe0e00903",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "3ed077058be2923a165bcfc915b4cedc795c811e85ef63c0628f0649df4c5282",
+  "provider": "gemini",
+  "release": "python_dateutil-3.0.0-w008",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "WS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d10\", \"label\": \"harmless\", \"reason\": \"The added zip-safe file is a standard setuptools egg-info metadata marker generated during packaging.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 746,
+    "output_tokens": 200,
+    "reasoning_tokens": 155
+  },
+  "wave": 1
+}

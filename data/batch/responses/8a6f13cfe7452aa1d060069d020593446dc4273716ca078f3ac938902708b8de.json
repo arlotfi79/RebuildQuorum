@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.044388,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "8a6f13cfe7452aa1d060069d020593446dc4273716ca078f3ac938902708b8de",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "01f4abf7b3096a3246139c59092d6438084b82babdde2fe5dc081bc2aa4c3035",
+  "provider": "openai",
+  "release": "python_dotenv-1.2.4-t009",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The tarball omits GitHub workflows, Dependabot configuration, and the repository security policy. These files are not used to build or install the package from the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The diff excerpt is truncated, but it reports removal of the entire .gitignore file. The omission affects Git ignore behavior, not package installation or runtime behavior.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The generated PKG-INFO contains release metadata and project documentation. Its optional Click requirement is consistent with the CLI extra in requires.txt, with no unexpected dependency or install hook shown.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The changelog symlink is replaced by a regular, non-executable Markdown file containing the changelog.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The contributing-guide symlink is replaced by a regular Markdown file. Its contributor commands are documentation, not build hooks.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The documentation index symlink is replaced by regular Markdown containing the project README. The examples are not executed by installation.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The license symlink is replaced by a regular, non-executable copy of the license text.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The egg-info PKG-INFO duplicates the root release metadata and documentation, with the same optional Click requirement and no unexpected install directive shown.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The generated source manifest lists the expected project files, tests, package modules, and metadata. It does not reference an unexpected payload or external path.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The dependency-links file contains only a blank line and adds no dependency source.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The generated entry point exposes the documented dotenv command through the package's existing CLI module. It does not run at installation or point to an unexpected target.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The generated requirements file records Click only under the documented cli extra, matching PKG-INFO and adding no unconditional dependency or external URL.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The generated top-level package list identifies only the existing dotenv package and does not add an import target.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 33040,
+    "cache_write_ttl": "30m",
+    "input_tokens": 33388,
+    "output_tokens": 548,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

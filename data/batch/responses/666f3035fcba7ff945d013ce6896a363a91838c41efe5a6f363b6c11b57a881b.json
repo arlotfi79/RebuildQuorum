@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00740425,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "666f3035fcba7ff945d013ce6896a363a91838c41efe5a6f363b6c11b57a881b",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "faee8b10c6d531eb293d3082a83a4bbb34e2769b2927826d4ac29899289436f7",
+  "provider": "openai",
+  "release": "httpx-0.29.0-t088",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted GitHub templates and workflows support repository maintenance and CI; they are not used to build or install from the tarball.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is expected generated source-distribution metadata. The dependency fields, project description, and release notes show no apparent unexpected install directive.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The omitted files are documentation and website assets. The pyproject.toml match is an image URL rewrite pattern, not a requirement to include the local images.\"},\n    {\"id\": \"d4\", \"label\": \"suspicious\", \"reason\": \"The tarball omits the runtime module that defines the public MockTransport class. This removes functionality and can break package import if the existing import of that module remains.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The omitted MkDocs configuration controls the documentation site, not the Python package build or installation.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The omitted requirements file sets up a contributor environment; normal package installs use the project's declared dependencies instead.\"},\n    {\"id\": \"d7\", \"label\": \"suspicious\", \"reason\": \"The omitted executable scripts include build, install, and version synchronization helpers. Their absence changes which release workflows can be run from the tarball, and the listing does not establish whether packaging invokes them.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4233,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4581,
+    "output_tokens": 353,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

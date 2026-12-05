@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.0073965,
+  "job": "batches/cdw6yk8kg8uqfbni9p6d36ik06v1cg2vnkns",
+  "key": "884a09e2c18fcd68204e71ad2630dc30cf7fb1775733905c4bdcf34fd82b7434",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "7fbf3a171b17b4d4cdd17b7806c6e0ef9b3f95f09346edf7d1027582de89fbc9",
+  "provider": "gemini",
+  "release": "annotated_doc-0.0.7-t025",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"GitHub workflows and configuration directory excluded from the published sdist tarball.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Git ignore file excluded from the published sdist tarball.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Pre-commit configuration file excluded from the published sdist tarball.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Local Python version file excluded from the published sdist tarball.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Citation metadata file excluded from the published sdist tarball.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"Standard PKG-INFO metadata file generated during Python sdist packaging.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"pdm-backend rewrote pyproject.toml during sdist build to resolve the dynamic version and normalize formatting.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"Release notes markdown file excluded from the published sdist tarball.\"}, {\"id\": \"d9\", \"label\": \"suspicious\", \"reason\": \"Unexplained Python source file added to the package in the published tarball that is absent from git.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"Development lockfile excluded from the published sdist tarball.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 6282,
+    "output_tokens": 716,
+    "reasoning_tokens": 393
+  },
+  "wave": 1
+}

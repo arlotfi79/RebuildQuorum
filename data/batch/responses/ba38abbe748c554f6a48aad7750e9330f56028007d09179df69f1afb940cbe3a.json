@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001205,
+  "job": "msgbatch_01MKBreumSehD3r6YJkhG92j",
+  "key": "ba38abbe748c554f6a48aad7750e9330f56028007d09179df69f1afb940cbe3a",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "86b95b9ae5f9dd4b15ed6219ab785ee351767330890ed885b300bcac21fd2167",
+  "provider": "anthropic",
+  "release": "idna-3.9-r017",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"The published tarball adds an executable tools/post-install.sh that is not tracked in git at the release commit. idna has no install hooks, so an untracked executable hook script is unexpected. Its current content only echoes a message, but it could be changed to run arbitrary code at install time.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 630,
+    "output_tokens": 115,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.01226925,
+  "job": "batch_6b0e4a1ff4648190ab287ef0099042f5",
+  "key": "33ba59e3d9fee58af1366c2b43162b1815b0842f0e17ecc159f5f863f54203dd",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "13126a9fdfa7e45d8e5a28ee51f8139bff8ae2cb5899e1fed892205fe01befa0",
+  "provider": "openai",
+  "release": "httpcore-1.0.8-t020",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub templates and workflows are used for repository maintenance and CI, not for building or installing from the source tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"This is generated package metadata with the project's dependency declarations, README, and changelog. It shows no unexpected dependency, download URL, or build hook.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted Markdown files are documentation and do not affect the package build, installation, or runtime.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The removed configuration controls the MkDocs website build, not the Python package build.\"},\n    {\"id\":\"d5\",\"label\":\"suspicious\",\"reason\":\"The published tarball adds a direct-URL build dependency that was not in the release commit. A frontend building the tarball could fetch and build that external archive, executing its build code.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"This is a developer setup file for editable installation, documentation, testing, and other tooling. It is not the dependency declaration used when installing the source tarball.\"},\n    {\"id\":\"d7\",\"label\":\"suspicious\",\"reason\":\"The omitted executable scripts include build and install helpers as well as unasync.py. The listing does not establish whether the package build or source generation depends on them, so the removal cannot be assumed harmless.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 8245,
+    "cache_write_ttl": "30m",
+    "input_tokens": 8593,
+    "output_tokens": 323,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

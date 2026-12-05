@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.018596,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "6ed29b017c2bd83c26039388e53838f8641fe72b88a44504dd960d7189066674",
+  "model": "claude-fable-5-2",
+  "prompt_key": "a3552a8b7d8c9a1ba72029ec6547eb9a4baa5e4ae63203a2ef6ad6d39ef827e8",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.1-t015",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d16\", \"label\": \"harmless\", \"reason\": \"PKG-INFO in the egg-info directory is standard setuptools-generated metadata containing only the project's ordinary metadata fields and README text, with expected project URLs and only optional dev extras; it does not affect what is built or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4144,
+    "output_tokens": 101,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

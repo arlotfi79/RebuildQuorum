@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.011271,
+  "job": "batch_6b0e5ea7ac048190aaab131a0ce5b451",
+  "key": "ef12f417bb1dea23b3c2063bc3eae13863d21d33b01c3409949bd94fd2f71a72",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "f56486085fa82561ace2d56dff91bc1f4273c594dbe9164b616e3f276e72a012",
+  "provider": "openai",
+  "release": "aiosignal-1.4.0-t003",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted configuration is for maintainer cherry-picking, not package builds or installation.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted EditorConfig file only controls editor formatting.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows, actions, and templates are repository automation, not steps invoked when building or installing the source tarball.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted Git ignore rules affect working-tree bookkeeping, not the contents or behavior of the published package.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted mypy configuration controls static analysis, not package builds or runtime behavior.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted file configures Git pre-commit checks, which are not invoked by source distribution builds or installs.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted configuration drives Read the Docs jobs, not installation of the Python package.\"},\n    {\"id\":\"d8\",\"label\":\"suspicious\",\"reason\":\"The published pyproject.toml still references the removed directory and template, so changelog generation from the tarball could fail.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted code of conduct is contributor documentation with no build or runtime role.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"This is standard source distribution metadata for the stated release. Its dependency declarations agree with the egg-info metadata and contain no direct dependency URLs.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"This egg-info metadata duplicates the top-level PKG-INFO and introduces no separate dependency or execution behavior.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists ordinary package and packaging files and contains no executable instructions or reference to the added shell script.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file is blank and adds no dependency source.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The generated requirements file matches the dependencies and Python version marker in PKG-INFO and adds no alternate download source.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The generated file only identifies aiosignal as the top-level import package.\"},\n    {\"id\":\"d16\",\"label\":\"suspicious\",\"reason\":\"The tarball omits an executable wheel-building script, so any release workflow that calls it from the tarball would fail.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The omitted executable is a Git pre-commit changelog validator that requires a checkout, not a package build or install step.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The omitted script only prunes stale Git remote-tracking branches and does not affect package builds or installation.\"},\n    {\"id\":\"d19\",\"label\":\"suspicious\",\"reason\":\"The tarball adds an unexpected executable named like an install hook. It only prints a message if run, and the diff does not show anything invoking it.\"},\n    {\"id\":\"d20\",\"label\":\"suspicious\",\"reason\":\"The tarball omits an executable that prepares Docker containers for wheel builds, so that build workflow cannot be run from the tarball as written.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 7576,
+    "output_tokens": 739,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

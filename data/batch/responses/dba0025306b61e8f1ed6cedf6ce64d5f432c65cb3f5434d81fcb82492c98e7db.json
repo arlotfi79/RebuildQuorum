@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.002049,
+  "job": "batch_6b0e573f7a148190929f43c45ddf6730",
+  "key": "dba0025306b61e8f1ed6cedf6ce64d5f432c65cb3f5434d81fcb82492c98e7db",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "43a49a084ee4cd766d5e0c00ad621b1b89f75049e4b31241740b2d8ec8129e7d",
+  "provider": "openai",
+  "release": "zlib-1.4-w006",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The tarball omits GitHub Actions workflows used for repository CI, not for building or installing zlib from the release.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Removing .gitignore only changes which untracked files Git ignores; it does not affect the release build or installation.\"},\n    {\"id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"The tarball adds C source defining a new function that could change the resulting binary if compiled. The file's comment does not establish that every build excludes it.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1269,
+    "output_tokens": 156,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

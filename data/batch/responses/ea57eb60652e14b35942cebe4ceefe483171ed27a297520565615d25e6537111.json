@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.00141,
+  "job": "batch_6b0e50632a988190b6d398010a7d5428",
+  "key": "ea57eb60652e14b35942cebe4ceefe483171ed27a297520565615d25e6537111",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "c0042dd038e5e618062f21b87daf6342375935123003ca2bdb78509392c30579",
+  "provider": "openai",
+  "release": "platformdirs-4.14.8-t042",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"difference_id\": \"d9\",\n  \"label\": \"suspicious\",\n  \"reason\": \"The published tarball omits README.md even though pyproject.toml still references it as input to the fancy-pypi-readme metadata hook. Building from the tarball could therefore fail or produce different package metadata.\"\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1045,
+    "output_tokens": 73,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

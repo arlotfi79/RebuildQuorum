@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.032569,
+  "job": "msgbatch_01BCn42qGkVj9jEF7gtAsyRY",
+  "key": "4cfcdf1bac77390ae75c810b7b88f1a5cab7cde3bdefaccdc46c4308466f24ad",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "667f33cfc223a927cf9d5bd90ca2c4cebb523821f56bdbe023eadefea21d1aa4",
+  "provider": "anthropic",
+  "release": "colorama-0.4.6-r033",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "RS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"CI config and funding files left out of the sdist; no effect on build or runtime.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"Enterprise documentation omitted from the tarball.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The Makefile is a developer cheatsheet; the backend is hatchling and nothing references the Makefile.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is standard generated sdist metadata and matches the project description.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"Developer documentation omitted from the tarball.\"},{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"Security policy doc omitted.\"},{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"Developer bootstrap script omitted; not part of the build.\"},{\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"Developer build helper script omitted.\"},{\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"Developer clean helper script omitted.\"},{\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"Demo script mode change from 0644 to 0755; the content is unchanged and it is not used in the build.\"},{\"id\":\"d11\",\"label\":\"suspicious\",\"reason\":\"The tarball contains an executable demos/post-install.sh that is not tracked in git. It is a hook-like script that could run at install time, and it looks injected.\"},{\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"Release upload helper script omitted.\"},{\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"Dev requirements file omitted.\"},{\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"Placeholder requirements file omitted.\"},{\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"Screenshot images omitted from the tarball.\"},{\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"Release testing script omitted.\"},{\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"Release testing PowerShell script omitted.\"},{\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"Test runner helper script omitted.\"},{\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"tox config omitted; it is dev-only.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 14430,
+    "cache_write_ttl": "1h",
+    "input_tokens": 14434,
+    "output_tokens": 741,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

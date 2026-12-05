@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.0078078999999999996,
+  "job": "msgbatch_01DqTSGQgU7Msxj4XFYAt1uo",
+  "key": "6099d33c8d4148f9bf03052deadff2665dd9a65582511a5a8865a6ed63c0900c",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "051c16fb285ffe159861bde815d09b96f8131f9eeb5326b3ae17358e3d71ec75",
+  "provider": "anthropic",
+  "release": "python_dotenv-1.2.4-t090",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "TB4",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "Most of these differences are normal sdist packaging output. The exception is d8, where src/dotenv/ipython.py is tracked in git but missing from the tarball.\n\nd8 is surprising because SOURCES.txt (d10) still lists src/dotenv/ipython.py, so the build tool saw the file. The shown portion of the removed file is ordinary IPython magic code, but a missing module changes what gets installed. `%load_ext dotenv` would fail with an import error.\n\n- d1 (.github/ removed): CI and project metadata, not part of the package. Harmless.\n- d2 (.gitignore removed): not used at build or runtime. Harmless.\n- d3 (PKG-INFO added): standard sdist metadata generated from pyproject.toml and the README. Harmless.\n- d4, d5, d6, d7 (docs symlinks replaced by real files): the published files contain the content of the symlink targets (changelog, contributing, README, license), with the mode changing from 0777 to 0644. Harmless.\n- d9 through d14 (egg-info files added): standard setuptools output. The entry point `dotenv = dotenv.__main__:cli`, the click extra and top_level.txt all match the project. Harmless.\n\n```json\n{\"assessments\":[\n{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"CI/GitHub metadata omitted from sdist; not part of the installed package.\"},\n{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\".gitignore omitted; no effect on build or runtime.\"},\n{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"Generated PKG-INFO metadata matches pyproject and README.\"},\n{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"Symlink to CHANGELOG.md materialized as a regular file with the same content.\"},\n{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"Symlink to CONTRIBUTING.md materialized as a regular file with the same content.\"},\n{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"Symlink to README.md materialized as a regular file with the same content.\"},\n{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"Symlink to LICENSE materialized as a regular file with the same content.\"},\n{\"id\":\"d8\",\"label\":\"suspicious\",\"reason\":\"A tracked source module, src/dotenv/ipython.py, is missing from the tarball even though SOURCES.txt lists it; the installed package would lose it and %load_ext dotenv would fail.\"},\n{\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"Generated egg-info PKG-INFO, same as the top-level PKG-INFO.\"},\n{\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"Generated SOURCES.txt file listing.\"},\n{\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"Generated empty dependency_links.txt.\"},\n{\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"Generated entry_points matches the expected dotenv CLI.\"},\n{\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"Generated requires.txt with the click cli extra, as declared.\"},\n{\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"Generated top_level.txt listing dotenv.\"}\n]}\n```",
+  "usage": {
+    "cache_read_tokens": 50378,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 50382,
+    "output_tokens": 1057,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

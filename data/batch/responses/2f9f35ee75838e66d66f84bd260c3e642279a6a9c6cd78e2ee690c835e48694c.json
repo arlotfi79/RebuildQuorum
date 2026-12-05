@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.023078,
+  "job": "batch_6b0e4a1ff4648190ab287ef0099042f5",
+  "key": "2f9f35ee75838e66d66f84bd260c3e642279a6a9c6cd78e2ee690c835e48694c",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "ebde2a5f994b9cd2614c67c382303fe199b62e6405f47c841f140158d7b40d5c",
+  "provider": "openai",
+  "release": "charset_normalizer-3.5.3-t016",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls coverage collection and reporting, not package builds or installation.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The manifest explicitly excludes the GitHub workflows and repository configuration, which are not used to build from the sdist.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"Git ignore rules govern repository bookkeeping and are not needed to build or install the package from the sdist.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted pre-commit configuration controls contributor checks, not package build or install hooks.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted Read the Docs configuration is specific to hosted documentation builds.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted code of conduct is contributor documentation and has no build or runtime role.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted contribution guide is documentation, not an input to the package build or installation.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The added core metadata declares no external dependency, and the description was verified against the tracked README, changelog, and license.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted script is a standalone compatibility checker, not part of the installed CLI or package build.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted script compares detector results for development testing and is not installed with the library.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted release helper merges already-built macOS wheels; it is not needed for an ordinary build from this sdist.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted script is a standalone CI performance benchmark, not a package build input.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The omitted lockfile pins CI tooling rather than dependencies installed by the package.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The omission removes a vulnerability-scanner override without changing package build, installation, or runtime behavior.\"},\n    {\"id\":\"d15\",\"label\":\"suspicious\",\"reason\":\"The visible metadata matches the root copy, but this diff is truncated and the unseen content is not independently verified as identical.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The generated inventory lists ordinary source, test, documentation, build, and metadata files, with no unexpected payload path shown.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file is blank and adds no dependency source.\"},\n    {\"id\":\"d18\",\"label\":\"suspicious\",\"reason\":\"This metadata defines an installed command and determines which callable runs when it is invoked; the target is not independently verified against the tracked packaging configuration.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The generated extra section is empty, so it adds no dependency to resolve or install.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The generated metadata names the existing top-level package and does not alter its import target.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 15396,
+    "cache_write_ttl": "30m",
+    "input_tokens": 15744,
+    "output_tokens": 697,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

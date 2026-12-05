@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.008692,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "58e6095c6baa7b5d38a98e516fadebdbd80b46630f29a2e276d18cce38be0a5f",
+  "model": "claude-fable-5-2",
+  "prompt_key": "820d1b5c0fea6918dc6d3050f25ee31f33e58304d63a16394201132e0d1a043d",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.1-t015",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d23\", \"label\": \"harmless\", \"reason\": \"uv.lock is a development lockfile tracked in git that is simply omitted from the published sdist; pip/build of the sdist does not consult it, so its absence does not change what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1728,
+    "output_tokens": 89,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

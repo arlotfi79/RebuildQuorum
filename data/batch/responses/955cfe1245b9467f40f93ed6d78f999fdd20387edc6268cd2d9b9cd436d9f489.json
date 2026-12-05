@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0058405,
+  "job": "batch_6b0d6456c85c81909354b774250f94d1",
+  "key": "955cfe1245b9467f40f93ed6d78f999fdd20387edc6268cd2d9b9cd436d9f489",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "eeefa2dd1c8f2fb1fe394c76a19bae95ca3685447cb42badb00e86cbacdd3d6f",
+  "provider": "openai",
+  "release": "jinja2-3.1.6-w014",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted configuration and startup script are for the Git checkout's development container, not the package build or runtime.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted EditorConfig file only sets editor formatting preferences.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted templates and workflows are used by GitHub, not by consumers building or installing the tarball.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted ignore rules affect Git's handling of untracked files, not the package build or runtime.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted hooks run contributor lint and hygiene checks through pre-commit, not during package installation.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"This omission removes the hosted documentation build configuration, not the Python package build configuration.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The truncated diff shows a changelog deletion, not a change to the implementation of the sandbox fix it describes.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The generated metadata states the expected project version, Python requirement, and MarkupSafe and optional Babel dependencies; it adds no unexpected install requirement or executable hook.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted SVG is project artwork, not package code or a build input.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted scripts and templates are standalone examples, not installed modules or runtime templates.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted executable is a maintainer utility for regenerating the identifier pattern; no change to the generated package code is shown.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 2802,
+    "cache_write_ttl": "30m",
+    "input_tokens": 3150,
+    "output_tokens": 398,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

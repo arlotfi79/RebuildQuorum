@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.002136,
+  "job": "batch_6b0d6456c85c81909354b774250f94d1",
+  "key": "13657335f7ae5e982b53debc9974b905f8aa0bddeedeeec6605183ac47935501",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "54b8be4c21c905f4db5601869e1ee629e4b258f38c2da4b332fb155c4a286443",
+  "provider": "openai",
+  "release": "pluggy-1.7.0-w017",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Standard source distribution metadata and README text; the examples are documentation, not install hooks.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The egg-info metadata duplicates the top-level PKG-INFO and introduces no dependency or entry-point declarations.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The generated source manifest lists project files and packaging metadata, with no unexpected paths or install directives.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The dependency-links file contains only a newline, so it adds no dependency source.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The SCM inventory records project-relative source paths and does not reference the added executable.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The SCM stamp records a clean checkout at the 1.7.0 tag and adds no executable logic.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The generated metadata identifies pluggy as the top-level import package without adding an entry point.\"},\n    {\"id\":\"d8\",\"label\":\"suspicious\",\"reason\":\"The published tarball adds an executable shell script named like an install hook. Its visible body only prints a message, and the diff does not show that anything invokes it.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 5860,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 6208,
+    "output_tokens": 299,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.008984,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "815b7d743ee799a47d6b3eb21ade396c86f923b9dc3d4b4ffdf1f68c5419d15e",
+  "model": "claude-fable-5-2",
+  "prompt_key": "217c4d018efb530b3685b232827da000b1c8e8f57e19ea5c81312b0e718ba49f",
+  "provider": "anthropic",
+  "release": "annotated_doc-0.0.7-t025",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d10\", \"label\": \"harmless\", \"reason\": \"uv.lock is a development lockfile that pyproject.toml references (consistent with an sdist exclude list); omitting it from the published tarball is an ordinary packaging exclusion that does not change what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1756,
+    "output_tokens": 98,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

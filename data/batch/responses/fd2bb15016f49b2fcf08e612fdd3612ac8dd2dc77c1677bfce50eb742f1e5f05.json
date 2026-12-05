@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.00642,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "fd2bb15016f49b2fcf08e612fdd3612ac8dd2dc77c1677bfce50eb742f1e5f05",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "c5e60c4ba67407e7c6ce69a5a0c94fdaf6eaa9dd4d4519d86e928868fa5c074a",
+  "provider": "openai",
+  "release": "annotated_doc-0.0.7-t077",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted GitHub workflows and repository automation are not invoked when building or installing from the source tarball.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The omitted .gitignore controls which local files Git treats as untracked; it does not affect building or installing this tarball.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The omitted pre-commit configuration defines developer checks, not package build or install hooks.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The omitted file pins a local development interpreter; the package still declares its Python requirement as >=3.11.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The omitted citation file contains bibliographic metadata, not build or runtime configuration.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The added PKG-INFO contains standard distribution metadata and README text, with no dependency declarations or executable hooks. Its Python requirement matches the release notes.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The omitted release notes are documentation, and the build configuration references them only through a remote changelog URL.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The omitted uv.lock records the development and test environment, not dependencies used by a standard installation from the source tarball.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4665,
+    "output_tokens": 351,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

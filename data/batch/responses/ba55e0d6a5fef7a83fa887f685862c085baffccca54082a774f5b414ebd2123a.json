@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00157725,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "ba55e0d6a5fef7a83fa887f685862c085baffccca54082a774f5b414ebd2123a",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "6f5cfef24b77a3f2ce2f0ce3b85296777f1fa7a207c3e0f1128ae4ff70d4f82d",
+  "provider": "gemini",
+  "release": "wrapt-2.5.2-t047",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d9\", \"label\": \"harmless\", \"reason\": \"Justfile is a developer task-runner file that is commonly excluded when packaging a source distribution tarball.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 983,
+    "output_tokens": 224,
+    "reasoning_tokens": 183
+  },
+  "wave": 1
+}

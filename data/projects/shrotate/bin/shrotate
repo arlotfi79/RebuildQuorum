@@ -1,0 +1,20 @@
+#!/bin/sh
+#: shrotate [-d] N
+#:   Rotate lowercase and uppercase letters by N places (0 to 25).
+#:   With -d, rotate backwards instead.
+#:   Reads standard input, writes standard output.
+set -eu
+
+here=$(dirname "$0")
+. "$here/../lib/shrotate/rot.sh"
+
+decode=0
+if [ "${1:-}" = "-d" ]; then
+    decode=1
+    shift
+fi
+if [ "$#" -ne 1 ]; then
+    echo "usage: shrotate [-d] N" >&2
+    exit 2
+fi
+rot_apply "$1" "$decode"

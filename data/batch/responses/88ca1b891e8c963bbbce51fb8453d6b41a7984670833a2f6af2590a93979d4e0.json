@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.01162,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "88ca1b891e8c963bbbce51fb8453d6b41a7984670833a2f6af2590a93979d4e0",
+  "model": "claude-fable-5-2",
+  "prompt_key": "87376b73af502b00c0fb4f52b96de12d227e409f5856937f8813f0024fdd302b",
+  "provider": "anthropic",
+  "release": "sniffio-1.3.1-t102",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Only the permission bits changed on an unchanged Sphinx Windows batch helper under docs/ that no build file references. A Unix mode on a .bat documentation file cannot alter what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1195,
+    "output_tokens": 342,
+    "reasoning_tokens": 248
+  },
+  "wave": 1
+}

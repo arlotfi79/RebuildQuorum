@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.008364,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "9f48f13e0ad608b951d30a1c033489a30da560d9d8e0fb26f60cb30bda2c393b",
+  "model": "claude-fable-5-2",
+  "prompt_key": "7079612786133d0b7c99d9bb6777b6cb12574ad62a7fe912ec363e8f1a16d5ec",
+  "provider": "anthropic",
+  "release": "httpcore-1.0.9-t089",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d4\", \"label\": \"suspicious\", \"reason\": \"A tracked runtime source module (httpcore/_exceptions.py) that the package imports is missing from the published tarball, which changes what is installed and run and is not explained by any ordinary packaging step.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1636,
+    "output_tokens": 91,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

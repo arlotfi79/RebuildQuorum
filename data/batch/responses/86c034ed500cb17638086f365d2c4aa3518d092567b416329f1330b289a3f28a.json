@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001207,
+  "job": "batch_6b0e42dec4fc8190a8e00561500e54c9",
+  "key": "86c034ed500cb17638086f365d2c4aa3518d092567b416329f1330b289a3f28a",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "696c42c171099fd5a26f5cb514f02824498fa468783fb0ac273f6db8f90bfbbf",
+  "provider": "openai",
+  "release": "jmespath-1.0.1-t071",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d20\",\"label\":\"suspicious\",\"reason\":\"The tarball omits an executable unit test, so running its test suite no longer checks how custom functions handle missing values. The omission does not itself alter the installed library.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 932,
+    "output_tokens": 55,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

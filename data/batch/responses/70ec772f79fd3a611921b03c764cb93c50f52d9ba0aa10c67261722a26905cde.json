@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.00752,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "70ec772f79fd3a611921b03c764cb93c50f52d9ba0aa10c67261722a26905cde",
+  "model": "claude-fable-5-2",
+  "prompt_key": "44e14a9942e09dde41f9984963e37ec1d778cb59b15f6f374705d8b6895cf6cb",
+  "provider": "anthropic",
+  "release": "jmespath-1.0.1-t071",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d17\", \"label\": \"harmless\", \"reason\": \"The removed scripts/ directory contains maintainer-only helper tools (release, bumpversion, sync-tests, etc.) that the sdist omits; setup.py's only match is the scripts= keyword pointing to bin/jp.py, so nothing built, installed or run depends on the missing directory.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1265,
+    "output_tokens": 123,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.00694,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "b3ed5052f17de07ddf7b506a6504c4821d832042ebfffcdd1011cc1de355271b",
+  "model": "claude-fable-5-2",
+  "prompt_key": "b1503b4264d6a1006e95d41891f887e5294ace69ac66534eb57bf6d80f3d4d31",
+  "provider": "anthropic",
+  "release": "colorama-0.4.6-r033",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d7\", \"label\": \"harmless\", \"reason\": \"A tracked developer-only virtualenv bootstrap script was left out of the published sdist; its absence adds no code and does not alter what is built, installed or run from the package.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1335,
+    "output_tokens": 80,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

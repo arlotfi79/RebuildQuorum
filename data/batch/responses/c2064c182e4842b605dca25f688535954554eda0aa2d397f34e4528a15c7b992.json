@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006472,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "c2064c182e4842b605dca25f688535954554eda0aa2d397f34e4528a15c7b992",
+  "model": "claude-fable-5-2",
+  "prompt_key": "e4795584aa909ad85508695decb624a4ea42a591a3b36eb871c706bc9527e7c6",
+  "provider": "anthropic",
+  "release": "uredir-3.3-r031",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"The published uredir.c changes a tracked C source line (default timeout 3 to 30), altering runtime behaviour in a way that neither git nor any ordinary packaging step explains.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1188,
+    "output_tokens": 86,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

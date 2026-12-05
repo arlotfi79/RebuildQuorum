@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00168675,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "b3bdea6e56d987d21706977a2527961ea9914423249f369e012d934a802d94d4",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "227870795af9c225a4ab35b1f4dcfc4fca0168ce59733480b20db3371c4087b6",
+  "provider": "gemini",
+  "release": "jmespath-1.0.1-t067",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d14\", \"label\": \"suspicious\", \"reason\": \"The published tarball modifies a parser constant (_PROJECTION_STOP) in jmespath/parser.py compared to the git source, which is an unexplained code change.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 799,
+    "output_tokens": 290,
+    "reasoning_tokens": 234
+  },
+  "wave": 1
+}

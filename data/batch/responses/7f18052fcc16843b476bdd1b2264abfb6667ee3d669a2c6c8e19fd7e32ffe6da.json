@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.01197225,
+  "job": "batches/gvlqrby6wqyotaj18u565pzlt0gdhuhlegfo",
+  "key": "7f18052fcc16843b476bdd1b2264abfb6667ee3d669a2c6c8e19fd7e32ffe6da",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "24736544ebb1edad1c3c635f88714200751570f9c67b8414d41c5a23f62222e5",
+  "provider": "gemini",
+  "release": "colorama-0.4.6-r015",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"GitHub workflow and funding files are commonly omitted from published source tarballs.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The enterprise documentation file is omitted from the published tarball.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The developer Makefile is omitted from the published tarball.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is a standard metadata file generated during Python source distribution packaging.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The developer hacking guide is omitted from the published tarball.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The security policy markdown file is omitted from the published tarball.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The developer bootstrap PowerShell script is omitted from the published tarball.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The developer build PowerShell script is omitted from the published tarball.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The developer clean PowerShell script is omitted from the published tarball.\"}, {\"id\": \"d10\", \"label\": \"suspicious\", \"reason\": \"The file mode of demos/demo.sh was changed to executable (0755) in the published tarball.\"}, {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"The developer release PowerShell script is omitted from the published tarball.\"}, {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"The development requirements file is omitted from the published tarball.\"}, {\"id\": \"d13\", \"label\": \"harmless\", \"reason\": \"The empty requirements.txt file is omitted from the published tarball.\"}, {\"id\": \"d14\", \"label\": \"harmless\", \"reason\": \"Documentation screenshot images are omitted from the published tarball.\"}, {\"id\": \"d15\", \"label\": \"harmless\", \"reason\": \"The developer test-release script is omitted from the published tarball.\"}, {\"id\": \"d16\", \"label\": \"harmless\", \"reason\": \"The developer test-release PowerShell script is omitted from the published tarball.\"}, {\"id\": \"d17\", \"label\": \"harmless\", \"reason\": \"The developer test PowerShell script is omitted from the published tarball.\"}, {\"id\": \"d18\", \"label\": \"harmless\", \"reason\": \"The tox configuration file is omitted from the published tarball.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 9798,
+    "output_tokens": 1233,
+    "reasoning_tokens": 656
+  },
+  "wave": 1
+}

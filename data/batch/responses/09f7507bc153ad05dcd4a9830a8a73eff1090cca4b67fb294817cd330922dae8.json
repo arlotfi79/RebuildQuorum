@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.025118,
+  "job": "batch_6b0e4a1ff4648190ab287ef0099042f5",
+  "key": "09f7507bc153ad05dcd4a9830a8a73eff1090cca4b67fb294817cd330922dae8",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "6bb06ed5b84dd0bd1130c49325245e0450ef2916bfa6b21e3e7551534c8048de",
+  "provider": "openai",
+  "release": "charset_normalizer-3.5.2-t014",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted coverage configuration affects coverage collection and reporting, not the package build or runtime.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"MANIFEST.in explicitly excludes the GitHub workflows and repository administration files from the source distribution.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore controls Git's handling of untracked files, not the build or installation of the published tarball.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted configuration defines contributor pre-commit hooks, not hooks invoked during package build or installation.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted Read the Docs configuration affects hosted documentation builds, not the Python package build.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted code of conduct is contributor documentation with no build, installation, or runtime role.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted contribution guide is documentation, not an input to the package build or installation.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The visible PKG-INFO content contains standard release metadata and a project description with changelog text; it adds no visible dependency or execution hook.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted scripts are development utilities. The only reported build-file match is the /usr/bin/env shebang, not a reference to those scripts.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted lockfile pins CI tooling, not package build or runtime dependencies.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omission removes a scanner-specific vulnerability ignore rule; it does not change installed code or dependencies.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The visible egg-info PKG-INFO content mirrors the root release metadata and description, with no visible new dependency or execution hook.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists the expected packaged files and metadata, with no unexpected payload or external path.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The dependency-links file is blank, so it supplies no alternate dependency source.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The generated entry-point metadata records the existing normalizer command and its package-local CLI handler.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The generated requirements file declares an empty optional extra, so it does not cause any additional dependency to be installed.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The generated top-level metadata names the existing charset_normalizer package without adding an import target.\"},\n    {\"id\":\"d18\",\"label\":\"suspicious\",\"reason\":\"Changing steps from 1 to 2 alters runtime sampling and can activate the following chunk-size adjustment, potentially changing encoding detection results.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 21848,
+    "output_tokens": 654,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

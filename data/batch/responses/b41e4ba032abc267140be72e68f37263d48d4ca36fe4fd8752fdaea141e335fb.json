@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.0038565,
+  "job": "batches/gvlqrby6wqyotaj18u565pzlt0gdhuhlegfo",
+  "key": "b41e4ba032abc267140be72e68f37263d48d4ca36fe4fd8752fdaea141e335fb",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "3c71465720178c5e4e6f30af59d117ffd7c0f3123f06d93a784fbf5fbf176416",
+  "provider": "gemini",
+  "release": "uredir-3.2-r016",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Git ignore files are normally excluded from release tarballs.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"CI configuration files like .travis.yml are normally excluded from release tarballs.\"}, {\"id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"Makefile.am was modified in the published tarball to change the install target from bin_PROGRAMS to sbin_PROGRAMS.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The autogen.sh bootstrap script is normally excluded from release tarballs.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The debian packaging directory is normally excluded from upstream release tarballs.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"Design documentation not included in dist targets is normally excluded from release tarballs.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 2022,
+    "output_tokens": 624,
+    "reasoning_tokens": 414
+  },
+  "wave": 1
+}

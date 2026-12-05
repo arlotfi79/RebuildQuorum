@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006984,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "674bd376379ef7bd030c4ae503159d113c8596732f8977506fb0908335b4ca69",
+  "model": "claude-fable-5-2",
+  "prompt_key": "03c145c62d6051374e8bc47a214cb21e58c99fd878a2f6ce31c7f906b793c9e9",
+  "provider": "anthropic",
+  "release": "colorama-0.4.6-r033",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d8\", \"label\": \"harmless\", \"reason\": \"build.ps1 is a tracked maintainer convenience script for building the release locally; its omission from the published sdist is an ordinary packaging exclusion and adds nothing and changes nothing in what is built, installed or run from the tarball.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1236,
+    "output_tokens": 102,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

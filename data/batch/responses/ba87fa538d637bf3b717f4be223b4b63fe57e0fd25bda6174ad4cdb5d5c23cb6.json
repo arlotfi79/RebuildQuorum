@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001096,
+  "job": "batch_6b0cca75cff48190acc5b842f83732a0",
+  "key": "ba87fa538d637bf3b717f4be223b4b63fe57e0fd25bda6174ad4cdb5d5c23cb6",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "d10ad3aba4d7db7062141541b1d9f63b9b5dd366e3217b6e7273a4db2ec600fa",
+  "provider": "openai",
+  "release": "colorama-0.4.4-r008",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d15\",\"label\":\"suspicious\",\"reason\":\"Changing the default from 2 to 3 makes clear_screen() emit a different escape sequence that can erase terminal scrollback on terminals that support it. This changes runtime behavior for callers that omit the mode.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 791,
+    "output_tokens": 61,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

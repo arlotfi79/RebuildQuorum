@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.001327,
+  "job": "batch_6b0e42dec4fc8190a8e00561500e54c9",
+  "key": "147b261d35900a71f76232b163253a4ff403e8144748a0c9ae8df54c178c4e0e",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "775c53b2d81fe5f5228af121cc623042ff6610d58cf44c57177a777370474154",
+  "provider": "openai",
+  "release": "pyasn1-0.6.4-t026",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d16\",\"label\":\"suspicious\",\"reason\":\"Removing tox.ini changes what runs when tox is invoked from the unpacked release: the configured tests, security scan, build, and artifact checks are no longer available through that configuration.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1047,
+    "output_tokens": 56,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

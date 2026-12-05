@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00245475,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "b9b158d4d0f3299f9abf42696c79efa9be1a5da48d5f2c4baa7c3b9505abdd68",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "8f677d3f12b0784c36c67ff03428bc5af991b6686b57f5ee2390d44210d22323",
+  "provider": "gemini",
+  "release": "anyio-4.16.0-t085",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d2\", \"label\": \"harmless\", \"reason\": \"src/anyio.egg-info/PKG-INFO is a standard Python package metadata file generated during the packaging step and contains only expected project metadata and documentation.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 2228,
+    "output_tokens": 209,
+    "reasoning_tokens": 155
+  },
+  "wave": 1
+}

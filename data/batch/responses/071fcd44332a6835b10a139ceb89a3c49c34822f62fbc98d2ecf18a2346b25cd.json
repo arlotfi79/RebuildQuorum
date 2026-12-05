@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.0014475,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "071fcd44332a6835b10a139ceb89a3c49c34822f62fbc98d2ecf18a2346b25cd",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "58d74c245496198bfba6223991c2700f1d2e9a8429a0bca9e6bee124017593a1",
+  "provider": "gemini",
+  "release": "sniffio-1.3.0-t076",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d13\", \"label\": \"suspicious\", \"reason\": \"The published source file sniffio/_impl.py contains an unexplained modification adding an external URL comment not present in the git source.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 800,
+    "output_tokens": 226,
+    "reasoning_tokens": 178
+  },
+  "wave": 1
+}

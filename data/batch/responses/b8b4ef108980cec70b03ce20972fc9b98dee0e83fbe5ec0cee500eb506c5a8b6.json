@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.0013755,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "b8b4ef108980cec70b03ce20972fc9b98dee0e83fbe5ec0cee500eb506c5a8b6",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "63776e8d9a24fa01b6ab29ff7b94382948cc4baaee5043d9489800b82c62fb09",
+  "provider": "gemini",
+  "release": "wrapt-2.5.1-t015",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d22\", \"label\": \"harmless\", \"reason\": \"Omitting a test and type-checking allowlist file from the published release tarball is standard packaging behavior and has no runtime impact.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 984,
+    "output_tokens": 170,
+    "reasoning_tokens": 122
+  },
+  "wave": 1
+}

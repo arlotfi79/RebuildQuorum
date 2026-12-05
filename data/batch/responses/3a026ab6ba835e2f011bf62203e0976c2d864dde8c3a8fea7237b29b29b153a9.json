@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.001457,
+  "job": "batch_6b0e4ef49884819092de13c3d14718ad",
+  "key": "3a026ab6ba835e2f011bf62203e0976c2d864dde8c3a8fea7237b29b29b153a9",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "3bf468793605b40e21070796cb6fbddee329de5c17d8760116fca9e0c3a59a71",
+  "provider": "openai",
+  "release": "wrapt-2.5.1-t015",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d23\",\"label\":\"harmless\",\"reason\":\"The published tarball omits the uv lockfile, which pins dependencies for repository workflows that use uv. Standard builds and installs from the tarball use the package’s build and dependency metadata, not uv.lock.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1152,
+    "output_tokens": 61,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

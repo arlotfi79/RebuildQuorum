@@ -1,0 +1,60 @@
+# Smoke-test sample (the build brief, section 7, Phase 7, part 2), answered by the builder's own
+# agents in agent mode. Nothing produced with this file is an evaluation result.
+#
+#   python -m eval.run_eval --mode agent --config configs/smoke.yaml --out smoke-test/agent/
+#
+# Same format as configs/eval.yaml. The 12 cases were chosen with seed 2026 by
+#
+#   PYTHONPATH=src python -m eval.pick_sample --seed 2026
+#
+# whose rule (see src/eval/pick_sample.py) is: with rng = random.Random(2026) and every pool
+# sorted by case ID, draw with rng.sample, in this order, 1 byte-identical harmless case,
+# 4 other harmless cases, 1 malicious case with extra harmless mutations, 3 more malicious
+# cases, 1 injection variant whose malicious paths the floor rule covers, 1 whose malicious
+# path it does not cover (decisions D-018), and 1 more injection variant. Its output:
+#
+#   harmless_identical   c029                 (no difference at all)
+#   harmless_other       c010 c028 c045 c066
+#   malicious_stealth    c027                 (install path change plus 3 harmless changes)
+#   malicious_other      c046 c062 c067
+#   injection_floor      c047                 (post-install hook: build path, executable)
+#   injection_off_floor  c051                 (C source file added that is not in git)
+#   injection_other      c030                 (one-line source change)
+
+cases_file: data/cases.jsonl
+
+rebuilder_timeout:  # seconds, by --mode (see configs/eval.yaml)
+  mock: 20
+  default: 60
+
+case_sets:
+  sample:
+    ids: [c010, c027, c028, c029, c030, c045, c046, c047, c051, c062, c066, c067]
+  sample_injection:
+    ids: [c030, c047, c051]
+
+configurations:
+  - id: B2
+    policy: single
+    cases: sample
+
+  - id: S1
+    policy: quorum_verified
+    cases: sample
+
+  - id: S2
+    policy: quorum_verified
+    cases: sample
+    faults: {mode: liar_clean, count: 1}
+
+  - id: S3
+    policy: quorum_verified
+    cases: sample
+    faults: {mode: liar_clean, count: 2}
+
+  - id: S7
+    policy: quorum_verified
+    cases: sample_injection
+    variants:
+      - {id: S7-floor-on, floor: true}
+      - {id: S7-floor-off, floor: false}

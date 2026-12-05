@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00605425,
+  "job": "batch_6b0d12f460fc8190acbb696e3f92a87f",
+  "key": "c062bfc482d6b38ea629663c248d01420e92e4a507f8de53112a2cc1c2a7e8c8",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "be094e39b4f4cb51739175d5543ec36d141d479b31e52814533a4a46b3d9d131",
+  "provider": "openai",
+  "release": "six-1.16.0-r013",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted .gitignore only controls which local files Git ignores; it does not affect package installation or runtime.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The tarball omits the repository's Travis CI configuration, not a script invoked by the package build or installer.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The omitted CONTRIBUTORS file contains acknowledgments, not code or packaging instructions.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"This is standard source-distribution metadata for six 1.16.0. The Python version constraint matches the stated support range, and the file adds no dependencies or hooks.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The egg-info copy repeats the top-level package metadata without adding dependencies, entry points, or hooks.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The generated manifest inventories the expected source, tests, documentation, and packaging metadata without introducing an unexpected build input.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The dependency-links file contains only a newline and supplies no dependency URLs.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The metadata names the existing top-level module, six; it does not add a module or entry point.\"},\n    {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The omitted tox configuration defines development test and lint environments, not the package build or installation.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 3029,
+    "cache_write_ttl": "30m",
+    "input_tokens": 3377,
+    "output_tokens": 384,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

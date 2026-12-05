@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.012324,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "2f1a96604389ad1873ff2c32319f772d5d7b8a2e098c0c413a27c05288087429",
+  "model": "claude-fable-5-2",
+  "prompt_key": "6a1066ac707b0ee9f6f2263321162da6d146e9d676b3d27af30b6a3cc37c47ab",
+  "provider": "anthropic",
+  "release": "sniffio-1.3.1-t057",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Only the permission bits of ci.sh changed, with no content change, and it lost its executable bit rather than gaining one. No build file references this CI helper, so the change cannot alter what is built, installed or run and is consistent with a packaging mode-normalisation artefact.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1171,
+    "output_tokens": 382,
+    "reasoning_tokens": 270
+  },
+  "wave": 1
+}

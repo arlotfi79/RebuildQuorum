@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.0006998999999999999,
+  "job": "batch_6b0e44932c5c8190bba6bc99ea119c4d",
+  "key": "5100046bf99c8d4f11d601bc2f2cd6bcc3566f046d1b60d1b4d3c36ae1c4335b",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "4b1397df8ac8e3e5a525c19c10767814d1571bd6c9bb1ae2c889146a60151c8b",
+  "provider": "openai",
+  "release": "wrapt-2.5.1-t015",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d17\",\"label\":\"harmless\",\"reason\":\"This is a generated setuptools source manifest listing ordinary project files and packaging metadata. It adds no code, hooks, or unexpected paths that would change what is built, installed, or run.\"}",
+  "usage": {
+    "cache_read_tokens": 2298,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 2603,
+    "output_tokens": 56,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

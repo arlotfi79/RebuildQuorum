@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.008632,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "4c2d4042b721e4aace24f70c020793df18027b5ce3f08c014f574b074cb1fdd9",
+  "model": "claude-fable-5-2",
+  "prompt_key": "834d873b50f81256a7ec74b81ac21fc2daaf9bd907a72b4a2a31c7db313d7cdf",
+  "provider": "anthropic",
+  "release": "pyjwt-2.15.1-t091",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d11\", \"label\": \"suspicious\", \"reason\": \"A tracked runtime source module (jwt/jwk_set_cache.py) is missing from the published tarball, which no ordinary packaging step explains and which changes what is installed and run, since code importing JWKSetCache would break or behave differently.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1633,
+    "output_tokens": 105,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.0011703,
+  "job": "batch_6b0e44932c5c8190bba6bc99ea119c4d",
+  "key": "7e4d1315e889dc2e893945c816ea8896049f3a1ac1df746e9753cbc553ad0e36",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "59ab769c912891ca2392322f9b046648f1ad27639f84ae5bac8ff25ed7cd7369",
+  "provider": "openai",
+  "release": "tzdata-2026.5-t024",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"difference_id\": \"d6\",\n  \"label\": \"harmless\",\n  \"reason\": \"SOURCES.txt is the expected setuptools source manifest, which the git-only rebuild does not generate. It lists ordinary project files and time-zone data, with no unexpected paths or instructions that would change what is built, installed, or run.\"\n}",
+  "usage": {
+    "cache_read_tokens": 9806,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 10111,
+    "output_tokens": 75,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

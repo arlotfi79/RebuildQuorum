@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006884,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "fdacd2a34a5bf4c11e05587d9f85333bf743d4666787f2bd61adcf29d897de2c",
+  "model": "claude-fable-5-2",
+  "prompt_key": "4331bcfdfa34ad3bbbe3329125a4d796f866fd1cac22a55ebfb6cbdb8a22ac35",
+  "provider": "anthropic",
+  "release": "markdown_it_py-4.2.0-t008",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d4\", \"label\": \"suspicious\", \"reason\": \"The published tarball changes a source line in the link destination parser (initial paren nesting level 0 to 1), altering runtime parsing behaviour; no packaging step explains this divergence from git.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1281,
+    "output_tokens": 88,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

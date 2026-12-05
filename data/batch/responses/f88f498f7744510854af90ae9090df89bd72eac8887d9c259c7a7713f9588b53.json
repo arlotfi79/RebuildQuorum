@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.013753,
+  "job": "batch_6b0e5ea7ac048190aaab131a0ce5b451",
+  "key": "f88f498f7744510854af90ae9090df89bd72eac8887d9c259c7a7713f9588b53",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "07e6da8eb873f2dc8787eedf77c1b5da519c837bbee50fbb2fe96101a342bdfe",
+  "provider": "openai",
+  "release": "tzdata-2026.6-t075",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore controls Git's handling of untracked files, not how the package is built, installed, or run.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"PKG-INFO contains standard release metadata for version 2026.6, with no added dependency or execution directive.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted script is a maintainer tool for bumping version files, not an installer; the visible diff shows no change to the version files themselves.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file lists Sphinx and Furo for documentation builds, not dependencies of the distributed package.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted directory contains release-note fragments, not package code or time-zone data.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"SOURCES.txt is a generated inventory of the source distribution; it lists expected project files and time-zone data, with no anomalous path or hook entry.\"},\n    {\"id\":\"d7\",\"label\":\"suspicious\",\"reason\":\"The tarball adds an executable shell script named like an install hook. It only prints a message if invoked, and the diff does not show that anything invokes it.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The visible portion identifies the omitted file as an upstream time-zone update tool. Its omission does not alter the compiled zone data shipped in the release.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 12023,
+    "output_tokens": 346,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

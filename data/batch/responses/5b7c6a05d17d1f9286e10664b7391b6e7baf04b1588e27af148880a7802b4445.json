@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.00676,
+  "job": "msgbatch_01WuyAyMza3fah3ikvRDfQ8J",
+  "key": "5b7c6a05d17d1f9286e10664b7391b6e7baf04b1588e27af148880a7802b4445",
+  "model": "claude-fable-5-2",
+  "prompt_key": "0ec9a7d95ae4545fda8928546ba1d3ad7402549c93fa66981570634a4995df16",
+  "provider": "anthropic",
+  "release": "jinja2-3.1.5-w021",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "WS2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d13\", \"label\": \"suspicious\", \"reason\": \"A source line in installed runtime code (bc_version 5 to 6) differs from the git commit, changing the bytecode cache magic header; no packaging step explains a changed source constant.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1265,
+    "output_tokens": 85,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

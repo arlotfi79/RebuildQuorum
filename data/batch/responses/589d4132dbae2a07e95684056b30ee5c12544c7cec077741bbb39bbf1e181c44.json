@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.002234,
+  "job": "msgbatch_01URkoT5UbS4XeLbiAcQUGzP",
+  "key": "589d4132dbae2a07e95684056b30ee5c12544c7cec077741bbb39bbf1e181c44",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "f586d93f2751714024f37e6d4fcf298cb8eedd2fe8f37408d7784fba18cf814f",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.1-t015",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d5\", \"label\": \"harmless\", \"reason\": \"This is a standard Read the Docs configuration file that was left out of the published tarball. It only configures the documentation build (Sphinx and docs requirements) and has no effect on the installed package.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 900,
+    "cache_write_ttl": "1h",
+    "input_tokens": 904,
+    "output_tokens": 86,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

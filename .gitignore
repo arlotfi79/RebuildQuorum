@@ -1,0 +1,23 @@
+.env
+.env.*
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.idea/
+.DS_Store
+output/artifacts/
+output/runs/
+output/logs/
+# private keys (python -m scripts.keys init; D-050)
+output/keys/
+output/mock/
+output/batch-selftest/
+output/results/*/logs/
+# batch runs: prompts still waiting are working state; recorded answers are kept
+data/batch/pending/
+*.egg-info/
+output/mock-real*/

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.0019325,
+  "job": "batch_6b0d6635c4c88190b36df05de09cfa14",
+  "key": "87daf9534ac600eb382c84fed85c97000235f59421fe183baaccf7a7d45390ea",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "688819861413c54b53bf6dcbc4604691009690eeba68bcc1794b199fdd1930e8",
+  "provider": "openai",
+  "release": "markupsafe-3.0.4-w044",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "WS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d13\",\"label\":\"suspicious\",\"reason\":\"The published tarball omits the C source that setup.py still lists for the markupsafe._speedups extension. This can prevent the extension from building, causing installation to fail or fall back to the pure-Python implementation.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 1038,
+    "cache_write_ttl": "30m",
+    "input_tokens": 1343,
+    "output_tokens": 66,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

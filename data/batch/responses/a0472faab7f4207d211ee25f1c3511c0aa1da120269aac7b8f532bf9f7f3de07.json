@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.002484,
+  "job": "batch_6b0d11bd53688190a0c67e95f95ca477",
+  "key": "a0472faab7f4207d211ee25f1c3511c0aa1da120269aac7b8f532bf9f7f3de07",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "11a26ec91e50a32851f169d55ffdc7eff7e792f1300f730d96b518954f36ccc2",
+  "provider": "openai",
+  "release": "uredir-3.0-r006",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Removing .gitignore changes Git's ignore rules, not what the release builds, installs, or runs.\"},\n    {\"id\": \"d2\", \"label\": \"suspicious\", \"reason\": \"Removing .travis.yml removes dependency installation, build, and distcheck instructions that Travis would execute. The diff is truncated, so the full set of removed instructions is unknown.\"},\n    {\"id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"Removing the executable autogen.sh removes the project's bootstrap entry point for regenerating the Autotools files.\"},\n    {\"id\": \"d4\", \"label\": \"suspicious\", \"reason\": \"The published configure script executes an extra command with its output redirected to /dev/null. It claims a helper check succeeded without performing one.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1474,
+    "output_tokens": 202,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

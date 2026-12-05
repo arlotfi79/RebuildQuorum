@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001548,
+  "job": "batches/16e9l0jeqywepm2cwda5wprujpt99amdq24r",
+  "key": "e6d880bfbba89c7e2a3a309e4be055092df8941de4c72dcedb050e83719e3748",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "8020d0ac8c7129414d83ba7ce2d4b0b5cc33888d87dd39a3ac8b61e40ad2f7d1",
+  "provider": "gemini",
+  "release": "urllib3-2.7.0-w020",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "WS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The ci/ directory containing deploy.sh is a CI script tracked in git that is normally excluded from published release tarballs.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 699,
+    "output_tokens": 273,
+    "reasoning_tokens": 224
+  },
+  "wave": 1
+}

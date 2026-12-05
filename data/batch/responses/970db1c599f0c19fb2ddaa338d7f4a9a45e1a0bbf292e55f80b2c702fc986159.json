@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.01677675,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "970db1c599f0c19fb2ddaa338d7f4a9a45e1a0bbf292e55f80b2c702fc986159",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "07e6da8eb873f2dc8787eedf77c1b5da519c837bbee50fbb2fe96101a342bdfe",
+  "provider": "openai",
+  "release": "tzdata-2026.6-t075",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted file contains only Git ignore rules, which do not affect building or installing the tarball.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"This is standard source-distribution metadata for tzdata 2026.6, with no dependency declarations or build or install hooks.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The tarball omits a maintainer script whose visible code updates version files before release; nothing shown indicates that packaging or installation invokes it.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The omitted requirements file lists only documentation build dependencies, not dependencies for building or installing tzdata.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The omitted directory contains release-note fragments, not package code or time-zone data.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The generated source manifest lists expected project and time-zone files, with no unexpected paths or instructions.\"},\n    {\"id\": \"d7\", \"label\": \"suspicious\", \"reason\": \"The tarball adds an executable shell script named like a post-install hook. It only prints a message if run, and the diff does not show that anything invokes it.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The visible code identifies this as maintainer tooling for fetching upstream time-zone releases; nothing shown indicates that building or installing the packaged data requires it.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 11675,
+    "cache_write_ttl": "30m",
+    "input_tokens": 12023,
+    "output_tokens": 367,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

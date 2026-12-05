@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00639175,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "9636a113589459e07758dd9c89b058d2bf6d92e0ed30b42b1f8f1ff5cb8404f5",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "1a42d50b9a18f0a66facdbece361cc7114d7f9203d94044c105f14165792103a",
+  "provider": "openai",
+  "release": "markdown_it_py-4.2.0-t008",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The added PKG-INFO contains standard generated package metadata and README text, with no evident install hook or unexpected dependency.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The omission removes benchmark scripts and sample inputs, not code needed to build, install, or run the parser.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The omitted Makefile and Sphinx configuration build the documentation, not the Python package; the other omitted files are documentation sources and assets.\"},\n    {\"id\": \"d4\", \"label\": \"suspicious\", \"reason\": \"The published tarball initializes the link destination parser's nesting counter to 1 instead of 0, which can change how it handles parentheses in Markdown links.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The omitted test directory is referenced by the packaging exclusion and a test-module configuration entry, with no indication that it is needed to build, install, or run the package.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 3819,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4167,
+    "output_tokens": 254,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

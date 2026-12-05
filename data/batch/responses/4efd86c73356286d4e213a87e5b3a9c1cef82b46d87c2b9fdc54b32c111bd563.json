@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.002037,
+  "job": "msgbatch_01AnWsCeJPAuaeVTdobhbe8A",
+  "key": "4efd86c73356286d4e213a87e5b3a9c1cef82b46d87c2b9fdc54b32c111bd563",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "e4fe1f8d39625388feead1cb1bbb52e404a4f3d246df4bd8ffe768ae6400d0aa",
+  "provider": "anthropic",
+  "release": "markupsafe-3.0.3-w016",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "WE2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d13\", \"label\": \"suspicious\", \"reason\": \"The published tarball changes the default tabsize of Markup.expandtabs from 8 to 7, which differs from str's default and from the git source. A packaging step would not produce this, and it silently alters the output of the method.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 779,
+    "cache_write_ttl": "1h",
+    "input_tokens": 783,
+    "output_tokens": 95,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

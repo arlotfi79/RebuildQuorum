@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001037,
+  "job": "batch_6b0e4ef49884819092de13c3d14718ad",
+  "key": "c2b69b83e94b2865b85ca11162fc902e6f21f6084eb9e39d1cc69b671d5edb5d",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "20d8e3eabac00c1e4c8e6c2967c03632481a6c18a4539ddf8fee171b6e67982b",
+  "provider": "openai",
+  "release": "jmespath-1.0.1-t067",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d14\",\"label\":\"suspicious\",\"reason\":\"The published parser raises the projection-stop threshold from 10 to 11, which can change where a projection ends and how expressions are parsed.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 797,
+    "output_tokens": 48,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

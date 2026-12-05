@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006528,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "2fea4a897841d6d4abb8bd8556d430c446b4d952ddc24b077dc4928d4442950c",
+  "model": "claude-fable-5-2",
+  "prompt_key": "c7ca437de93209ef62da01004ca5d9bdd01d83758a18297e3a508552be15b674",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.2-t103",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The .github/ directory holds only GitHub funding metadata and CI workflow configuration; its omission from the published tarball is an ordinary packaging exclusion and cannot alter what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1167,
+    "output_tokens": 93,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

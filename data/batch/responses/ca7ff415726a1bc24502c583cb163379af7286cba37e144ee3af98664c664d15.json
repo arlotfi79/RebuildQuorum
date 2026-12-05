@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.004355,
+  "job": "batch_6b0e50632a988190b6d398010a7d5428",
+  "key": "ca7ff415726a1bc24502c583cb163379af7286cba37e144ee3af98664c664d15",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "27b85d363a6e869a6b6fa5f3dd050eb6bac527f1e1f0dd5a6d94cc813b3991ad",
+  "provider": "openai",
+  "release": "anyio-4.16.0-t043",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d3\",\"label\":\"harmless\",\"reason\":\"This is a standard setuptools source manifest listing project-relative paths for source files, documentation, tests, and packaging metadata. The diff adds an inventory, not executable code or an unexpected path that would change what gets built or installed.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 2984,
+    "cache_write_ttl": "30m",
+    "input_tokens": 3289,
+    "output_tokens": 64,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

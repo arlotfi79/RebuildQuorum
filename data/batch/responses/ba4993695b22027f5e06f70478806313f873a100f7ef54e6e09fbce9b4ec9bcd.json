@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00165525,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "ba4993695b22027f5e06f70478806313f873a100f7ef54e6e09fbce9b4ec9bcd",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "c208e9d9d8b5b86d923cb56b6f0f158219dd7e7275cf4d5ed2afcaca46588cb3",
+  "provider": "gemini",
+  "release": "pyjwt-2.15.0-t032",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d11\", \"label\": \"suspicious\", \"reason\": \"An unexplained modification to the build configuration file pyproject.toml adds a comment referencing an external tarball URL.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 782,
+    "output_tokens": 285,
+    "reasoning_tokens": 244
+  },
+  "wave": 1
+}

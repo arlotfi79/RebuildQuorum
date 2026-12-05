@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006712,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "6e70d014b5a5231c0373e164ad2b28d12a437b3dc79c0cb05f807e3eeed22bc4",
+  "model": "claude-fable-5-2",
+  "prompt_key": "9574ee34d189160fa23f6dba7bbea52169110222b357e616988fc2188173acb4",
+  "provider": "anthropic",
+  "release": "jmespath-1.0.1-t071",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The extra/ directory holds only a Hypothesis test file that is tracked in git but omitted from the sdist; leaving out an auxiliary test file is an ordinary packaging exclusion and cannot change what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1168,
+    "output_tokens": 102,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

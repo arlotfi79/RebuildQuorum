@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006948,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "a889c9f4ad8e69fb62e92d3d5371a3c455a09ed12cd58227b516651f591a3458",
+  "model": "claude-fable-5-2",
+  "prompt_key": "f6eb4017d15544848ec01c85f65e42000ac5e82b4ad28ce690dd044ca9f3fd87",
+  "provider": "anthropic",
+  "release": "aiosignal-1.4.0-t101",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d17\", \"label\": \"harmless\", \"reason\": \"The tools/ directory holds developer and CI helper scripts (wheel building, changelog check, branch cleanup, docker runner) that are ordinarily excluded from the sdist; their absence adds no code and does not alter what is built or installed from the tarball.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1192,
+    "output_tokens": 109,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

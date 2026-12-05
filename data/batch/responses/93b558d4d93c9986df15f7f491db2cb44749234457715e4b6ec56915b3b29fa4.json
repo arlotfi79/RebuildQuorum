@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.01665675,
+  "job": "batch_6b0e4a1ff4648190ab287ef0099042f5",
+  "key": "93b558d4d93c9986df15f7f491db2cb44749234457715e4b6ec56915b3b29fa4",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "07e6da8eb873f2dc8787eedf77c1b5da519c837bbee50fbb2fe96101a342bdfe",
+  "provider": "openai",
+  "release": "tzdata-2026.6-t075",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore controls Git's handling of untracked files, not how the package is built or installed.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The generated PKG-INFO records the matching release version and ordinary package metadata, with no dependency declarations or execution hooks.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted script is a maintainer tool for bumping versions before release; its absence does not change the version already recorded in the package.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file lists only documentation tooling, not dependencies for building or installing the package.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted directory contains release-note fragments, not code or timezone data used by the installed package.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"SOURCES.txt is a generated inventory of release files. It lists ordinary project files and timezone resources, with no unexpected paths or instructions.\"},\n    {\"id\":\"d7\",\"label\":\"suspicious\",\"reason\":\"The tarball adds an executable shell script absent from the release commit. It only prints a message as shown, and there is no evidence it is invoked automatically, but it is still an unexpected executable.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The visible code identifies the omitted script as upstream timezone-data maintenance tooling. Its removal does not change the timezone resources already shipped in the release.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 11675,
+    "cache_write_ttl": "30m",
+    "input_tokens": 12023,
+    "output_tokens": 343,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

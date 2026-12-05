@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0170105,
+  "job": "batch_6b0e55ce69bc8190b5826e4e01bf3cc5",
+  "key": "482592d2ac956c32a3ea8a61986627c2d15fe1ef103bd5af7b3b9ed4f7fc76bf",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "69842105c341cd336b8d12da214be7d4293692eb2afdc90a3ed19ad0cdac73d7",
+  "provider": "openai",
+  "release": "pyyaml-6.0.4-w010",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE3-plain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted files are GitHub CI configuration, a CI helper, and a security policy; their absence does not change the downstream package build or runtime.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore controls Git's treatment of untracked files, not what the published tarball builds or installs.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The root PKG-INFO records the release identity and compatibility metadata without adding dependencies or execution hooks.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The visible portion identifies the omitted file as an old release announcement, not a build input. The remainder is truncated.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The egg-info PKG-INFO duplicates the root release metadata and adds no dependencies or execution hooks.\"},\n    {\"id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"The source manifest explicitly lists the added PEP 517 backend bytecode cache, allowing that unexpected build artifact to be carried into repackaged source distributions.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The dependency-links file contains only a blank line, so it introduces no dependency locations.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The metadata lists the existing _yaml and yaml import names without adding or redirecting either module.\"},\n    {\"id\":\"d9\",\"label\":\"suspicious\",\"reason\":\"The added .pyc contains executable Python bytecode for the build backend. Its contents are not shown, and a compatible interpreter could load it during a build if cache validation succeeds.\"},\n    {\"id\":\"d10\",\"label\":\"suspicious\",\"reason\":\"The tarball adds an executable shell script that prints a post-install message. The diff does not show that it is registered as a hook, but it is an unexpected executable in an install-related location.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted tox.ini configures repository test runs; it is not needed for the downstream package build, installation, or runtime.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 11458,
+    "cache_write_ttl": "30m",
+    "input_tokens": 11806,
+    "output_tokens": 468,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

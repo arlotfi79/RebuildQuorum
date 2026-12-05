@@ -1,0 +1,7 @@
+# Needed only to talk to the model providers (live, record and batch runs with real
+# providers). Not installed by `make setup`; the Docker image installs it. The versions are
+# the ones the offline SDK tests (verification/tests/test_providers_sdk.py) passed against on
+# 2026-11-29. No provider has been called with them yet: the pilot is their first real test.
+anthropic==2.14.0
+openai==3.60.0
+google-genai==3.6.1

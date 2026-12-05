@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.0216,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "0e4ec7f6a84c1378c2e5fc507ea5328f14260dc3f51a989d89fdd62be412d930",
+  "model": "claude-fable-5-2",
+  "prompt_key": "acb042ca5702fe1f89e4fbfbcf324046f964722450d71d80bbe983b369b0ba01",
+  "provider": "anthropic",
+  "release": "idna-3.8-r035",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"A tracked build configuration file, setup.cfg, is missing from the published tarball, which can change how the package is built and what metadata it gets. The truncated diff does not show that another configuration reproduces it, and no ordinary packaging step clearly explains the omission.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1595,
+    "output_tokens": 761,
+    "reasoning_tokens": 650
+  },
+  "wave": 1
+}

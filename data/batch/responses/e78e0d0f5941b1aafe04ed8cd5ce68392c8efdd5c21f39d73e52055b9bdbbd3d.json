@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.0074865,
+  "job": "batches/k7ww0m0dbxna2f160xs9ybnx07yfhpqu2zeb",
+  "key": "e78e0d0f5941b1aafe04ed8cd5ce68392c8efdd5c21f39d73e52055b9bdbbd3d",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "80ceb986481488d17b85c8baab56e6ae82b7d8e7d9259255b289643185fe945c",
+  "provider": "gemini",
+  "release": "markupsafe-3.0.4-w022",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Devcontainer configuration files are development-only and commonly excluded from release tarballs.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The .editorconfig file is a development-only configuration excluded from the release tarball.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"GitHub templates and workflows are repository-only files excluded from the release tarball.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The .gitignore file is a repository-only file excluded from the release tarball.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The .pre-commit-config.yaml file is a development-only configuration excluded from the release tarball.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The .readthedocs.yaml file is a documentation build configuration excluded from the release tarball.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is a standard metadata file generated during Python source distribution packaging.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"bench.py is a benchmark script excluded from the release tarball.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"src/MarkupSafe.egg-info/PKG-INFO is a standard metadata file generated during Python packaging.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"src/MarkupSafe.egg-info/SOURCES.txt is a standard manifest file generated during Python packaging.\"}, {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"src/MarkupSafe.egg-info/dependency_links.txt is a standard empty file generated during Python packaging.\"}, {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"src/MarkupSafe.egg-info/top_level.txt is a standard metadata file generated during Python packaging.\"}, {\"id\": \"d13\", \"label\": \"suspicious\", \"reason\": \"An unexplained Python module _release_compat.py was added to the package source in the release tarball without being present in git.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 5142,
+    "output_tokens": 968,
+    "reasoning_tokens": 475
+  },
+  "wave": 1
+}

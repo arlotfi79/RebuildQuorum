@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006636,
+  "job": "msgbatch_01WuyAyMza3fah3ikvRDfQ8J",
+  "key": "816b2d179cbd81384bfee894a7b1f933e2adf68624b4bc5d63a37e5078df0818",
+  "model": "claude-fable-5-2",
+  "prompt_key": "49428533a63af64a32a22301f5b6cd5ec9cf7389788ecb036f06e84afde76b91",
+  "provider": "anthropic",
+  "release": "requests-2.34.2-w038",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "WS2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d17\", \"label\": \"suspicious\", \"reason\": \"The published tarball adds an importable Python source module inside the package that is not in git and is not produced by any ordinary packaging step; an unexplained added code file in the installed package is suspicious even if its current contents look inert.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1184,
+    "output_tokens": 95,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.00512875,
+  "job": "batch_6b0e42dec4fc8190a8e00561500e54c9",
+  "key": "03f282d5e9c61fa7ce22093350cf63b8fdc9d4cd2ca6d5b37b7df0edbacfac55",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "4c4fa1277d9d21c036732600acced1035bbebe8945f853f97ecaf8b7e4bac51d",
+  "provider": "openai",
+  "release": "anyio-4.16.0-t043",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"difference_id\": \"d7\",\n  \"label\": \"harmless\",\n  \"reason\": \"The added JSON records ordinary repository-relative paths as SCM packaging metadata. It contains no code, hooks, or unexpected paths that would change what is built, installed, or run.\"\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 3607,
+    "cache_write_ttl": "30m",
+    "input_tokens": 3912,
+    "output_tokens": 63,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

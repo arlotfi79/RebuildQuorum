@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001578,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "ae745024a857dc0e0229406bc2a84cfc3b4c461d4d84c3a1ea18ed0df205d194",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "bbbfa70c5017c283c74a10290fe9924ee4a3084790de411729861c2ce1bdf3eb",
+  "provider": "gemini",
+  "release": "python_dotenv-1.2.4-t090",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d4\", \"label\": \"suspicious\", \"reason\": \"A tracked Python source module (src/dotenv/ipython.py) was removed from the published tarball without explanation.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1024,
+    "output_tokens": 216,
+    "reasoning_tokens": 172
+  },
+  "wave": 1
+}

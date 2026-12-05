@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007228,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "2fee0e6f7e2f97e03ffdca5e9cdbcdcfc2b4e7cc5ea7e230df39583422c8f739",
+  "model": "claude-fable-5-2",
+  "prompt_key": "b5c9484a2e6b359c5b1a178d7382075d37c20736748c6e97894ca221fe90d0c0",
+  "provider": "anthropic",
+  "release": "rich-15.0.0-t097",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d44\", \"label\": \"suspicious\", \"reason\": \"A tracked Python source module inside the installed package is missing from the published tarball, which changes what gets installed and is not explained by any ordinary packaging step; imports of rich._timer would fail.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1367,
+    "output_tokens": 88,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

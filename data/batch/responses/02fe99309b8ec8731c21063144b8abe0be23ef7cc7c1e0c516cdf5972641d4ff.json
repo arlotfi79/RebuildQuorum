@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.02015425,
+  "job": "batch_6b0e4a1ff4648190ab287ef0099042f5",
+  "key": "02fe99309b8ec8731c21063144b8abe0be23ef7cc7c1e0c516cdf5972641d4ff",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "e11898dd2acdfd2265c595effc1de7540a035e1aa07f9ac0eb6fa84bfee88555",
+  "provider": "openai",
+  "release": "fsspec-2026.9.0-t064",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Standard generated source-distribution metadata records the release version, optional dependencies, and README; it adds no build hook or executable code.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The generated version module only defines version and commit metadata for this release.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The packaging rule excludes this backend test directory, including its binary fixtures, rather than removing runtime backend code.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"This empty test package marker is omitted under the test exclusion rule.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted conftest provides pytest fixtures for the excluded suite, not build or installation configuration.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted HTML listing is fixture data used by the excluded test suite.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The packaging rule omits filesystem API tests, not the API implementation.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The packaging rule omits async filesystem tests, not async runtime code.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The excluded module exercises cache behavior across threads using test filesystem classes.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The packaging rule omits cache tests, not the cache implementations.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"Only the callback tests are omitted; the callback implementation is unchanged.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The excluded module defines test-only filesystem classes to check chaining behavior.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The packaging rule omits compression tests, not compression support.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The omitted module tests configuration handling; it is not itself package configuration.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The packaging rule omits core API tests, not core library code.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The omitted module contains downstream integration tests and does not control installation or runtime behavior.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The omitted module tests the buffered file API using FTP fixtures; it is not the FTP backend.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The packaging rule omits FUSE integration tests, not the FUSE interface.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The omitted module tests generic filesystem operations using test fixtures.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"Only GUI tests are omitted; the GUI implementation is unchanged.\"},\n    {\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"The packaging rule omits filesystem mapping tests, not the mapping implementation.\"},\n    {\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"The packaging rule omits Parquet tests, not the Parquet reader code.\"},\n    {\"id\":\"d23\",\"label\":\"harmless\",\"reason\":\"The omitted module tests background prefetching with mock fetchers; it is not the prefetcher implementation.\"},\n    {\"id\":\"d24\",\"label\":\"harmless\",\"reason\":\"The packaging rule omits registry tests, not runtime registry code.\"},\n    {\"id\":\"d25\",\"label\":\"harmless\",\"reason\":\"The omitted module tests filesystem specification behavior; it is not the specification implementation.\"},\n    {\"id\":\"d26\",\"label\":\"harmless\",\"reason\":\"The packaging rule omits utility tests, not the utilities themselves.\"},\n    {\"id\":\"d27\",\"label\":\"suspicious\",\"reason\":\"The published tarball adds an executable shell script named like an installation hook. It only prints a message if invoked, and the diff does not show any hook registration.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 12453,
+    "cache_write_ttl": "30m",
+    "input_tokens": 12801,
+    "output_tokens": 848,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

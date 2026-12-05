@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.015313,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "4cfe0c39e595d281681f534e7e09c8b6f63a2566763eed1bcbdb6a6ffdf32ef0",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "30a4d16c424274317a756699863833883c75a6bc491d70875136243cd48af3c1",
+  "provider": "openai",
+  "release": "pyasn1-0.6.5-t100",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted Bandit configuration only sets skip rules for development-time static analysis; it does not affect package builds or runtime behavior.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and funding metadata are used in the repository, not when building or installing from the source tarball.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted Git ignore rules do not affect building or installing from the source tarball.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted Read the Docs configuration is specific to hosted documentation builds and does not configure the Python package build.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"This is standard generated package metadata and README text, with no dependency additions or execution hooks.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted file lists contributor acknowledgments and has no build or runtime role.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file only lists Sphinx for development documentation builds; it does not declare package dependencies.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted CSS affects documentation styling, not package builds or runtime behavior.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted binary is a documentation favicon, not a packaged runtime component.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"This duplicates the generated root package metadata and adds no dependency declarations or execution hooks.\"},\n    {\"id\":\"d11\",\"label\":\"suspicious\",\"reason\":\"This generated source manifest lists pyasn1/codec/ber/eoo.py even though the published tarball omits it. The mismatch warrants checking how package files were selected.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file contains no links, so it cannot redirect dependency resolution.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The generated metadata names only the existing pyasn1 top-level package.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"This is a standard generated setuptools marker for legacy egg tooling, not executable content or an install hook.\"},\n    {\"id\":\"d15\",\"label\":\"suspicious\",\"reason\":\"The tarball omits a tracked runtime module that defines the BER end-of-octets sentinel. Code that imports the module can fail.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file was empty and declared no dependencies.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The visible configuration defines optional tox environments for development checks, not the package build backend. Its omission removes the tox workflow from the tarball; the diff is truncated.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 9516,
+    "cache_write_ttl": "30m",
+    "input_tokens": 9864,
+    "output_tokens": 614,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

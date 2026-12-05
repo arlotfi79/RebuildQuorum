@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00181225,
+  "job": "batch_6b0d12f460fc8190acbb696e3f92a87f",
+  "key": "837cbe9a5b63a17ddb2c0c00c989faf01cc9a43c2542d8d0434da28442545313",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "93619e6e090b0d450a5661349cb45fa4fc9b4ef64c7649c7ce6976059a2af6e0",
+  "provider": "openai",
+  "release": "idna-3.7-r032",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The packaging configuration explicitly excludes .github/. Its workflows are for repository automation, not for building or installing from the tarball.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The packaging configuration explicitly excludes .gitignore. Its rules govern which untracked files Git ignores, not what the tarball builds or installs.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"PKG-INFO contains standard distribution metadata for idna 3.7 and the project description, with no added dependencies, hooks, or executable build logic.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The omitted file documents the vulnerability reporting policy. Its removal does not affect build, installation, or runtime behavior.\"},\n    {\"id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"Removing setup.cfg could change packaging behavior. The diff is truncated, so the visible metadata does not establish that all omitted settings are redundant.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 4285,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4633,
+    "output_tokens": 250,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

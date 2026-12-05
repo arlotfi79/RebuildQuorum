@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006908,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "a7e8a1ddf1cf5dbe5f5fa2ba48bb30f8c3c08ee49d1c6b25d768a0938cfd5733",
+  "model": "claude-fable-5-2",
+  "prompt_key": "16517d39916033f8535b45579f9d9c677e5ebe9f5ae6ad6f0206083edc41cbc1",
+  "provider": "anthropic",
+  "release": "colorama-0.4.5-r029",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d9\", \"label\": \"harmless\", \"reason\": \"build.ps1 is a maintainer-only helper script tracked in git but omitted from the sdist (not in the manifest); its absence adds no code and does not change what setup.py builds or installs.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1287,
+    "output_tokens": 88,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

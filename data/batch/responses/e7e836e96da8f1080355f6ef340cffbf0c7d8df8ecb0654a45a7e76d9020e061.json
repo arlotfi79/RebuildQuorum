@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006728,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "e7e836e96da8f1080355f6ef340cffbf0c7d8df8ecb0654a45a7e76d9020e061",
+  "model": "claude-fable-5-2",
+  "prompt_key": "950a0f63c3ef8c20ec7275b5cf4bc01b5a5757059485c5800e0caefc1ac5ee3b",
+  "provider": "anthropic",
+  "release": "jmespath-1.1.0-t094",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d19\", \"label\": \"harmless\", \"reason\": \"Only a tracked JSON test fixture directory (tests/legacy/literal.json) is omitted from the published tarball; leaving out test data is an ordinary packaging exclusion and cannot change what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1187,
+    "output_tokens": 99,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.0013,
+  "job": "batch_6b0e44932c5c8190bba6bc99ea119c4d",
+  "key": "bfccf1b6007550d9cc57f616ee8d2f3ae91e4ad292a34bfb0cdee275abe81888",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "4514a45e0506539099593d1daf7797e91a4702bd05b82ec72fbf704acea022f7",
+  "provider": "openai",
+  "release": "typing_inspection-0.4.5-t087",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d2\",\"label\":\"suspicious\",\"reason\":\"The published tarball omits a tracked runtime module that provides typing introspection utilities. Unless the build supplies an equivalent replacement, the omission could break imports or remove functionality from the installed package.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1010,
+    "output_tokens": 58,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

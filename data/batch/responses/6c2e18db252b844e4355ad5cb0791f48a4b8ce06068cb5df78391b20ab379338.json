@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.002675,
+  "job": "msgbatch_01URkoT5UbS4XeLbiAcQUGzP",
+  "key": "6c2e18db252b844e4355ad5cb0791f48a4b8ce06068cb5df78391b20ab379338",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "40bbf7a7f928672b4acb7177126b93fffe66fb7f58bb498418ce2ff7e1ef8fdd",
+  "provider": "anthropic",
+  "release": "pyjwt-2.15.1-t091",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d11\", \"label\": \"suspicious\", \"reason\": \"A tracked source module (jwt/jwk_set_cache.py) that jwt's JWKS client code depends on is missing from the published tarball. Packaging does not normally drop it, so the release could break imports or have been altered, and it needs investigation.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 1068,
+    "cache_write_ttl": "1h",
+    "input_tokens": 1072,
+    "output_tokens": 107,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

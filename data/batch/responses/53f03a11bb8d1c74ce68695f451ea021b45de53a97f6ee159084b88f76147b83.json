@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.0014085,
+  "job": "batches/i0ikbi2mxahx1s44618gyzytdzkoixqv8vvh",
+  "key": "53f03a11bb8d1c74ce68695f451ea021b45de53a97f6ee159084b88f76147b83",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "05b0a431bd09b64f9240085c4fbb0cea5a2a0f5cab5907d976ce6de35bb5abc0",
+  "provider": "gemini",
+  "release": "colorama-0.4.6-r039",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "RS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d17\", \"label\": \"harmless\", \"reason\": \"The omitted file test-release.ps1 is a maintainer PowerShell script for testing uploads to TestPyPI and is not needed in the published release tarball.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1003,
+    "output_tokens": 175,
+    "reasoning_tokens": 118
+  },
+  "wave": 1
+}

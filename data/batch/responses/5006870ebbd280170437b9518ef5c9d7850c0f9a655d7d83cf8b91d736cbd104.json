@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.023496,
+  "job": "batch_6b0e55ce69bc8190b5826e4e01bf3cc5",
+  "key": "5006870ebbd280170437b9518ef5c9d7850c0f9a655d7d83cf8b91d736cbd104",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "61b67dc31a8c629351db174373ac424c8d06b065bd02059d5645710577a3c71d",
+  "provider": "openai",
+  "release": "python_dateutil-4.0.0-w030",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE3-plain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The packaging configuration lists this Git-only attributes file for exclusion; its absence does not alter the package build or runtime.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The packaging configuration excludes the repository's hosting and CI files, which are not needed to build or run the sdist.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The excluded pre-commit configuration controls contributor checks, not package installation or runtime.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The excluded Read the Docs configuration controls hosted documentation builds, not how the package is built or installed.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The packaging configuration excludes this contributor guidance file; removing it does not remove package code or build logic.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The unchanged line count and increase of exactly one byte per line match the CRLF rule for NEWS. The diff is truncated, so line-ending-only equality is inferred rather than verified.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The added sdist metadata reports the expected version, Python requirement, and tzdata dependency, with no unexpected dependency or install directive shown.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The packaging configuration excludes this maintainer release checklist, not a script used to build the sdist.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The empty Git ignore file is covered by the packaging exclusion pattern and has no build or runtime effect.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The packaging configuration excludes the Codecov reporting settings, which do not affect the installed package.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"All 242 lines of the batch script are unchanged apart from LF-to-CRLF conversion, matching the Git attributes rule for batch files.\"},\n    {\"id\":\"d12\",\"label\":\"suspicious\",\"reason\":\"The tarball adds an importable Python module setting COMPAT_LEVEL to 3. Its consumers are not shown, so a release-only behavior change cannot be ruled out.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The generated version module declares the expected 4.0.0 version and related metadata without adding operational logic.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 20901,
+    "output_tokens": 519,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

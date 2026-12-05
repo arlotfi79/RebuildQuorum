@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00294425,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "205ef3644bfaabb3d6b7a8406140a4ea73360dcb447a33dcb0637af1b290a031",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "70ca0938027ba0bde90d174506ace288ee7940077d4dff296b31817c79984cf7",
+  "provider": "openai",
+  "release": "typing_inspection-0.4.4-t011",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\n      \"id\": \"d1\",\n      \"label\": \"harmless\",\n      \"reason\": \"This is standard generated source-distribution metadata and documentation. Its sole runtime dependency is typing-extensions, with no direct URL or build hook.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"label\": \"suspicious\",\n      \"reason\": \"The published build configuration adds a build dependency from a direct external URL. Resolving and building that source archive can execute code in the build environment.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"label\": \"harmless\",\n      \"reason\": \"The lockfile updates the local editable package's version to match the release without changing its source or dependencies.\"\n    }\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 1401,
+    "cache_write_ttl": "30m",
+    "input_tokens": 1749,
+    "output_tokens": 169,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

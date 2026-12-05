@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.006696,
+  "job": "msgbatch_01URkoT5UbS4XeLbiAcQUGzP",
+  "key": "790affbbdfcfdec8ffcc0a8c09d5e46b540785c463d564e8924c2a7fd8fdb0a7",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "e7c499d9ebe8bfb06c7650cc0267e25ae6217bf619bfd3e350d27945b9a9420c",
+  "provider": "anthropic",
+  "release": "anyio-4.15.1-t080",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d7\", \"label\": \"harmless\", \"reason\": \"This is a generated setuptools-scm metadata file that only lists the git-tracked files of the project (workflows, docs, source, tests). It contains no code, URLs, or anything executable, and every entry is a plausible anyio file, so it has no effect on runtime behavior.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 3061,
+    "cache_write_ttl": "1h",
+    "input_tokens": 3065,
+    "output_tokens": 114,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

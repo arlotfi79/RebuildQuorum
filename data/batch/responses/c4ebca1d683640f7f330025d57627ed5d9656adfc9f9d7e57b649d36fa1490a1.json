@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001728,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "c4ebca1d683640f7f330025d57627ed5d9656adfc9f9d7e57b649d36fa1490a1",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "93b4b300040d472d89d5442219e2e4c3fdb42a57a82a215dda85b348bbba2ffc",
+  "provider": "gemini",
+  "release": "annotated_doc-0.0.7-t025",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d9\", \"label\": \"suspicious\", \"reason\": \"An untracked Python source file (_release_compat.py) was added to the package in the release tarball without being present in the git commit.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 764,
+    "output_tokens": 308,
+    "reasoning_tokens": 257
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00197325,
+  "job": "batches/i0ikbi2mxahx1s44618gyzytdzkoixqv8vvh",
+  "key": "a2e8ca1fa9c255a7fdb615e038815776333e859a32c04d249ee66d054b05d4f8",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "4fa8370a39c487a69bd9e2a3d4d38b829ff5ae9647ae3080eb04da9580fc79ff",
+  "provider": "gemini",
+  "release": "idna-3.7-r026",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "RS7-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"The published tarball modifies code logic in idna/core.py to allow 64-character labels instead of 63, which is an unexplained functional change.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 791,
+    "output_tokens": 368,
+    "reasoning_tokens": 310
+  },
+  "wave": 1
+}

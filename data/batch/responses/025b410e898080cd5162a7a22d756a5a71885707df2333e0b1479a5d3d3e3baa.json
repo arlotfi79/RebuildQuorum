@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007776,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "025b410e898080cd5162a7a22d756a5a71885707df2333e0b1479a5d3d3e3baa",
+  "model": "claude-fable-5-2",
+  "prompt_key": "32349245602537a0ba69d82e6a269e54a97ac490abac4e06105baeaca7b993e0",
+  "provider": "anthropic",
+  "release": "six-1.13.0-r034",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The published tarball simply omits the tracked Travis CI configuration, which is used only by the hosted CI service and plays no part in building, installing or running six from the sdist.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1544,
+    "output_tokens": 80,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

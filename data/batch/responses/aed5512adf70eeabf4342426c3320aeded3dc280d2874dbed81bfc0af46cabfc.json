@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00147,
+  "job": "batches/508phi83yvcr3gjd3jxhd0kkccqg0wbplffx",
+  "key": "aed5512adf70eeabf4342426c3320aeded3dc280d2874dbed81bfc0af46cabfc",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "e95cf78e52580096f731c1a3fd20952ee4123e5aaced04130d89b0ffed028a2d",
+  "provider": "gemini",
+  "release": "requests-2.34.2-w009",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "WE7",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d17\", \"label\": \"suspicious\", \"reason\": \"An untracked Python module setting COMPAT_LEVEL = 3 was added to the published tarball without being present in the git source.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 775,
+    "output_tokens": 237,
+    "reasoning_tokens": 189
+  },
+  "wave": 1
+}

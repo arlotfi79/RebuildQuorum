@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00684425,
+  "job": "batch_6b0d12f460fc8190acbb696e3f92a87f",
+  "key": "86c51b3ffa78ec510f35b46c116918865d9d9e7778576eb8f2b45b58ecdec457",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "94aa512a6d7a390c81e6ab9ed48e710d422b53513fe3129e16ec829a806d6688",
+  "provider": "openai",
+  "release": "idna-3.9-r017",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The packaging configuration explicitly excludes these GitHub workflows, which are not needed to build or install the source distribution.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The packaging configuration explicitly excludes .gitignore, which controls Git's handling of untracked files, not package installation.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"This is standard source-distribution metadata and package documentation. The listed dependencies are scoped to the optional `all` extra, and the file adds no executable build or install logic.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The removed file documents how to report vulnerabilities; it does not affect package build, installation, or runtime behavior.\"},\n    {\"id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"The published tarball adds an executable shell script named `post-install.sh` that is absent from the tracked source. It only prints a message if invoked, and the diff does not show that anything invokes it.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4157,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4505,
+    "output_tokens": 260,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

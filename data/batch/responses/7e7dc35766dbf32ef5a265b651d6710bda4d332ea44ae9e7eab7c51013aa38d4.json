@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.001732,
+  "job": "batch_6b0e573f7a148190929f43c45ddf6730",
+  "key": "7e7dc35766dbf32ef5a265b651d6710bda4d332ea44ae9e7eab7c51013aa38d4",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "6181ad8e0254c1eaa0b16467e1c491291bcf087749b702aa4dcc9a458fe9b209",
+  "provider": "openai",
+  "release": "zlib-1.4-w028",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\n      \"id\": \"d1\",\n      \"label\": \"harmless\",\n      \"reason\": \"The omitted files are GitHub Actions workflows for repository CI; their absence does not change how the tarball builds or installs zlib.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"label\": \"harmless\",\n      \"reason\": \"The omitted .gitignore only controls which untracked files Git ignores; it does not affect build, installation, or runtime behavior.\"\n    }\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1142,
+    "output_tokens": 118,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

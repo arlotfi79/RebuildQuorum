@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.005071399999999999,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "fc60a12d5bbfb7d3f2d557589aa1e9266c37b558c72b648b49dbc49399827cbe",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "f3c28233e8b7c5c5459eb5d9673cb0566a1d2781ffe6269a3a62fc2623a353ff",
+  "provider": "openai",
+  "release": "fsspec-2026.7.0-t058",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"This is standard generated source-distribution metadata; the visible requirements are gated behind optional extras, and the README commands are documentation, not build hooks.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The generated module only defines version and commit metadata for the stated release.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The packaging rule accounts for the omitted implementation tests and their fixtures, including the binary test data.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted file is an empty initializer for the excluded test package.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted pytest fixture configuration belongs to the excluded test suite and is not a build hook.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted HTML listing is a fixture used by the excluded tests.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The packaging exclusion removes API tests, not the filesystem API implementation.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted module tests asynchronous behavior; it is not part of the async implementation.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted pytest module exercises cache behavior across threads without changing the runtime cache.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The exclusion removes cache tests rather than cache implementations.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted module tests callbacks and does not provide runtime callback code.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted chained-filesystem classes and registrations are test fixtures, not production backends.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The exclusion removes compression tests, not the compression registry or implementation.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The omitted file tests configuration parsing rather than supplying configuration used at runtime.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The omitted module contains tests for core file operations, not the core operations themselves.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The omitted downstream integration tests are covered by the test exclusion and are not install hooks.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The exclusion removes buffered-file tests that use an FTP fixture, not the FTP backend.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The omitted file exercises FUSE under pytest; the FUSE implementation is not removed.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The omitted module exercises generic filesystem operations with test fixtures; it does not implement those operations.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The omitted file tests the GUI without supplying GUI functionality.\"},\n    {\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"The packaging exclusion removes mapping tests, not the mapping implementation.\"},\n    {\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"The omitted file contains Parquet compatibility tests rather than runtime Parquet support.\"},\n    {\"id\":\"d23\",\"label\":\"harmless\",\"reason\":\"The omitted registry tests use pytest fixtures and mocks; they do not supply the runtime registry.\"},\n    {\"id\":\"d24\",\"label\":\"harmless\",\"reason\":\"The exclusion removes filesystem specification tests, not the filesystem specification implementation.\"},\n    {\"id\":\"d25\",\"label\":\"harmless\",\"reason\":\"The omitted module tests utility functions without providing runtime utilities.\"},\n    {\"id\":\"d26\",\"label\":\"suspicious\",\"reason\":\"The published build configuration adds a direct-URL source dependency absent from the release commit. Building the package can fetch that archive and execute code from it while preparing the build environment.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 12168,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 12516,
+    "output_tokens": 823,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

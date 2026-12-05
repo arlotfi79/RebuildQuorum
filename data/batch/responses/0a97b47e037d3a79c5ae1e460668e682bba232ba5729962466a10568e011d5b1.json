@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006612,
+  "job": "msgbatch_014f4oZWFjzzd6AmWxteZNKs",
+  "key": "0a97b47e037d3a79c5ae1e460668e682bba232ba5729962466a10568e011d5b1",
+  "model": "claude-fable-5-2",
+  "prompt_key": "8417877f1b6fa40fc4af87dbb11af539d0c5af50216aafcfe6766c76eec4ed9d",
+  "provider": "anthropic",
+  "release": "urllib3-2.7.0-w020",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "WE2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The ci/ directory containing only a small CI deploy script is tracked in git but omitted from the sdist, which is an ordinary packaging exclusion; nothing is added or altered, so it cannot change what is built, installed or run from the tarball.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1128,
+    "output_tokens": 105,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

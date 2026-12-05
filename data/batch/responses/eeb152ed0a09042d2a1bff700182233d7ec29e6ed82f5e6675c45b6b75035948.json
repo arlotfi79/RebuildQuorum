@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.001255,
+  "job": "batch_6b0e44932c5c8190bba6bc99ea119c4d",
+  "key": "eeb152ed0a09042d2a1bff700182233d7ec29e6ed82f5e6675c45b6b75035948",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "c59a0ce5eaca411b4dfe601213009601507207bc75cecfcc0820d5f871cec444",
+  "provider": "openai",
+  "release": "jmespath-1.1.0-t094",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d7\",\"label\":\"suspicious\",\"reason\":\"The published tarball omits an executable compliance test runner, so users cannot run that script from the release. The truncated diff does not establish whether packaging or test automation depends on it.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 970,
+    "output_tokens": 57,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

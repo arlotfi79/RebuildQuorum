@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00265365,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "dd50dd31d0f46aeeb6d1fb779880ab97866aee727169810347426052180dd16d",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "e8ec00327252d3aa7c0b7f69981db6c7b55b4ccc1582736b961ac61a0b1bf68b",
+  "provider": "openai",
+  "release": "anyio-4.15.1-t080",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"suspicious\", \"reason\": \"The generated metadata declares Python compatibility and dependencies, which can affect installation. The diff does not independently establish that these declarations match the tracked configuration.\"},\n    {\"id\": \"d2\", \"label\": \"suspicious\", \"reason\": \"The egg-info copy contains dependency and Python compatibility declarations that packaging tools can consume; it is not just descriptive text.\"},\n    {\"id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"Setuptools can reuse this generated manifest when building a source distribution, so its entries can affect which files are packaged.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The file contains only a newline and adds no dependency links.\"},\n    {\"id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"The pytest entry point can cause pytest to import and run the existing AnyIO plugin automatically.\"},\n    {\"id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"The file declares dependencies, version bounds, environment markers, and the Trio extra, all of which can affect dependency resolution.\"},\n    {\"id\": \"d7\", \"label\": \"suspicious\", \"reason\": \"The SCM file inventory can influence source file selection when packaging from an archive without Git metadata.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"This is an SCM version stamp recording a clean checkout at the stated release tag, with no visible version mismatch or executable content.\"},\n    {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The file only records the existing top-level package name; it does not define an installation path or execution hook.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 6713,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 7061,
+    "output_tokens": 394,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

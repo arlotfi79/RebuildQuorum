@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00156115,
+  "job": "batch_6b0cc9dfd84c8190924e820531678040",
+  "key": "90564caa9d9d8bb3182cb4911914b1418b708d133f81b7007e819a9cb30bcc58",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "57f953b0d8460bbb291e4fb1293f2e917389ddfb8ea745e938e935a7764adfa1",
+  "provider": "openai",
+  "release": "idna-3.10-r005",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The packaging configuration explicitly excludes the GitHub workflows, which are not used to build or install from the source tarball.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The packaging configuration explicitly excludes .gitignore, whose rules affect Git tracking rather than package builds or installation.\"},\n    {\"id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"Although PKG-INFO is normally generated, its Requires-Python and optional dependency fields can affect installation eligibility and dependency resolution. The supplied diff does not establish that these fields match the release commit's packaging configuration.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The omitted file documents vulnerability reporting and does not affect what is built, installed, or run.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 4063,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4411,
+    "output_tokens": 202,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

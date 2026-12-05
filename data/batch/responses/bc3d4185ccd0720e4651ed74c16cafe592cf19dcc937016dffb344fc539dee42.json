@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0107955,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "bc3d4185ccd0720e4651ed74c16cafe592cf19dcc937016dffb344fc539dee42",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "a48c18c50d1659dd1bb76b8d692d6a008689caf4fb2ff962198ea8394370e15a",
+  "provider": "openai",
+  "release": "aiosignal-1.4.0-t074",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls repository backport tooling, not package builds or installation.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted EditorConfig file sets editor formatting preferences only.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows, actions, and templates serve repository automation; no package build reference to them is shown.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted ignore rules affect Git's handling of untracked files, not the installed package.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted mypy configuration governs developer type checks, not package compilation or runtime behavior.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted configuration defines developer pre-commit hooks, which are not invoked by normal source distribution builds or installs.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted Read the Docs configuration controls hosted documentation builds, not the Python package build or install.\"},\n    {\"id\":\"d8\",\"label\":\"suspicious\",\"reason\":\"The retained pyproject.toml references the missing changelog directory and template, so changelog generation from the tarball could fail or behave differently.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted code of conduct is contributor documentation, not a build or runtime input.\"},\n    {\"id\":\"d10\",\"label\":\"suspicious\",\"reason\":\"The generated metadata declares the supported Python versions and dependencies, which can affect installation; the source declarations are not shown for verification.\"},\n    {\"id\":\"d11\",\"label\":\"suspicious\",\"reason\":\"This egg-info copy also declares Python compatibility and dependencies that packaging tools can consume, and its fidelity to the source declarations is not established.\"},\n    {\"id\":\"d12\",\"label\":\"suspicious\",\"reason\":\"Setuptools can use this generated source manifest to select files for a source distribution, so its entries can affect what gets packaged.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file contains only a blank line and adds no dependency locations.\"},\n    {\"id\":\"d14\",\"label\":\"suspicious\",\"reason\":\"The generated requirements file specifies a dependency and a Python-version-gated dependency, which can affect what gets installed.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The generated file lists only the existing top-level package name; it does not add an import target or execution hook.\"},\n    {\"id\":\"d16\",\"label\":\"suspicious\",\"reason\":\"The omitted executable helpers include a wheel-build script, so release or development workflows that invoke these scripts cannot run unchanged from the tarball.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 5974,
+    "cache_write_ttl": "30m",
+    "input_tokens": 6322,
+    "output_tokens": 596,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

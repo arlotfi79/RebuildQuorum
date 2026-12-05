@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.00662,
+  "job": "msgbatch_018TFduKULai4fHoNBSFK6hZ",
+  "key": "15a51addcf2e00028f2aa64592171388492158e4212ce693a9c678dc218ec120",
+  "model": "claude-fable-5-2",
+  "prompt_key": "1ef7214761c8fe48414e062c94f3c990f4a7427aacbc27b7a4bf68f30265d350",
+  "provider": "anthropic",
+  "release": "uredir-3.2-r009",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The debian/ packaging directory is tracked in git but routinely left out of upstream release tarballs; its removal adds no code and does not alter the upstream build, install or runtime.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1240,
+    "output_tokens": 83,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

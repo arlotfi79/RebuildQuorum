@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.008696,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "f9489f79f1b8ec17d9ddb06626a70fd4cc8a0683bc26529bbb15b23b258ff384",
+  "model": "claude-fable-5-2",
+  "prompt_key": "1a9f682a8405bdf0174f9733206320dbd5aa056aef24329a40548f27d2f2fbe8",
+  "provider": "anthropic",
+  "release": "charset_normalizer-3.5.3-t016",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d11\", \"label\": \"harmless\", \"reason\": \"The published tarball simply omits a tracked CI helper script for merging macOS wheels; leaving a maintainer-only tool out of the sdist is ordinary packaging exclusion and adds nothing that could change what is built, installed or run from the tarball.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1634,
+    "output_tokens": 108,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

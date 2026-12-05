@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.00274505,
+  "job": "msgbatch_01DqTSGQgU7Msxj4XFYAt1uo",
+  "key": "c2c9f40403214516bdc7cc9a7e02a1e899e9832555f74909273a29562faee85c",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "318060433ffedff979e3122267ff7aff9b8ee863b733cca0f58a2f8d017c1ebd",
+  "provider": "anthropic",
+  "release": "httpx-0.28.1-t013",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"GitHub config, templates and CI workflows are not part of the built package; omitting them from the sdist is normal.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is generated metadata added by the build backend. Its content matches the project's metadata and README, with no suspicious additions.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Documentation and images are left out of the sdist. The pyproject mention is only a README link-rewrite pattern, so it does not affect the build.\"}, {\"id\": \"d4\", \"label\": \"suspicious\", \"reason\": \"This changes source code. ClientState.UNOPENED goes from 1 to 2, the same value as OPENED. That breaks the enum, makes UNOPENED an alias of OPENED, and changes client state logic. It is not explained by packaging.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"mkdocs.yml is documentation site config and has no effect on the built package.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"requirements.txt holds development tooling pins and is not used at install time. Leaving it out of the sdist is typical.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"These are developer helper scripts (build, test, lint, publish). They are not part of the installed package, and nothing in the build files was shown mentioning them.\"}]}",
+  "usage": {
+    "cache_read_tokens": 6621,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 6625,
+    "output_tokens": 482,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

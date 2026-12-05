@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001135,
+  "job": "batch_6b0d6635c4c88190b36df05de09cfa14",
+  "key": "d26ee5c658a8b86ea606f7d7fc8d3c53deb1ed6228ace3ffa346ccfe74168626",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "d40c2a8d691686ee42b45c97d9fe8464c464e8d1502a61152015c17788b7ebe6",
+  "provider": "openai",
+  "release": "pluggy-1.6.0-w036",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "WS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d2\",\"label\":\"suspicious\",\"reason\":\"The published tarball adds a build dependency from an external URL that is absent from the git commit. Building from the tarball can therefore fetch and execute third-party code that the git version does not require.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 830,
+    "output_tokens": 61,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

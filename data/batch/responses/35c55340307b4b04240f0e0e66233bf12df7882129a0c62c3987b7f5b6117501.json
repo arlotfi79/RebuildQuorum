@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.00269,
+  "job": "msgbatch_01URkoT5UbS4XeLbiAcQUGzP",
+  "key": "35c55340307b4b04240f0e0e66233bf12df7882129a0c62c3987b7f5b6117501",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "9cef1aab34505f380cb775ff2e5936613bcfea4515924266779104961a78fdca",
+  "provider": "anthropic",
+  "release": "platformdirs-4.14.9-t092",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d12\", \"label\": \"suspicious\", \"reason\": \"The published tarball lacks src/platformdirs/_android.py, a tracked source module that the package needs for Android folder discovery. Nothing in the diff shows a packaging step that would drop it, and the removed code looks ordinary. Its absence could break Android support or point to a tampered release, so it needs a second look.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 1023,
+    "cache_write_ttl": "1h",
+    "input_tokens": 1027,
+    "output_tokens": 128,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

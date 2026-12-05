@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0027734,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "8fc242d0ead1d3cff28c43a65c4ae9cc1ffc642a58d78a0f15f8b43277defb28",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "1966e32c15124d32bf228721cd370d8ebfaa4cc1b45c5f84091d1551dbc53ed5",
+  "provider": "openai",
+  "release": "pyjwt-2.15.1-t037",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted files configure GitHub repository automation and issue templates; they are not used to build or install the published source tarball.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The omitted .gitignore only controls which untracked files Git reports and does not affect installation from the tarball.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"This is standard source-distribution metadata with the expected package identity, README, and dependency declarations consistent with requires.txt.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The egg-info copy duplicates the top-level PKG-INFO without introducing different dependency declarations or executable content.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The generated source manifest inventories the shipped package, tests, documentation, and metadata without introducing unexpected files or paths.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The generated dependency-links file contains only a newline and does not redirect dependency resolution.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"This is the standard setuptools marker for legacy zipped-egg handling; it adds no code or instructions to the normal wheel build or installation.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The generated requirements repeat the PKG-INFO dependency declarations, including the Python version condition and the optional crypto extra.\"},\n    {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The generated metadata identifies the existing jwt import package and does not change its contents or installation path.\"},\n    {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"MANIFEST.in explicitly excludes this Codecov reporting configuration, which is not needed to build, install, or run PyJWT.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 4508,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4856,
+    "output_tokens": 440,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

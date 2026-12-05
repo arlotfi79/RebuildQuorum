@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.005601,
+  "job": "msgbatch_01URkoT5UbS4XeLbiAcQUGzP",
+  "key": "04edcff6e98c789a2ebf94568e14d916d5dd7ae077f819ffee8ba8b192831bc6",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "d195ea66893787219865ec8a164f683cf5e2d0de1d255eeedae5a2aed611a70c",
+  "provider": "anthropic",
+  "release": "aiosignal-1.3.2-t028",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d12\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is standard metadata that setuptools generates at packaging time. Its fields (name, version, URLs, classifiers, frozenlist dependency, README text) match the aiosignal project, and it contains no code, unexpected links, or injected dependencies.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 2516,
+    "cache_write_ttl": "1h",
+    "input_tokens": 2520,
+    "output_tokens": 113,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

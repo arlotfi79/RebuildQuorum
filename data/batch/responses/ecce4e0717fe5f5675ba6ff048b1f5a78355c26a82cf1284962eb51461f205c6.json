@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.008028,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "ecce4e0717fe5f5675ba6ff048b1f5a78355c26a82cf1284962eb51461f205c6",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "78430849f7e1d8aa27847a08f73748adce4793faccb7f95d5a628cfae82b82df",
+  "provider": "openai",
+  "release": "sniffio-1.3.0-t060",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub Actions workflow is repository CI configuration, not part of the tarball's build or installation.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"Removing Git ignore rules does not change how the published package builds, installs, or runs.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted file configures mypy diagnostics and missing-import checks, not package behavior.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls Read the Docs builds, not the package build or installation.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The generated metadata describes the expected package and includes README examples as documentation. It adds no dependency links or executable hooks.\"},\n    {\"id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"The removed executable script runs CI commands, including package installations. The diff is truncated, so its full role in build and test workflows cannot be verified.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The only omitted file is the documentation requirements list referenced by the removed Read the Docs configuration.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The pyproject.toml reference points to the changelog-fragment directory, which contains only a placeholder and a README. Its omission does not affect package installation or runtime behavior.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The egg-info metadata duplicates the top-level PKG-INFO and adds no dependency links or executable hooks.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The generated source manifest lists the shipped project files and packaging metadata, with no unexpected paths or build instructions.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The file contains only a blank line and supplies no dependency URLs.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The generated metadata names only the expected top-level package, sniffio.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4368,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4716,
+    "output_tokens": 444,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

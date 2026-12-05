@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0087505,
+  "job": "batch_6b0e55ce69bc8190b5826e4e01bf3cc5",
+  "key": "1a520c0a3be5a94a347f4dea3a970710db7bf76a1c13a004bd91e1db19ab6512",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "fd1234f0263daf5986431325399f4eeb0f454c463462ac8ea1b5625542911696",
+  "provider": "openai",
+  "release": "python_dateutil-4.0.0-w030",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The packaging configuration lists this Git-only file for exclusion; its checkout normalization rules do not affect builds from the tarball.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The packaging configuration excludes GitHub workflows and repository templates, which are not used to build or install from the tarball.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The packaging configuration excludes these contributor pre-commit hooks, which do not run during package builds or installation.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The packaging configuration excludes this Read the Docs service configuration; its install steps apply to hosted documentation builds, not package installation.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The packaging configuration excludes this contributor guidance document, which is not a build or runtime input.\"},\n    {\"id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"Although PKG-INFO is generated, it declares a tzdata dependency and a Python version floor that can affect dependency resolution and installation. The supplied diff does not establish that these fields match the tracked project metadata.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The packaging configuration excludes this maintainer release checklist, which is documentation rather than a build input.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The empty Git ignore file matches the packaging exclusion rule and has no build or runtime effect.\"},\n    {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The packaging configuration excludes this Codecov reporting configuration, which does not affect package builds, installation, or runtime.\"},\n    {\"id\": \"d10\", \"label\": \"suspicious\", \"reason\": \"The tarball adds an importable module that defines a compatibility switch. Code that reads it could behave differently from code run from the tracked source.\"},\n    {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"The added module contains only version metadata matching release 4.0.0, with no hooks or behavior beyond exposing those values.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4706,
+    "cache_write_ttl": "30m",
+    "input_tokens": 5054,
+    "output_tokens": 504,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

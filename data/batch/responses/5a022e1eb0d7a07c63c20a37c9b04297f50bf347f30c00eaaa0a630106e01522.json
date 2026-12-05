@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.009573,
+  "job": "msgbatch_01AnWsCeJPAuaeVTdobhbe8A",
+  "key": "5a022e1eb0d7a07c63c20a37c9b04297f50bf347f30c00eaaa0a630106e01522",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "c81f2aaf6caf5bcf23b104144391c3f589c8045c0b4abd24d4348145840070cf",
+  "provider": "anthropic",
+  "release": "python_dateutil-3.0.0-w008",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d1\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is the metadata file that setuptools generates when building an sdist, so it appears as added in a rebuild from git. Its contents are ordinary project metadata and the README text, with the expected dependencies (six, tzdata), and contain no code, URLs to unexpected hosts, or install-time hooks.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4462,
+    "cache_write_ttl": "1h",
+    "input_tokens": 4466,
+    "output_tokens": 129,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

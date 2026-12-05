@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0021988000000000003,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "f6507a0f57b1866b4f3906e66d6807d0e743242549f02288e6e27bcfa99885fe",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "4e77efcdb63ae2da630d9cd79aa6b02b7e95c6eb32db80709ea399a8282c77cd",
+  "provider": "openai",
+  "release": "httpx-0.28.1-t013",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted GitHub workflows, templates, and repository settings are not used to build or install HTTPX from the source tarball.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"This is standard generated source-distribution metadata with the package description and expected dependency declarations.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The omitted files are documentation and site assets. The build configuration reference matches image paths in text; it does not require those image files to be present.\"},\n    {\"id\": \"d4\", \"label\": \"suspicious\", \"reason\": \"Giving UNOPENED and OPENED the same enum value makes them aliases, so client lifecycle checks can no longer distinguish the two states.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The removed MkDocs configuration controls the documentation site, not the HTTPX package build or runtime.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"This requirements file sets up an editable checkout and pins development tools; it does not define dependencies for standard package installation.\"},\n    {\"id\": \"d7\", \"label\": \"suspicious\", \"reason\": \"The omitted executable helpers include build, install, and version-sync scripts. Their removal can change how maintainers build or install from the unpacked source.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 4116,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4464,
+    "output_tokens": 329,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

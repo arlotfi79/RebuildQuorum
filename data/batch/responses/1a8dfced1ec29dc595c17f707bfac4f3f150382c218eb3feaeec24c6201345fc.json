@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.01640925,
+  "job": "batch_6b0e4a1ff4648190ab287ef0099042f5",
+  "key": "1a8dfced1ec29dc595c17f707bfac4f3f150382c218eb3feaeec24c6201345fc",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "9a80f1bc3ca76eba1ba12a03c57f18dcb21ccbe851fa510002edcb950717fdfe",
+  "provider": "openai",
+  "release": "jmespath-1.0.1-t071",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls coverage collection and reporting, not package installation or runtime.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflow runs repository CI tests and is not used by the source distribution.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted Git ignore rules do not affect building or installing the published archive.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted .gitmodules file is empty and declares no submodules.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted changelog is release documentation, not executable code or build configuration.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"This is standard package metadata for jmespath 1.0.1. The commands and Python snippets are documentation examples, not hooks.\"},\n    {\"id\":\"d7\",\"label\":\"suspicious\",\"reason\":\"Removing the executable compliance runner changes which commands can be run from the unpacked release.\"},\n    {\"id\":\"d8\",\"label\":\"suspicious\",\"reason\":\"The omitted directory contains a Makefile and Sphinx configuration, so the documentation build is no longer available from the tarball.\"},\n    {\"id\":\"d9\",\"label\":\"suspicious\",\"reason\":\"Removing the Hypothesis test module reduces the tests that can be run from the published source.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"This egg-info record duplicates the top-level package metadata and adds no executable hook or dependency redirect.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The generated source manifest records the release file selection, including the library modules and CLI, without introducing unexpected build inputs.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The dependency-links file is blank and adds no dependency source.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The top-level metadata names only the expected jmespath package.\"},\n    {\"id\":\"d14\",\"label\":\"suspicious\",\"reason\":\"Removing the benchmark runner and its fixtures prevents the repository's benchmarks from running from the tarball.\"},\n    {\"id\":\"d15\",\"label\":\"suspicious\",\"reason\":\"Removing the documentation requirements file eliminates the pinned dependency list used to set up the documentation build.\"},\n    {\"id\":\"d16\",\"label\":\"suspicious\",\"reason\":\"Removing the requirements file eliminates pinned build and test tooling for downstream users who set up the development environment from the tarball.\"},\n    {\"id\":\"d17\",\"label\":\"suspicious\",\"reason\":\"The omitted executables include release and test-maintenance tools, changing what can be run from the archive. The setup.py match refers to the retained bin/jp.py CLI, not those tools.\"},\n    {\"id\":\"d18\",\"label\":\"suspicious\",\"reason\":\"The compliance test module is retained, but its JSON fixtures are missing, so the archive cannot run the full compliance suite.\"},\n    {\"id\":\"d19\",\"label\":\"suspicious\",\"reason\":\"The omitted literal fixture removes data needed to run the legacy test cases from the tarball.\"},\n    {\"id\":\"d20\",\"label\":\"suspicious\",\"reason\":\"Removing this test module drops coverage of custom function handling for null inputs.\"},\n    {\"id\":\"d21\",\"label\":\"suspicious\",\"reason\":\"Removing this test module drops function behavior and error-reporting checks from the published test suite.\"},\n    {\"id\":\"d22\",\"label\":\"suspicious\",\"reason\":\"Removing this test module drops lexer checks from the published test suite.\"},\n    {\"id\":\"d23\",\"label\":\"suspicious\",\"reason\":\"Removing this test module drops search-option and custom-function checks from the published test suite.\"},\n    {\"id\":\"d24\",\"label\":\"suspicious\",\"reason\":\"Removing tox.ini eliminates the configured test environments, dependency lists, and test command for running tox from the tarball.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 9457,
+    "cache_write_ttl": "30m",
+    "input_tokens": 9805,
+    "output_tokens": 848,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

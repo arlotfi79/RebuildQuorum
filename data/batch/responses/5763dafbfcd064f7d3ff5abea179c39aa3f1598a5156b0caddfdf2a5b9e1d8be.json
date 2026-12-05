@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.02302425,
+  "job": "batch_6b0d62a73ecc8190b2f036d77f8a0906",
+  "key": "5763dafbfcd064f7d3ff5abea179c39aa3f1598a5156b0caddfdf2a5b9e1d8be",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "e21a654d202e603f1b30a1cd34a8cee74137ca8fdc91503b4b77c7a0b0accda3",
+  "provider": "openai",
+  "release": "requests-2.34.2-w038",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted file controls coverage reporting, not package builds, installation, or runtime behavior.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted revision list only affects Git blame attribution.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and community files are repository infrastructure, not inputs to the published package's build or installation.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted ignore rules affect Git working-tree bookkeeping, not the packaged code.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted pre-commit configuration controls developer checks and formatting, not the package build or runtime.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls the hosted documentation build, not the Python package build.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The visible content is contributor documentation, and the authors file is not listed in the published source manifest.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted Makefile provides maintainer shortcuts, including a wrapper around the release build. The published sdist uses setuptools.build_meta, and no published build file was found to reference the Makefile.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"This is standard sdist metadata and README text. The dependency declarations agree with the corresponding egg-info metadata and show no unexpected install directives.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted files are documentation sources and assets, and the published configuration explicitly lists docs/ as excluded.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted files are branding assets and their license, and the published configuration explicitly lists ext/ as excluded.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The egg-info metadata duplicates the top-level PKG-INFO, including its dependency declarations, without introducing a separate directive.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"This is a generated source inventory listing package sources, metadata, and test fixtures. It does not list the unexpected release-only module.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file contains only a newline and adds no package download source.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The generated requirements file restates the dependencies and extras in PKG-INFO without adding another requirement or source.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The generated top-level package list names only the expected requests package.\"},\n    {\"id\":\"d17\",\"label\":\"suspicious\",\"reason\":\"The tarball adds an importable Python module under src/requests that is absent from the release commit and the generated source inventory. It could be installed even though its visible code only defines a constant.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The internal test-fixture symlink is replaced by a directory containing copies consistent with its original CA target, preserving the fixture path.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"This Makefile is consistent with a copy from the test symlink's target. Its recipes regenerate local test certificates and are not invoked by the package build.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The private key is a test CA fixture at a path materialized from an internal symlink, not a key added to Requests' runtime trust configuration.\"},\n    {\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"This OpenSSL configuration describes a self-signed test CA at the materialized fixture path and does not configure runtime TLS.\"},\n    {\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"The certificate is a self-signed test CA fixture at the materialized path, with no shown change to Requests' runtime trust store.\"},\n    {\"id\":\"d23\",\"label\":\"harmless\",\"reason\":\"The file contains only the serial number used by the materialized test CA fixture.\"},\n    {\"id\":\"d24\",\"label\":\"harmless\",\"reason\":\"The internal symlink to the shared test CA is replaced by a directory containing the corresponding fixture files.\"},\n    {\"id\":\"d25\",\"label\":\"harmless\",\"reason\":\"This Makefile is consistent with a copy from the test symlink's target and only supplies local fixture-generation recipes, not package build instructions.\"},\n    {\"id\":\"d26\",\"label\":\"harmless\",\"reason\":\"This is the same test CA private key shown at the other materialized fixture path, not a production credential or runtime trust change.\"},\n    {\"id\":\"d27\",\"label\":\"harmless\",\"reason\":\"This duplicates the OpenSSL configuration for the shared test CA and does not change package installation or runtime TLS settings.\"},\n    {\"id\":\"d28\",\"label\":\"harmless\",\"reason\":\"This duplicates the self-signed test CA certificate at another fixture path without adding it to the runtime trust store.\"},\n    {\"id\":\"d29\",\"label\":\"harmless\",\"reason\":\"This duplicates the serial-number data for the shared test CA and contains no code or build instructions.\"},\n    {\"id\":\"d30\",\"label\":\"harmless\",\"reason\":\"The omitted tox configuration defines a developer test matrix; it does not control package builds, installation, or runtime behavior.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 13553,
+    "cache_write_ttl": "30m",
+    "input_tokens": 13901,
+    "output_tokens": 1147,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

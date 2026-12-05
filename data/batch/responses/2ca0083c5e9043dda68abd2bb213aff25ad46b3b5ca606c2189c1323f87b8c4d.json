@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.012776,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "2ca0083c5e9043dda68abd2bb213aff25ad46b3b5ca606c2189c1323f87b8c4d",
+  "model": "claude-fable-5-2",
+  "prompt_key": "cc24fd3769845a608dfc8b1ab33ef7f9ea0211c238922f75aa626b596fe05397",
+  "provider": "anthropic",
+  "release": "httpcore-1.0.8-t020",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The scripts/ directory holds developer and CI helper scripts (test, lint, publish, unasync) that the pyproject-driven build does not invoke, and leaving them out of the sdist is an ordinary packaging exclusion. Nothing is added or modified, so what is built, installed or run is unchanged.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1204,
+    "output_tokens": 398,
+    "reasoning_tokens": 272
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0030283000000000003,
+  "job": "batch_6b0e573f7a148190929f43c45ddf6730",
+  "key": "f442c437e40a5a2bdc2b32b6256f592a7a3360b7eb35a8960058ea2d70a741ff",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "fd1234f0263daf5986431325399f4eeb0f454c463462ac8ea1b5625542911696",
+  "provider": "openai",
+  "release": "python_dateutil-4.0.0-w030",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The packaging configuration lists this Git attributes file for exclusion. Its rules govern checkout normalization and repository display, not installation or runtime behavior.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The packaging configuration excludes this directory of GitHub workflows and repository templates. These files are not needed to build or install from the published tarball.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The packaging configuration excludes this developer pre-commit configuration. Omitting it removes local development hooks, not package build or install hooks.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The packaging configuration excludes this Read the Docs configuration. Its installation directives apply to the hosted documentation build, not to consumers installing the release.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The packaging configuration excludes this contributor guidance document. The visible content concerns repository contributions, not package build or runtime behavior.\"},\n    {\"id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"The generated metadata declares a runtime dependency on tzdata and requires Python 3.11 or later. Those fields can affect dependency resolution and installation eligibility, and the supplied diff does not establish that they match the source configuration.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The packaging configuration excludes this maintainer release checklist. Omitting it from the published artifact does not change the package build or installation.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The packaging configuration excludes .gitignore files, and this one is empty. Its omission does not affect the build or installation.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The packaging configuration excludes this Codecov configuration. It controls coverage reporting, not the package build, installation, or runtime.\"},\n    {\"id\":\"d10\",\"label\":\"suspicious\",\"reason\":\"This release-only Python module adds an importable compatibility setting absent from the tracked source. Its presence or value could change runtime behavior if package code checks it.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"This generated module contains only version and commit metadata, and the version matches the release. It adds no behavior beyond exposing those values.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 4706,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 5054,
+    "output_tokens": 489,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.04464925,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "2bb7bc3ff319019b66fd2b974545e78203f31a26cdba44adbf5f8c82bf60f7a9",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "e8e6e03dea3c636bcae9a798ce95d4295573f724a4c8c8407c1a43fc2efe98b3",
+  "provider": "openai",
+  "release": "python_dotenv-1.2.4-t090",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and repository policy files are not used to build or install the package from the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore controls which untracked files Git reports; it does not change the tarball's build or runtime behavior.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The generated release metadata contains project documentation and declares Click only for the CLI extra, with no unexpected dependency or execution hook.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The documentation symlink is replaced by a regular Markdown copy of the changelog.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The symlink is replaced by contributor documentation whose example commands are not executed by the package build.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The documentation symlink is replaced by a regular Markdown copy of the README, not by executable code.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The symlink is replaced by a regular copy of the license text.\"},\n    {\"id\":\"d8\",\"label\":\"suspicious\",\"reason\":\"The published archive omits a tracked runtime module even though the source manifest lists it. A wheel built from this archive may lack the documented IPython extension.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The egg-info copy mirrors the top-level package metadata, including the same optional Click requirement.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The generated inventory lists expected project paths, including the tracked IPython module. Listing that path does not restore the file omitted from the archive.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The blank dependency-links file adds no package source or dependency URL.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The generated console-script declaration points the documented dotenv command to the existing CLI entry point.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The generated requirements file repeats the same Click requirement for the CLI extra and introduces no unconditional dependency.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The generated metadata names the existing dotenv import package without adding code or an import hook.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 33397,
+    "cache_write_ttl": "30m",
+    "input_tokens": 33745,
+    "output_tokens": 511,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

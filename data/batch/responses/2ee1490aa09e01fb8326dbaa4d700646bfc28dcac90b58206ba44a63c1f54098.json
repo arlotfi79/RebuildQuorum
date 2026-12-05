@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001228,
+  "job": "msgbatch_01P9oK6gJNqeWVDNRiPPcTc8",
+  "key": "2ee1490aa09e01fb8326dbaa4d700646bfc28dcac90b58206ba44a63c1f54098",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "8ebb8b91adced6f9b375f5366cb11b2e1accca94bcc163fdff613266b2a21f66",
+  "provider": "anthropic",
+  "release": "python_dotenv-1.2.3-t078",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d8\", \"label\": \"suspicious\", \"reason\": \"The published tarball changes the starting cursor in parse_variables from 0 to 1, which makes the parser skip the first character of literal text before a variable reference. That alters parsing behavior, and no packaging step would produce such a change from the git source.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 708,
+    "output_tokens": 104,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

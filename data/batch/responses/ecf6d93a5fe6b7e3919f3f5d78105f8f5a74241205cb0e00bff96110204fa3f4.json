@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001152,
+  "job": "batch_6b0e4ef49884819092de13c3d14718ad",
+  "key": "ecf6d93a5fe6b7e3919f3f5d78105f8f5a74241205cb0e00bff96110204fa3f4",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "293d1d535e98f1704cdd64301ad7bfdb692689f1ae23c5e0b486f5cad67349db",
+  "provider": "openai",
+  "release": "pyasn1-0.6.4-t056",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d15\",\"label\":\"suspicious\",\"reason\":\"The published tarball raises the BER decoder’s OID arc continuation limit from 20 to 21 octets, allowing it to accept encodings that the code at the release commit would reject.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 857,
+    "output_tokens": 59,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

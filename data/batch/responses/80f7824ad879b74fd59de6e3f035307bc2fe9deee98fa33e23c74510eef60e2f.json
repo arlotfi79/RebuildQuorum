@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.011508,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "80f7824ad879b74fd59de6e3f035307bc2fe9deee98fa33e23c74510eef60e2f",
+  "model": "claude-fable-5-2",
+  "prompt_key": "7ce1046fd76739a8810de7b7d7b7dce834d17cfa8dac9a09e3321b0bd83742b2",
+  "provider": "anthropic",
+  "release": "iniconfig-2.3.0-t039",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"A source line in the published tarball was edited to add a comment with an external URL that is not in git and that no ordinary packaging step would produce. Although the comment does not alter runtime behaviour, an unexplained source edit has to be treated as suspicious.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1272,
+    "output_tokens": 321,
+    "reasoning_tokens": 215
+  },
+  "wave": 1
+}

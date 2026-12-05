@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006816,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "98962a57aab7d83a9ed420cb7e136585e5a51d6073dd175f36190687921d92f0",
+  "model": "claude-fable-5-2",
+  "prompt_key": "93e453f5d5b7a3b2ad5fecc0d67d2ec5940f15c1d3430ad5e2f29226da90bd0c",
+  "provider": "anthropic",
+  "release": "httpx-0.29.0-t049",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The scripts/ directory holds developer helper scripts (lint, test, publish, etc.) that are routinely excluded from the sdist; their omission adds no code and does not change what the package builds or installs via its pyproject backend.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1209,
+    "output_tokens": 99,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

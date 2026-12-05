@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006692,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "62e51b34d0933e0880dab8e986e564c0e8dba85b41869d32739cfbe99eb9212a",
+  "model": "claude-fable-5-2",
+  "prompt_key": "19fe18676bcf3db66b3d965ffd08e330528f8d83a6030eb5b5623f7d6e6f45d9",
+  "provider": "anthropic",
+  "release": "httpcore-1.0.9-t017",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The scripts/ directory is developer-only tooling (lint, test, publish, unasync) that the project's sdist configuration ordinarily leaves out; its absence adds no code and does not alter what is built or installed from the published tarball.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1168,
+    "output_tokens": 101,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

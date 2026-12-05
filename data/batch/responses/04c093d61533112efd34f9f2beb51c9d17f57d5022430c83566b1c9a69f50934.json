@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00106,
+  "job": "batch_6b0e42dec4fc8190a8e00561500e54c9",
+  "key": "04c093d61533112efd34f9f2beb51c9d17f57d5022430c83566b1c9a69f50934",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "68366c70c2d93db105b5eea9d0c4e95a4a522a8a9ff4939ff3e333a2bec6f860",
+  "provider": "openai",
+  "release": "platformdirs-4.14.9-t040",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d12\",\"label\":\"suspicious\",\"reason\":\"The published tarball adds a Python module that defines COMPAT_LEVEL = 3 and is absent from the git rebuild. Code that imports the module could use the constant to select different compatibility behavior.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 765,
+    "output_tokens": 59,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

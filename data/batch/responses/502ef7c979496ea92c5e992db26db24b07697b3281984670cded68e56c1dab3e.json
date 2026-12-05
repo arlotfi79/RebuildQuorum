@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001785,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "502ef7c979496ea92c5e992db26db24b07697b3281984670cded68e56c1dab3e",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "59d559c0bc9d894d214f1947c600ff1cd2ad97973778727260f1718eb291a441",
+  "provider": "gemini",
+  "release": "jmespath-1.1.0-t019",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d17\", \"label\": \"harmless\", \"reason\": \"Omitting the compliance test JSON files from the published release tarball is a standard packaging exclusion and introduces no security risk.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 805,
+    "output_tokens": 315,
+    "reasoning_tokens": 270
+  },
+  "wave": 1
+}

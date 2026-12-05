@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0045043999999999996,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "a1dcbf69bcb278d88d6794b865c1a36c327afff537caf1b946e2c980b7c0b8ff",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "f56486085fa82561ace2d56dff91bc1f4273c594dbe9164b616e3f276e72a012",
+  "provider": "openai",
+  "release": "aiosignal-1.4.0-t003",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted cherry-pick configuration controls repository maintenance, not package builds or installation.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted EditorConfig file controls editor formatting and does not affect the package.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and templates are repository automation and are not run when building or installing from the tarball.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted Git ignore rules affect working-tree bookkeeping, not the contents installed from the tarball.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted mypy configuration affects developer type checks, not package build or runtime behavior.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted configuration registers developer pre-commit checks; it is not an installation hook.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls Read the Docs automation, not the build or installation of the Python package.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted Towncrier template and ignore file are inputs to changelog generation, not package installation. The generated CHANGES.rst remains in the source manifest.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted code of conduct is contributor documentation and has no build or runtime role.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"This is standard source-distribution metadata with the project description and ordinary dependency declarations, with no added hooks or direct dependency URLs.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The egg-info metadata duplicates the root PKG-INFO and introduces no separate dependency or execution instructions.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists the expected package, metadata, tests, docs, and build inputs; it does not list the added post-install script.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The dependency-links file is blank and supplies no alternate dependency location.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The generated requirements file matches the dependencies and Python version marker in PKG-INFO, with no extra requirement or source override.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The generated top-level module list names only the expected aiosignal package.\"},\n    {\"id\":\"d16\",\"label\":\"suspicious\",\"reason\":\"This removes an executable wheel-building script. Its omission could affect a release build workflow that invokes it, and the diff is truncated.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The omitted executable is a contributor pre-commit check for changelog fragments in a Git checkout; its caller is also omitted.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The omitted script only prunes stale Git remote-tracking branches and has no package build or install role.\"},\n    {\"id\":\"d19\",\"label\":\"suspicious\",\"reason\":\"The published tarball unexpectedly adds an executable named like an install hook. Its body only prints a message, and no invocation is shown, but it is absent from both the tracked rebuild and the generated source inventory.\"},\n    {\"id\":\"d20\",\"label\":\"suspicious\",\"reason\":\"This removes an executable Docker helper used for wheel builds. The truncated diff does not establish whether a build workflow still depends on it.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 7228,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 7576,
+    "output_tokens": 759,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

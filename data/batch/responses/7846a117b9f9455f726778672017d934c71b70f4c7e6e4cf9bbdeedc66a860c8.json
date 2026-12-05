@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.012028,
+  "job": "batch_6b0e4a1ff4648190ab287ef0099042f5",
+  "key": "7846a117b9f9455f726778672017d934c71b70f4c7e6e4cf9bbdeedc66a860c8",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "f3e2628d601ee11bff9125ea85db1b980e56aae06243764ba5de8e57a9afb01e",
+  "provider": "openai",
+  "release": "httpcore-1.0.9-t041",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted GitHub templates and workflows support repository maintenance, CI, and publishing; they do not participate in building or installing from the tarball.\"},\n    {\"id\": \"d2\", \"label\": \"suspicious\", \"reason\": \"The added PKG-INFO contains dependency and Python-version constraints that package tooling can use to decide what to install. The h11 minimum matches the stated release fix, but it still affects dependency resolution.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The omitted files are Markdown documentation; their absence does not change the installed HTTP client.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The removed configuration controls the MkDocs site, not the Python package build or runtime.\"},\n    {\"id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"The removed requirements file contains an editable install directive and pinned tooling dependencies. Its omission changes what can be installed when setting up a development or release environment from the tarball.\"},\n    {\"id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"The omitted directory includes executable build and install helpers and a source-generation script. Their absence can change which build or installation steps are available from the tarball.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 8120,
+    "cache_write_ttl": "30m",
+    "input_tokens": 8468,
+    "output_tokens": 306,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

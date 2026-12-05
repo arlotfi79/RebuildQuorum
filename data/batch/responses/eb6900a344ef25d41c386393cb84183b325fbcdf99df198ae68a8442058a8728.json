@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.00072435,
+  "job": "msgbatch_01DqTSGQgU7Msxj4XFYAt1uo",
+  "key": "eb6900a344ef25d41c386393cb84183b325fbcdf99df198ae68a8442058a8728",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "b1e201e9ac93ef98ae27d3cc88275338ca892f5cac8018b2f9b0cea13f9cc344",
+  "provider": "anthropic",
+  "release": "typing_inspection-0.4.5-t069",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "TB2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is standard metadata that the build backend (hatchling) generates. The content matches the project: name, version 0.4.5, MIT license, and a typing-extensions dependency. The README text is plain. It contains no scripts, unexpected URLs, or unusual dependencies.\"}]}",
+  "usage": {
+    "cache_read_tokens": 1807,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1811,
+    "output_tokens": 126,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.00682,
+  "job": "msgbatch_014f4oZWFjzzd6AmWxteZNKs",
+  "key": "4bfb0b31ecb1f6d9de04d789430e868e6619fbe4668ee6bf9bf651a4e67b70ae",
+  "model": "claude-fable-5-2",
+  "prompt_key": "571cb7ffa929f8ba389c05053552a405b40799ce73eb75509e622fae60a413fe",
+  "provider": "anthropic",
+  "release": "markupsafe-3.0.4-w022",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d13\", \"label\": \"suspicious\", \"reason\": \"A Python module that is not in git was added to the installed package directory, and no ordinary packaging step generates such a file; even though its content is only a constant, it is unexplained code that would be installed and could be imported.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1250,
+    "output_tokens": 91,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

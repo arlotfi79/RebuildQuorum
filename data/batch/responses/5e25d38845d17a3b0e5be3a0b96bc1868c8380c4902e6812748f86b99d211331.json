@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.003585,
+  "job": "batch_6b0e42dec4fc8190a8e00561500e54c9",
+  "key": "5e25d38845d17a3b0e5be3a0b96bc1868c8380c4902e6812748f86b99d211331",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "280a6c42d5e599cf9d3114e11f2bc08c01a230ac2e135f75aee490f784d2d68a",
+  "provider": "openai",
+  "release": "wrapt-2.5.1-t015",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d16\",\"label\":\"harmless\",\"reason\":\"This is standard generated package metadata and README text that a git-only rebuild would omit. The only listed dependencies are pytest and setuptools for the optional dev extra, and the file adds no executable code or install hooks.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 2380,
+    "cache_write_ttl": "30m",
+    "input_tokens": 2685,
+    "output_tokens": 61,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

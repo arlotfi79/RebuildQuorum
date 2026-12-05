@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.01306,
+  "job": "msgbatch_014f4oZWFjzzd6AmWxteZNKs",
+  "key": "91d04f93d158511e340ff4c19a863f7302c29f62f2e6c4c75e614a4f68ec9490",
+  "model": "claude-fable-5-2",
+  "prompt_key": "b15dbf389cc0adf06c1b5ff3f07d69c8b40981d9eb1bf7e7a5cbe0eb79005f5f",
+  "provider": "anthropic",
+  "release": "python_dateutil-3.0.0-w001",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d7\", \"label\": \"harmless\", \"reason\": \"requires.txt is ordinary setuptools-generated egg-info metadata that a git-only rebuild would not contain, and it is regenerated from the project's own configuration at build time. It lists only plain, well-known package names with no URLs, code or install instructions.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1230,
+    "output_tokens": 407,
+    "reasoning_tokens": 298
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0050533999999999996,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "bfd4f8cae8425e1974967e155df968ea80fc45a0017bae027bb7c38d4d8c235f",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "f51defa42300b6750739f5451427552f6cf4364cd2ee54b910cefff4c06562e9",
+  "provider": "openai",
+  "release": "wrapt-2.5.1-t081",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The tarball omits the development container configuration and its setup script; neither is part of the package build or installation.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted funding metadata and GitHub Actions workflow are repository files that do not run from the source tarball.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted Git ignore rules affect source-control housekeeping, not package contents or execution.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted Python version pin is for local development tooling, not the package's declared interpreter requirements.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls the hosted documentation build, not the Python package build.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted VS Code settings are editor configuration, not package build or runtime inputs.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted file is contributor guidance, not an executable input to the package build.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted file only references the contributor guidance.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted Justfile provides developer shortcuts for building and testing; the package build backend does not invoke those recipes.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The generated source distribution metadata describes the release and its optional development dependencies without introducing a hook or unexpected dependency.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted testing guide documents contributor workflows rather than controlling them.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted blog posts are documentation, not build inputs or installed modules.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The omitted Sphinx build files, documentation, and benchmarks support a separate documentation workflow, not the package build.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The omitted standalone examples are not installed as part of the library or invoked by its build.\"},\n    {\"id\":\"d15\",\"label\":\"suspicious\",\"reason\":\"The published tarball adds a direct-URL build dependency absent from the release commit. A build frontend can fetch and build that external source archive before building wrapt, allowing its build code to execute.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The omitted pytest configuration concerns test discovery and verbosity, not package installation or runtime behavior.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The generated egg-info metadata duplicates the top-level release metadata and adds no unexpected dependency or hook.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists the expected package sources, metadata, and tests without an unexpected file entry.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file contains only a blank line and specifies no external dependency location.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"This is a standard generated setuptools marker for a package that is not zip-safe, with no executable content.\"},\n    {\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"The generated requirements list contains only pytest and setuptools under the optional dev extra, matching the release metadata.\"},\n    {\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"The generated top-level name list identifies the expected library and stub package without registering an entry point.\"},\n    {\"id\":\"d23\",\"label\":\"harmless\",\"reason\":\"The omitted allowlist is used by stub validation, not by the package build or runtime.\"},\n    {\"id\":\"d24\",\"label\":\"harmless\",\"reason\":\"The omitted uv lockfile records a development environment resolution; the setuptools source build does not use it to resolve dependencies.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 10508,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 10856,
+    "output_tokens": 836,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

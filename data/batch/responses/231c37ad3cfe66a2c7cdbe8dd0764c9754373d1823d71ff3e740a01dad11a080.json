@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.01484,
+  "job": "msgbatch_01CJgrCd1BeDZYRw1xy3PJr6",
+  "key": "231c37ad3cfe66a2c7cdbe8dd0764c9754373d1823d71ff3e740a01dad11a080",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "86a679e77704fdb182b1286926ce5521df8dff1407b107a917ddc9fbe5c163dd",
+  "provider": "anthropic",
+  "release": "idna-3.7-r032",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"CI workflow files under .github/ are excluded from the sdist by the pyproject.toml exclude setting and do not affect what is built or installed.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \".gitignore is a VCS helper file and is explicitly excluded in pyproject.toml; it has no effect on the build or runtime.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is generated metadata added by the build backend. Its fields (name, version, classifiers, URLs, description) match the project and contain nothing unexpected.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"SECURITY.md is a documentation file for the security policy and is not code that is built or run. Its absence from the tarball does not change behavior.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"setup.cfg held static metadata that duplicates pyproject.toml (flit-based build). Its omission from the tarball is consistent with the metadata now being in PKG-INFO and pyproject.toml, though the hunk was truncated.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 6443,
+    "cache_write_ttl": "1h",
+    "input_tokens": 6447,
+    "output_tokens": 390,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

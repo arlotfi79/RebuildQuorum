@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.0151,
+  "job": "msgbatch_01BCn42qGkVj9jEF7gtAsyRY",
+  "key": "126ae5fd7a341b458e07401c46783a69d435e5bc3dfdfb7a1171eacc95a6f8a1",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "f9f15cae377cda7ba22685fed8363ec877dd26a131be7ae4c76926beefc7061c",
+  "provider": "anthropic",
+  "release": "idna-3.8-r035",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "RS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"CI workflow files under .github/ are excluded by pyproject.toml's flit exclude list and do not affect the installed package.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\".gitignore is explicitly excluded in pyproject.toml and has no effect on what is built or run.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is metadata that flit generates. It matches the project (idna 3.8) and the classifiers and description in the removed setup.cfg.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"SECURITY.md is a documentation file only and does not affect the build or the installed code.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The build backend is flit_core, which reads pyproject.toml and ignores setup.cfg. Its metadata is reproduced in PKG-INFO, and no build file mentions it.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 6753,
+    "cache_write_ttl": "1h",
+    "input_tokens": 6757,
+    "output_tokens": 318,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

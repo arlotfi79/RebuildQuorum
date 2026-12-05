@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001253,
+  "job": "msgbatch_01MKBreumSehD3r6YJkhG92j",
+  "key": "d284ea475f9f0ca3768a7c52670835ede3586f54de3057703fde9558efc0d019",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "f75328df640560b5b363f8c3a53ccd12b416c88e4623ae92aa3c65bf33364f06",
+  "provider": "anthropic",
+  "release": "uredir-3.3-r031",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"The published uredir.c sets the default timeout to 30 instead of 3, which is a source change that does not match the git commit and alters runtime behavior (a tenfold longer idle timeout). Nothing in autoreconf would generate this, so it needs a closer look.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 693,
+    "output_tokens": 112,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

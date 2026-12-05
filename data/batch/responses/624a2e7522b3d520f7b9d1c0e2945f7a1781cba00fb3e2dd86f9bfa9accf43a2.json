@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007516,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "624a2e7522b3d520f7b9d1c0e2945f7a1781cba00fb3e2dd86f9bfa9accf43a2",
+  "model": "claude-fable-5-2",
+  "prompt_key": "8722463e6952fc40d6975b57650aa1ac90263d7e5fe5c9c478dd3be4fa6dba9c",
+  "provider": "anthropic",
+  "release": "jmespath-1.0.1-t071",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d7\", \"label\": \"harmless\", \"reason\": \"A tracked developer compliance-test runner script was simply left out of the published sdist (not listed in the package's installed scripts); its omission adds no code and does not change what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1449,
+    "output_tokens": 86,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

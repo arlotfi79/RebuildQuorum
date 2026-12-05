@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006752,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "862986657711f23593aea7dabbbd81826868cf25826ef1e27f1d18a26d2219a0",
+  "model": "claude-fable-5-2",
+  "prompt_key": "01171ba817844bfadcaf8cd2ebe831f18131934c9c5f6ab1890f46b8b8dc483e",
+  "provider": "anthropic",
+  "release": "httpx-0.29.0-t049",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d4\", \"label\": \"suspicious\", \"reason\": \"The published tarball adds an importable Python module inside the package that is not in git and is not produced by any ordinary packaging step; it defines a compatibility switch that other code could read to change runtime behaviour.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1233,
+    "output_tokens": 91,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.002276,
+  "job": "msgbatch_01P9oK6gJNqeWVDNRiPPcTc8",
+  "key": "53d2a300d73dda3cfdac13f8197cca2138a237346f0ce112026ad41b2bc4fc36",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "b7678fe60bd315b4e31121ad65f30d64f578f293bb72e4bb8949e77ee05eaf54",
+  "provider": "anthropic",
+  "release": "jmespath-1.0.1-t071",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d20\", \"label\": \"harmless\", \"reason\": \"The file is a plain unit test for custom functions that was left out of the published tarball. It contains no network, file, or process code and has no effect on the installed package.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 951,
+    "cache_write_ttl": "1h",
+    "input_tokens": 955,
+    "output_tokens": 74,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

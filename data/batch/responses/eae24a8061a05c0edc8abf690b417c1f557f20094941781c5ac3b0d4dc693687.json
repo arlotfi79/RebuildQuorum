@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007864,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "eae24a8061a05c0edc8abf690b417c1f557f20094941781c5ac3b0d4dc693687",
+  "model": "claude-fable-5-2",
+  "prompt_key": "4e61e138692c2b4c8ac5de5f7b71613b32d6855792f63e323ea319bd4c025f2a",
+  "provider": "anthropic",
+  "release": "jmespath-1.1.0-t019",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d16\", \"label\": \"harmless\", \"reason\": \"The published tarball simply omits a tracked test helper module; leaving tests out of an sdist is an ordinary packaging choice and removes nothing that is built, installed or run by the package itself.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1531,
+    "output_tokens": 87,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

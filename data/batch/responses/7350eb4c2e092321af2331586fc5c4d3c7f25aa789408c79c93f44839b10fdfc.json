@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.002806,
+  "job": "msgbatch_01URkoT5UbS4XeLbiAcQUGzP",
+  "key": "7350eb4c2e092321af2331586fc5c4d3c7f25aa789408c79c93f44839b10fdfc",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "cd41769675d851f700350c31cb26f4ce3fef472c5ef2310bde154081964943bd",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.2-t103",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d22\", \"label\": \"suspicious\", \"reason\": \"The tracked file src/wrapt/__wrapt__.py, which picks the C or Python wrapper implementation, is missing from the published tarball. Nothing in the visible content explains the omission, and the package may not work or may behave differently without it. The visible part of the file looks benign, but the cause of its absence should be checked.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 1076,
+    "cache_write_ttl": "1h",
+    "input_tokens": 1080,
+    "output_tokens": 130,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

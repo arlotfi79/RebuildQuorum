@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.001258,
+  "job": "batch_6b0e4ef49884819092de13c3d14718ad",
+  "key": "06729024a1f0ba31064f244c34c41b7bbee44cd1375bbf4f76b8c7b1d99b0d6a",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "27f278d295993c2aa5e93a87be068c2b9c42777c47b838ff01b5760ca754f834",
+  "provider": "openai",
+  "release": "sniffio-1.3.0-t060",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"The tarball omits an executable CI script that installs tooling and runs formatting and type checks. Its removal changes what can run from the release, and the truncated diff leaves the script’s remaining behavior unverified.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 948,
+    "output_tokens": 62,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

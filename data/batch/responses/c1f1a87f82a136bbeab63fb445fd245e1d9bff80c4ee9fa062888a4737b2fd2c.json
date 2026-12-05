@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.0008171000000000001,
+  "job": "msgbatch_01FneFiekAehwZSstK7y4QsF",
+  "key": "c1f1a87f82a136bbeab63fb445fd245e1d9bff80c4ee9fa062888a4737b2fd2c",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "5c09584776024a1a70261883cd4f634b17182b3b295f069cd6b9d7c1d47fb9fc",
+  "provider": "anthropic",
+  "release": "anyio-4.16.0-t043",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d7\", \"label\": \"harmless\", \"reason\": \"This is a generated setuptools-scm file list of tracked repo files (docs, tests, source). It contains only ordinary paths, no code or URLs, and the egg-info packaging step produces it, so it is expected in the published tarball.\"}",
+  "usage": {
+    "cache_read_tokens": 6162,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 6166,
+    "output_tokens": 101,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

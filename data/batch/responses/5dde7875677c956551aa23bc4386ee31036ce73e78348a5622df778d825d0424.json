@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.00408885,
+  "job": "msgbatch_012ipjcKjM95sVYMXzWuWTQe",
+  "key": "5dde7875677c956551aa23bc4386ee31036ce73e78348a5622df778d825d0424",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "5f56b17e1842956e4cea265cb89c4db317e27de9b781e7550517c51698aa96f9",
+  "provider": "anthropic",
+  "release": "urllib3-2.8.0-w034",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "WE3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\": [\n{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Coverage config left out of sdist; dev-only, not used at build/install.\"},\n{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\".github CI/templates excluded from sdist; no effect on installed code.\"},\n{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"pre-commit config is dev tooling, omitted from tarball.\"},\n{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"ReadTheDocs config, docs tooling only.\"},\n{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"Code of conduct document omitted; no build impact.\"},\n{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is standard generated sdist metadata; version 2.8.0 matches and contents look normal.\"},\n{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"Towncrier changelog fragments dir, dev-only.\"},\n{\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"Deploy script for maintainers, not part of the sdist build.\"},\n{\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"ESLint config for dev linting only.\"},\n{\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"Developer notes markdown, no runtime effect.\"},\n{\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"noxfile is a test runner script, omitted from sdist; not used by the hatchling build.\"},\n{\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"OSV scanner config, dev tooling.\"},\n{\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"setup.cfg only holds flake8 settings; the backend is hatchling and nothing references it.\"},\n{\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"Generated version file from the VCS versioning plugin; the version matches 2.8.0 and the content is just version constants.\"},\n{\"id\":\"d15\",\"label\":\"suspicious\",\"reason\":\"Executable post-install.sh is added only in the published tarball and is not in git; it is a hook that could run at install time, though currently it only echoes.\"},\n{\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"Towncrier changelog config, dev-only.\"}\n]}",
+  "usage": {
+    "cache_read_tokens": 9397,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 9401,
+    "output_tokens": 723,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

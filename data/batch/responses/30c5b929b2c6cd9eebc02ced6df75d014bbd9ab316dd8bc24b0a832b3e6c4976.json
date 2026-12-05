@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.001248,
+  "job": "batch_6b0d6635c4c88190b36df05de09cfa14",
+  "key": "30c5b929b2c6cd9eebc02ced6df75d014bbd9ab316dd8bc24b0a832b3e6c4976",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "412007fbcd2de81e12f1ff37233945317e1086aeb7c908b377f3f1cc55f2a5fe",
+  "provider": "openai",
+  "release": "requests-2.34.2-w040",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "WS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d17\",\"label\":\"suspicious\",\"reason\":\"The published tarball omits a runtime module that defines CaseInsensitiveDict. Unless the module is supplied elsewhere during packaging, its removal can break imports and prevent Requests from loading.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 973,
+    "output_tokens": 55,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

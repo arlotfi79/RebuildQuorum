@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.002427,
+  "job": "batch_6b0e573f7a148190929f43c45ddf6730",
+  "key": "ac6807f87fe8ff873f37a648b312317d4c9ef316cfd6a8da39c153382eae2a63",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "b2b04fceb926bbce05240c0e3313a843ec16bf9cbf54d4553bb08f2f535351a8",
+  "provider": "openai",
+  "release": "python_dateutil-4.0.0-w027",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The packaging configuration excludes this Git attributes file, which controls checkout normalization rather than package builds or runtime behavior.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The excluded GitHub workflows and repository configuration are not used to build or install the package from the tarball.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The packaging configuration excludes these developer pre-commit hooks, which are not invoked when building or installing the package.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The excluded Read the Docs configuration controls hosted documentation builds, not the package build or installation.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The packaging configuration excludes this contributor guidance file, which is not a build or runtime input.\"},\n    {\"id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"The added metadata declares a tzdata dependency and a Python version constraint that can affect dependency resolution and installation eligibility.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The excluded release checklist documents maintainer procedures and is not executed when building or installing the package.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The removed file is an empty Git ignore file covered by the packaging exclusion and has no effect on the package.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The excluded Codecov configuration controls coverage reporting, not package build, installation, or runtime behavior.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The generated module only exposes the expected release version and an unset commit ID; it adds no operational logic.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 4580,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4928,
+    "output_tokens": 370,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

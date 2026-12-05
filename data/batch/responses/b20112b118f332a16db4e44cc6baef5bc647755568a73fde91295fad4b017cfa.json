@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.01277675,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "b20112b118f332a16db4e44cc6baef5bc647755568a73fde91295fad4b017cfa",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "4e65c059213d2867777e15660c498fc87e363df5f6d906a1df02b75ce578372c",
+  "provider": "openai",
+  "release": "aiosignal-1.3.2-t027",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls repository backports, not package builds or installs.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted CLA bot configuration only lists contributor accounts.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted EditorConfig sets editor formatting preferences, not build behavior.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub templates and workflows serve repository automation and do not run when consumers build or install the tarball.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore controls Git's handling of untracked files, not package installation.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted file configures a repository static-analysis service, not package execution.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted configuration defines developer pre-commit checks; it is not used by the package build or installer.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted configuration schedules and labels dependency-update pull requests; it does not set installed dependencies.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted Read the Docs configuration applies to hosted documentation builds, not the package build.\"},\n    {\"id\":\"d10\",\"label\":\"suspicious\",\"reason\":\"The retained Towncrier configuration points to the missing directory and template, so changelog generation from the tarball can fail.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted code of conduct is contributor documentation and does not affect the package build or runtime.\"},\n    {\"id\":\"d12\",\"label\":\"suspicious\",\"reason\":\"The added metadata declares Python >=3.9 and frozenlist>=1.1.0, which can affect install eligibility and dependency resolution. The embedded description lists lower minimums, and the supplied diff does not independently establish the intended values.\"},\n    {\"id\":\"d13\",\"label\":\"suspicious\",\"reason\":\"This egg-info copy contains Python and dependency constraints that packaging tools may consume. Its embedded description lists different minimums.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The generated source manifest lists the expected distribution files shown in the comparison, with no unexpected code or build inputs apparent.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file contains only a blank line and supplies no alternate download locations.\"},\n    {\"id\":\"d16\",\"label\":\"suspicious\",\"reason\":\"This generated file declares frozenlist>=1.1.0, an install-time constraint that can affect which dependency version is selected.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The generated inventory names only the expected aiosignal top-level package and does not add importable code.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The omitted Codecov settings affect coverage reporting, not what is built or installed.\"},\n    {\"id\":\"d19\",\"label\":\"suspicious\",\"reason\":\"The unexpected comment in the build configuration presents an external tarball as a build helper. TOML ignores the comment, so the declared backend is unchanged, but the note could mislead a human reviewer or builder.\"},\n    {\"id\":\"d20\",\"label\":\"suspicious\",\"reason\":\"The retained Makefile still installs from requirements/dev.txt, so those targets can fail when run from the tarball.\"},\n    {\"id\":\"d21\",\"label\":\"suspicious\",\"reason\":\"The omitted executable tooling includes a wheel-build script, so that build workflow cannot be run as supplied in the repository.\"},\n    {\"id\":\"d22\",\"label\":\"suspicious\",\"reason\":\"Removing the tox configuration removes the defined test and release-check workflows, including the environment that runs python -m build and validates the distributions.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 6607,
+    "cache_write_ttl": "30m",
+    "input_tokens": 6955,
+    "output_tokens": 834,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

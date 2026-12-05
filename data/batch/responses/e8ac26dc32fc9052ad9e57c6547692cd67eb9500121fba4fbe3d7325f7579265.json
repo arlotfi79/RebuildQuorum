@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.008044,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "e8ac26dc32fc9052ad9e57c6547692cd67eb9500121fba4fbe3d7325f7579265",
+  "model": "claude-fable-5-2",
+  "prompt_key": "4eeb2090b271f2c052d0d29dc69b401c2fa0123e171d9c80b02539fd782423b2",
+  "provider": "anthropic",
+  "release": "aiosignal-1.4.0-t074",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d12\", \"label\": \"harmless\", \"reason\": \"SOURCES.txt is the setuptools-generated manifest produced by sdist; it only lists ordinary project files and egg-info metadata and contains no code, build instructions or unexpected paths.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1561,
+    "output_tokens": 90,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.0019635,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "7134973e57658f819459c4b6ebdb5f276f825bf390d0b94ac2a165c685bfc016",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "3d559c3d95ccdcb11f3bd180fc1ad4d97c8643bc3431eb73de23c3a9ae44f76e",
+  "provider": "gemini",
+  "release": "platformdirs-4.14.9-t040",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d11\", \"label\": \"harmless\", \"reason\": \"The lockfile pylock.toml is a development/packaging artifact tracked in git that is normally excluded from published source distribution tarballs.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1068,
+    "output_tokens": 310,
+    "reasoning_tokens": 262
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0040684499999999995,
+  "job": "batch_6b0d5bf56fcc8190b56ff960de5171e0",
+  "key": "b99da121d262162b4df8250c7555035d9e3215035a68ad99ef1031443b09720d",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "cd4703e161499a0c932c2feaf395911e3da5e13172d570d49d93aef1d625c1c9",
+  "provider": "openai",
+  "release": "colorama-0.4.6-r015",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted files configure repository funding and GitHub CI, not the build or installation of the source distribution.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted document describes commercial support and is not part of the package build or runtime.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The Makefile is a maintainer wrapper around standalone development and release commands. The published build uses hatchling.build and does not reference it.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"PKG-INFO contains standard source-distribution metadata and the rendered package description, with no added dependencies, entry points, or build hooks.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted file is a contributor guide, not an input to the package build or installation.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted file documents vulnerability reporting and has no build or runtime role.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted PowerShell script bootstraps a maintainer virtual environment; it is not an installation hook.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted PowerShell script is a manual wrapper around the standard build frontend, not the configured build backend.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted PowerShell script cleans a maintainer workspace and is not part of the package build or installation.\"},\n    {\"id\":\"d10\",\"label\":\"suspicious\",\"reason\":\"The mode change makes the shell demo directly executable in the published tarball, even though its contents are unchanged.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted script uploads already-built artifacts to PyPI and does not affect what the distribution builds or installs.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file sets up a development environment; it does not declare dependencies for consumers of the distribution.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file contains only a comment and declares no dependencies.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The omitted PNGs are documentation screenshots, not binaries used by the package at build time or runtime.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The omitted script is a maintainer smoke test for already-built artifacts, not part of the package build or installation.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The omitted PowerShell script tests an already-built release via TestPyPI and is not an installation hook.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The omitted PowerShell script manually runs unit tests in a maintainer virtual environment and does not affect the package build or installation.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The omitted tox configuration defines development test environments, not package build or installation settings.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 8709,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 9057,
+    "output_tokens": 657,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

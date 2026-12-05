@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.01913,
+  "job": "batch_6b0e55ce69bc8190b5826e4e01bf3cc5",
+  "key": "8c53ca0093faf8be5060f9917adf4e39f019542598e4fdf72f4bbdfd5dda6b5d",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "3896d1e89a4b2bc30e98fb70df7f492def9e3530266ee67f0a603b6ec41981a0",
+  "provider": "openai",
+  "release": "requests-2.34.1-w039",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE3-plain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted coverage configuration controls reporting, not package builds or runtime behavior.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted file only tells Git blame which revision to ignore.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and repository administration files are not used to build or install from the source tarball.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted ignore rules only affect Git's handling of untracked files.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted pre-commit configuration defines contributor hooks, not package build or install hooks.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted Read the Docs configuration governs hosted documentation builds, not installation of Requests.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted file is a contributor credits document, not a build input or runtime module.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The Makefile is a developer convenience wrapper around testing, documentation, and publishing commands. The declared setuptools backend does not invoke it, and no published build file references it.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The generated distribution metadata identifies Requests 2.34.1 and lists its dependencies and extras without adding an installer hook or alternate dependency source.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted tree contains documentation sources, Sphinx tooling, and documentation assets, not installed Requests code.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted files are artwork and its accompanying license, not runtime assets or build dependencies.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"This setuptools metadata copy matches the top-level PKG-INFO and introduces no distinct dependency or installation instructions.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists the package, packaging files, and test fixtures, including the files under the expanded test CA directories.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file is blank and supplies no alternate download location.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The generated requirements file mirrors the dependency constraints and extras in PKG-INFO, with no direct URLs or additional dependencies.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The generated top-level package list contains only the existing requests import name.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The internal mTLS test-fixture symlink is replaced by a directory containing the CA fixture files at the same paths.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The added Makefile is consistent with copying the symlink target into the mTLS test fixture. Its OpenSSL recipes are for manual fixture maintenance, not the setuptools build.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The private key is part of the expanded mTLS test CA fixture, not a credential used by the installed library.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The OpenSSL configuration belongs to the expanded mTLS test fixture and does not configure Requests' default TLS trust.\"},\n    {\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"The self-signed certificate is included under the mTLS test fixtures, not added to the library's default trust store.\"},\n    {\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"The serial file records certificate issuance state for the expanded mTLS test CA fixture and is not used by the installed library.\"},\n    {\"id\":\"d23\",\"label\":\"harmless\",\"reason\":\"The internal valid-certificate test symlink is replaced by a directory containing the CA fixture files at the same paths.\"},\n    {\"id\":\"d24\",\"label\":\"harmless\",\"reason\":\"The added Makefile is consistent with copying the symlink target into the valid-certificate test fixture. Its recipes maintain fixture files and are not invoked by setuptools.\"},\n    {\"id\":\"d25\",\"label\":\"harmless\",\"reason\":\"The key is identical to the one shown in the parallel mTLS fixture and is confined to test data, not production credentials.\"},\n    {\"id\":\"d26\",\"label\":\"harmless\",\"reason\":\"The OpenSSL configuration duplicates the parallel test fixture's CA settings and does not alter runtime TLS configuration.\"},\n    {\"id\":\"d27\",\"label\":\"harmless\",\"reason\":\"The certificate duplicates the parallel test fixture's self-signed CA and is not installed as a default trust anchor.\"},\n    {\"id\":\"d28\",\"label\":\"harmless\",\"reason\":\"The duplicated serial file is test CA bookkeeping, not a build or runtime setting.\"},\n    {\"id\":\"d29\",\"label\":\"harmless\",\"reason\":\"The omitted tox configuration defines a developer test matrix and is not consumed by the package build or install backend.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 13785,
+    "output_tokens": 1069,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

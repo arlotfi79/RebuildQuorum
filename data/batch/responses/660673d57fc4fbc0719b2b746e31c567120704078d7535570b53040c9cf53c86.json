@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0035867,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "660673d57fc4fbc0719b2b746e31c567120704078d7535570b53040c9cf53c86",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "a48c18c50d1659dd1bb76b8d692d6a008689caf4fb2ff962198ea8394370e15a",
+  "provider": "openai",
+  "release": "aiosignal-1.4.0-t074",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The removed cherry-picker configuration controls repository backports, not package builds or installs.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The removed EditorConfig file controls editor formatting and does not change the packaged files.\"},\n    {\"id\":\"d3\",\"label\":\"suspicious\",\"reason\":\"The omitted directory contains CI/CD workflows and executable action definitions, so its removal changes what automation can run from the tarball.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The removed Git ignore rules govern repository housekeeping, not package installation or runtime behavior.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The removed mypy configuration changes optional developer type checks, not package build or runtime behavior.\"},\n    {\"id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"The removed configuration defines executable pre-commit hooks, and the truncated diff prevents a full review of what would no longer run.\"},\n    {\"id\":\"d7\",\"label\":\"suspicious\",\"reason\":\"The removed Read the Docs configuration specifies commands and a Python version for building documentation.\"},\n    {\"id\":\"d8\",\"label\":\"suspicious\",\"reason\":\"The retained pyproject.toml references the omitted changelog directory and template, so changelog generation from the tarball could fail.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted code of conduct is contributor documentation, not a build or runtime input.\"},\n    {\"id\":\"d10\",\"label\":\"suspicious\",\"reason\":\"The added metadata declares Python compatibility and dependencies that can affect installer resolution; the diff does not establish that they match the source configuration.\"},\n    {\"id\":\"d11\",\"label\":\"suspicious\",\"reason\":\"The added egg-info metadata contains installer-relevant Python and dependency requirements that have not been verified against the source configuration.\"},\n    {\"id\":\"d12\",\"label\":\"suspicious\",\"reason\":\"The added source manifest can influence which files setuptools includes when repackaging the distribution.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The dependency-links file contains only a blank line and adds no dependency source.\"},\n    {\"id\":\"d14\",\"label\":\"suspicious\",\"reason\":\"The added requirements metadata can affect which dependencies are installed, including typing-extensions on Python versions below 3.13.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The file identifies the existing aiosignal top-level package without adding code or changing its import behavior.\"},\n    {\"id\":\"d16\",\"label\":\"suspicious\",\"reason\":\"The omitted directory contains executable tooling, including a wheel-build script, so those workflows cannot run as provided from the tarball.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 5974,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 6322,
+    "output_tokens": 588,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

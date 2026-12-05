@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.00672225,
+  "job": "batches/s8qc14t1t5lu3sy32s80sctvss4jo45emnef",
+  "key": "e7d53babe914fab3033a3a3db9f8adef82ec1d0593e670a50bbd208495772d18",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "c52c1760b2f75b2d19758dcac761677fb8f31cc21836ecaeaa12064bae28a16b",
+  "provider": "gemini",
+  "release": "markupsafe-3.0.4-w019",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "WS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Development container configuration directory is normally excluded from published source distributions.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Editor configuration file is normally excluded from published source distributions.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"GitHub templates and CI workflows are normally excluded from published source distributions.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Git ignore file is normally excluded from published source distributions.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Pre-commit configuration file is normally excluded from published source distributions.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"Read the Docs configuration file is normally excluded from published source distributions.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"Standard Python package metadata file generated during source distribution packaging.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"Benchmark script is excluded from the published source distribution.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"Standard egg-info metadata file generated during source distribution packaging.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"Standard egg-info file listing the packaged sources.\"}, {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"Standard empty egg-info dependency links file generated during packaging.\"}, {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"Standard egg-info file listing the top-level package name.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4978,
+    "output_tokens": 797,
+    "reasoning_tokens": 428
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.009072,
+  "job": "batch_6b0e5ea7ac048190aaab131a0ce5b451",
+  "key": "6e0e1bc700c4cf8af619811eccc6e2c355c628ecb2ea301bdaa95ab709d1ce72",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "21c79abc06427f2d394b6a83060d0a47c14ec6e5135e8c9946abf2e9ffce56f1",
+  "provider": "openai",
+  "release": "anyio-4.15.1-t044",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"This is standard generated sdist metadata containing the release description and dependency declarations, with no direct dependency URLs or hooks.\"},\n    {\"id\":\"d2\",\"label\":\"suspicious\",\"reason\":\"The published build configuration adds an unexplained external archive URL labeled as a build helper. TOML ignores the comment, so the diff does not itself cause a download or change the backend.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The generated egg-info metadata duplicates the top-level PKG-INFO without introducing conflicting declarations.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The generated source manifest lists the project files and expected packaging metadata, with no unexpected paths or payloads.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file is blank and adds no package source.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The generated entry point records AnyIO's existing pytest plugin and does not redirect plugin loading to a new module.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The generated requirements list matches the dependencies, Python markers, and Trio extra in PKG-INFO.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The generated SCM inventory lists existing project paths and contains no unexpected files or build instructions.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The generated SCM stamp records the matching release tag and clean checkout metadata without adding executable behavior.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The generated top-level package list names only the existing anyio package.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 7227,
+    "output_tokens": 369,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

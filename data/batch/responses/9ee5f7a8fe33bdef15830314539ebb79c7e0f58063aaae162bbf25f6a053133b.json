@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.0030480999999999998,
+  "job": "msgbatch_01YLj6jcJvcAASg75BLTJJYJ",
+  "key": "9ee5f7a8fe33bdef15830314539ebb79c7e0f58063aaae162bbf25f6a053133b",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "42e13a1f4074a811cd56a22dd04d5e99e5c417ebb3a09b83ce5f185bd39a814c",
+  "provider": "anthropic",
+  "release": "jinja2-3.1.6-w042",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "WS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Devcontainer config is dev tooling and is normally excluded from the sdist.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\".editorconfig is editor config and has no effect on the build or at runtime.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\".github issue templates and workflows are CI/repo metadata, not part of the package.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\".gitignore is repo metadata only.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"Pre-commit config is dev tooling.\"},{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"Read the Docs config is not needed in the distribution.\"},{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The changelog is documentation, and its omission from the tarball does not change the installed code.\"},{\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is generated metadata that the build backend adds to sdists. Its contents match the project's name, version, and dependencies.\"},{\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"Logo artwork is not needed for the build.\"},{\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"Example scripts are not installed.\"},{\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"A developer script that generates a pattern is not used at install time. Leaving it out of the tarball changes nothing built.\"},{\"id\":\"d12\",\"label\":\"suspicious\",\"reason\":\"src/jinja2/visitor.py is a real library module imported by the compiler and meta, and it is missing from the published tarball. The installed package would break or behave differently, so this needs investigation.\"}]}",
+  "usage": {
+    "cache_read_tokens": 5082,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 5086,
+    "output_tokens": 558,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

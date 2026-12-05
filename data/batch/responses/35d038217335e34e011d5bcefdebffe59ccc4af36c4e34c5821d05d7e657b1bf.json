@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0068305,
+  "job": "batch_6b0d11bd53688190a0c67e95f95ca477",
+  "key": "35d038217335e34e011d5bcefdebffe59ccc4af36c4e34c5821d05d7e657b1bf",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "a8d87d18ed417e1cfaa5d938785a0c2df1137e477127e00770f3f5d1e8006bb0",
+  "provider": "openai",
+  "release": "idna-3.10-r014",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The package configuration explicitly excludes these GitHub workflows; they are not needed to build or install from the tarball.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The package configuration explicitly excludes this file, which only defines Git ignore rules.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"This is standard generated source-distribution metadata and README text. The listed dependencies are gated on the optional 'all' extra, and the file adds no build or install hook.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The omission removes vulnerability-reporting guidance from the tarball but does not change what is built, installed, or executed.\"},\n    {\"id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"The new direct-URL build dependency causes source builds to fetch and install an external archive, which could execute code during the build process.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4226,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4574,
+    "output_tokens": 240,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

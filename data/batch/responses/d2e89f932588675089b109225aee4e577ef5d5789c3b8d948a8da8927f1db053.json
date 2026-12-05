@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006432,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "d2e89f932588675089b109225aee4e577ef5d5789c3b8d948a8da8927f1db053",
+  "model": "claude-fable-5-2",
+  "prompt_key": "6811dc36ba1da4198b8a9d9259e6619559adfc2800c8a6d48316c5fec47ef933",
+  "provider": "anthropic",
+  "release": "httpx-0.29.0-t082",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The scripts/ directory holds developer convenience scripts (lint, test, publish, etc.) that are routinely excluded from the published sdist; their absence adds no code and does not alter what is built, installed or run from the package.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1123,
+    "output_tokens": 97,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

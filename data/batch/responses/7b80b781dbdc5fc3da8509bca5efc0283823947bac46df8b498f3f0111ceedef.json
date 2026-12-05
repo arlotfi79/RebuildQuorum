@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0016366,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "7b80b781dbdc5fc3da8509bca5efc0283823947bac46df8b498f3f0111ceedef",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "ea5ef05c83d0085420cc73b8dd9b5fe2e26aafcb7c976c61c3dd2e0453c101b8",
+  "provider": "openai",
+  "release": "markdown_it_py-4.2.0-t083",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\n      \"id\": \"d1\",\n      \"label\": \"suspicious\",\n      \"reason\": \"The added PKG-INFO declares dependency and Python version requirements that can affect installation. The diff does not establish that those fields match the committed packaging configuration.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"label\": \"harmless\",\n      \"reason\": \"The omission removes benchmark scripts and sample inputs, with no indication that they are needed to build, install, or run the library.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"label\": \"harmless\",\n      \"reason\": \"The omitted Makefile and Sphinx configuration are for building documentation, not the Python package.\"\n    },\n    {\n      \"id\": \"d4\",\n      \"label\": \"harmless\",\n      \"reason\": \"The listed removals are tests, fuzz harnesses, and fixtures. The visible configuration references do not indicate that the package build or runtime needs them.\"\n    }\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 3672,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4020,
+    "output_tokens": 221,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

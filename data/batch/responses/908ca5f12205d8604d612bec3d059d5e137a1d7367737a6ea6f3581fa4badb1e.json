@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001029,
+  "job": "batch_6b0e4ef49884819092de13c3d14718ad",
+  "key": "908ca5f12205d8604d612bec3d059d5e137a1d7367737a6ea6f3581fa4badb1e",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "9b543b146b2f747032e221f9d38ebccc5491302e6fc66164d3b6d89152ab280a",
+  "provider": "openai",
+  "release": "charset_normalizer-3.5.3-t073",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d21\",\"label\":\"suspicious\",\"reason\":\"The published tarball adds an importable Python module absent from the release commit. Its COMPAT_LEVEL constant could affect runtime behavior if other code reads it.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 774,
+    "output_tokens": 51,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

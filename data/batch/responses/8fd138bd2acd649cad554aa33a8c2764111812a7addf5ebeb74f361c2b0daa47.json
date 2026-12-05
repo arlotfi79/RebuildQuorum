@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007024,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "8fd138bd2acd649cad554aa33a8c2764111812a7addf5ebeb74f361c2b0daa47",
+  "model": "claude-fable-5-2",
+  "prompt_key": "854b17aa66aff58846db039aa4c487bfbc585e215f9c91475075ec1792301618",
+  "provider": "anthropic",
+  "release": "httpx-0.29.0-t088",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The scripts/ directory contains httpx's developer/CI helper scripts (build, lint, test, publish, etc.), which the sdist configuration ordinarily excludes; their omission adds no content and does not alter what is built, installed or run from the tarball.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1211,
+    "output_tokens": 109,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

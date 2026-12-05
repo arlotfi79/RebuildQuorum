@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006684,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "04ea2ee90c1d22e977af9f257dc04c70db127c44e26a28b8b4ed3675af99bb06",
+  "model": "claude-fable-5-2",
+  "prompt_key": "b334c0af23e75d378e1ce09df74c3ae2eba7fc8f20af0224546a2160aa34b3ca",
+  "provider": "anthropic",
+  "release": "jmespath-1.0.1-t067",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d14\", \"label\": \"suspicious\", \"reason\": \"The published parser.py changes the source constant _PROJECTION_STOP from 10 to 11, altering runtime parsing behaviour; no packaging step explains a changed source line that differs from git.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1221,
+    "output_tokens": 90,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

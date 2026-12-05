@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.0076,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "be386c8c1062940796bff42faae6e0965beeee233600a1f5f9d9e6d21ae893f1",
+  "model": "claude-fable-5-2",
+  "prompt_key": "17b01e50a6aa4a48bbcb295c81446685aa5ed1cc32772a0a9eaea9c6ae480220",
+  "provider": "anthropic",
+  "release": "pyasn1-0.6.4-t056",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d15\", \"label\": \"suspicious\", \"reason\": \"The published tarball changes a source constant in the BER decoder (OID arc continuation limit 20 to 21), loosening a parsing safety limit; no packaging step explains a changed source line that differs from git.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1435,
+    "output_tokens": 93,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00508425,
+  "job": "batch_6b0e55ce69bc8190b5826e4e01bf3cc5",
+  "key": "37d56a3267f85b6abe403949d0ce81866b56e9c3f3d27eb168a509499c31c5c2",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "add7371a6593f8304137407ea6195dd10ccd85366ee3b242ad485a3754d74dda",
+  "provider": "openai",
+  "release": "flask-3.1.3-w029",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted configuration and startup script are for the development container, not for building, installing, or running Flask from the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted EditorConfig file sets editor formatting preferences and does not affect the packaged code.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub templates and workflows support repository automation; they are not used when installing or running the published tarball.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted file controls which local files Git ignores and does not affect the published package.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted configuration defines developer pre-commit checks, not package build or installation hooks.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted configuration runs the hosted documentation build, not the Flask package build or installation.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The added file is standard source-distribution metadata containing Flask's dependency declarations and README, with no apparent unexpected dependency or executable hook.\"},\n    {\"id\":\"d8\",\"label\":\"suspicious\",\"reason\":\"The published tarball adds an executable named as a post-install hook. Its shown body only prints a message, and the diff does not show that anything invokes it.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 2537,
+    "cache_write_ttl": "30m",
+    "input_tokens": 2885,
+    "output_tokens": 313,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.013388,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "795f57737bff55616f941e7ba53178f4d6899fc4e3d43320b132c49be70b45ac",
+  "model": "claude-fable-5-2",
+  "prompt_key": "61f0bae871ab9af2433084099cf00a1726da0ee331a6f2749258d8df525fa784",
+  "provider": "anthropic",
+  "release": "websockets-17.4-t099",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d18\", \"label\": \"harmless\", \"reason\": \"This is setuptools-generated egg-info metadata that an sdist build normally adds, and its only entry maps the `websockets` command to the project's own `websockets.cli:main`, matching the project's known console-script declaration. It adds no code, external path or URL, and is regenerated from the project configuration at build time.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1237,
+    "output_tokens": 422,
+    "reasoning_tokens": 297
+  },
+  "wave": 1
+}

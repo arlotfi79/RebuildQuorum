@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.002052,
+  "job": "batches/i0ikbi2mxahx1s44618gyzytdzkoixqv8vvh",
+  "key": "12faecb75676f32bfa6f2adfd6acc2be2def1786c0f36c2dd0c3467388367130",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "f71207d4ff74375e69bfd30f2ae9cc7d23b43f239a64c32bffb9149274146ef9",
+  "provider": "gemini",
+  "release": "idna-3.7-r032",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"The build configuration file setup.cfg is present in the git source but removed from the published tarball, which alters how the package is configured and built.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 976,
+    "output_tokens": 352,
+    "reasoning_tokens": 298
+  },
+  "wave": 1
+}

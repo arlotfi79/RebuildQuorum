@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.000989,
+  "job": "batch_6b0e4ef49884819092de13c3d14718ad",
+  "key": "7df5935a36f85cba433763343d942180e4db050417d4dcb16c94c90b60602f95",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "f65b292d0134c429ac50841e3b249d2044c202e47943694ea73029a9126f0bc2",
+  "provider": "openai",
+  "release": "jmespath-1.1.0-t055",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted directory contains only a Hypothesis test file, so its removal limits testing from the published tarball without changing how the library is built, installed, or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 724,
+    "output_tokens": 53,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

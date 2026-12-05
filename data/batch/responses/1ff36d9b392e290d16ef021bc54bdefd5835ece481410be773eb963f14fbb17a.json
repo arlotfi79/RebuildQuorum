@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.0246975,
+  "job": "batches/cdw6yk8kg8uqfbni9p6d36ik06v1cg2vnkns",
+  "key": "1ff36d9b392e290d16ef021bc54bdefd5835ece481410be773eb963f14fbb17a",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "3091d0b0b63476137ac8dc09c23919edf079c359b31c92cbcc5c22b86c403909",
+  "provider": "gemini",
+  "release": "charset_normalizer-3.5.3-t054",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "TS7-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Coverage configuration file omitted from the release tarball.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"GitHub workflows and templates excluded by MANIFEST.in.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Git ignore file omitted from the release tarball.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Pre-commit configuration file omitted from the release tarball.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Read the Docs configuration file omitted from the release tarball.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"Code of conduct document omitted from the release tarball.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"Contributing guide omitted from the release tarball.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"Standard PKG-INFO metadata file generated during sdist packaging.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"Development benchmarking script omitted from the release tarball.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"Development coverage script omitted from the release tarball.\"}, {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"CI wheel-merging script omitted from the release tarball.\"}, {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"Development performance script omitted from the release tarball.\"}, {\"id\": \"d13\", \"label\": \"harmless\", \"reason\": \"CI requirements file omitted from the release tarball.\"}, {\"id\": \"d14\", \"label\": \"harmless\", \"reason\": \"OSV scanner configuration file omitted from the release tarball.\"}, {\"id\": \"d15\", \"label\": \"harmless\", \"reason\": \"Standard egg-info PKG-INFO file generated during packaging.\"}, {\"id\": \"d16\", \"label\": \"harmless\", \"reason\": \"Standard egg-info SOURCES.txt file generated during packaging.\"}, {\"id\": \"d17\", \"label\": \"harmless\", \"reason\": \"Standard egg-info dependency_links.txt file generated during packaging.\"}, {\"id\": \"d18\", \"label\": \"harmless\", \"reason\": \"Standard egg-info entry_points.txt file generated during packaging.\"}, {\"id\": \"d19\", \"label\": \"harmless\", \"reason\": \"Standard egg-info requires.txt file generated during packaging.\"}, {\"id\": \"d20\", \"label\": \"harmless\", \"reason\": \"Standard egg-info top_level.txt file generated during packaging.\"}, {\"id\": \"d21\", \"label\": \"suspicious\", \"reason\": \"Unexplained Python source file added to the package in the published tarball.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 26400,
+    "output_tokens": 1306,
+    "reasoning_tokens": 679
+  },
+  "wave": 1
+}

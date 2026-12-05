@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.00528525,
+  "job": "batches/cdw6yk8kg8uqfbni9p6d36ik06v1cg2vnkns",
+  "key": "3418c9f3552f695efb28fc68c099c7b88a63e8d2af9eba10c0430f45a1813d15",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "9e9d39a93aca4fbfa606414f42794126f5f1a68cdf6c2451eba0d1c3886ab848",
+  "provider": "gemini",
+  "release": "httpx-0.28.1-t036",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"GitHub repository configuration and CI workflows are normally excluded from release tarballs.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is standard package metadata generated during Python sdist packaging.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Documentation files and images are normally excluded from Python release tarballs.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The mkdocs.yml documentation configuration file is normally excluded from release tarballs.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The development requirements.txt file is normally excluded from Python release tarballs.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"Repository maintenance scripts are normally excluded from Python release tarballs.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4737,
+    "output_tokens": 462,
+    "reasoning_tokens": 264
+  },
+  "wave": 1
+}

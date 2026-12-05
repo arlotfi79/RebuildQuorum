@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.0157,
+  "job": "msgbatch_014f4oZWFjzzd6AmWxteZNKs",
+  "key": "57fb7a344019a8b8b936a383b8f26d8f4a84489a75389cd16034178a0cea8d9b",
+  "model": "claude-fable-5-2",
+  "prompt_key": "fc020302785071c6703a5ef630db45b35c7b66951913e8c0d442d87df9940ee8",
+  "provider": "anthropic",
+  "release": "pluggy-1.6.0-w018",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "WE2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d2\", \"label\": \"harmless\", \"reason\": \"PKG-INFO in egg-info is standard setuptools-generated metadata; its contents match pluggy's expected name, version, classifiers, extras-only dependencies and README text, with no code, hooks or unexpected URLs that affect build or install.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 3390,
+    "output_tokens": 107,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

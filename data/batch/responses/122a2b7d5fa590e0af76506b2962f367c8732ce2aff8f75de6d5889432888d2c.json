@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.001242,
+  "job": "batch_6b0e42dec4fc8190a8e00561500e54c9",
+  "key": "122a2b7d5fa590e0af76506b2962f367c8732ce2aff8f75de6d5889432888d2c",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "b3b71fd12cc25981da1e92de6f9b65673115dec61e5c268f733fa395b45eec0b",
+  "provider": "openai",
+  "release": "httpcore-1.0.9-t089",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d4\",\"label\":\"suspicious\",\"reason\":\"The published tarball omits a runtime module that defines exception classes and translates exceptions. If the installed package still imports that module, the omission can cause imports to fail.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 972,
+    "output_tokens": 54,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

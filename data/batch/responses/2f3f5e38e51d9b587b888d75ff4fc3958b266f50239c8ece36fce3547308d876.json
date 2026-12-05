@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0082005,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "2f3f5e38e51d9b587b888d75ff4fc3958b266f50239c8ece36fce3547308d876",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "8f7fbe4d9e5d0b260e38a0538afa807bfc984a15e4a8c8bb55a0ba457e6c4f15",
+  "provider": "openai",
+  "release": "pyjwt-2.15.0-t079",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted GitHub workflows and repository administration files are not used to build or install PyJWT from the source distribution.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The omitted .gitignore controls which untracked files Git ignores; it does not affect installation from the published archive.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The top-level PKG-INFO is standard source-distribution metadata. Its dependency declarations match the generated requirements file, and its usage examples are documentation, not install hooks.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The egg-info PKG-INFO duplicates the top-level metadata and introduces no additional dependency, entry point, or install hook.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The generated source manifest lists the package, documentation, tests, fixtures, and packaging metadata without introducing an unexpected source or script.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The dependency-links file contains only a newline, so it adds no alternate dependency source.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"This is a conventional setuptools marker for legacy egg handling, with no executable content or hook.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The generated requirements file mirrors PKG-INFO: typing_extensions for Python below 3.11 and cryptography for the optional crypto extra.\"},\n    {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The generated top-level package listing names only the existing jwt import package.\"},\n    {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"MANIFEST.in explicitly excludes this coverage-reporting configuration, which is not needed to build or install PyJWT.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4506,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4854,
+    "output_tokens": 444,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

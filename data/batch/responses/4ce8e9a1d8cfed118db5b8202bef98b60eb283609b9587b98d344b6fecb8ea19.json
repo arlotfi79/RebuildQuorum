@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00705925,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "4ce8e9a1d8cfed118db5b8202bef98b60eb283609b9587b98d344b6fecb8ea19",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "2e3a9ea2e5d496352020563be9ab4a588ed03c8888230dbf66474367059cb04f",
+  "provider": "openai",
+  "release": "sniffio-1.3.1-t057",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Standard source distribution metadata and README content, with no dependency entries or build hooks.\"},\n    {\"id\": \"d2\", \"label\": \"suspicious\", \"reason\": \"Removing execute permission from ci.sh prevents direct invocation on POSIX systems, even though the build files do not name it.\"},\n    {\"id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"The mode change grants execute permission to a documentation build script and makes it writable by group and others.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The egg-info metadata duplicates the top-level PKG-INFO without adding dependencies or hooks.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The generated source manifest lists project files and standard packaging metadata; it does not list the release-only Python module.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The dependency-links file contains only a blank line, so it adds no dependency sources.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The generated metadata names the existing sniffio package as the sole top-level package.\"},\n    {\"id\": \"d8\", \"label\": \"suspicious\", \"reason\": \"The tarball adds a Python module absent from the release commit. Even though it only defines a constant, it could change what is installed and importable.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4001,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4349,
+    "output_tokens": 342,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

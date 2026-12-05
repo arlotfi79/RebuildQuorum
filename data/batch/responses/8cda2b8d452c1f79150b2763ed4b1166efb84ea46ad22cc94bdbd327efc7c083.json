@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.01192,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "8cda2b8d452c1f79150b2763ed4b1166efb84ea46ad22cc94bdbd327efc7c083",
+  "model": "claude-fable-5-2",
+  "prompt_key": "7e7dcd8696bc3affac8df8dae3360023ed3a33d08e3178a1564642db459838ec",
+  "provider": "anthropic",
+  "release": "jmespath-1.1.0-t019",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d7\", \"label\": \"harmless\", \"reason\": \"This is a developer compliance-test runner tracked in git but left out of the published sdist, which ordinary manifest filtering explains. Its omission adds no code and does not alter what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1420,
+    "output_tokens": 312,
+    "reasoning_tokens": 222
+  },
+  "wave": 1
+}

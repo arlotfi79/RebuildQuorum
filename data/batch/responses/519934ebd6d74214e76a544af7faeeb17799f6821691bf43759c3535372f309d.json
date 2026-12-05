@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.000973,
+  "job": "batch_6b0e4ef49884819092de13c3d14718ad",
+  "key": "519934ebd6d74214e76a544af7faeeb17799f6821691bf43759c3535372f309d",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "c065e0097332012096568a539e06c656f46db69619d002b19decabbf560e61d7",
+  "provider": "openai",
+  "release": "wrapt-2.5.1-t015",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The tarball omits the development-container configuration and its setup script. This removes local development tooling without changing what the package builds, installs, or runs.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 723,
+    "output_tokens": 50,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

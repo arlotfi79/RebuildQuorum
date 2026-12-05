@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.0031365,
+  "job": "batches/gvlqrby6wqyotaj18u565pzlt0gdhuhlegfo",
+  "key": "e59cd29cc68c4b989aedbd3b8b1907889944ec2abc3f873df8ba3a458fadad04",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "86a264235907d5228d73fef309b756d31d946fcf8f26a7a4a6508cb400c6f7fd",
+  "provider": "gemini",
+  "release": "uredir-3.3-r031",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The .gitignore file is normally excluded from release tarballs.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The .travis.yml CI configuration file is normally excluded from release tarballs.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The autogen.sh bootstrap script is normally excluded from release tarballs.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The debian packaging directory is normally excluded from upstream release tarballs.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The design.md documentation file was simply omitted from the release tarball.\"}, {\"id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"The default timeout value in uredir.c was changed from 3 to 30 in the published tarball compared to git.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 2017,
+    "output_tokens": 433,
+    "reasoning_tokens": 221
+  },
+  "wave": 1
+}

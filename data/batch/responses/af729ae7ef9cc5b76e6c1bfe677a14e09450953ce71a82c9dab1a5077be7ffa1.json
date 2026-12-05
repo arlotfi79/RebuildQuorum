@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0019313,
+  "job": "batch_6b0e573f7a148190929f43c45ddf6730",
+  "key": "af729ae7ef9cc5b76e6c1bfe677a14e09450953ce71a82c9dab1a5077be7ffa1",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "9869241ef13122c0a846785064c5a9f3a1b93941803754a058e13f8220996d5d",
+  "provider": "openai",
+  "release": "flask-3.1.2-w007",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted setup script runs only when creating the repository's development container, not when building, installing, or running Flask from the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted EditorConfig file sets editor formatting preferences and does not change the packaged code.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub templates and workflows support repository hosting and automation; they are not invoked when building or installing the tarball.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore controls which untracked files Git reports and does not change the files already included in the tarball.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted pre-commit configuration runs contributor checks through Git hooks, not through package builds or installs.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted configuration drives the hosted Read the Docs build, not the Flask package build or installation.\"},\n    {\"id\":\"d7\",\"label\":\"suspicious\",\"reason\":\"PKG-INFO is standard generated metadata, but its Python version constraint, dependency declarations, and extras can affect installation. The supplied diff does not verify those fields against the tracked package configuration.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 2366,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 2714,
+    "output_tokens": 293,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

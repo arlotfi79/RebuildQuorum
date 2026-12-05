@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0035642,
+  "job": "batch_6b0d6456c85c81909354b774250f94d1",
+  "key": "fd466e27dfce30db1a4190e2202a84a9d9c7d58c9cd6668b7352b7e81f356de3",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "6eedcb43b6672e28d5d24dafce1d0afc1376a5463b0a4b78697df183de1cb393",
+  "provider": "openai",
+  "release": "urllib3-2.7.0-w003",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls coverage collection and reporting, not package builds or runtime behavior.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted ESLint settings affect repository linting, not the Python package.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omission removes repository workflows and hosting configuration from the source archive without changing how the archive builds or installs.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted file configures developer pre-commit hooks, which are not invoked by package installation.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted configuration runs the hosted documentation build, not the Python package build.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"Omitting the contributor code of conduct does not change package behavior.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The added PKG-INFO contains standard source-distribution metadata and the project description. The listed dependencies are scoped to the expected optional extras, with no unexpected install directives visible.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted directory contains only changelog maintenance files, not package code or build inputs.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The archive omits a repository CI deployment script rather than adding an executable or changing the package installation path.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted files are design notes, not runtime code or build configuration.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted Nox configuration is for developer automation and is not the package build entry point.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omission removes a development vulnerability-scanner override without changing dependency installation or package execution.\"},\n    {\"id\":\"d13\",\"label\":\"suspicious\",\"reason\":\"The published archive adds a direct-URL build dependency absent from the release commit. An isolated source build can fetch that tarball and execute its build code even though Hatchling remains the declared backend.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"Despite its filename, setup.cfg contains only Flake8 settings, and the published Hatchling build files do not reference it.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The generated module only exposes version constants matching release 2.7.0; it contains no hooks or other executable logic.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The omitted Towncrier settings govern changelog generation, not package building, installation, or runtime.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 5724,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 6072,
+    "output_tokens": 586,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

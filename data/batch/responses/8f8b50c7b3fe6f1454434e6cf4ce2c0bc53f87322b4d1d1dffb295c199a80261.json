@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.00127,
+  "job": "batch_6b0e44932c5c8190bba6bc99ea119c4d",
+  "key": "8f8b50c7b3fe6f1454434e6cf4ce2c0bc53f87322b4d1d1dffb295c199a80261",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "c59a0ce5eaca411b4dfe601213009601507207bc75cecfcc0820d5f871cec444",
+  "provider": "openai",
+  "release": "jmespath-1.1.0-t019",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d7\",\"label\":\"suspicious\",\"reason\":\"The published tarball omits an executable JMESPath compliance test runner present in git, so users cannot run that script from the release. The truncated diff does not establish whether packaging also references it.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 970,
+    "output_tokens": 60,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

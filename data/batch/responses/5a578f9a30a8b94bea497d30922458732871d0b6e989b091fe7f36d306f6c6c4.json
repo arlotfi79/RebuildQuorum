@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.002553,
+  "job": "msgbatch_01MKBreumSehD3r6YJkhG92j",
+  "key": "5a578f9a30a8b94bea497d30922458732871d0b6e989b091fe7f36d306f6c6c4",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "3a624c8ccbe0a05441579ab65c3309d13fa93ca43f70c865eef0ecd6b8b67662",
+  "provider": "anthropic",
+  "release": "colorama-0.4.5-r020",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d22\", \"label\": \"harmless\", \"reason\": \"test-release is a tracked maintainer helper script (uploads to test PyPI and smoke-tests the install) that was simply left out of the sdist; it isn't part of the installed package and the shown content is benign.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 1042,
+    "cache_write_ttl": "1h",
+    "input_tokens": 1046,
+    "output_tokens": 93,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001021,
+  "job": "batch_6b0e42dec4fc8190a8e00561500e54c9",
+  "key": "49c08cd08b59fe7a890542419bb2962f13e6631128f3acd624b79c722f1b1033",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "6bf5928c8ddca5be47e2183842e19b7d6957487f4d8147682f60b6a4ca631430",
+  "provider": "openai",
+  "release": "anyio-4.16.0-t043",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d5\",\"label\":\"suspicious\",\"reason\":\"The added pytest11 entry point registers anyio.pytest_plugin for automatic loading by pytest. Even though this is generated metadata, it can affect which code runs.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 761,
+    "output_tokens": 52,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

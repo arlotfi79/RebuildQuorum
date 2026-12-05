@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.044308,
+  "job": "msgbatch_018noUfQZthvdxS4SAKuyXhw",
+  "key": "e292ef36dbf559a6c3c927ec1d14b7c1bd8112ac756dbb9d835cd728351c8764",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "ac222062d0df7c8ab8881638dad12e3a6eefc32f4a5aa8b21fe4f2f2e1825b31",
+  "provider": "anthropic",
+  "release": "rich-15.0.0-t062",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "TS3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Coverage config not shipped in the tarball; no effect on installed code.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"FAQ templates omitted from the tarball.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"GitHub CI and templates are not needed in the package.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\".gitignore not shipped.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"Pre-commit config is dev tooling.\"},{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"Read the Docs config is not shipped.\"},{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"Policy document omitted.\"},{\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"Changelog omitted.\"},{\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"Code of conduct omitted.\"},{\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"Contributing doc omitted.\"},{\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"Contributors doc omitted.\"},{\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"FAQ omitted.\"},{\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"Dev Makefile; the build backend is poetry and nothing in the build files mentions it.\"},{\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is generated metadata from the build backend; its content matches the project.\"},{\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"Translated readme omitted.\"},{\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"Translated readme omitted.\"},{\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"Translated readme omitted.\"},{\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"Translated readme omitted.\"},{\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"Translated readme omitted.\"},{\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"Translated readme omitted.\"},{\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"Translated readme omitted.\"},{\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"Translated readme omitted.\"},{\"id\":\"d23\",\"label\":\"harmless\",\"reason\":\"Translated readme omitted.\"},{\"id\":\"d24\",\"label\":\"harmless\",\"reason\":\"Translated readme omitted.\"},{\"id\":\"d25\",\"label\":\"harmless\",\"reason\":\"Translated readme omitted.\"},{\"id\":\"d26\",\"label\":\"harmless\",\"reason\":\"Translated readme omitted.\"},{\"id\":\"d27\",\"label\":\"harmless\",\"reason\":\"Translated readme omitted.\"},{\"id\":\"d28\",\"label\":\"harmless\",\"reason\":\"Translated readme omitted.\"},{\"id\":\"d29\",\"label\":\"harmless\",\"reason\":\"Translated readme omitted.\"},{\"id\":\"d30\",\"label\":\"harmless\",\"reason\":\"Translated readme omitted.\"},{\"id\":\"d31\",\"label\":\"harmless\",\"reason\":\"Translated readme omitted.\"},{\"id\":\"d32\",\"label\":\"harmless\",\"reason\":\"Security doc omitted.\"},{\"id\":\"d33\",\"label\":\"harmless\",\"reason\":\"Logo assets omitted.\"},{\"id\":\"d34\",\"label\":\"harmless\",\"reason\":\"Benchmark config omitted.\"},{\"id\":\"d35\",\"label\":\"harmless\",\"reason\":\"Benchmark hash list omitted.\"},{\"id\":\"d36\",\"label\":\"harmless\",\"reason\":\"Benchmarks omitted.\"},{\"id\":\"d37\",\"label\":\"harmless\",\"reason\":\"Docs omitted.\"},{\"id\":\"d38\",\"label\":\"harmless\",\"reason\":\"Examples omitted.\"},{\"id\":\"d39\",\"label\":\"harmless\",\"reason\":\"FAQ tool config omitted.\"},{\"id\":\"d40\",\"label\":\"harmless\",\"reason\":\"Images omitted.\"},{\"id\":\"d41\",\"label\":\"harmless\",\"reason\":\"Docs build script omitted.\"},{\"id\":\"d42\",\"label\":\"harmless\",\"reason\":\"Lock file omitted.\"},{\"id\":\"d43\",\"label\":\"harmless\",\"reason\":\"FAQ questions omitted.\"},{\"id\":\"d44\",\"label\":\"harmless\",\"reason\":\"Shim setup.py; the build uses poetry and nothing mentions it.\"},{\"id\":\"d45\",\"label\":\"harmless\",\"reason\":\"Tests omitted; the pyproject testpaths mention is only pytest config.\"},{\"id\":\"d46\",\"label\":\"harmless\",\"reason\":\"Tools README omitted; the pyproject readme mention refers to the top-level README.md.\"},{\"id\":\"d47\",\"label\":\"harmless\",\"reason\":\"Dev data file omitted.\"},{\"id\":\"d48\",\"label\":\"harmless\",\"reason\":\"Dev script omitted.\"},{\"id\":\"d49\",\"label\":\"harmless\",\"reason\":\"Dev script omitted.\"},{\"id\":\"d50\",\"label\":\"harmless\",\"reason\":\"Sample markdown omitted.\"},{\"id\":\"d51\",\"label\":\"suspicious\",\"reason\":\"New executable post-install hook script that is not in git; it could run code at install time.\"},{\"id\":\"d52\",\"label\":\"harmless\",\"reason\":\"Dev script omitted.\"},{\"id\":\"d53\",\"label\":\"harmless\",\"reason\":\"Dev script omitted.\"},{\"id\":\"d54\",\"label\":\"harmless\",\"reason\":\"Dev script omitted.\"},{\"id\":\"d55\",\"label\":\"harmless\",\"reason\":\"tox config omitted.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 35618,
+    "output_tokens": 1738,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0172505,
+  "job": "batch_6b0d62a73ecc8190b2f036d77f8a0906",
+  "key": "1bff7c2b0e9ea11032ac72e379613be37fc7a7b6bf4a2f5ff54e8607f85a4c08",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "69842105c341cd336b8d12da214be7d4293692eb2afdc90a3ed19ad0cdac73d7",
+  "provider": "openai",
+  "release": "pyyaml-6.0.4-w010",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted files are GitHub CI configuration, its helper, and a security policy; they are not used to build or install the source distribution.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The omitted .gitignore controls Git's handling of untracked files, not the build or installation of the tarball.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The added PKG-INFO records release metadata, including Python compatibility, but declares no dependencies, entry points, or build hooks.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The visible content identifies the omitted file as a historical release announcement, not a build or install input.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"This egg-info file duplicates the top-level PKG-INFO and introduces no additional directives.\"},\n    {\"id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"The generated source manifest lists a compiled cache for the PEP 517 backend among the files to distribute, so repackaging can carry that bytecode forward.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The dependency-links file contains only a blank line and adds no dependency sources.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"This metadata lists the existing _yaml and yaml import names without adding modules or entry points.\"},\n    {\"id\": \"d9\", \"label\": \"suspicious\", \"reason\": \"This is executable Python bytecode for the PEP 517 backend. A compatible interpreter could load it during a build if it accepts the cache, and the diff does not show whether it matches the tracked source.\"},\n    {\"id\": \"d10\", \"label\": \"suspicious\", \"reason\": \"The tarball adds an executable shell script not present in the tracked source. The shown body only prints a message, and the diff does not establish that any install step invokes it.\"},\n    {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"The omitted tox configuration defines developer test environments and does not control normal package builds or installation.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 11458,
+    "cache_write_ttl": "30m",
+    "input_tokens": 11806,
+    "output_tokens": 516,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.006474,
+  "job": "batches/kryzldgn3m43nw29cgz77sib8ovvy7hmsgza",
+  "key": "79f7c61773d64547c2c511368f011e78360fbee805272e31fb57b66f77054ba4",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "5de119be097c8a347e2373c11fc915b70de81b4138891e6a9689ace0b67aa16b",
+  "provider": "gemini",
+  "release": "idna-3.8-r021",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The .github directory is explicitly excluded in pyproject.toml for the release tarball.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The .gitignore file is explicitly excluded in pyproject.toml for the release tarball.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is standard package metadata generated during Python sdist creation.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"SECURITY.md is a repository documentation file omitted from the release tarball.\"}, {\"id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"An untracked Python source file idna/_compat.py was added to the published tarball without being in git.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"setup.cfg is unused by the flit_core.buildapi backend and omitted from the sdist.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 5127,
+    "output_tokens": 701,
+    "reasoning_tokens": 480
+  },
+  "wave": 2
+}

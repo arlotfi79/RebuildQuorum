@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.00965775,
+  "job": "batches/7q6v5wbxitm1ay1m7quhzjszkanjcj2bucqc",
+  "key": "87119ae9cc62fdaa524059e62f4123eda43d85d86e7eac5748959ea280951df5",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "77313caddd12834aba8d3cd2fbc7b43a3a326b76e138da137a956b272d26d702",
+  "provider": "gemini",
+  "release": "aiosignal-1.4.0-t101",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Developer cherry-picker configuration file omitted from the release tarball.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"EditorConfig formatting file omitted from the release tarball.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"GitHub workflows and templates directory omitted from the release tarball.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Git ignore file omitted from the release tarball.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Mypy type-checker configuration file omitted from the release tarball.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"Pre-commit hook configuration file omitted from the release tarball.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"Read the Docs configuration file omitted from the release tarball.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"Towncrier changelog fragments directory omitted from the release tarball.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"Code of conduct markdown file omitted from the release tarball.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"Standard Python source distribution PKG-INFO metadata file generated during packaging.\"}, {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"Standard egg-info PKG-INFO metadata file generated during packaging.\"}, {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"Standard egg-info SOURCES.txt manifest generated during packaging.\"}, {\"id\": \"d13\", \"label\": \"harmless\", \"reason\": \"Standard egg-info dependency_links.txt file generated during packaging.\"}, {\"id\": \"d14\", \"label\": \"harmless\", \"reason\": \"Standard egg-info requires.txt file generated during packaging.\"}, {\"id\": \"d15\", \"label\": \"harmless\", \"reason\": \"Standard egg-info top_level.txt file generated during packaging.\"}, {\"id\": \"d16\", \"label\": \"suspicious\", \"reason\": \"The core package source file aiosignal/__init__.py is missing from the published tarball.\"}, {\"id\": \"d17\", \"label\": \"harmless\", \"reason\": \"Repository maintenance and build helper scripts directory omitted from the release tarball.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 7647,
+    "output_tokens": 1046,
+    "reasoning_tokens": 515
+  },
+  "wave": 2
+}

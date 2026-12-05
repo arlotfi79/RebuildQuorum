@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.0011497999999999999,
+  "job": "msgbatch_01YLj6jcJvcAASg75BLTJJYJ",
+  "key": "ed72476beaa5fac5e9800070f52ab551c555598841a6c6f1c54374865779189f",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "e598e0c374dcddad099e7269d00c916e5f0a5db562e7fa885f48875d58fb63b4",
+  "provider": "anthropic",
+  "release": "zlib-1.4-w048",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "WB4",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The .github/ workflows are CI configuration only. They are not part of the build or the installed output, and leaving them out of a tarball is normal.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \".gitignore only affects git behavior and has no effect on the build.\"}, {\"id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"adler32.c is a core source file that CMakeLists.txt and Makefile.in compile. It is missing from the published tarball, so the build would fail or pick up a different file. This needs investigation.\"}]}",
+  "usage": {
+    "cache_read_tokens": 2216,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 2220,
+    "output_tokens": 207,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

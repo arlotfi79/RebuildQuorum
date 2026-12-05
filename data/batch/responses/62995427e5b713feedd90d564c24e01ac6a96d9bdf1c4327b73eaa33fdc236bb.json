@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.00956,
+  "job": "msgbatch_01AnWsCeJPAuaeVTdobhbe8A",
+  "key": "62995427e5b713feedd90d564c24e01ac6a96d9bdf1c4327b73eaa33fdc236bb",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "215efd5e128334ad5071671d0f84269280010c1059436fe51968faf2eb1b8fa7",
+  "provider": "anthropic",
+  "release": "python_dateutil-3.0.0-w001",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d4\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is the standard metadata file that setuptools generates in egg-info during packaging, so it is expected to appear as added. Its contents are ordinary project metadata and the README text, with no code, install hooks or unusual URLs.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4518,
+    "cache_write_ttl": "1h",
+    "input_tokens": 4522,
+    "output_tokens": 104,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

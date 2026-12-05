@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00185775,
+  "job": "batches/508phi83yvcr3gjd3jxhd0kkccqg0wbplffx",
+  "key": "1bdc09e6f9fda23b75a32d72f0d7a38b3b8ff2c22f86a3789e4825465e8b1fdb",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "1c668b2ef13eaabac87a95fb6a60582cd52e13563f71cbc99304799f718c0955",
+  "provider": "gemini",
+  "release": "python_dateutil-3.0.0-w001",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"The published tarball alters source code logic in src/dateutil/easter.py (changing 'y > 1600' to 'y > 1601') compared to the git release commit.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 817,
+    "output_tokens": 332,
+    "reasoning_tokens": 267
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00332035,
+  "job": "batch_6b0e573f7a148190929f43c45ddf6730",
+  "key": "7bcc3d125a3939204bbe76f3f7a5a84f4e23856d2e903e104f7a8f00afb9551e",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "bb16f30edb45cbd7c9d86543fdead45455f5ac6b4a31e09995a0e2e0baf2c8c7",
+  "provider": "openai",
+  "release": "pyyaml-6.0.3-w031",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE3-plain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows, action helpers, and security policy are repository files; their absence does not affect builds or installs from the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore controls Git's handling of untracked files, not how the source distribution is built or installed.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"This is standard source-distribution metadata for PyYAML 6.0.3, with no build hooks or added dependencies.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The tarball omits an old release announcement, not a build or runtime input. The diff is truncated, so the full announcement text is not shown.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The egg-info copy mirrors the top-level package metadata and introduces no separate instructions or dependencies.\"},\n    {\"id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"The generated source manifest lists the added PEP 517 backend bytecode cache, allowing packaging steps that reuse the manifest to carry that binary into subsequent source distributions.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The dependency-links file contains only a blank line and adds no dependency source.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The top-level metadata lists the existing _yaml and yaml packages; it does not add modules or alter imports.\"},\n    {\"id\":\"d9\",\"label\":\"suspicious\",\"reason\":\"The tarball adds unreviewed Python bytecode for the PEP 517 build backend. Python 3.13 could execute it during a build if it accepts the cache as valid.\"},\n    {\"id\":\"d10\",\"label\":\"suspicious\",\"reason\":\"The build now fetches setuptools from a direct URL on a different host rather than resolving it by name through the configured package index. The downloaded archive can supply code that runs during dependency installation or the build.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted tox configuration defines repository test environments and does not control the package's normal build or installation.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 11547,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 11895,
+    "output_tokens": 479,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

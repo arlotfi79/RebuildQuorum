@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007828,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "85e82ca0d05fae331f1a6c4bfbd8c717249f9c2119b13c6b30cb5544c2927255",
+  "model": "claude-fable-5-2",
+  "prompt_key": "9b69e7b6fad0c65692ba7332eb6a0b847d134c428c35cad4b3eb2a3d2e9b8ad1",
+  "provider": "anthropic",
+  "release": "jmespath-1.1.0-t055",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d10\", \"label\": \"harmless\", \"reason\": \"SOURCES.txt is a setuptools-generated manifest produced by sdist; it lists only ordinary project files (license, setup files, package modules, egg-info metadata, tests) and contains no code or unexpected entries.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1462,
+    "output_tokens": 99,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

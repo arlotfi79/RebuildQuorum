@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.031372,
+  "job": "msgbatch_014f4oZWFjzzd6AmWxteZNKs",
+  "key": "4687c17fcc2e010d3ac6cf7244856e9dd5bcf380452260d40307f6fa1a91ffd1",
+  "model": "claude-fable-5-2",
+  "prompt_key": "e759a75c2d20b5282b30bfd2ca462a1a92d9479e8317032860ce585eae054de8",
+  "provider": "anthropic",
+  "release": "python_dateutil-3.0.0-w008",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "WE2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d1\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is the metadata file an ordinary sdist step generates, and its content is only project metadata plus the README text with no code or out-of-place URLs. The declared dependencies (six, tzdata) are well-known legitimate packages with no direct-URL or lookalike names, though the diff alone cannot confirm they match the release commit's packaging configuration.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4788,
+    "output_tokens": 611,
+    "reasoning_tokens": 467
+  },
+  "wave": 1
+}

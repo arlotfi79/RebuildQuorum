@@ -1,0 +1,45 @@
+{
+ "files": [
+  {
+   "executable": true,
+   "install": "{aux}/config.guess",
+   "path": "autoconf-2.72/build-aux/config.guess",
+   "sha256": "ec2577614252326f889df1de97b9a457c03a9a94811048563c211a44496d8ba3",
+   "size": 50622
+  },
+  {
+   "executable": true,
+   "install": "{aux}/config.sub",
+   "path": "autoconf-2.72/build-aux/config.sub",
+   "sha256": "465c5fe67c7d36b72e808812716445d4d38d4b94734ca8d36a8639d12323878b",
+   "size": 36482
+  },
+  {
+   "executable": true,
+   "install": "{aux}/install-sh",
+   "path": "autoconf-2.72/build-aux/install-sh",
+   "sha256": "9953cae3336e4effe0ffb962a52b0b483ca73de77ad94375279a927ba18f6a86",
+   "size": 15425
+  }
+ ],
+ "format": "rebuild-quorum-stock/1",
+ "generated_by": "python verification/stock_manifest.py autoconf-2.72",
+ "installer": "autoreconf --install --force (bin/autoreconf.in, try_install_aux_files after automake has run) copies the AUXSCRIPTS of lib/local.mk (installed to $(pkgdatadir)/build-aux) into the auxiliary directory when a file there has an older timestamp line (our_aux_file_is_newer), keeping the executable bit.",
+ "name": "autoconf-2.72",
+ "post_hoc": "POST-HOC: made for the stock-copy rule of rebuild.compare (switch RQ_STOCK), which was designed after looking at the backdoored xz releases 5.6.0 and 5.6.1; not an input of any reported run.",
+ "tarball": {
+  "file": "autoconf-2.72.tar.xz",
+  "sha256": "ba885c1319578d6c94d46e9b0dceb4014caafe2490e437a0dbca3f270a223f5a",
+  "size": 1389680,
+  "url": "https://ftp.gnu.org/gnu/autoconf/autoconf-2.72.tar.xz",
+  "verified": [
+   "SHA-256 (base64 uohcExlXjWyU1G6bDc60AUyq/iSQ5Deg28o/JwoiP1o= = hex ba885c1319578d6c94d46e9b0dceb4014caafe2490e437a0dbca3f270a223f5a) of the download = GNU announcement \"autoconf-2.72 released [stable]\", Zack Weinberg, 2023-12-22, https://lists.gnu.org/archive/html/info-gnu/2023-12/msg00002.html",
+   "SHA-1 1d082d999ff4506ec8f92c6ecb9732546f5204fb of the download = the same announcement",
+   "SHA-256 ba885c1319578d6c94d46e9b0dceb4014caafe2490e437a0dbca3f270a223f5a of the download = Buildroot 2024.02, package/autoconf/autoconf.hash (\"Locally calculated after checking pgp signature\"), https://raw.githubusercontent.com/buildroot/buildroot/2024.02/package/autoconf/autoconf.hash",
+   "MD5 1be79f7106ab6767f18391c5e22be701 of the download = Linux From Scratch 12.1, https://www.linuxfromscratch.org/lfs/view/12.1/chapter03/packages.html",
+   "The .sig was not checked (no gpg)."
+  ]
+ },
+ "tool": "autoconf",
+ "version": "2.72"
+}

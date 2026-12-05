@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.00754,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "c02aac00199254ca9aa155f886a8a0a30aea04293037d89cb81e117f57a223df",
+  "model": "claude-fable-5-2",
+  "prompt_key": "d00eeeafc704d62a64f3e6ae313bb2294d367a3ec3e3f2ecb7a0bab6f0b4051d",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.1-t015",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d7\", \"label\": \"harmless\", \"reason\": \"AGENTS.md is a tracked developer-guidance document that was simply omitted from the published tarball; its absence cannot change what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1505,
+    "output_tokens": 76,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

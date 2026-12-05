@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.008828,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "a2ef9f10061c3625ffd15fb1193b5c1548df05270ad42185aa60c3f9a3f78b2c",
+  "model": "claude-fable-5-2",
+  "prompt_key": "a493cbb0256c6b87d7d155a3b2f0b09d75d05b84bf08f835481d11ce506f511a",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.2-t047",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d23\", \"label\": \"harmless\", \"reason\": \"uv.lock is a development dependency lockfile tracked in git but ordinarily excluded from an sdist; its omission adds no code or instructions and does not change what the package builds or installs (wrapt has no runtime dependencies).\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1702,
+    "output_tokens": 101,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

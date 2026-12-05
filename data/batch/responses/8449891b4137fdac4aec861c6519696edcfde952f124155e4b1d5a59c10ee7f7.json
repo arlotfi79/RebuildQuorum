@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.00051655,
+  "job": "msgbatch_01BGubH1x3kZeSa1f3kcQDtg",
+  "key": "8449891b4137fdac4aec861c6519696edcfde952f124155e4b1d5a59c10ee7f7",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "b7678fe60bd315b4e31121ad65f30d64f578f293bb72e4bb8949e77ee05eaf54",
+  "provider": "anthropic",
+  "release": "jmespath-1.0.1-t071",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d20\", \"label\": \"harmless\", \"reason\": \"The file is a plain unit test for custom functions that is tracked in git but omitted from the published tarball. It contains no network, exec, or install-time logic, so leaving it out has no effect on runtime behavior.\"}",
+  "usage": {
+    "cache_read_tokens": 951,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 955,
+    "output_tokens": 93,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

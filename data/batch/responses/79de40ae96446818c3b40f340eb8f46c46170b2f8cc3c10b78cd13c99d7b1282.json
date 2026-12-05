@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006744,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "79de40ae96446818c3b40f340eb8f46c46170b2f8cc3c10b78cd13c99d7b1282",
+  "model": "claude-fable-5-2",
+  "prompt_key": "e167a6588c9f73b533ca05821d9bc8339380be1053032236545c6e93fb5fc68e",
+  "provider": "anthropic",
+  "release": "colorama-0.4.6-r033",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d11\", \"label\": \"suspicious\", \"reason\": \"The published tarball adds an executable shell script named as a post-install hook that is not in git and is not produced by any ordinary packaging step; even though its current content is only an echo, an unexplained added script is a potential install-time vector.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1196,
+    "output_tokens": 98,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

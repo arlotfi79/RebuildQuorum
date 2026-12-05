@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001053,
+  "job": "batch_6b0e42dec4fc8190a8e00561500e54c9",
+  "key": "322d893723049ffbfd5492ece07299da47cecd2555e5c76bba34d3ad4829eecb",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "169c21f809f98a56c0b7e155f996ae1454a6c217fb85ffd376f3dc96abe649d6",
+  "provider": "openai",
+  "release": "annotated_doc-0.0.6-t018",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The published file only adds a URL in a Python comment. Python neither executes the comment nor follows the URL, so the hash calculation is unchanged.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 813,
+    "output_tokens": 48,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

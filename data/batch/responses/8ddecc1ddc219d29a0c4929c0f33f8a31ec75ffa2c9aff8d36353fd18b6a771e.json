@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00720425,
+  "job": "batch_6b0d5abf77208190be37769ac2a375fc",
+  "key": "8ddecc1ddc219d29a0c4929c0f33f8a31ec75ffa2c9aff8d36353fd18b6a771e",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "dd9a7031f21296e72e0234cfec268ad2e86130bb1b70d736d21960cc21c2cf9b",
+  "provider": "openai",
+  "release": "idna-3.7-r032",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The source distribution explicitly excludes .github/, whose workflows are used by GitHub Actions rather than by the package build or installation.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The source distribution explicitly excludes .gitignore, which controls Git's handling of untracked files and does not affect installation from the tarball.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"PKG-INFO contains standard metadata for idna 3.7 and a documentation description. The commands are documentation examples, not build hooks, and no dependency changes are shown.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"SECURITY.md documents the vulnerability reporting policy; its omission does not change the build, installation, or runtime behavior.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"setup.cfg configures setuptools, but the published tarball uses flit_core.buildapi, which does not read that file for package metadata or discovery.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4457,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4805,
+    "output_tokens": 257,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

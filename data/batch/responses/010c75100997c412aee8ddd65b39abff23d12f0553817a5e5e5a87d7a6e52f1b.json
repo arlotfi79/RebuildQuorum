@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001689,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "010c75100997c412aee8ddd65b39abff23d12f0553817a5e5e5a87d7a6e52f1b",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "7eb2bd9ee8558101a5d9aa0b4356f3d1f53daf52b3e1aa92974e29d45572f147",
+  "provider": "gemini",
+  "release": "httpx-0.28.1-t013",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d4\", \"label\": \"suspicious\", \"reason\": \"The published tarball modifies source code in httpx/_client.py by changing UNOPENED = 1 to UNOPENED = 2, which alters client state logic and is not a packaging artifact.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 817,
+    "output_tokens": 287,
+    "reasoning_tokens": 226
+  },
+  "wave": 1
+}

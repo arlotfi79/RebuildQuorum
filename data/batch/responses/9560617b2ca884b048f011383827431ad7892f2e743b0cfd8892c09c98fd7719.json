@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006512,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "9560617b2ca884b048f011383827431ad7892f2e743b0cfd8892c09c98fd7719",
+  "model": "claude-fable-5-2",
+  "prompt_key": "57daa0a2aca9cad497b4365067060568acc2e10c73b1521399b31a91e679f22c",
+  "provider": "anthropic",
+  "release": "colorama-0.4.5-r020",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d19\", \"label\": \"harmless\", \"reason\": \"requirements-dev.txt is a developer-only requirements list omitted from the sdist by ordinary manifest filtering; its absence adds no code or instructions and does not alter what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1173,
+    "output_tokens": 91,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

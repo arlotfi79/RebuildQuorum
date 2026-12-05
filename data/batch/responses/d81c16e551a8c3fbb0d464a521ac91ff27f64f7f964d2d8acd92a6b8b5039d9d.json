@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.004832449999999999,
+  "job": "msgbatch_01Q8B1LWUdb817Wcumb4xpap",
+  "key": "d81c16e551a8c3fbb0d464a521ac91ff27f64f7f964d2d8acd92a6b8b5039d9d",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "810aadb7f36965c5ceaea8820780adb0e9be4b8193c00e18835f1a45a3307282",
+  "provider": "anthropic",
+  "release": "colorama-0.4.6-r039",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "RB4",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "Most differences are files left out of the sdist, which is normal. The exception is colorama/winterm.py, a runtime source file that is missing from the published tarball. I did not see the rest of the file, but a missing runtime module would change what gets installed and run. Colorama 0.4.6's real sdist does include winterm.py, so this is anomalous.\n\n{\"assessments\":[\n{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"CI config and funding files, not part of the package.\"},\n{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"Documentation file omitted from the sdist.\"},\n{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"Developer Makefile of cheatsheet commands; the build uses hatchling, so it is not used by the build.\"},\n{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is generated metadata that the build backend adds to every sdist; its contents match the project.\"},\n{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"Developer documentation omitted.\"},\n{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"Security policy doc omitted.\"},\n{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"Developer bootstrap script not shipped.\"},\n{\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"Developer build helper script not shipped.\"},\n{\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"Developer clean script not shipped.\"},\n{\"id\":\"d10\",\"label\":\"suspicious\",\"reason\":\"Runtime module colorama/winterm.py is missing from the published tarball. The package imports it, so the installed code would differ or break.\"},\n{\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"Mode change on a demo shell script, not used in the build or install.\"},\n{\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"Developer release script omitted.\"},\n{\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"Dev requirements file omitted.\"},\n{\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"Requirements file containing only a comment.\"},\n{\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"Screenshot images omitted.\"},\n{\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"Release testing script omitted.\"},\n{\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"Release testing script omitted.\"},\n{\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"Developer test runner script omitted.\"},\n{\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"tox config omitted; it only affects tests.\"}\n]}",
+  "usage": {
+    "cache_read_tokens": 14369,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 14373,
+    "output_tokens": 822,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

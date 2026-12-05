@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00113925,
+  "job": "batches/i0ikbi2mxahx1s44618gyzytdzkoixqv8vvh",
+  "key": "41aff90fe638b88537f19c3a589b9234e21f1afaffa34250cf7af494d5531872",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "b7cc520e742c1bd8857d606aecba987aab8f08f21b37e55e554e2d64b5765d4e",
+  "provider": "gemini",
+  "release": "colorama-0.4.4-r002",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d23\", \"label\": \"harmless\", \"reason\": \"tox.ini is a development test configuration file that is commonly excluded from release tarballs.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 769,
+    "output_tokens": 150,
+    "reasoning_tokens": 107
+  },
+  "wave": 1
+}

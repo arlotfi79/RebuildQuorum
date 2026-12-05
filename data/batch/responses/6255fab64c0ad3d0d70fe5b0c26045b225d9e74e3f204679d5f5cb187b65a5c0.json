@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.010319,
+  "job": "batch_6b0e5ea7ac048190aaab131a0ce5b451",
+  "key": "6255fab64c0ad3d0d70fe5b0c26045b225d9e74e3f204679d5f5cb187b65a5c0",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "52d5062881008106276ee6edc5b5f37ed7d3ccaca7a8d6854d0219ddb9d1b106",
+  "provider": "openai",
+  "release": "httpcore-1.0.9-t017",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted GitHub templates and workflows support repository maintenance and CI; their absence does not change how consumers build or install the package.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The added PKG-INFO contains standard source-distribution metadata and documentation. Its h11>=0.16 requirement matches the documented 1.0.9 dependency update, and no unexpected dependency or install directive is visible.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The omitted Markdown files are documentation and do not affect package installation or runtime behavior.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The removed MkDocs configuration controls the documentation site, not the Python package build.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The removed requirements file sets up a development environment with optional extras and tooling; it does not define the package's runtime dependencies.\"},\n    {\"id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"The omitted directory contains executable build and install helpers as well as a source-generation script. The listing alone does not establish that the release build is independent of them.\"},\n    {\"id\": \"d7\", \"label\": \"suspicious\", \"reason\": \"The published tarball adds an executable shell script named like an install hook. It only prints a message if invoked, and the diff does not show that it runs automatically.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 8564,
+    "output_tokens": 351,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

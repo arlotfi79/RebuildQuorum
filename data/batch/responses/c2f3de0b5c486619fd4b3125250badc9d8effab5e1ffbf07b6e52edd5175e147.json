@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.006373,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "c2f3de0b5c486619fd4b3125250badc9d8effab5e1ffbf07b6e52edd5175e147",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "b78eaf7ff03ff5d1bad37656d3470f65ff657316775eecf800b3b9efaab639b7",
+  "provider": "openai",
+  "release": "iniconfig-2.3.1-t070",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The added PKG-INFO contains release metadata and documentation, with no dependency declarations or build hooks.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"This egg-info copy duplicates the top-level PKG-INFO without adding dependencies or build instructions.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists tracked files and routine packaging outputs; it does not list the extra compatibility module.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The file contains only a blank line and provides no dependency links.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The SCM inventory records the tracked source files without adding an unexpected file to the list.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The JSON records the release tag and commit metadata for a clean checkout, consistent with the generated version stamp.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The generated metadata names only the existing top-level package, iniconfig.\"},\n    {\"id\":\"d8\",\"label\":\"suspicious\",\"reason\":\"The tarball adds a Python module absent from both source inventories. Even though it only defines a constant, it could be installed and imported, changing the package's contents.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The generated module only exposes version and commit constants consistent with the release metadata.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 3516,
+    "cache_write_ttl": "30m",
+    "input_tokens": 3864,
+    "output_tokens": 326,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

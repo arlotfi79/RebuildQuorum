@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.0021435,
+  "job": "batches/508phi83yvcr3gjd3jxhd0kkccqg0wbplffx",
+  "key": "d83562984e4eba2985b2d81b25824921777e24a7e47edb0182d6e0cc1e0a8998",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "5da6e13d7bb64aa005f45cc69b6a3055cb4c621636e8c5418bc13fa7cc6dfaee",
+  "provider": "gemini",
+  "release": "python_dateutil-3.0.0-w001",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d5\", \"label\": \"harmless\", \"reason\": \"SOURCES.txt is a standard setuptools-generated manifest listing the project's source files.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1868,
+    "output_tokens": 198,
+    "reasoning_tokens": 159
+  },
+  "wave": 1
+}

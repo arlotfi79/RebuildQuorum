@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0059655,
+  "job": "batch_6b0d11bd53688190a0c67e95f95ca477",
+  "key": "aab228b87ba7185718ac9d21d395faad5c57b7ca8f8c506364bdc958f1f2c54a",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "fbbf3562c210be4ced660d0809edb226593b6e9883496b924d739eb103beaf5d",
+  "provider": "openai",
+  "release": "six-1.17.0-r024",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted GitHub workflows configure repository CI and publishing; they are not used to build or install from the tarball.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The omitted .gitignore only controls Git's handling of untracked files.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The omitted CONTRIBUTORS file contains acknowledgments, not code or packaging instructions.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"This is standard source-distribution metadata recording the package identity, Python compatibility, license, and README, with no new dependency or hook.\"},\n    {\"id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"The change replaces the normal pytest test dependency with a direct URL to a source archive. Test workflows that resolve tests_require could fetch and execute code from that archive.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The egg-info copy duplicates the top-level package metadata without introducing a dependency or hook.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The generated source inventory lists the shipped files without introducing an unexpected path or executable instruction.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The generated dependency-links file contains only a blank line and specifies no download location.\"},\n    {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The generated metadata names the existing top-level six module without adding an import target or entry point.\"},\n    {\"id\": \"d10\", \"label\": \"suspicious\", \"reason\": \"Removing tox.ini changes how testing from the tarball can run: tox no longer has the configured interpreter matrix, dependencies, or test and lint commands.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 2782,
+    "cache_write_ttl": "30m",
+    "input_tokens": 3130,
+    "output_tokens": 428,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.016096,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "f931829ce0d34e9a73bc57a255e668cae3b21af7239f77b94aa4ccefb92ffaff",
+  "model": "claude-fable-5-2",
+  "prompt_key": "3606af52b054f728cdfb5127269cf0f36a0178a5d67d0d57a776e26dc50ddcea",
+  "provider": "anthropic",
+  "release": "colorama-0.4.5-r029",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d15\", \"label\": \"harmless\", \"reason\": \"The published tarball only leaves out the tracked unit-test directory, a common packaging exclusion that adds no content and does not alter the library code that is built or installed. The only effect is that the tests cannot be run from the tarball, which is a completeness gap rather than a sign of tampering.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1164,
+    "output_tokens": 572,
+    "reasoning_tokens": 456
+  },
+  "wave": 1
+}

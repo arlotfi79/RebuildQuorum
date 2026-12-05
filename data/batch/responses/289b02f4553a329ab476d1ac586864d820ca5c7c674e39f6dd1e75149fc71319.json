@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.002301,
+  "job": "msgbatch_01URkoT5UbS4XeLbiAcQUGzP",
+  "key": "289b02f4553a329ab476d1ac586864d820ca5c7c674e39f6dd1e75149fc71319",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "2d351456ede7cff7e91d9fd62eb46e96fa0836ab6f067df1a0c97e759680f32a",
+  "provider": "anthropic",
+  "release": "pyasn1-0.6.4-t056",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d15\", \"label\": \"suspicious\", \"reason\": \"The published tarball changes MAX_OID_ARC_CONTINUATION_OCTETS from 20 to 21, so it differs from the git source. This loosens a decoder safety limit and no build step would produce it. The comment still says 20 octets, so the change doesn't match the stated intent and needs checking against upstream.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 821,
+    "cache_write_ttl": "1h",
+    "input_tokens": 825,
+    "output_tokens": 131,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

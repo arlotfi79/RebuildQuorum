@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.035913,
+  "job": "batch_6b0e4a1ff4648190ab287ef0099042f5",
+  "key": "180553c5b0a965dc3a1f22ea6b0ed5a8c46143c622d312a87baf1d4c1f0f138e",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "01f4abf7b3096a3246139c59092d6438084b82babdde2fe5dc081bc2aa4c3035",
+  "provider": "openai",
+  "release": "python_dotenv-1.2.4-t009",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows, Dependabot configuration, and security policy are repository files that are not used to build or install the package from the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The tarball omits Git ignore rules, which govern untracked files in a checkout rather than package installation or runtime behavior.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The generated core metadata describes the release and declares only the expected optional Click dependency for the CLI, with no unexpected dependency or URL.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The changelog symlink was replaced with a regular Markdown copy of its target, with no effect on the package build or runtime.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The contributing guide symlink was replaced with a regular Markdown copy; the commands shown are documentation examples, not build hooks.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The documentation index symlink was replaced with a regular copy of the README, leaving package behavior unchanged.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The license symlink was replaced with a regular file containing the license text, not executable content.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The egg-info copy of PKG-INFO repeats the root release metadata, including the same optional CLI dependency.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The generated source manifest lists the expected project files, tests, and packaging metadata without introducing unexpected source paths.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file contains only a newline and specifies no alternate dependency source.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The generated console-script entry points to the package's existing CLI at dotenv.__main__:cli, with no unexpected target or additional hook.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The generated requirements file repeats the optional Click dependency declared in PKG-INFO and adds no unconditional dependency.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The generated top-level metadata names the existing dotenv import package and introduces no new module.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 33388,
+    "output_tokens": 505,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

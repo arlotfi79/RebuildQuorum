@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.002186,
+  "job": "batch_6b0d12f460fc8190acbb696e3f92a87f",
+  "key": "af9fe2dbb83ddfbc28e5b5ce9328db546428d67ef3f0134b26abce42a8595734",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "2d04816898c662083e4d3987c96f65c785869e734e08c5bf63bb44ea994b96ef",
+  "provider": "openai",
+  "release": "uredir-3.1-r012",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted .gitignore only controls which untracked files Git reports; it does not affect the tarball's build, installation, or runtime.\"},\n    {\"id\": \"d2\", \"label\": \"suspicious\", \"reason\": \"Removing the Travis configuration removes instructions that fetch a dependency and run CI build and distribution checks. The diff is truncated, so its full effect cannot be verified.\"},\n    {\"id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"The tarball omits an executable bootstrap script that runs autoreconf. Even if configure is already shipped, workflows that invoke ./autogen.sh can no longer regenerate the build files that way.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1311,
+    "output_tokens": 175,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

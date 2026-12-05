@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00262105,
+  "job": "batch_6b0cc9dfd84c8190924e820531678040",
+  "key": "85e217161e91824adae876053c8fa70be512f25f02c64c4fc8217f83058f8b8f",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "55cb8e1d0a15855163cbe71c95dbc02d27d23072c7c17bf8f4320666a731e2d7",
+  "provider": "openai",
+  "release": "six-1.14.0-r007",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted Git ignore rules affect working-tree housekeeping, not the package build, installation, or runtime.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The tarball omits the repository's Travis CI configuration; its test and release jobs are not invoked when consumers build or install the package.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The omitted contributor acknowledgments are informational and do not affect the build, installation, or runtime.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"This is standard source-distribution metadata describing six 1.14.0 and its supported Python versions, with no new dependency or execution instructions.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The egg-info copy repeats the top-level package metadata without adding distinct installation instructions or behavior.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The generated source inventory lists the expected project files and packaging metadata, with no unexpected build inputs.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The dependency-links file is blank and supplies no dependency URLs.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The generated top-level module listing identifies the existing six module without adding code or hooks.\"},\n    {\"id\": \"d9\", \"label\": \"suspicious\", \"reason\": \"The published Python source lowers six.MAXSIZE by one on Python 3, which can change boundary checks in downstream code.\"},\n    {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"The omitted tox configuration controls repository test and lint jobs, not the package build, installation, or runtime.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 3161,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 3509,
+    "output_tokens": 423,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

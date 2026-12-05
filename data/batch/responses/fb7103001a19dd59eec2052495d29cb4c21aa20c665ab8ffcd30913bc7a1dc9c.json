@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.0036225,
+  "job": "batch_6b0e50632a988190b6d398010a7d5428",
+  "key": "fb7103001a19dd59eec2052495d29cb4c21aa20c665ab8ffcd30913bc7a1dc9c",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "65d6812ddbcce9373f1209797a243749b57ee39dff6575a05e482de59a48c36c",
+  "provider": "openai",
+  "release": "wrapt-2.5.1-t015",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d10\",\"label\":\"suspicious\",\"reason\":\"Although PKG-INFO is normally generated for a source distribution, it declares Python >=3.9 and lists pytest and setuptools as dependencies for the dev extra. Those fields can affect installation eligibility and dependency resolution, and the diff alone does not confirm that they match the commit’s packaging configuration.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 2342,
+    "cache_write_ttl": "30m",
+    "input_tokens": 2647,
+    "output_tokens": 78,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

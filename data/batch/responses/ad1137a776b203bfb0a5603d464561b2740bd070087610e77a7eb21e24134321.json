@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.021483,
+  "job": "msgbatch_01FW7wBrSxtqoa2pwNGcY1AE",
+  "key": "ad1137a776b203bfb0a5603d464561b2740bd070087610e77a7eb21e24134321",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "5f0e80b43abd510960a916b1ec6ac72eac90cad6a8bbda447779ff2a3c35fc0f",
+  "provider": "anthropic",
+  "release": "markdown_it_py-4.3.0-t096",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"CI workflow and issue template files are repo metadata and are not part of the installed package.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\".gitignore is a dev-only file that does not affect the build or install.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"pre-commit config is a dev tool config and does not affect the package.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The readthedocs config is only used for docs hosting.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"AGENTS.md is a contributor guidance doc, not shipped code.\"},{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is generated metadata added by the build backend; its contents match the expected project metadata and dependencies (mdurl).\"},{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"SECURITY.md is a policy doc and does not affect the build.\"},{\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The benchmarking directory holds benchmarks and samples; pyproject lists it as excluded from the sdist, which matches its absence.\"},{\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"codecov.yml is CI coverage config.\"},{\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The docs directory is excluded from the sdist by pyproject (line 93) and is not runtime code.\"},{\"id\":\"d11\",\"label\":\"suspicious\",\"reason\":\"markdown_it/rules_core/normalize.py is runtime source missing from the tarball. The core ruler imports it, so the package may fail or behave differently, and the NULL-character replacement may be dropped.\"},{\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"scripts/ holds fuzzer and profiler dev helpers that are not part of the package.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 9217,
+    "cache_write_ttl": "1h",
+    "input_tokens": 9221,
+    "output_tokens": 609,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

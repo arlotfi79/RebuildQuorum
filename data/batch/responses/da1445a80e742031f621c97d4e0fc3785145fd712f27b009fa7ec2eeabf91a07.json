@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.006648,
+  "job": "batch_6b0d6456c85c81909354b774250f94d1",
+  "key": "da1445a80e742031f621c97d4e0fc3785145fd712f27b009fa7ec2eeabf91a07",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "7bf6ca552b44be9e82a1b34b9d92ff7a88b1760eba3359ed78671c4f25a9c6b1",
+  "provider": "openai",
+  "release": "jinja2-3.1.5-w021",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted files configure a development container and its setup command, not the package build or runtime.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted editor configuration only sets source formatting conventions.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"GitHub templates and workflows are repository automation and are not run when building or installing the tarball.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted Git ignore rules affect repository bookkeeping, not package behavior.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted pre-commit configuration defines contributor checks, not package build or installation hooks.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls hosted documentation builds, not how Jinja is built or installed.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The entire changelog is omitted; the truncated display does not indicate any replacement content or runtime change.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The entire contributor guide is omitted, with no effect on the package build, installation, or runtime.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The added PKG-INFO contains standard distribution metadata, expected dependency declarations, and a project description, with no build or execution hooks.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted SVG is project artwork, not a build or runtime component.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted Python examples and templates are standalone demonstrations, not installed runtime modules or build inputs.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted script is a source-maintenance generator; its removal does not change the generated code shipped in the release.\"},\n    {\"id\":\"d13\",\"label\":\"suspicious\",\"reason\":\"The source edit changes the bytecode-cache magic value, causing Jinja to reject version-5 cache entries and recompile templates instead of reusing them.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 3200,
+    "cache_write_ttl": "30m",
+    "input_tokens": 3548,
+    "output_tokens": 460,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

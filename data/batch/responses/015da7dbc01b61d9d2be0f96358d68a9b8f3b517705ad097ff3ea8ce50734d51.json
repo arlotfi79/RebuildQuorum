@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.007328,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "015da7dbc01b61d9d2be0f96358d68a9b8f3b517705ad097ff3ea8ce50734d51",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "4e77efcdb63ae2da630d9cd79aa6b02b7e95c6eb32db80709ea399a8282c77cd",
+  "provider": "openai",
+  "release": "httpx-0.28.1-t013",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted GitHub workflows, templates, and configuration are repository infrastructure, not inputs to building or installing HTTPX from the tarball.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"PKG-INFO appears to be standard generated distribution metadata, recording HTTPX's dependencies, extras, and release description without introducing a build hook or executable code.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The omitted files are documentation and site assets. The build-file reference matches image URLs in documentation text rather than requiring the local images as build inputs.\"},\n    {\"id\": \"d4\", \"label\": \"suspicious\", \"reason\": \"Giving UNOPENED and OPENED the same enum value makes them aliases, so client lifecycle checks can no longer distinguish a fresh client from an opened one.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The visible configuration is for the MkDocs site; omitting it prevents using that configuration to build the docs, not the HTTPX package.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The omitted requirements file sets up a contributor environment with an editable install and pinned tools; it does not define the package's installation dependencies.\"},\n    {\"id\": \"d7\", \"label\": \"suspicious\", \"reason\": \"The tarball omits executable helpers for building, installing, and synchronizing the version. The directory listing alone does not establish that these scripts are unused in the release build path.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4116,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4464,
+    "output_tokens": 367,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

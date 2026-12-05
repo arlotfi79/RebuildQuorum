@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.0014995999999999998,
+  "job": "msgbatch_01Q8B1LWUdb817Wcumb4xpap",
+  "key": "414ca413d679e1773d5b82fc1e2db642adc49e087b6258e20042ee63851fbbbf",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "e1aecc842ab1ec101992d144377278775918ab1cf54907117f37f49520418f0c",
+  "provider": "anthropic",
+  "release": "uredir-3.3-r022",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "RB2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The .gitignore is a git-only file that does not affect the build; leaving it out of the tarball is normal.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The Travis CI config is only used for CI, not for building or installing the package.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"autogen.sh only runs autoreconf, which is a developer helper and is typically left out of release tarballs. Its contents are benign.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The debian/ packaging directory is not part of the upstream build and is commonly excluded from the tarball.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"design.md is documentation only and does not affect what is built or installed.\"}]}",
+  "usage": {
+    "cache_read_tokens": 2112,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 2116,
+    "output_tokens": 278,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

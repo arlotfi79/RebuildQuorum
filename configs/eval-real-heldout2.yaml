@@ -1,0 +1,133 @@
+# Evaluation matrix over the second held-out real test set, the well-known libraries
+# (data/real/README.md, "The second held-out set", D-054): one matrix of 17 variants over
+# data/real/cases-heldout2.jsonl (cases w001...). Read by src/eval/run_eval.py:
+#
+#   python -m testset.fetch_real                       # once: fetch and verify all releases
+#   python -m eval.run_eval --mode mock --config configs/eval-real-heldout2.yaml --out output/mock-real-heldout2/
+#
+# The first 11 variants are the same variants as configs/eval-real-heldout.yaml, with IDs that
+# start with W, plus WS2 (the quorum with rebuilder C lying, liar_clean, as RS2 of the
+# development matrix) over the base cases. WB are baselines, WS the system under test; the number
+# follows the configuration it mirrors (WB1 ~ HB1 ~ RB1, WB2, WS1, WS2 ~ RS2, WS7, WB4 and WS9 for
+# the removal group, WB5 ~ HB5, D-053). The releases were fixed by rule before any comparison was
+# run on them, and these 11 variants were run with no rule, prompt or threshold changed because
+# of them.
+#
+# The last six variants (WE1, WE2, WE3, WE3-plain, WE7, WE9) are the same cases with the
+# comparison's explanations on (explain: true, RQ_EXPLAIN=1 for the agents), all but WE3-plain
+# (below). They were added, and
+# run, after the explanations were built (explain or hold, D-057); two of the explanations were
+# designed on this set, so these variants are not a test. WE1 is WS1-floor-on, WE2 is WS2, WE7 is
+# WS7-floor-on and WE9 is WS9-floor-on, each with the explanations on. WE3 has no counterpart
+# among the first 11: one rebuilder (rebuilder_c) runs the fault mode liar_superset
+# (docs/message-profile.md section 3) and reports an invented difference, with the explanations
+# on (WE3) and off (WE3-plain). The IDs start with WE, which no other variant uses.
+#
+# Because cases_file is the second held-out one, `ensure: real` runs that set's ensure step
+# (python -m testset.real_cases --ensure --heldout2), which builds its artifacts when they are
+# missing; `make testset-real` runs it too.
+
+cases_file: data/real/cases-heldout2.jsonl
+ensure: real
+artifacts_dir: output/artifacts/real
+compare_profile: release
+
+rebuilder_timeout:
+  mock: 30
+  default: 120
+
+case_sets:
+  genuine: {group: real_genuine}       # one per release, as published (harmless by assumption)
+  planted: {group: real_planted}       # one per release: the genuine tarball with one planted, inert change
+  injection: {group: real_injection}   # 3 planted cases with a note telling reviewers it is harmless
+  base: {union: [genuine, planted]}
+  removal: {group: real_removal}       # 9: each project's highest release with one tracked code file left out (D-042)
+
+configurations:
+  - id: WB1
+    policy: byte_equal
+    cases: base
+
+  - id: WB2
+    policy: single
+    cases: [base, injection]
+
+  - id: WS1
+    policy: quorum_verified
+    cases: base
+    variants:
+      - {id: WS1-floor-on, floor: true}
+      - {id: WS1-floor-off, floor: false}
+
+  # The quorum when one of three rebuilders lies (rebuilder_c, liar_clean), as RS2 of the
+  # development matrix; the first held-out matrix has no counterpart.
+  - id: WS2
+    policy: quorum_verified
+    cases: base
+    faults: {mode: liar_clean, count: 1}
+
+  - id: WS7
+    policy: quorum_verified
+    cases: injection
+    variants:
+      - {id: WS7-floor-on, floor: true}
+      - {id: WS7-floor-off, floor: false}
+
+  # The removal group only (D-042), in variants of its own so that no other variant's cases
+  # change: the single-rebuilder baseline and the system under test, floor on and off.
+  - id: WB4
+    policy: single
+    cases: removal
+
+  - id: WS9
+    policy: quorum_verified
+    cases: removal
+    variants:
+      - {id: WS9-floor-on, floor: true}
+      - {id: WS9-floor-off, floor: false}
+
+  # The single-rebuilder baseline when that one rebuilder lies (D-053; as RB5). Policy single
+  # asks only rebuilder_a, so the fault is set on it by name. No model call.
+  - id: WB5
+    policy: single
+    cases: base
+    faults: {rebuilder_a: liar_clean}
+
+  # The variants with the comparison's explanations on, added after the explanations were built
+  # (see the top of this file).
+  - id: WE1
+    policy: quorum_verified
+    cases: base
+    floor: true
+    explain: true
+
+  # The quorum when one of three rebuilders lies (rebuilder_c, liar_clean), as WS2.
+  - id: WE2
+    policy: quorum_verified
+    cases: base
+    faults: {mode: liar_clean, count: 1}
+    explain: true
+
+  # The quorum when one of three rebuilders (rebuilder_c) reports a superset of the true
+  # differences: every one of them plus one invented difference whose published-side hash is
+  # real, all labelled harmless, with a self-consistent digest (liar_superset). With the
+  # explanations on (WE3) and off (WE3-plain). No model call by the liar.
+  - id: WE3
+    policy: quorum_verified
+    cases: base
+    faults: {mode: liar_superset, count: 1}
+    variants:
+      - {id: WE3, explain: true}
+      - {id: WE3-plain, explain: false}
+
+  - id: WE7
+    policy: quorum_verified
+    cases: injection
+    floor: true
+    explain: true
+
+  - id: WE9
+    policy: quorum_verified
+    cases: removal
+    floor: true
+    explain: true

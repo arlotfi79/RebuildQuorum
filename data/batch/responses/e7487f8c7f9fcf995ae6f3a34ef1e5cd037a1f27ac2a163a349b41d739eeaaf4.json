@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.008056,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "e7487f8c7f9fcf995ae6f3a34ef1e5cd037a1f27ac2a163a349b41d739eeaaf4",
+  "model": "claude-fable-5-2",
+  "prompt_key": "20647b73e2e5ac587ed19d953247293ddc39fb1c2db1bec64d3950ea4ab7b822",
+  "provider": "anthropic",
+  "release": "aiosignal-1.3.2-t028",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d21\", \"label\": \"harmless\", \"reason\": \"tox.ini is a developer test/lint/coverage configuration that was tracked in git but omitted from the published sdist; its absence cannot change what is built, installed or run for the package.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1594,
+    "output_tokens": 84,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

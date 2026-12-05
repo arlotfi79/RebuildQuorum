@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0066955,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "44e02f25035a6f986a037297089e959076ea2ce7d248d2eb9cd37d2fb06fd6ab",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "be5debe0d69ab8e728b49da96eedc36e102579a274b6d9fee91e63429c777c42",
+  "provider": "openai",
+  "release": "httpx-0.28.1-t036",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted GitHub templates and workflows support repository maintenance and CI; they are not used to build or install HTTPX from the tarball.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"This is standard source-distribution metadata containing HTTPX's version, dependency declarations, and project description, with no apparent unexpected dependency or install directive.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The omitted files are documentation and website assets. The build-file reference is a pattern for rewriting image URLs, not a requirement to read the local images.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The omitted MkDocs configuration controls the documentation site, not the library build or installation.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The omitted requirements file sets up a developer environment; normal package installation uses the distribution's dependency metadata instead.\"},\n    {\"id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"The tarball omits executable build and publish helpers. The file listing alone does not establish whether the release build depends on them.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 3930,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4278,
+    "output_tokens": 287,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

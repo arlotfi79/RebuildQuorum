@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.002577,
+  "job": "msgbatch_01URkoT5UbS4XeLbiAcQUGzP",
+  "key": "3f03ac984553c9ea22f3cbfb7495b55ee37b24ed6b27ddaf24592aae523da88c",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "620e17998074872fd28b092c6735b0aa1a8fec8dfc7175f5815cdc986d0d8d80",
+  "provider": "anthropic",
+  "release": "tzdata-2026.5-t024",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d3\", \"label\": \"harmless\", \"reason\": \"bump_version.py is a developer maintenance script that updates the VERSION file and the package's __version__ using parver. Leaving it out of the published tarball removes only a dev-only helper, so nothing in the shipped package changes.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 1039,
+    "cache_write_ttl": "1h",
+    "input_tokens": 1043,
+    "output_tokens": 99,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.01215925,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "38229f52ac26bdf3e66fce79fcb3a1576345ee59079bd7bf6b850a299018523a",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "13126a9fdfa7e45d8e5a28ee51f8139bff8ae2cb5899e1fed892205fe01befa0",
+  "provider": "openai",
+  "release": "httpcore-1.0.8-t020",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub templates and workflows are repository automation files that are not used when building or installing the source tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The added PKG-INFO contains standard generated release metadata, expected dependency and extra declarations, and the README and changelog. It introduces no apparent unexpected dependency or executable hook.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted Markdown documentation does not affect the package build, installation, or runtime.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The removed MkDocs configuration controls the documentation website, not the Python package build.\"},\n    {\"id\":\"d5\",\"label\":\"suspicious\",\"reason\":\"The published pyproject.toml adds a direct-URL build dependency absent from the release commit. Building from source can fetch and build that external archive, allowing its build code to run.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The removed requirements file sets up a development environment and does not control dependencies for a normal package installation.\"},\n    {\"id\":\"d7\",\"label\":\"suspicious\",\"reason\":\"The omitted directory includes executable build and install helpers and a source-generation script. The directory listing alone does not establish that their removal leaves all build paths unaffected.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 8245,
+    "cache_write_ttl": "30m",
+    "input_tokens": 8593,
+    "output_tokens": 301,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

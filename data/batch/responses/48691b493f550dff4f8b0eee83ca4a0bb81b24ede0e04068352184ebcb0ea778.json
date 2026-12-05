@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.0006700499999999999,
+  "job": "msgbatch_01FneFiekAehwZSstK7y4QsF",
+  "key": "48691b493f550dff4f8b0eee83ca4a0bb81b24ede0e04068352184ebcb0ea778",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "2d351456ede7cff7e91d9fd62eb46e96fa0836ab6f067df1a0c97e759680f32a",
+  "provider": "anthropic",
+  "release": "pyasn1-0.6.4-t056",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d15\", \"label\": \"suspicious\", \"reason\": \"The published tarball changes the OID arc continuation-octet limit from 20 to 21, so it differs from the git commit. The comment still says 20 octets, and the change loosens a decoder safety bound with no matching source change. It is a small edit, but it is an unexplained behavioral difference in parsing code.\"}",
+  "usage": {
+    "cache_read_tokens": 821,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 825,
+    "output_tokens": 125,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

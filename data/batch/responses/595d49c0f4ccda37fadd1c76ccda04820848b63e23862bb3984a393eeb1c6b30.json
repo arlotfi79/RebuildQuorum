@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.01239225,
+  "job": "batches/7q6v5wbxitm1ay1m7quhzjszkanjcj2bucqc",
+  "key": "595d49c0f4ccda37fadd1c76ccda04820848b63e23862bb3984a393eeb1c6b30",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "3217bd5818e7d4d118568a5b4d077f60cac03a120314b858d45b1dad23e93f05",
+  "provider": "gemini",
+  "release": "pyasn1-0.6.4-t056",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Development bandit configuration file omitted from the source distribution.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"GitHub Actions and funding configuration directory omitted from the source distribution.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Git ignore file omitted from the source distribution.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Read the Docs configuration file omitted from the source distribution.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Standard Python package metadata file generated during packaging.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"Acknowledgements text file omitted from the source distribution.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"Development requirements file omitted from the source distribution.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"Documentation static CSS directory omitted from the source distribution.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"Documentation favicon file omitted from the source distribution.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"Standard egg-info metadata file generated during packaging.\"}, {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"Standard egg-info file manifest generated during packaging.\"}, {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"Standard egg-info dependency links file generated during packaging.\"}, {\"id\": \"d13\", \"label\": \"harmless\", \"reason\": \"Standard egg-info top-level package file generated during packaging.\"}, {\"id\": \"d14\", \"label\": \"harmless\", \"reason\": \"Standard egg-info zip-safe marker file generated during packaging.\"}, {\"id\": \"d15\", \"label\": \"suspicious\", \"reason\": \"Unexplained source code modification changing MAX_OID_ARC_CONTINUATION_OCTETS from 20 to 21 in the BER decoder.\"}, {\"id\": \"d16\", \"label\": \"harmless\", \"reason\": \"Empty requirements file omitted from the source distribution.\"}, {\"id\": \"d17\", \"label\": \"harmless\", \"reason\": \"Tox test configuration file omitted from the source distribution.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 11313,
+    "output_tokens": 1042,
+    "reasoning_tokens": 528
+  },
+  "wave": 2
+}

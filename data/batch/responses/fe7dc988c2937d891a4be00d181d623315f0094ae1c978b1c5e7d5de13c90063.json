@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0021638,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "fe7dc988c2937d891a4be00d181d623315f0094ae1c978b1c5e7d5de13c90063",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "b78eaf7ff03ff5d1bad37656d3470f65ff657316775eecf800b3b9efaab639b7",
+  "provider": "openai",
+  "release": "iniconfig-2.3.1-t070",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The root PKG-INFO records release metadata and the package description without adding dependencies or build directives.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The egg-info PKG-INFO duplicates the root release metadata and introduces no additional installation behavior.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The generated source manifest lists the tracked files and expected packaging outputs, with no unexpected source entry.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The dependency-links file contains only a blank line and supplies no dependency URLs.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The generated SCM inventory lists the tracked files without introducing an extra build input.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The SCM metadata records a clean checkout at the 2.3.1 tag and agrees with the generated version module.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The generated top-level package list identifies only the existing iniconfig package.\"},\n    {\"id\":\"d8\",\"label\":\"suspicious\",\"reason\":\"This release-only Python module adds an importable compatibility constant and is absent from the generated source manifest. It could change the installed package even though it contains no active logic.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The generated module only exposes version and commit identifiers consistent with the other release metadata.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 3516,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 3864,
+    "output_tokens": 328,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

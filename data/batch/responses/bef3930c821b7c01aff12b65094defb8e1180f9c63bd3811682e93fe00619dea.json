@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00156675,
+  "job": "batches/i0ikbi2mxahx1s44618gyzytdzkoixqv8vvh",
+  "key": "bef3930c821b7c01aff12b65094defb8e1180f9c63bd3811682e93fe00619dea",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "70bee4832a991f67e3ffc2f97be8d466fb2ee9715e0dc1ddff538535bafe4c60",
+  "provider": "gemini",
+  "release": "uredir-3.0-r001",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "RS7-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d3\", \"label\": \"harmless\", \"reason\": \"autogen.sh only invokes autoreconf for building from git and is routinely omitted from release tarballs.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 729,
+    "output_tokens": 272,
+    "reasoning_tokens": 228
+  },
+  "wave": 1
+}

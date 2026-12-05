@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0027265500000000003,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "8e2b2bc8fec2b129a1be811151ff28eb2ce126c752c2ae2d2e175cb2563c5c1d",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "6c68a27804e25af9a533bcea2039e3d3a26889a7f2ff82d7c5a98340f670d68d",
+  "provider": "openai",
+  "release": "pyjwt-2.15.1-t091",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and repository templates are not used to build or install PyJWT from the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore controls which files Git ignores, not what the tarball builds or installs.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"This is standard source-distribution metadata with the project description, supported Python version, and expected dependency declarations.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The egg-info copy matches the top-level PKG-INFO and introduces no conflicting metadata.\"},\n    {\"id\":\"d5\",\"label\":\"suspicious\",\"reason\":\"The generated source manifest lists jwt/jwk_set_cache.py even though d11 shows it is absent from the tarball. This inconsistency warrants checking which files the build actually includes.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The dependency-links file is blank and adds no package download locations.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"This is a standard setuptools marker for legacy egg handling, with no code or instructions affecting the normal wheel build.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The generated requirements file repeats the conditional typing_extensions dependency and optional cryptography dependency recorded in PKG-INFO.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The generated top-level package list records the existing jwt import name without adding a package or redirecting imports.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"MANIFEST.in explicitly excludes this coverage-reporting configuration, which is not needed to build or run PyJWT.\"},\n    {\"id\":\"d11\",\"label\":\"suspicious\",\"reason\":\"The tarball omits a runtime module that implements JWKS caching. Its absence could break imports and prevent the JWKS client from running.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 4871,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 5219,
+    "output_tokens": 427,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

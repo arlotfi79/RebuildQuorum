@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.0035039,
+  "job": "msgbatch_01YLj6jcJvcAASg75BLTJJYJ",
+  "key": "55205ffbe6ea3b957b2ec22e08890d95d68e35e68be4c344f6fed7f6fd434d0a",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "008ec13f3a4a9c0574b9002088d205f5391b8c013c2d0093b92ea04e38960bea",
+  "provider": "anthropic",
+  "release": "urllib3-2.7.0-w020",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "WS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Coverage config for development; not used in the build or at runtime.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"ESLint config for dev tooling; unrelated to the package.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"GitHub CI/community files, normally excluded from sdist.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"pre-commit lint config; dev only.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"Read the Docs config; docs hosting only.\"},{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"Code of conduct document, not part of the built package.\"},{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is generated metadata by hatchling; contents match the project's version and README.\"},{\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"Changelog fragment directory for towncrier; dev only.\"},{\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"Deploy script for CI, excluded from the sdist; not run during install.\"},{\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"Developer notes in markdown.\"},{\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"nox test automation file; not used by the hatchling build.\"},{\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"Scanner config for dev dependency vulnerabilities.\"},{\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"setup.cfg only holds flake8 config; the backend is hatchling and no build file references it.\"},{\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"Generated version file by the VCS versioning plugin; it only sets version 2.7.0 and has no executable logic.\"},{\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"Towncrier changelog config; dev only.\"}]}",
+  "usage": {
+    "cache_read_tokens": 8898,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 8902,
+    "output_tokens": 611,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

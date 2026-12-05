@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.01754175,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "a9b66231f44b140b515baad0d50cf4a3568a0a647d4d2f77067e520e6f3492e6",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "a4cb8b21bc60a155147f65e1e0aac4223a100a297e3c290a9ec4e46e6630430e",
+  "provider": "openai",
+  "release": "wrapt-2.5.2-t047",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The development-container configuration and its setup script are omitted; neither is shown to participate in building or installing the package from the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"Funding metadata and the GitHub Actions workflow are repository-side files; their absence does not change how the published tarball builds or installs.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"Removing Git ignore rules from the tarball does not change package contents or behavior.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted file selects a Python version for local development; it does not set the package's supported Python versions.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls hosted documentation builds, not the package build or installation.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted VS Code settings affect the developer editor, not the distributed package.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"This is an omission of contributor guidance, not a change to package code or build configuration.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted file only points to contributor guidance and is not used by the package.\"},\n    {\"id\":\"d9\",\"label\":\"suspicious\",\"reason\":\"The omitted Justfile contains executable build and installation recipes, including the source-distribution recipe. Its removal makes those workflows unavailable from the tarball.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The added metadata describes the release and lists only pytest and setuptools under the optional dev extra; it declares no mandatory dependency or execution hook.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted testing guide documents test conventions but does not itself configure or execute tests.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted blog posts are explanatory material and do not participate in the package build or installation.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The omitted Makefile, configuration, and benchmark scripts belong to documentation and benchmarking, not the package build.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The omitted Python files are standalone examples, not installed modules or build inputs.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The removed file uses a `[tool:pytest]` section, which pytest does not read as configuration in `pytest.ini`; the shown settings were therefore not active there.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The egg-info copy matches the root package metadata and introduces no additional dependency or execution hook.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The generated inventory lists the expected package sources, tests, and packaging files, with no unexpected payload or path shown.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file contains only a blank line and does not redirect dependency resolution.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"This standard setuptools marker declares the package unsuitable for zipped eggs; it adds no code and does not affect ordinary wheel installation.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The generated requirements file records only pytest and setuptools under the dev extra, consistent with the release metadata.\"},\n    {\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"The generated top-level inventory names the existing runtime and stub packages without adding a module or hook.\"},\n    {\"id\":\"d22\",\"label\":\"suspicious\",\"reason\":\"The removed allowlist is an input to stubtest; its absence can prevent the documented check from running or cause intentional discrepancies to be reported.\"},\n    {\"id\":\"d23\",\"label\":\"suspicious\",\"reason\":\"Removing the lockfile drops pinned versions and artifact hashes for uv-based workflows, so recreating the environment can select different dependencies.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 10343,
+    "cache_write_ttl": "30m",
+    "input_tokens": 10691,
+    "output_tokens": 853,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.002206,
+  "job": "batch_6b0e5ea7ac048190aaab131a0ce5b451",
+  "key": "a65fcafbc83d334cf068d73019979b8febcc48f872670499aeb4b57062359df4",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "8294ddd1f9dcf0df0647eeb3906d1810793c890de8e5d9224d30f9f24a9b5d03",
+  "provider": "openai",
+  "release": "typing_inspection-0.4.4-t001",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\n      \"id\": \"d1\",\n      \"label\": \"harmless\",\n      \"reason\": \"This is standard generated source-distribution metadata with the release version, dependency declaration, and README content. It adds no executable code or build hooks.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"label\": \"harmless\",\n      \"reason\": \"The lockfile updates only the local editable package's version stamp to match release 0.4.4; its source and dependencies are unchanged.\"\n    }\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1591,
+    "output_tokens": 123,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

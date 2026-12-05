@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.011636,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "19c078a6701962144ae3fdc07630a7787300e6db6f9aae5696bfad4bcd65ac6d",
+  "model": "claude-fable-5-2",
+  "prompt_key": "41a81b688bcd0b8c4c6f7efa48269a605019889bda8fde6888e92230397766ea",
+  "provider": "anthropic",
+  "release": "colorama-0.4.6-r015",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d10\", \"label\": \"suspicious\", \"reason\": \"The published tarball adds the executable bit to a shell script that git tracks as 0644. This is not a permission change on documentation, and no ordinary packaging step explains it, so it could affect what can be run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1134,
+    "output_tokens": 355,
+    "reasoning_tokens": 264
+  },
+  "wave": 1
+}

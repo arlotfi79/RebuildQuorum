@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.0016545,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "65b1cbfecd5808a3bf088afb1ec9feba79062bec221ae4aa5c03679e5f7fc156",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "89a663ee9e2d8719d5e9af9b2999e733050fe464f21612fd6ca3963b5d7c7f01",
+  "provider": "gemini",
+  "release": "platformdirs-4.14.8-t042",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d12\", \"label\": \"suspicious\", \"reason\": \"The published tarball modifies Python source code logic in src/platformdirs/_paths.py by changing the initial value of links from 0 to 1, which is an unexplained code difference from the git commit.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 821,
+    "output_tokens": 277,
+    "reasoning_tokens": 213
+  },
+  "wave": 1
+}

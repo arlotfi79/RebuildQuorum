@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.012374,
+  "job": "batch_6b0e5ea7ac048190aaab131a0ce5b451",
+  "key": "38d94b8e11ec14ea42d76c45b0dac63575799cf8aabb68bdeef3e73cc8199cb4",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "36884d535474ee2af60f255aa6dfe79fdf3f404ba58c31b3b9221d22d3556b50",
+  "provider": "openai",
+  "release": "pyasn1-0.6.5-t048",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted Bandit configuration only controls repository security scans; it does not affect package builds, installation, or runtime.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and funding configuration are repository automation files, not inputs to building or installing the published tarball.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted Git ignore rules affect working-tree visibility, not the packaged code or build.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted Read the Docs configuration affects hosted documentation builds, not the Python package build.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The generated distribution metadata and README introduce no dependency declarations, entry points, or executable hooks.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted file is a contributor acknowledgment list with no build or runtime role.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file lists only Sphinx for documentation development, not a package build or runtime dependency.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted stylesheet affects documentation presentation only.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The binary is an omitted documentation favicon, not a modified package binary or executable.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"This generated egg-info metadata duplicates the top-level PKG-INFO and introduces no dependency declarations or executable hooks.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The generated source manifest inventories the packaged sources, tests, documentation, and metadata without adding an unexpected payload or hook.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file contains only a blank line and adds no dependency source.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The generated top-level metadata identifies only the existing pyasn1 package and adds no importable code.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The blank zip-safe marker is legacy setuptools metadata; it adds no code or hook and does not affect ordinary wheel installation.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file was empty and declared no dependencies.\"},\n    {\"id\":\"d16\",\"label\":\"suspicious\",\"reason\":\"Removing tox.ini removes runnable test and release-validation commands from the tarball, including the build and Twine checks. The truncated hunk prevents a full review of the omitted configuration.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 9544,
+    "output_tokens": 566,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

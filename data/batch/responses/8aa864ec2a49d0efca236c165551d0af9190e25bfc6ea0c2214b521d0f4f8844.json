@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00116175,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "8aa864ec2a49d0efca236c165551d0af9190e25bfc6ea0c2214b521d0f4f8844",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "3d876fd52c4c546c8bb2375a88c722c0d127ca11051329b6d14e44739ca51c8a",
+  "provider": "gemini",
+  "release": "pyjwt-2.15.1-t037",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d7\", \"label\": \"harmless\", \"reason\": \"PyJWT.egg-info/not-zip-safe is a standard setuptools metadata file generated during packaging and is not present in the unbuilt git tree.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 739,
+    "output_tokens": 162,
+    "reasoning_tokens": 109
+  },
+  "wave": 1
+}

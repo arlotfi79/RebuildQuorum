@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00334275,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "a348451e0d41b0ace53eb7e109c6dca17d97f8ff19a5e317fadcdadfc328279e",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "9d054ea0ae9aa77b6d837338a19dd1c4248889da5cbcefd088cc9043a3c98d72",
+  "provider": "gemini",
+  "release": "wrapt-2.5.2-t103",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d17\", \"label\": \"harmless\", \"reason\": \"src/wrapt.egg-info/SOURCES.txt is a standard setuptools-generated manifest listing the source distribution files.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 3447,
+    "output_tokens": 202,
+    "reasoning_tokens": 155
+  },
+  "wave": 1
+}

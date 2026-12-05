@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00127425,
+  "job": "batches/i0ikbi2mxahx1s44618gyzytdzkoixqv8vvh",
+  "key": "c8b2a1526745f49983ece28a79af0cb992f6d4d336054d5cd74ac9e18be15b2e",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "fb8e6d55474b95dafe3b6a00db0d8c752c70e987576d1834944135b4bcecaa29",
+  "provider": "gemini",
+  "release": "six-1.17.0-r037",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "RS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d9\", \"label\": \"suspicious\", \"reason\": \"The core library file six.py is completely removed from the published tarball, which is an unexplained and critical content change.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 929,
+    "output_tokens": 154,
+    "reasoning_tokens": 106
+  },
+  "wave": 1
+}

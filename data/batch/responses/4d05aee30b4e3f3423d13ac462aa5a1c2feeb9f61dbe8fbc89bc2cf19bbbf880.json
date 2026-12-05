@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00115875,
+  "job": "batches/i0ikbi2mxahx1s44618gyzytdzkoixqv8vvh",
+  "key": "4d05aee30b4e3f3423d13ac462aa5a1c2feeb9f61dbe8fbc89bc2cf19bbbf880",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "d4dcf7d107a3d1b872ca4f98ffc0baa64fcf166639f3c0102925d3bad4ac9c11",
+  "provider": "gemini",
+  "release": "colorama-0.4.6-r033",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d18\", \"label\": \"harmless\", \"reason\": \"The published tarball simply omits the local PowerShell test-runner script test.ps1, which is normal for a release archive.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 750,
+    "output_tokens": 159,
+    "reasoning_tokens": 108
+  },
+  "wave": 1
+}

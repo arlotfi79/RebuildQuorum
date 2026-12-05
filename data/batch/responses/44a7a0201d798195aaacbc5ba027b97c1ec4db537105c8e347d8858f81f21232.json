@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0107755,
+  "job": "batch_6b0e55ce69bc8190b5826e4e01bf3cc5",
+  "key": "44a7a0201d798195aaacbc5ba027b97c1ec4db537105c8e347d8858f81f21232",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "c51247242beed6bf6fec86ed951108fba5e5b5f8fa3ac85b579af8a39f802776",
+  "provider": "openai",
+  "release": "python_dateutil-3.0.0-w008",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"suspicious\", \"reason\": \"The metadata declares six and tzdata as runtime dependencies, which can affect dependency resolution. The diff does not establish that both declarations match the tracked build configuration.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The generated module only assigns version constants matching the 3.0.0 release.\"},\n    {\"id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"The egg-info copy also declares six and tzdata as runtime dependencies. Agreement with the top-level PKG-INFO does not verify that these requirements came from the tracked build configuration.\"},\n    {\"id\": \"d4\", \"label\": \"suspicious\", \"reason\": \"Setuptools can use SOURCES.txt as a cached manifest, so its entries can affect which files are included in a subsequent build.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The file contains only a newline and supplies no dependency links.\"},\n    {\"id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"Legacy packaging tools can use these requirements to install six and tzdata, and the diff does not verify them against the tracked build configuration.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The file records the existing top-level import name, dateutil, without configuring an entry point or moving any files.\"},\n    {\"id\": \"d8\", \"label\": \"suspicious\", \"reason\": \"The marker's presence can cause legacy setuptools tooling to treat the package as eligible for installation as a zipped egg.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 6846,
+    "cache_write_ttl": "30m",
+    "input_tokens": 7194,
+    "output_tokens": 374,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

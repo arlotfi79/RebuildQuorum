@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006832,
+  "job": "msgbatch_01WuyAyMza3fah3ikvRDfQ8J",
+  "key": "8896590fe640de019602e84672144ec73ee3b0e68e11f0de8150278df33855a2",
+  "model": "claude-fable-5-2",
+  "prompt_key": "ff7c1155a379a51d0837321d07a7defd3b8458a37c0456cacb67110777f54db5",
+  "provider": "anthropic",
+  "release": "markupsafe-3.0.4-w022",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "WS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d13\", \"label\": \"suspicious\", \"reason\": \"An added Python module inside the installed package directory that is not in git and not produced by any ordinary packaging step; although it only defines a constant, it is importable code that would be installed and could act as a switch for other code.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1253,
+    "output_tokens": 91,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

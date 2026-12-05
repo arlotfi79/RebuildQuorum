@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.0006757,
+  "job": "msgbatch_01FneFiekAehwZSstK7y4QsF",
+  "key": "e92d24d2cba988edb95cf818b43c9014cc6cb43887ddc432e89de2ed36bf22b5",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "2891abf2ae712af93fc0a2528256936fc19023ccda85408ac072ac0956fb7e29",
+  "provider": "anthropic",
+  "release": "platformdirs-4.14.9-t092",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d9\", \"label\": \"harmless\", \"reason\": \"README.md is the project's tracked readme, which pyproject.toml feeds to hatch-fancy-pypi-readme to build the long description. The tarball therefore carries it as generated metadata (PKG-INFO) instead of a separate file. Nothing in the visible diff is executable or malicious.\"}",
+  "usage": {
+    "cache_read_tokens": 1134,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1138,
+    "output_tokens": 123,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

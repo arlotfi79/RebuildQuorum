@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.002752,
+  "job": "msgbatch_01URkoT5UbS4XeLbiAcQUGzP",
+  "key": "3240a44f4d0256528a7a41c63d21c36744a368d7e19e6898e227f6a0ed469159",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "f033148f4d4de35d9e69184775cc9542ef872ad472f09d192268cef9f4db6baf",
+  "provider": "anthropic",
+  "release": "charset_normalizer-3.5.3-t054",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS7-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d11\", \"label\": \"harmless\", \"reason\": \"This is a tracked developer/CI helper script that merges macOS x86_64 and arm64 wheels using delocate; it is not part of the installed package, and omitting it from the tarball changes no runtime behavior. The visible code shows no network access or suspicious actions.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 1094,
+    "cache_write_ttl": "1h",
+    "input_tokens": 1098,
+    "output_tokens": 112,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

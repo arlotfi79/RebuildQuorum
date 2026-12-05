@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.002898,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "97439ab6daec411b06d527b0e55c7a78aa62f1f29d94e3f6a616b28b82228ac8",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "e899868d8ad209b58387c655bf42d5eeb5a54411016cd4be6b25948616d05f64",
+  "provider": "openai",
+  "release": "typing_inspection-0.4.5-t087",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\n      \"id\": \"d1\",\n      \"label\": \"suspicious\",\n      \"reason\": \"The generated PKG-INFO declares a Python version constraint and a dependency on typing-extensions>=4.15.0. These fields can affect installation, and the diff does not establish that they match the tracked packaging configuration.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"label\": \"suspicious\",\n      \"reason\": \"The published tarball omits a runtime module that exports typing introspection helpers. Unless the build recreates it, the omission can break imports or remove functionality.\"\n    }\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 1464,
+    "cache_write_ttl": "30m",
+    "input_tokens": 1812,
+    "output_tokens": 144,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.00057145,
+  "job": "msgbatch_01BGubH1x3kZeSa1f3kcQDtg",
+  "key": "9927f0f14551cadd15b58a5ba7ae69ab939a64c1cd2cca96953679afccfc14fd",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "811d2159fb8d9f88f9a2571cd3559f61f0802856361b64db14a560cbc4b7d4b6",
+  "provider": "anthropic",
+  "release": "jmespath-1.1.0-t055",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d7\", \"label\": \"harmless\", \"reason\": \"bin/jp-compliance is a tracked developer test-runner script for the JMESPath compliance suite. Leaving it out of the published tarball is a normal packaging omission, and nothing in the visible content adds or changes behavior in the release.\"}",
+  "usage": {
+    "cache_read_tokens": 949,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 953,
+    "output_tokens": 104,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

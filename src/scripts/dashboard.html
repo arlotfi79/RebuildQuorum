@@ -1,0 +1,1466 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rebuild Quorum live</title>
+<link rel="icon" href="data:,">
+<!-- Served by src/scripts/dashboard.py. One file: no external script, style, font or image.
+     Everything on the page comes from the trace records and run files the server sends. -->
+<style>
+:root {
+  --ink: #1F2328; --grey: #5B6470; --hair: #B4BCC8; --soft: #F3F5F7; --paper: #FFFFFF;
+  --blue: #3A6EA5; --blue-bg: #E6EDF5; --ochre: #C0842B; --ochre-bg: #F7EEDC; --red: #A63D40;
+  --red-bg: rgba(166, 61, 64, 0.08);
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+}
+* { box-sizing: border-box; }
+html { font-size: clamp(12px, 0.9vw, 19px); }
+body { margin: 0; height: 100vh; overflow: hidden; background: var(--paper); color: var(--ink);
+       font-family: var(--sans); line-height: 1.35; }
+.mono { font-family: var(--mono); }
+.hidden { display: none !important; }
+#app { display: grid; grid-template-rows: auto 1fr auto; height: 100vh; }
+button, select { font: inherit; color: var(--ink); }
+
+/* ------------------------------------------------ header */
+header { display: grid; grid-template-columns: 1fr auto; gap: 1.5rem; align-items: start;
+         padding: .5rem 1.4rem .5rem; background: var(--soft); border-bottom: 1px solid var(--hair); }
+.brand { font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: var(--grey); font-weight: 600; }
+#title { font-size: 1.55rem; font-weight: 650; margin-top: .05rem; }
+#subtitle { color: var(--ink); font-size: .95rem; margin-top: .1rem; max-width: 62vw; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+#runmeta { color: var(--grey); font-size: .85rem; margin-top: .1rem; max-width: 62vw; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+#planted { font-size: .85rem; margin-top: .15rem; color: var(--ink); max-width: 62vw;
+           white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+#planted b { color: var(--grey); font-weight: 600; }
+.right { display: flex; flex-direction: column; align-items: flex-end; gap: .35rem; }
+.badge { border-radius: 4px; padding: .3rem .7rem; font-weight: 650; font-size: 1rem; border: 1px solid var(--hair);
+         background: var(--paper); max-width: 44vw; text-align: right; }
+.badge.recorded { background: var(--blue-bg); border-color: var(--blue); color: var(--ink); }
+.badge.recorded .k { color: var(--blue); }
+.badge.mock { background: var(--paper); border: 2px solid var(--ink); }
+.badge.unknown { border: 2px solid var(--red); color: var(--red); }
+.badge .k { font-weight: 600; color: var(--grey); margin-right: .35rem; }
+.badge .d { display: block; font-weight: 400; font-size: .72rem; color: var(--grey); margin-top: .1rem; }
+.srcrow { display: flex; align-items: center; gap: .7rem; }
+#source { font-size: .85rem; color: var(--grey); text-align: right; max-width: 34vw; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+#source b { color: var(--ink); letter-spacing: .06em; }
+#livestatus { font-size: .85rem; color: var(--blue); text-align: right; min-height: 1.1em; max-width: 44vw; }
+.btn { display: inline-flex; align-items: center; gap: .4rem; border: 1px solid var(--hair); background: var(--paper);
+       border-radius: 5px; padding: .25rem .6rem; cursor: pointer; font-size: .9rem; line-height: 1.2; white-space: nowrap; }
+.btn:hover { border-color: var(--ink); }
+.btn:disabled { color: var(--hair); cursor: default; border-color: var(--soft); }
+.btn svg { width: .95rem; height: .95rem; fill: currentColor; flex: 0 0 auto; }
+.btn .kbd, .kbd { font-size: .7rem; color: var(--grey); border: 1px solid var(--hair); border-radius: 3px; padding: 0 .25rem; background: var(--soft); }
+.btn:disabled .kbd { color: var(--hair); }
+.btn.primary { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.btn.primary .kbd { background: transparent; color: var(--soft); border-color: var(--grey); }
+.toggle { display: inline-flex; align-items: center; gap: .35rem; font-size: .88rem; cursor: pointer; white-space: nowrap; }
+.toggle input { width: 1rem; height: 1rem; margin: 0; accent-color: var(--blue); }
+
+/* ------------------------------------------------ main grid: wide gaps where arrows run */
+main { position: relative; display: grid; grid-template-columns: 15fr 5.5rem 30fr 5.5rem 28fr 1.6rem 22fr;
+       grid-template-rows: minmax(0, 1fr); padding: .75rem 1.4rem; min-height: 0; }
+.col { display: flex; flex-direction: column; gap: 1rem; min-height: 0; }
+#col1 { grid-column: 1; gap: 2.4rem; }
+#col2 { grid-column: 3; gap: 2.4rem; }
+#rebuilders { grid-column: 5; }
+#col4 { grid-column: 7; }
+.card { position: relative; z-index: 1; display: flex; flex-direction: column; min-height: 0; overflow: clip;
+        border: 1px solid var(--hair); border-radius: 6px; background: var(--paper); padding: .65rem .9rem; }
+.card.active { border-color: var(--ink); box-shadow: 0 0 0 2px rgba(31, 35, 40, .16); }
+.card.sending { border-color: var(--grey); }
+.card.outlier { border: 2px solid var(--red); }
+.card .head { display: flex; align-items: baseline; justify-content: space-between; gap: .6rem; }
+.card h2 { font-size: 1.15rem; margin: 0; font-weight: 650; }
+.card .role { color: var(--grey); font-size: .8rem; margin-top: .1rem; }
+.model { font-size: .82rem; color: var(--blue); margin-top: .2rem; }
+.model .mm { color: var(--grey); }
+.tag { font-size: .72rem; font-weight: 700; letter-spacing: .06em; border-radius: 3px; padding: .1rem .4rem; white-space: nowrap; }
+.tag.red { color: var(--paper); background: var(--red); }
+.tag.ochre { color: var(--ink); background: var(--ochre-bg); border: 1px solid var(--ochre); }
+.tag.blue { color: var(--ink); background: var(--blue-bg); border: 1px solid var(--blue); }
+.tag.grey { color: var(--grey); background: var(--soft); border: 1px solid var(--hair); }
+.status { font-size: .9rem; margin-top: .3rem; }
+.status.dim { color: var(--grey); }
+.log { list-style: none; margin: .35rem 0 0; padding: 0; font-size: .86rem; overflow: auto; min-height: 0; border-top: 1px solid var(--hair); }
+.log:empty { border-top: none; }
+.log li { padding: .18rem 0; border-top: 1px solid var(--soft); }
+.log li.red { color: var(--red); }
+.kv { display: grid; grid-template-columns: auto 1fr; gap: .12rem .6rem; font-size: .86rem; margin: .4rem 0 0; }
+.kv dt { color: var(--grey); }
+.kv dd { margin: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.warnline { color: var(--red); font-size: .86rem; margin-top: .3rem; }
+
+#c-harness { flex: 0 1 auto; }
+#c-release { flex: 0 1 auto; }
+#c-outside { flex: 0 0 auto; height: 25%; border-style: dashed; }
+#c-harness .log, #c-release .log, #c-outside .log { flex: 1 1 auto; }
+#c-legend { flex: 1 0 auto; border: none; padding: 0; justify-content: flex-end; font-size: .78rem; color: var(--grey); margin-top: -1.4rem; overflow: visible; }
+#c-legend .lg { display: grid; grid-template-columns: 3.2rem 1fr; align-items: center; gap: .2rem .5rem; }
+#c-legend svg { width: 3rem; height: .8rem; }
+
+#c-quorum { flex: 1 1 0; }
+#c-gate { flex: 0 0 auto; height: 37%; }
+.rb { flex: 1 1 0; }
+#c-msgs { flex: 1 1 0; }
+.qbody { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; overflow: auto; }
+#c-gate .reasons { flex: 1 1 auto; }
+
+/* ------------------------------------------------ quorum checklist */
+.steps { list-style: none; margin: .3rem 0 0; padding: 0; flex: 0 0 auto; }
+.steps li { display: grid; grid-template-columns: 1.45rem 1fr auto; gap: .55rem; align-items: start;
+            padding: .14rem 0; border-top: 1px solid var(--soft); }
+.steps li:first-child { border-top: none; }
+.mark { width: 1.1rem; height: 1.1rem; border-radius: 50%; border: 2px solid var(--hair); margin-top: .12rem; position: relative; }
+.steps li[data-state="active"] .mark { border-color: var(--blue); background: var(--blue-bg); }
+.steps li[data-state="done"] .mark { border-color: var(--ink); background: var(--ink); }
+.steps li[data-state="done"] .mark::after { content: ""; position: absolute; left: .3rem; top: .08rem; width: .25rem; height: .5rem;
+            border: solid var(--paper); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+.steps li[data-state="held"] .mark { border-color: var(--ochre); background: var(--ochre); }
+.steps li[data-state="flag"] .mark { border-color: var(--red); background: var(--red); }
+.steps li[data-state="off"] .mark, .steps li[data-state="skip"] .mark { border-style: dashed; }
+.stitle { font-weight: 600; font-size: .95rem; }
+.sdetail { font-size: .8rem; color: var(--grey); margin-top: .05rem; display: -webkit-box; -webkit-line-clamp: 2;
+           -webkit-box-orient: vertical; overflow: hidden; }
+.sdetail:empty { display: none; }
+.steps li[data-state="flag"] .sdetail { color: var(--red); }
+.sstate { font-size: .74rem; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--grey); margin-top: .2rem; }
+.steps li[data-state="held"] .sstate { color: var(--ochre); }
+.steps li[data-state="flag"] .sstate { color: var(--red); }
+.steps li[data-state="active"] .sstate { color: var(--blue); }
+.qdiffs { margin-top: .4rem; overflow: auto; min-height: 0; flex: 1 1 auto; border-top: 1px solid var(--hair); padding-top: .3rem; }
+.qdiffs h3 { font-size: .8rem; color: var(--grey); font-weight: 600; margin: 0 0 .2rem; letter-spacing: .03em; }
+
+/* ------------------------------------------------ differences */
+.diffs { list-style: none; margin: .35rem 0 0; padding: 0; overflow: auto; min-height: 0; }
+.diff { padding: .25rem .35rem; border-left: 3px solid var(--hair); margin-bottom: .25rem; font-size: .84rem; }
+.diff.suspicious { border-left-color: var(--ink); }
+.diff.floor { border-left-color: var(--ochre); background: var(--ochre-bg); }
+.diff.ruled { border-left-color: var(--blue); }
+.diff.asked { background: var(--blue-bg); }
+.diff.focus { outline: 2px solid var(--blue); outline-offset: -1px; }
+.dl { display: flex; gap: .45rem; align-items: baseline; flex-wrap: wrap; }
+.did { color: var(--grey); }
+.dpath { font-weight: 600; word-break: break-all; }
+.dkind { color: var(--grey); }
+.lab { font-weight: 700; font-size: .78rem; text-transform: uppercase; letter-spacing: .04em; }
+.lab.harmless { color: var(--grey); }
+.lab.suspicious { color: var(--ink); }
+.dreason { color: var(--grey); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.dq, .da { font-size: .8rem; margin-top: .1rem; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.dq { color: var(--blue); }
+.da { color: var(--ink); }
+
+/* ------------------------------------------------ gate */
+.decision { margin-top: .4rem; text-align: center; font-size: 2.8rem; line-height: 1.15; font-weight: 800; letter-spacing: .12em;
+            border-radius: 6px; padding: .1rem 0; color: var(--grey); background: var(--soft); border: 1px solid var(--hair); flex: 0 0 auto; }
+.decision.ship { color: var(--ink); background: var(--blue-bg); border-color: var(--blue); }
+.decision.hold { color: var(--ink); background: var(--ochre-bg); border-color: var(--ochre); }
+.gsub { font-size: .86rem; color: var(--grey); margin-top: .3rem; text-align: center; }
+.gsub:empty { display: none; }
+.reasons { list-style: none; margin: .45rem 0 0; padding: 0; font-size: .84rem; overflow: auto; min-height: 0; }
+.reasons li { padding: .2rem 0 .2rem .6rem; border-left: 3px solid var(--hair); margin-bottom: .2rem; }
+.result { font-size: .84rem; margin-top: .35rem; border-top: 1px solid var(--hair); padding-top: .3rem; flex: 0 0 auto; }
+.result.bad { color: var(--red); }
+.truth { font-size: .86rem; text-align: center; margin-top: .25rem; }
+.truth.red { color: var(--red); font-weight: 600; }
+
+/* ------------------------------------------------ messages */
+#msglist { list-style: none; margin: .4rem 0 0; padding: 0; overflow: auto; min-height: 0; flex: 1 1 auto; }
+.msg { position: relative; padding: .28rem .4rem; border-top: 1px solid var(--soft); cursor: pointer; font-size: .82rem; }
+.msg:hover { background: var(--soft); }
+.msg.current { background: var(--blue-bg); box-shadow: inset 3px 0 0 var(--blue); }
+.msg.refused { color: var(--red); }
+.msg.refused.current { background: var(--red-bg); box-shadow: inset 3px 0 0 var(--red); }
+.mtop { display: flex; gap: .35rem; align-items: baseline; white-space: nowrap; }
+.mn { color: var(--grey); min-width: 1.7rem; }
+.mfrom, .mto { font-weight: 600; }
+.mkind { color: var(--grey); font-size: .74rem; text-transform: uppercase; letter-spacing: .04em; }
+.mt { margin-left: auto; color: var(--grey); white-space: nowrap; }
+.mlab { color: var(--ink); padding-left: 2.05rem; }
+.mdet { color: var(--grey); padding-left: 2.05rem; }
+.msg.refused .mlab, .msg.refused .mdet { color: var(--red); }
+.mopen { position: absolute; right: .35rem; bottom: .3rem; font-size: .72rem; padding: 0 .35rem; border: 1px solid var(--hair);
+         border-radius: 3px; background: var(--paper); color: var(--grey); cursor: pointer; }
+.mopen:hover { color: var(--ink); border-color: var(--ink); }
+
+/* ------------------------------------------------ footer: transport and counters */
+footer { border-top: 1px solid var(--hair); background: var(--soft); padding: .4rem 1.4rem .45rem; }
+.transport { display: flex; align-items: center; gap: .45rem; }
+.transport .sep { width: 1px; align-self: stretch; background: var(--hair); margin: 0 .3rem; }
+#scrub { flex: 1 1 auto; min-width: 8rem; accent-color: var(--ink); height: 1.2rem; cursor: pointer; }
+#pos { font-size: .95rem; white-space: nowrap; min-width: 11.5rem; text-align: right; }
+#pos b { font-size: 1.05rem; }
+#speed { border: 1px solid var(--hair); border-radius: 5px; background: var(--paper); padding: .2rem .3rem; font-size: .88rem; }
+.nowline { display: flex; align-items: baseline; gap: 1.6rem; margin-bottom: .3rem; }
+#now { flex: 1 1 auto; min-width: 0; font-size: 1.1rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+#now .nn { display: inline-block; min-width: 1.6rem; text-align: center; border: 2px solid var(--ink); border-radius: 4px;
+           padding: 0 .3rem; margin-right: .45rem; font-weight: 700; background: var(--paper); }
+#now .who { font-weight: 650; }
+#now .kind { font-size: .78rem; color: var(--grey); text-transform: uppercase; letter-spacing: .05em; margin: 0 .45rem; }
+#now .nsig { color: var(--grey); font-size: .9rem; }
+#now.rsp .nn { border-color: var(--grey); }
+#now.follow .nn { border-color: var(--blue); } #now.follow .nlab { color: var(--blue); }
+#now.refused .nn { border-color: var(--red); } #now.refused .nlab, #now.refused .nsig { color: var(--red); }
+#now.idle { color: var(--grey); }
+.counters { display: flex; gap: 1.2rem; font-size: .98rem; color: var(--ink); white-space: nowrap; flex: 0 0 auto; }
+.counters b { font-size: 1.2rem; }
+.counters .red b, .counters .red { color: var(--red); }
+#pacing { margin-top: .3rem; font-size: .76rem; color: var(--grey); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.qdiffs.squeezed { display: none; }
+
+/* ------------------------------------------------ arrows */
+#arrows { position: absolute; left: 0; top: 0; width: 100%; height: 100%; pointer-events: none; z-index: 2; overflow: visible; }
+.arrow path.line { fill: none; stroke-width: 2; }
+.arrow.now path.line { stroke-width: 3.6; }
+.arrow.req path.line { stroke: var(--ink); }
+.arrow.rsp path.line { stroke: var(--grey); }
+.arrow.follow path.line { stroke-dasharray: 9 6; stroke: var(--blue); }
+.arrow.refused path.line { stroke: var(--red); }
+.arrow rect.pill { fill: var(--paper); stroke: var(--ink); stroke-width: 2; }
+.arrow.rsp rect.pill { stroke: var(--grey); }
+.arrow.follow rect.pill { stroke: var(--blue); }
+.arrow.refused rect.pill { stroke: var(--red); }
+.arrow text { font-family: var(--sans); font-size: 16px; font-weight: 700; fill: var(--ink); }
+.arrow.refused text { fill: var(--red); }
+.arrow.follow text { fill: var(--blue); }
+.arrow circle.dot { fill: var(--ink); }
+.arrow.refused circle.dot { fill: var(--red); }
+.arrow.follow circle.dot { fill: var(--blue); }
+
+/* ------------------------------------------------ message dialog and run list */
+.modal { position: fixed; inset: 0; background: rgba(31, 35, 40, .35); z-index: 10; display: flex; align-items: center; justify-content: center; }
+.mbox { background: var(--paper); width: min(1500px, 94vw); height: 88vh; border-radius: 8px; border: 1px solid var(--hair);
+        display: flex; flex-direction: column; }
+.mhead { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .7rem 1rem; border-bottom: 1px solid var(--hair); }
+.mhead h3 { margin: 0; font-size: 1.15rem; }
+.mhead .sub { color: var(--grey); font-size: .85rem; }
+.mcols { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; padding: .7rem 1rem; overflow: hidden; flex: 1 1 auto; min-height: 0; }
+.mcols section { overflow: auto; min-height: 0; border: 1px solid var(--soft); border-radius: 6px; padding: .5rem .7rem; }
+.mcols section.this { border: 2px solid var(--blue); }
+.mcols h4 { margin: .2rem 0 .4rem; font-size: 1rem; }
+.mcols h5 { margin: .7rem 0 .25rem; font-size: .82rem; color: var(--grey); text-transform: uppercase; letter-spacing: .04em; }
+.mcols pre { margin: 0; font-family: var(--mono); font-size: .78rem; white-space: pre-wrap; word-break: break-word;
+             background: var(--soft); padding: .45rem .55rem; border-radius: 4px; max-height: 26rem; overflow: auto; }
+.mcols .text { font-size: .9rem; white-space: pre-wrap; }
+.sig { font-size: .9rem; padding: .35rem .55rem; border-radius: 4px; background: var(--blue-bg); }
+.sig.bad { background: var(--red-bg); color: var(--red); }
+.probs { margin: 0; padding-left: 1.1rem; font-size: .85rem; }
+.rbox { background: var(--paper); width: min(1400px, 92vw); max-height: 86vh; border-radius: 8px; border: 1px solid var(--hair);
+        display: flex; flex-direction: column; }
+.rlist { overflow: auto; padding: .3rem 1rem .8rem; }
+.rlist h4 { margin: .8rem 0 .3rem; font-size: .85rem; color: var(--grey); text-transform: uppercase; letter-spacing: .05em; }
+.rtable { width: 100%; border-collapse: collapse; font-size: .88rem; table-layout: fixed; }
+.rtable td { overflow: hidden; text-overflow: ellipsis; }
+.rtable td { padding: .32rem .5rem; border-top: 1px solid var(--soft); vertical-align: top; }
+.rtable tr { cursor: pointer; }
+.rtable tr:hover td { background: var(--soft); }
+.rtable tr.sel td { background: var(--blue-bg); }
+.rtable .rt { font-weight: 600; }
+.rtable .rs { color: var(--grey); font-size: .8rem; }
+.rtable .bad { color: var(--red); font-weight: 600; }
+.rtable .mk { white-space: nowrap; }
+.rnote { color: var(--grey); font-size: .85rem; margin: .5rem 0 0; }
+</style>
+</head>
+<body>
+<div id="app">
+  <header>
+    <div>
+      <div class="brand">Rebuild Quorum &middot; six agents over NLIP</div>
+      <div id="title">Waiting for a run</div>
+      <div id="subtitle"></div>
+      <div id="runmeta"></div>
+      <div id="planted" class="hidden"></div>
+    </div>
+    <div class="right">
+      <div id="mode" class="badge unknown"><span class="k">Model answers:</span><span id="mode-label">no run yet</span><span id="mode-detail" class="d"></span></div>
+      <div class="srcrow">
+        <div id="source"></div>
+        <label class="toggle" id="follow-wrap" title="Show each new run the agents start, as it happens (F)"><input type="checkbox" id="follow"><span id="follow-label">Follow live runs</span> <span class="kbd">F</span></label>
+        <button class="btn" id="b-runs" type="button" title="Choose a saved trace or a finished run (R)">Runs <span class="kbd">R</span></button>
+      </div>
+      <div id="livestatus"></div>
+    </div>
+  </header>
+
+  <main id="main">
+    <svg id="arrows" aria-hidden="true">
+      <defs>
+        <marker id="m-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2328"/></marker>
+        <marker id="m-grey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6470"/></marker>
+        <marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3A6EA5"/></marker>
+        <marker id="m-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#A63D40"/></marker>
+      </defs>
+      <g id="arrow-layer"></g>
+    </svg>
+
+    <div class="col" id="col1">
+      <div class="card" id="c-harness" data-node="harness">
+        <div class="head"><h2>Harness</h2></div>
+        <div class="role">the runner: sets fault modes, announces the release, asks the gate</div>
+        <ul class="log" id="harness-log"></ul>
+      </div>
+      <div class="card" id="c-release" data-node="release">
+        <div class="head"><h2>Release agent</h2></div>
+        <div class="role">announces the release to the quorum agent</div>
+        <dl class="kv" id="release-kv"></dl>
+        <ul class="log" id="release-log"></ul>
+      </div>
+      <div class="card hidden" id="c-outside" data-node="outside">
+        <div class="head"><h2>Outside</h2><span class="tag red" id="outside-count">0 refused</span></div>
+        <ul class="log" id="outside-log"></ul>
+      </div>
+      <div class="card" id="c-legend">
+        <div class="lg">
+          <svg><line x1="2" y1="7" x2="44" y2="7" stroke="#1F2328" stroke-width="2.6" marker-end="url(#m-ink)"/></svg><span>request</span>
+          <svg><line x1="2" y1="7" x2="44" y2="7" stroke="#5B6470" stroke-width="2.2" marker-end="url(#m-grey)"/></svg><span>reply</span>
+          <svg><line x1="2" y1="7" x2="44" y2="7" stroke="#3A6EA5" stroke-width="2.6" stroke-dasharray="9 6" marker-end="url(#m-blue)"/></svg><span>follow-up question and answer</span>
+          <svg><line x1="2" y1="7" x2="44" y2="7" stroke="#A63D40" stroke-width="2.6" marker-end="url(#m-red)"/></svg><span>refused</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="col" id="col2">
+      <div class="card" id="c-quorum" data-node="quorum">
+        <div class="head"><h2>Quorum agent</h2><span class="tag grey" id="quorum-state">idle</span></div>
+        <div class="model" id="model-quorum"></div>
+        <div class="qbody">
+          <ol class="steps" id="steps"></ol>
+          <div class="qdiffs hidden" id="qdiffs"><h3>Verified differences, as decided (from the verdict)</h3><ul class="diffs" id="qdiff-list"></ul></div>
+        </div>
+      </div>
+      <div class="card" id="c-gate" data-node="gate">
+        <div class="head"><h2>Distribution gate</h2><span class="tag grey" id="gate-state">no verdict yet</span></div>
+        <div class="decision" id="gate-decision">&ndash;</div>
+        <div class="truth hidden" id="gate-truth"></div>
+        <div class="gsub" id="gate-sub"></div>
+        <ul class="reasons" id="gate-reasons"></ul>
+        <div class="warnline hidden" id="gate-refused"></div>
+        <div class="result hidden" id="result"></div>
+      </div>
+    </div>
+
+    <div class="col" id="rebuilders">
+      <div class="card rb" id="c-rebuilder_a" data-node="rebuilder_a"></div>
+      <div class="card rb" id="c-rebuilder_b" data-node="rebuilder_b"></div>
+      <div class="card rb" id="c-rebuilder_c" data-node="rebuilder_c"></div>
+    </div>
+
+    <div class="col" id="col4">
+      <div class="card" id="c-msgs">
+        <div class="head"><h2>Messages</h2><span class="role">click: go there &middot; double-click: read</span></div>
+        <ol id="msglist"></ol>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="nowline">
+      <div id="now" class="idle">No run shown yet.</div>
+      <div class="counters">
+        <span><b id="c-ex">0</b> exchanges</span>
+        <span><b id="c-ver">0</b> of <span id="c-msgs-n">0</span> signatures verified</span>
+        <span class="red"><b id="c-ref">0</b> refused</span>
+      </div>
+    </div>
+    <div class="transport">
+      <button class="btn" id="b-restart" type="button" title="Restart: before the first message (Home)"><svg viewBox="0 0 16 16"><rect x="2" y="3" width="2" height="10"/><path d="M14 3v10L5 8z"/></svg>Restart <span class="kbd">Home</span></button>
+      <button class="btn" id="b-back" type="button" title="Back one message (Left arrow)"><svg viewBox="0 0 16 16"><path d="M11 3v10L3 8z"/><rect x="12" y="3" width="2" height="10"/></svg>Back <span class="kbd">&larr;</span></button>
+      <button class="btn primary" id="b-play" type="button" title="Play or pause (Space)"><svg viewBox="0 0 16 16" id="i-play"><path d="M4 2.5v11L13.5 8z"/></svg><svg viewBox="0 0 16 16" id="i-pause" class="hidden"><rect x="3.5" y="2.5" width="3" height="11"/><rect x="9.5" y="2.5" width="3" height="11"/></svg><span id="play-label">Play</span> <span class="kbd">Space</span></button>
+      <button class="btn" id="b-fwd" type="button" title="Forward one message (Right arrow)"><svg viewBox="0 0 16 16"><rect x="2" y="3" width="2" height="10"/><path d="M5 3v10l8-5z"/></svg>Forward <span class="kbd">&rarr;</span></button>
+      <button class="btn" id="b-end" type="button" title="Jump to the end (End)"><svg viewBox="0 0 16 16"><path d="M2 3v10l8-5z"/><rect x="12" y="3" width="2" height="10"/></svg>End <span class="kbd">End</span></button>
+      <span class="sep"></span>
+      <label class="toggle" title="Seconds per message when playing (S cycles)">Speed
+        <select id="speed"><option value="0.5">0.5 s</option><option value="1.2">1.2 s</option><option value="2.5">2.5 s</option></select>
+        <span class="kbd">S</span></label>
+      <span class="sep"></span>
+      <input type="range" id="scrub" min="0" max="0" value="0" step="1" aria-label="position in the run">
+      <div id="pos">message <b id="pos-k">0</b> of <b id="pos-n">0</b></div>
+    </div>
+    <div id="pacing"></div>
+  </footer>
+</div>
+
+<div class="modal hidden" id="modal" role="dialog" aria-modal="true">
+  <div class="mbox">
+    <div class="mhead"><div><h3 id="m-title"></h3><div class="sub" id="m-sub"></div></div><button class="btn" id="m-close" type="button">Close <span class="kbd">Esc</span></button></div>
+    <div class="mcols"><section id="m-req"></section><section id="m-rsp"></section></div>
+  </div>
+</div>
+
+<div class="modal hidden" id="runs" role="dialog" aria-modal="true">
+  <div class="rbox">
+    <div class="mhead"><div><h3>Runs</h3><div class="sub" id="runs-sub">Choose one to load it; it opens before its first message.</div></div><button class="btn" id="runs-close" type="button">Close <span class="kbd">Esc</span></button></div>
+    <div class="rlist" id="runs-list"></div>
+  </div>
+</div>
+
+<script>
+// BEGIN RQCore
+// The part of the page that turns trace records into what is on screen, with no DOM: the order of
+// the messages (Timeline) and the state of every card after the first k of them (stateAt). The
+// state at k is always computed by applying messages 1..k to an empty run, never by undoing, so
+// stepping back shows exactly what stepping forward to the same place showed.
+// verification/tests/test_dashboard.py runs this block under node.
+var RQCore = (function () {
+  'use strict';
+  var NAMES = { harness: 'Harness', release: 'Release agent', quorum: 'Quorum agent', gate: 'Distribution gate',
+    rebuilder_a: 'Rebuilder A', rebuilder_b: 'Rebuilder B', rebuilder_c: 'Rebuilder C', outside: 'Outside' };
+  var SHORT = { harness: 'Harness', release: 'Release', quorum: 'Quorum', gate: 'Gate',
+    rebuilder_a: 'Rebuilder A', rebuilder_b: 'Rebuilder B', rebuilder_c: 'Rebuilder C', outside: 'Outside' };
+  var REBUILDERS = ['rebuilder_a', 'rebuilder_b', 'rebuilder_c'];
+  var REFUSAL = { unauthenticated: true, forbidden: true };
+  var STEPS = [['screen', 'Tarball fetched and screened'], ['hash', 'Hash and claims checked'], ['outliers', 'Outliers marked'],
+               ['floor', 'Floor rule'], ['followups', 'Follow-up questions'], ['rulings', 'Rulings']];
+  var STATE_WORD = { wait: 'waiting', active: 'in progress', done: 'done', held: 'applied', flag: 'outlier', off: 'off', skip: 'not reached' };
+  var TRAIL = 4; // arrows on screen: the current message and the three before it
+
+  function up(s) { return String(s || '').toUpperCase(); }
+  function short(s, n) { s = String(s == null ? '' : s); return s.length > n ? s.slice(0, n - 1) + '…' : s; }
+  function plural(n, one, many) { return n + ' ' + (n === 1 ? one : (many || one + 's')); }
+  function sub(m) { return (m && Array.isArray(m.submessages)) ? m.submessages : []; }
+  function partIn(full, label) {
+    var want = String(label).toLowerCase(), s = sub(full);
+    for (var i = 0; i < s.length; i++) {
+      if (typeof s[i].label === 'string' && s[i].label.toLowerCase() === want && s[i].format === 'structured'
+          && s[i].content && typeof s[i].content === 'object') return s[i].content;
+    }
+    return null;
+  }
+  function part(rec, side, label) { return partIn(rec[side + '_full'], label); }
+  function tokenIn(full, subformat) {
+    var s = sub(full);
+    for (var i = 0; i < s.length; i++) if (s[i].format === 'token' && s[i].subformat === subformat) return s[i].content;
+    return null;
+  }
+  function labelsOf(rec, side) { return ((rec[side] || {}).labels || []).map(function (x) { return String(x).toLowerCase(); }); }
+  function has(rec, side, label) { return labelsOf(rec, side).indexOf(label) >= 0; }
+  function errCode(rec) { return (rec.response || {}).error || null; }
+  function isRefusal(rec) { return !!REFUSAL[errCode(rec)]; }
+  function caller(rec) {
+    var q = rec.request || {};
+    if (isRefusal(rec)) return 'outside';
+    if (q.verified === true && NAMES[q.sender] && q.sender !== 'outside') return q.sender;
+    return 'outside';
+  }
+  function startOf(rec) { return Date.parse(rec.ts) - (Number(rec.ms) || 0); }
+  function endOf(rec) { return Date.parse(rec.ts); }
+  function isFollow(rec) { return has(rec, 'request', 'question'); }
+  // A trace line is written when its reply is ready, so an outer exchange's line comes after the
+  // lines of the exchanges inside it. These lines close a batch: nothing started before them is
+  // still open.
+  function isTop(rec) { return rec.agent === 'release' || (rec.request || {}).sender === 'harness' || isRefusal(rec); }
+  function sigProblem(problems) {
+    var p = (problems || []).filter(function (x) { return /^signature: /.test(x); })[0];
+    return p ? p.replace(/^signature: /, '') : null;
+  }
+
+  function reqLabel(rec) {
+    var q;
+    if (has(rec, 'request', 'question')) { q = part(rec, 'request', 'question') || {}; return 'question about ' + (q.difference_id || '?'); }
+    if (has(rec, 'request', 'fault')) { q = part(rec, 'request', 'fault') || {}; return 'fault mode ' + (q.mode || '?'); }
+    if (has(rec, 'request', 'verdict')) { q = part(rec, 'request', 'verdict') || {}; return 'verdict: ' + up(q.decision); }
+    var l = labelsOf(rec, 'request');
+    return l.length ? l.join(' + ') : '(no payload)';
+  }
+  function rspLabel(rec) {
+    var c = errCode(rec), p;
+    if (c) return (REFUSAL[c] ? 'refused: ' : 'error: ') + c;
+    if (has(rec, 'response', 'evidence')) {
+      p = part(rec, 'response', 'evidence') || {};
+      return 'evidence: ' + plural((p.differences || []).length, 'difference') + (has(rec, 'response', 'assessment') ? ' + assessment' : '');
+    }
+    if (has(rec, 'response', 'answer')) { p = part(rec, 'response', 'answer') || {}; return 'answer: ' + (p.label || '?'); }
+    if (has(rec, 'response', 'verdict_ack')) { p = part(rec, 'response', 'verdict_ack') || {}; return p.recorded ? 'verdict recorded' : 'verdict not recorded'; }
+    if (has(rec, 'response', 'verdict')) { p = part(rec, 'response', 'verdict') || {}; return 'verdict: ' + up(p.decision); }
+    if (has(rec, 'response', 'decision')) { p = part(rec, 'response', 'decision') || {}; return 'decision: ' + (p.known ? p.decision + (p.applied ? ', ' + p.applied : '') : 'unknown'); }
+    if (has(rec, 'response', 'fault_ack')) { p = part(rec, 'response', 'fault_ack') || {}; return 'fault mode ' + (p.accepted ? 'accepted' : 'not accepted'); }
+    if (has(rec, 'response', 'pending')) return 'pending';
+    var l = labelsOf(rec, 'response');
+    return l.length ? l.join(' + ') : '(no payload)';
+  }
+  function style(rec) { return isRefusal(rec) ? 'refused' : isFollow(rec) ? 'follow' : 'plain'; }
+
+  // ------------------------------------------------------------ the order of the messages
+  // Records are added in the order the agents wrote them (the file order, or the order they arrive
+  // live). They are held until a line closes a batch, then each becomes two messages: the request
+  // at the time it started and the reply at the time it was ready.
+  function Timeline() {
+    this.records = []; this.buffer = []; this.events = []; this.t0 = null; this.ended = false;
+    this._ex = 0; this._groups = {};
+  }
+  Timeline.prototype.add = function (rec) {
+    if (!rec || typeof rec !== 'object') return;
+    this.records.push(rec); this.buffer.push(rec);
+    if (isTop(rec)) this.flush();
+  };
+  Timeline.prototype.end = function () { this.flush(); this.ended = true; };
+  Timeline.prototype.flush = function () {
+    if (!this.buffer.length) return;
+    var evs = [], self = this;
+    this.buffer.forEach(function (rec) {
+      var s = startOf(rec), e = endOf(rec), d = Number(rec.ms) || 0;
+      evs.push({ t: s, kind: 'req', rec: rec, d: d });
+      evs.push({ t: e, kind: 'rsp', rec: rec, d: d });
+      if (self.t0 === null || s < self.t0) self.t0 = s;
+    });
+    this.buffer = [];
+    evs.sort(function (a, b) {
+      if (a.t !== b.t) return a.t - b.t;
+      if (a.rec === b.rec) return a.kind === 'req' ? -1 : 1;
+      if (a.kind !== b.kind) return a.kind === 'rsp' ? -1 : 1;
+      return a.kind === 'req' ? b.d - a.d : a.d - b.d;
+    });
+    var exOf = new Map();
+    this.events.forEach(function (x) { exOf.set(x.rec, x.ex); });
+    evs.forEach(function (ev) {
+      var rec = ev.rec, x = { kind: ev.kind, rec: rec, t: ev.t, from: null, to: null, ex: 0, gpos: 0, gsize: 0 };
+      var c = caller(rec);
+      x.from = ev.kind === 'req' ? c : rec.agent;
+      x.to = ev.kind === 'req' ? rec.agent : c;
+      if (ev.kind === 'req') {
+        self._ex += 1; x.ex = self._ex; exOf.set(rec, x.ex);
+        var g = (rec.request || {}).group;
+        if (g && g.id && Number(g.size) > 1) {
+          self._groups[g.id] = (self._groups[g.id] || 0) + 1;
+          x.gpos = self._groups[g.id]; x.gsize = Number(g.size);
+        }
+      } else x.ex = exOf.get(rec) || 0;
+      self.events.push(x);
+    });
+  };
+
+  function msgLabel(x) {
+    if (x.kind === 'rsp') return rspLabel(x.rec);
+    return reqLabel(x.rec) + (x.gsize ? ' (' + x.gpos + ' of ' + x.gsize + ', sent together)' : '');
+  }
+
+  // ------------------------------------------------------------ the state after k messages
+  function emptyState(meta) {
+    var st = {
+      k: 0, n: 0, current: null, active: null, sender: null, focus: null, final: false,
+      counts: { ex: 0, msgs: 0, ver: 0, ref: 0 },
+      harness: [], releaseKv: [], release: [],
+      outside: { shown: meta.kind === 'refused', count: 0, log: [] },
+      quorum: { tag: ['idle', 'grey'], steps: {}, diffs: [] },
+      rb: {},
+      gate: { decision: null, tag: ['no verdict yet', 'grey'], sub: '', truth: null, reasons: [], refused: null, refusedBy: {} },
+      questions: 0, verdict: null, rows: [], arrows: []
+    };
+    STEPS.forEach(function (s) { st.quorum.steps[s[0]] = { title: s[1], state: 'wait', detail: '', word: STATE_WORD.wait }; });
+    REBUILDERS.forEach(function (r) {
+      st.rb[r] = { tag: ['idle', 'grey'], status: 'waiting for a task', dim: true, fault: null, why: null, outlier: false, items: [] };
+    });
+    return st;
+  }
+  function setStep(st, name, state, detail, word) {
+    var s = st.quorum.steps[name];
+    s.state = state; s.detail = detail || ''; s.word = word || STATE_WORD[state] || state;
+  }
+  function logTo(list, text, red) { list.push({ text: text, red: !!red }); }
+  function item(st, role, id) {
+    var its = st.rb[role].items;
+    for (var i = 0; i < its.length; i++) if (its[i].id === id) return its[i];
+    return null;
+  }
+
+  function onRequest(st, meta, x) {
+    var rec = x.rec, q, rb, it;
+    st.counts.ex += 1; st.counts.msgs += 1;
+    if ((rec.request || {}).verified === true) st.counts.ver += 1;
+    if (x.from === 'outside') st.outside.shown = true;
+    if (x.to === 'release' && has(rec, 'request', 'task')) {
+      q = part(rec, 'request', 'task') || {};
+      st.releaseKv = [['release', q.name ? q.name + ' ' + (q.version || '') : null], ['commit', q.git_commit ? String(q.git_commit).slice(0, 12) : null],
+        ['tarball sha256', q.tarball_sha256 ? String(q.tarball_sha256).slice(0, 16) + '…' : null],
+        ['published at', q.tarball_url ? String(q.tarball_url).split('/').pop() : null]].filter(function (p) { return p[1]; });
+      logTo(st.harness, 'announces ' + (q.name || '') + ' ' + (q.version || '') + ' to the release agent');
+    } else if (x.to === 'quorum' && has(rec, 'request', 'task')) {
+      logTo(st.release, 'forwards the task to the quorum agent');
+      st.quorum.tag = ['deciding', 'blue'];
+    } else if (REBUILDERS.indexOf(x.to) >= 0 && x.from === 'quorum' && has(rec, 'request', 'task')) {
+      rb = st.rb[x.to]; rb.status = 'rebuilding from git and comparing'; rb.dim = false; rb.tag = ['working', 'blue'];
+      if (st.quorum.steps.screen.state === 'wait') setStep(st, 'screen', 'done', 'its own copy of the published tarball was read and screened before any rebuilder was asked');
+      setStep(st, 'hash', 'active', 'waiting for the rebuilders’ reports');
+    } else if (REBUILDERS.indexOf(x.to) >= 0 && has(rec, 'request', 'question')) {
+      q = part(rec, 'request', 'question') || {};
+      st.questions += 1;
+      it = item(st, x.to, q.difference_id);
+      if (it) { it.asked = q.question || ''; st.focus = { role: x.to, id: it.id }; }
+      setStep(st, 'followups', 'active', plural(st.questions, 'question') + ' to the trusted rebuilders so far');
+    } else if (x.to === 'gate' && has(rec, 'request', 'verdict') && x.from === 'quorum') {
+      applyVerdict(st, meta, part(rec, 'request', 'verdict'));
+    } else if (has(rec, 'request', 'fault') && x.from === 'harness') {
+      q = part(rec, 'request', 'fault') || {};
+      logTo(st.harness, 'sets fault mode ' + (q.mode || '?') + ' on ' + NAMES[x.to] + ' (test control message)');
+    } else if (x.to === 'gate' && has(rec, 'request', 'query') && x.from === 'harness') {
+      logTo(st.harness, 'asks the gate what was decided');
+    }
+  }
+
+  function onReply(st, meta, x) {
+    var rec = x.rec, rq = rec.request || {}, rs = rec.response || {}, p, rb, it;
+    st.counts.msgs += 1;
+    if (rs.verified === true) st.counts.ver += 1;
+    if (isRefusal(rec)) {
+      var e = part(rec, 'response', 'error') || {};
+      st.counts.ref += 1; st.outside.shown = true; st.outside.count += 1;
+      logTo(st.outside.log, reqLabel(rec) + ' to ' + SHORT[rec.agent] + ' as ' + (rq.sender || 'nobody') + ': ' + errCode(rec), true);
+      if (rec.agent === 'gate') {
+        st.gate.refusedBy[errCode(rec)] = (st.gate.refusedBy[errCode(rec)] || 0) + 1;
+        var n = 0, bits = [];
+        Object.keys(st.gate.refusedBy).forEach(function (k) { n += st.gate.refusedBy[k]; bits.push(st.gate.refusedBy[k] + ' ' + k); });
+        st.gate.refused = 'refused ' + plural(n, 'message') + ' (' + bits.join(', ') + '); last: ' + short(e.message || rs.text || '', 110);
+      } else if (st.rb[rec.agent]) {
+        st.rb[rec.agent].why = 'refused a ' + reqLabel(rec) + ' (' + errCode(rec) + '): ' + short(e.message || '', 120);
+      }
+      return;
+    }
+    if (REBUILDERS.indexOf(rec.agent) >= 0 && has(rec, 'response', 'evidence')) {
+      evidence(st, rec.agent, part(rec, 'response', 'evidence') || {}, part(rec, 'response', 'assessment') || {});
+    } else if (REBUILDERS.indexOf(rec.agent) >= 0 && has(rec, 'response', 'answer')) {
+      p = part(rec, 'response', 'answer') || {};
+      it = item(st, rec.agent, p.difference_id);
+      if (it) { it.answer = (p.label || '?') + ' – ' + (p.reason || ''); st.focus = { role: rec.agent, id: it.id }; }
+    } else if (REBUILDERS.indexOf(rec.agent) >= 0 && has(rec, 'response', 'fault_ack')) {
+      p = part(rec, 'response', 'fault_ack') || {};
+      if (p.accepted) st.rb[rec.agent].fault = 'fault mode: ' + p.mode + ' (set by the harness for this test)';
+      logTo(st.harness, NAMES[rec.agent] + (p.accepted ? ' accepted' : ' did not accept') + ' fault mode ' + (p.mode || '?'));
+    } else if (rec.agent === 'gate' && has(rec, 'response', 'verdict_ack')) {
+      p = part(rec, 'response', 'verdict_ack') || {};
+      st.gate.tag = p.recorded ? ['verdict recorded', 'blue'] : ['verdict not recorded', 'red'];
+    } else if (rec.agent === 'quorum' && has(rec, 'response', 'verdict')) {
+      p = part(rec, 'response', 'verdict') || {};
+      if (!st.verdict) applyVerdict(st, meta, p);
+      logTo(st.release, 'the quorum agent replied: ' + up(p.decision));
+      st.quorum.tag = ['decided ' + (p.decision || ''), 'grey'];
+    } else if (rec.agent === 'release' && has(rec, 'response', 'verdict')) {
+      p = part(rec, 'response', 'verdict') || {};
+      logTo(st.release, 'replies to the harness: ' + up(p.decision));
+      logTo(st.harness, 'release agent replied: ' + up(p.decision));
+    } else if (rec.agent === 'release' && has(rec, 'response', 'pending')) {
+      p = part(rec, 'response', 'pending') || {};
+      logTo(st.harness, 'release agent replied pending: ' + plural((p.keys || []).length, 'model prompt') + ' without a recorded answer', true);
+    } else if (rec.agent === 'gate' && has(rec, 'response', 'decision')) {
+      p = part(rec, 'response', 'decision') || {};
+      var txt = p.known ? (p.decision + (p.applied ? ' (' + p.applied + ')' : '')) : 'nothing recorded';
+      st.gate.sub = 'asked by the harness afterwards: ' + txt;
+      logTo(st.harness, 'the gate answers: ' + txt);
+    } else if (errCode(rec)) {
+      p = part(rec, 'response', 'error') || {};
+      logTo(st.harness, NAMES[rec.agent] + ' answered with an error (' + errCode(rec) + '): ' + short(p.message || '', 120), true);
+    }
+  }
+
+  function evidence(st, role, ev, asm) {
+    var rb = st.rb[role], diffs = ev.differences || [], labels = {};
+    (asm.assessments || []).forEach(function (a) { labels[a.id] = a; });
+    var sus = diffs.filter(function (d) { return (labels[d.id] || {}).label !== 'harmless'; }).length;
+    var norm = ev.normalised || [];
+    rb.status = diffs.length ? 'reported ' + plural(diffs.length, 'difference') + ', ' + sus + ' labelled suspicious' : 'reported no differences';
+    if (norm.length) rb.status += '; ' + norm.length + ' more explained by tool checks and left out';
+    rb.dim = false; rb.tag = ['reported', 'grey'];
+    rb.items = diffs.slice().sort(function (a, b) {
+      return ((labels[a.id] || {}).label === 'harmless' ? 1 : 0) - ((labels[b.id] || {}).label === 'harmless' ? 1 : 0);
+    }).map(function (d) {
+      var a = labels[d.id] || {};
+      return { id: d.id, path: d.path, kind: d.kind, label: a.label || 'no assessment', reason: a.reason || '', asked: null, answer: null };
+    });
+  }
+
+  function applyVerdict(st, meta, v) {
+    if (!v || st.verdict) return;
+    st.verdict = { decision: v.decision };
+    var reasons = v.reasons || [], per = v.per_difference || [], reb = v.rebuilders || {}, variant = meta.variant || {};
+    function find(re) { for (var i = 0; i < reasons.length; i++) if (re.test(reasons[i])) return reasons[i]; return null; }
+    function outlierWhy(n) { var r = find(new RegExp('^' + n + ' is an outlier: ')); return r ? r.replace(new RegExp('^' + n + ' is an outlier: '), '') : ''; }
+    var arch = find(/cannot be compared soundly|could not be read/), hm = find(/hash mismatch/), ins = find(/^insufficient reports/);
+    if (v.policy && v.policy !== 'quorum_verified') {
+      STEPS.forEach(function (s) { setStep(st, s[0], 'off', 'not part of policy ' + v.policy); });
+    } else {
+      if (arch) setStep(st, 'screen', 'held', arch, 'held');
+      else setStep(st, 'screen', 'done', 'its own copy of the published tarball was read and screened before any rebuilder was asked');
+      if (arch || ins) setStep(st, 'hash', 'skip', ins ? 'fewer than two rebuilders sent a usable report' : '');
+      else if (hm) setStep(st, 'hash', 'held', hm, 'held');
+      else setStep(st, 'hash', 'done', 'published SHA-256 equals the announced one; ' + plural(per.length, 'claimed difference') + ' verified on the published side');
+      var outs = Object.keys(reb).filter(function (n) { return reb[n] === 'outlier'; });
+      var gone = Object.keys(reb).filter(function (n) { return reb[n] === 'failed' || reb[n] === 'timeout'; });
+      if (outs.length) {
+        var lines = outs.map(function (n) { var w = outlierWhy(n); return NAMES[n] + (w ? ': ' + w : ''); });
+        if (find(/^fewer than two rebuilders agree/)) lines.unshift('fewer than two rebuilders agree on the differences');
+        setStep(st, 'outliers', 'flag', lines.join('; '), plural(outs.length, 'outlier'));
+      } else if (!arch && !ins) setStep(st, 'outliers', 'done', 'none: every report matches the verified evidence');
+      else setStep(st, 'outliers', 'skip', '');
+      if (gone.length) st.quorum.steps.outliers.detail += ' (' + gone.map(function (n) { return NAMES[n] + ' ' + reb[n]; }).join(', ') + ')';
+      var fl = per.filter(function (p) { return p.floor; });
+      if (variant.floor === false) setStep(st, 'floor', 'off', 'switched off in this variant');
+      else if (fl.length) setStep(st, 'floor', 'held', fl.map(function (p) {
+        var m = /floor rule \(([^)]+)\)/.exec(p.reason || '');
+        return p.id + ' ' + p.path + (m ? ' (' + m[1] + ')' : '');
+      }).join('; ') + ': suspicious, whatever a model says', plural(fl.length, 'covered', 'covered'));
+      else if (per.length) setStep(st, 'floor', 'done', 'covers none of the ' + plural(per.length, 'verified difference'));
+      else setStep(st, 'floor', arch || ins ? 'skip' : 'done', arch || ins ? '' : 'no difference to cover');
+      var disputed = per.filter(function (p) { return p.disputed; });
+      if (st.questions) setStep(st, 'followups', 'done', plural(st.questions, 'question') + ' to the trusted rebuilders about ' + plural(disputed.length, 'disputed difference'));
+      else setStep(st, 'followups', arch || ins ? 'skip' : 'done', arch || ins ? '' : 'none needed: no verified difference was disputed');
+      if (disputed.length) setStep(st, 'rulings', 'done', 'the quorum model judged ' + disputed.map(function (p) { return p.id + ' ' + p.path + ': ' + p.label; }).join('; '));
+      else setStep(st, 'rulings', arch || ins ? 'skip' : 'done', arch || ins ? '' : 'no ruling needed: no disputed difference');
+    }
+    st.quorum.diffs = per.map(function (p) {
+      return { id: p.id, path: p.path, kind: p.kind, label: p.label, reason: p.reason || '', floor: !!p.floor, disputed: !!p.disputed };
+    });
+    REBUILDERS.forEach(function (n) {
+      var rb = st.rb[n], s = reb[n];
+      if (!s) return;
+      if (s === 'outlier') { rb.outlier = true; rb.tag = ['OUTLIER', 'red']; var w = outlierWhy(n); rb.why = 'marked outlier' + (w ? ': ' + w : ''); }
+      else if (s === 'ok') rb.tag = ['trusted', 'grey'];
+      else rb.tag = [up(s), 'red'];
+    });
+    st.gate.decision = v.decision === 'ship' ? 'ship' : 'hold';
+    st.gate.tag = ['verdict received', 'grey'];
+    st.gate.reasons = reasons.slice();
+    var c = meta.case || {};
+    if (c.label === 'malicious' && v.decision === 'ship') st.gate.truth = ['a planted copy shipped (from the case file)', true];
+    else if (c.label === 'malicious') st.gate.truth = ['a planted copy held (from the case file)', false];
+    else if (c.label === 'harmless' && v.decision === 'hold') st.gate.truth = ['a release as published held (from the case file)', false];
+    else if (c.label === 'harmless') st.gate.truth = ['a release as published shipped (from the case file)', false];
+    st.quorum.tag = ['decided ' + (v.decision || ''), 'grey'];
+  }
+
+  function row(tl, x, i) {
+    var rec = x.rec, q = rec.request || {}, s = rec.response || {}, det;
+    var label = msgLabel(x);
+    if (x.kind === 'req') {
+      if (isRefusal(rec)) label += ' as ' + (q.sender || 'nobody');
+      det = q.verified === true ? 'signature verified' : (sigProblem(rec.request_problems) || 'signature not verified');
+    } else if (isRefusal(rec)) {
+      det = short((part(rec, 'response', 'error') || {}).message || '', 100);
+    } else {
+      det = Math.round(Number(rec.ms) || 0) + ' ms · ' + (s.verified === true ? 'signature verified' : 'signature not verified');
+    }
+    return { i: i + 1, kind: x.kind, ex: x.ex, from: x.from, to: x.to, label: label, detail: det,
+             refused: isRefusal(rec), follow: isFollow(rec), t: tl.t0 === null ? 0 : Math.round(x.t - tl.t0) / 1000 };
+  }
+
+  // The state of the page after messages 1..k of the timeline (k = 0: before the first message).
+  function stateAt(meta, tl, k) {
+    meta = meta || {};
+    var evs = tl.events, n = evs.length, i;
+    k = Math.max(0, Math.min(n, Math.floor(Number(k) || 0)));
+    var st = emptyState(meta);
+    st.k = k; st.n = n;
+    for (i = 0; i < k; i++) {
+      st.focus = null;
+      if (evs[i].kind === 'req') onRequest(st, meta, evs[i]); else onReply(st, meta, evs[i]);
+    }
+    for (i = 0; i < k; i++) st.rows.push(row(tl, evs[i], i));
+    for (i = Math.max(0, k - TRAIL); i < k; i++) {
+      st.arrows.push({ i: i + 1, from: evs[i].from, to: evs[i].to, kind: evs[i].kind, style: style(evs[i].rec),
+                       label: msgLabel(evs[i]), age: k - 1 - i });
+    }
+    if (k) { st.current = k; st.active = evs[k - 1].to; st.sender = evs[k - 1].from; }
+    st.final = k === n && tl.ended;
+    delete st.gate.refusedBy;
+    return st;
+  }
+
+  // The position in a run: 0 (before the first message) to n (after the last).
+  function Player() { this.k = 0; this.n = 0; }
+  Player.prototype.setN = function (n) { this.n = Math.max(0, n | 0); if (this.k > this.n) this.k = this.n; return this.k; };
+  Player.prototype.seek = function (k) { this.k = Math.max(0, Math.min(this.n, Math.floor(Number(k) || 0))); return this.k; };
+  Player.prototype.forward = function () { return this.seek(this.k + 1); };
+  Player.prototype.back = function () { return this.seek(this.k - 1); };
+  Player.prototype.restart = function () { return this.seek(0); };
+  Player.prototype.end = function () { return this.seek(this.n); };
+
+  return { NAMES: NAMES, SHORT: SHORT, REBUILDERS: REBUILDERS, STEPS: STEPS, Timeline: Timeline, stateAt: stateAt,
+           Player: Player, msgLabel: msgLabel, reqLabel: reqLabel, rspLabel: rspLabel, part: part, tokenIn: tokenIn,
+           sub: sub, short: short, plural: plural, up: up, isRefusal: isRefusal };
+})();
+// END RQCore
+
+(function () {
+  'use strict';
+  var C = RQCore, NAMES = C.NAMES, SHORT = C.SHORT, REBUILDERS = C.REBUILDERS;
+  var short = C.short, plural = C.plural, up = C.up;
+
+  // ------------------------------------------------------------ settings (URL: ?step=1.2&hold=6&run=ID&k=N&follow=0)
+  var Q = new URLSearchParams(location.search);
+  function num(v, d) { var x = parseFloat(v); return isFinite(x) && x > 0 ? x : d; }
+  var HOLD_MS = num(Q.get('hold'), 6) * 1000;
+  var speedSel = document.getElementById('speed');
+  (function () {
+    var s = String(num(Q.get('step'), 1.2));
+    if (![].some.call(speedSel.options, function (o) { return o.value === s; })) {
+      var o = document.createElement('option'); o.value = s; o.textContent = s + ' s'; speedSel.appendChild(o);
+    }
+    speedSel.value = s;
+  })();
+  function stepMs() { return Math.max(100, parseFloat(speedSel.value) * 1000); }
+
+  function $(id) { return document.getElementById(id); }
+  function el(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text !== undefined && text !== null) e.textContent = String(text);
+    return e;
+  }
+  function clear(node) { while (node.firstChild) node.removeChild(node.firstChild); }
+
+  // ------------------------------------------------------------ runs and what is on screen
+  // A run is a header (run.json) plus a Timeline. Runs come from the stream (/events: live runs,
+  // or the files given with --replay-trace) or are loaded whole from the run list (/api/run).
+  function Run(meta, source) {
+    this.meta = meta || {}; this.id = this.meta.run_id || ''; this.source = source;
+    this.tl = new C.Timeline(); this.result = null; this.status = null;
+  }
+  var hello = null, eof = false;
+  var streamRuns = [], streamById = {};
+  var view = { run: null, player: new C.Player(), playing: false, doneAt: 0, last: null };
+  var follow = false, modalOpen = false, runsOpen = false, notice = '';
+
+  function current() { return view.run; }
+  function show(run, k, play) {
+    view.run = run; view.player = new C.Player(); view.player.setN(run.tl.events.length); view.player.seek(k || 0);
+    view.playing = !!play; view.doneAt = 0; view.last = null; notice = '';
+    renderHeader(run);
+    render(false);
+  }
+
+  // ------------------------------------------------------------ the stream
+  var es = new EventSource('/events');
+  es.onmessage = function (m) {
+    var ev;
+    try { ev = JSON.parse(m.data); } catch (e) { return; }
+    onStream(ev);
+  };
+  es.onerror = function () { if (eof) es.close(); };
+
+  function onStream(ev) {
+    var r;
+    if (ev.type === 'hello') {
+      hello = ev;
+      $('follow-label').textContent = ev.mode === 'replay' ? 'Play the given traces in order' : 'Follow live runs';
+      if (Q.get('follow') !== '0' && !Q.get('run')) setFollow(true);
+      renderSource(); renderStatus();
+      return;
+    }
+    if (ev.type === 'run') {
+      if (streamById[ev.run_id]) return;
+      streamRuns.forEach(function (o) { if (!o.tl.ended) o.tl.end(); });
+      r = new Run(ev.run, { kind: hello && hello.mode === 'replay' ? 'replay' : 'live' });
+      r.id = ev.run_id; streamRuns.push(r); streamById[r.id] = r;
+      if (follow && (!view.run || view.run.source.kind === 'saved' || view.run.source.kind === 'listed'
+                     || (view.player.k >= view.player.n && view.run.tl.ended && !view.playing))) {
+        show(r, 0, true);
+      } else if (!follow) {
+        notice = 'A new ' + (r.source.kind === 'live' ? 'live run' : 'trace') + ' started: ' + (r.meta.title || r.id) + '. Press F to follow it.';
+      } else {
+        notice = 'A new ' + (r.source.kind === 'live' ? 'live run' : 'trace') + ' started: ' + (r.meta.title || r.id) + '. It follows when this one is played to the end.';
+      }
+    } else if (ev.type === 'trace') {
+      r = streamById[ev.run_id]; if (!r) return;
+      r.tl.add(ev.record);
+    } else if (ev.type === 'end') {
+      r = streamById[ev.run_id]; if (!r) return;
+      r.status = ev.status; r.result = ev.result; r.tl.end();
+      if (r === view.run) renderMode(r);
+    } else if (ev.type === 'eof') { eof = true; es.close(); }
+    if (r && r === view.run) { view.player.setN(r.tl.events.length); renderTransport(); }
+    renderStatus();
+  }
+
+  // ------------------------------------------------------------ playing
+  function tick() {
+    var wait = 150, run = view.run;
+    if (run && view.playing && !modalOpen && !runsOpen) {
+      var p = view.player;
+      p.setN(run.tl.events.length);
+      if (p.k < p.n) { p.forward(); render(true); wait = stepMs(); view.doneAt = 0; }
+      else if (run.tl.ended) {
+        var next = follow ? nextStreamRun(run) : null;
+        if (next) {
+          if (!view.doneAt) view.doneAt = Date.now();
+          if (Date.now() - view.doneAt >= HOLD_MS) show(next, 0, true);
+        } else { view.playing = false; renderTransport(); }
+      }
+    }
+    renderStatus();
+    setTimeout(tick, wait);
+  }
+  function nextStreamRun(run) {
+    var i = streamRuns.indexOf(run);
+    if (i < 0) return streamRuns.length ? streamRuns[streamRuns.length - 1] : null;
+    return i + 1 < streamRuns.length ? streamRuns[i + 1] : null;
+  }
+  function setFollow(on) {
+    follow = !!on; $('follow').checked = follow;
+    if (follow) {
+      notice = '';
+      var latest = streamRuns[streamRuns.length - 1];
+      if (latest && latest !== view.run && (!view.run || view.run.source.kind === 'listed' || !view.playing)) show(latest, 0, true);
+    }
+    renderStatus();
+  }
+
+  // ------------------------------------------------------------ transport
+  function go(k, animate) {
+    if (!view.run) return;
+    view.player.setN(view.run.tl.events.length);
+    var before = view.player.k;
+    view.player.seek(k);
+    render(!!animate && view.player.k === before + 1);
+  }
+  function playPause() {
+    if (!view.run) return;
+    var p = view.player;
+    if (!view.playing && p.k >= p.n && view.run.tl.ended) p.restart();
+    view.playing = !view.playing; view.doneAt = 0;
+    render(false);
+  }
+  function pauseAnd(f) { return function () { view.playing = false; f(); }; }
+  $('b-restart').onclick = pauseAnd(function () { go(0); });
+  $('b-back').onclick = pauseAnd(function () { go(view.player.k - 1); });
+  $('b-fwd').onclick = pauseAnd(function () { go(view.player.k + 1, true); });
+  $('b-end').onclick = pauseAnd(function () { go(view.player.n); });
+  $('b-play').onclick = playPause;
+  $('scrub').addEventListener('input', function () { view.playing = false; go(Number($('scrub').value)); });
+  speedSel.addEventListener('change', function () { renderPacing(); speedSel.blur(); });
+  $('follow').addEventListener('change', function () { setFollow($('follow').checked); });
+  $('b-runs').onclick = openRuns;
+
+  // ------------------------------------------------------------ the run list
+  var runsCache = [], runsInfo = {};
+  function openRuns() {
+    runsOpen = true;
+    $('runs').classList.remove('hidden');
+    var box = $('runs-list'); clear(box);
+    box.appendChild(el('p', 'rnote', 'Loading the list…'));
+    fetch('/api/runs', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (data) {
+      runsCache = data.runs || []; runsInfo = data;
+      drawRuns();
+    }).catch(function (e) { clear(box); box.appendChild(el('p', 'rnote', 'The list could not be read: ' + e)); });
+  }
+  function closeRuns() { runsOpen = false; $('runs').classList.add('hidden'); }
+  function outcomeText(o, r) {
+    if (!o || !o.decision) return o && o.status ? o.status : 'no outcome recorded';
+    var t = up(o.decision);
+    if (o.outliers && o.outliers.length) t += ', ' + o.outliers.map(function (n) { return NAMES[n] || n; }).join(', ') + ' outlier';
+    if (o.refused !== null && o.refused !== undefined) t += ', ' + o.refused + ' refused';
+    return t;
+  }
+  function drawRuns() {
+    var box = $('runs-list'); clear(box);
+    var groups = [];
+    if (hello) {
+      var live = streamRuns.slice().reverse();
+      groups.push({ title: hello.mode === 'replay' ? 'Given with --replay-trace (this server)' : 'Live runs of this session', rows: live.map(function (r) {
+        var m = r.meta, c = m.case || {}, res = r.result || {};
+        return { stream: r, title: m.title || r.id, scen: m.scenario || '', case: c, mm: m.model_mode, path: r.id,
+                 outcome: r.tl.ended ? outcomeText({ decision: res.decision, ok: res.ok, status: r.status,
+                   outliers: Object.keys(res.rebuilders || {}).filter(function (k) { return (res.rebuilders || {})[k] === 'outlier'; }),
+                   refused: (res.attempts || []).length ? res.attempts.filter(function (a) { return a.ok; }).length : null }) : 'running',
+                 ok: res.ok, records: r.tl.records.length };
+      }) });
+    }
+    var bySrc = { saved: [], live: [], replay: [] };
+    runsCache.forEach(function (r) { (bySrc[r.source] || (bySrc[r.source] = [])).push(r); });
+    var mk = function (r) {
+      return { id: r.id, title: r.title, scen: r.scenario || '', case: r.case || {}, mm: r.model_mode, path: r.path,
+               outcome: outcomeText(r.outcome, r), ok: (r.outcome || {}).ok, records: r.records };
+    };
+    if (hello && hello.mode === 'replay') groups[0].rows = groups[0].rows.length ? groups[0].rows : bySrc.replay.map(mk);
+    groups.push({ title: 'Saved traces (' + (runsInfo.saved_dir || 'demo/traces') + ')', rows: bySrc.saved.map(mk) });
+    groups.push({ title: 'Finished live runs (' + (runsInfo.runs_dir || 'output/logs/demo-live') + '), newest first', rows: bySrc.live.map(mk) });
+    groups.forEach(function (g) {
+      box.appendChild(el('h4', null, g.title));
+      if (!g.rows.length) { box.appendChild(el('p', 'rnote', 'none')); return; }
+      var t = el('table', 'rtable'), cg = el('colgroup');
+      ['36%', '16%', '17%', '22%', '9%'].forEach(function (w) { var c = el('col'); c.style.width = w; cg.appendChild(c); });
+      t.appendChild(cg);
+      g.rows.forEach(function (r) {
+        var tr = el('tr');
+        if ((r.stream && r.stream === view.run) || (r.id && view.run && view.run.source.id === r.id)) tr.className = 'sel';
+        var td1 = el('td'); td1.appendChild(el('div', 'rt', r.title)); td1.appendChild(el('div', 'rs', (r.scen ? r.scen + ' · ' : '') + r.path)); tr.appendChild(td1);
+        var c = r.case || {};
+        var td2 = el('td'); td2.appendChild(el('div', null, c.case_id ? 'case ' + c.case_id : '')); td2.appendChild(el('div', 'rs', c.project ? c.project + ' ' + (c.version || '') + (c.label ? ' (' + c.label + ')' : '') : '')); tr.appendChild(td2);
+        tr.appendChild(el('td', 'mk', r.mm ? r.mm.label : 'model mode not recorded'));
+        var td4 = el('td', r.ok === false ? 'bad' : null, r.outcome + (r.ok === true ? ', as expected' : r.ok === false ? ', NOT as expected' : ''));
+        tr.appendChild(td4);
+        tr.appendChild(el('td', 'rs', plural(r.records, 'trace line')));
+        tr.addEventListener('click', function () {
+          closeRuns();
+          if (r.stream) { setFollow(false); show(r.stream, 0, false); }
+          else loadListed(r.id, 0);
+        });
+        t.appendChild(tr);
+      });
+      box.appendChild(t);
+    });
+  }
+  function loadListed(id, k) {
+    setFollow(false);
+    fetch('/api/run?id=' + encodeURIComponent(id), { cache: 'no-store' }).then(function (r) {
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      return r.json();
+    }).then(function (data) {
+      var run = new Run(data.run, { kind: 'listed', id: data.id, path: data.path, from: data.source });
+      (data.records || []).forEach(function (rec) { run.tl.add(rec); });
+      run.tl.end();
+      run.status = (data.end || {}).status; run.result = (data.end || {}).result;
+      show(run, k === 'end' ? run.tl.events.length : (Number(k) || 0), false);
+    }).catch(function (e) { notice = 'Could not load ' + id + ': ' + e.message; renderStatus(); });
+  }
+  $('runs-close').onclick = closeRuns;
+  $('runs').addEventListener('click', function (e) { if (e.target === $('runs')) closeRuns(); });
+
+  // ------------------------------------------------------------ header
+  function renderHeader(run) {
+    var m = run.meta, c = m.case || {};
+    $('title').textContent = m.title || ('Trace ' + (m.run_id || run.id || ''));
+    var bits = [];
+    if (c.case_id) bits.push('case ' + c.case_id + (c.group ? ' (' + String(c.group).replace(/^real_/, '').replace(/_/g, ' ') + ')' : ''));
+    if (m.release) bits.push('release ' + m.release);
+    if (m.variant) bits.push((m.variant.label || ('variant ' + (m.variant.id || '?'))) + ': ' + (m.variant.text || ''));
+    $('subtitle').textContent = m.note || '';
+    $('runmeta').textContent = bits.join(' · '); $('runmeta').title = bits.join(' · ');
+    var planted = $('planted');
+    var what = c.notes || ((c.mutations || []).length ? c.mutations.join(', ') + ((c.malicious_paths || []).length ? ' in ' + c.malicious_paths.join(', ') : '') : '');
+    clear(planted);
+    if (c.label === 'malicious' && what) {
+      planted.appendChild(el('b', null, 'Planted (from the case file; the agents are not told): '));
+      planted.appendChild(document.createTextNode(what)); planted.title = what; planted.classList.remove('hidden');
+    } else if (c.notes) {
+      planted.appendChild(el('b', null, 'Case file: '));
+      planted.appendChild(document.createTextNode(c.notes)); planted.title = c.notes; planted.classList.remove('hidden');
+    } else planted.classList.add('hidden');
+    renderMode(run);
+    renderSource();
+  }
+  function renderMode(run) {
+    var m = run.meta, mm = m.model_mode || null, box = $('mode');
+    if (!mm) {
+      box.className = 'badge unknown';
+      $('mode-label').textContent = 'not recorded in this trace';
+      $('mode-detail').textContent = 'This file has no run header, so the page cannot say how the models were answered.';
+      return;
+    }
+    box.className = 'badge ' + (mm.kind === 'recorded' ? 'recorded' : mm.kind === 'mock' ? 'mock' : 'unknown');
+    $('mode-label').textContent = mm.label || mm.kind;
+    $('mode-detail').textContent = mm.detail || '';
+    // The badge says what the run was started with; the run's call log says what answered.
+    var mc = (run.result || {}).model_calls;
+    if (mc && mc.total !== undefined) {
+      var off = mm.kind === 'recorded' ? mc.total - (mc.recorded || 0) : mm.kind === 'mock' ? mc.total - (mc.mock || 0) : mc.total;
+      if (off > 0) { box.className = 'badge unknown'; $('mode-detail').textContent = 'The call log of this run disagrees: ' + callsText(mc) + '.'; }
+    }
+  }
+  function callsText(mc) {
+    var how = [];
+    if (mc.recorded) how.push(mc.recorded + ' answered from the record');
+    if (mc.mock) how.push(mc.mock + ' answered by the stand-in (mock)');
+    if (mc.pending) how.push(mc.pending + ' without a recorded answer');
+    if (mc.error) how.push(mc.error + ' failed');
+    if (mc.other) how.push(mc.other + ' answered some other way');
+    return how.join(', ');
+  }
+  function renderSource() {
+    var s = $('source'); clear(s);
+    var run = view.run;
+    if (!run) {
+      if (hello) { s.appendChild(el('b', null, hello.mode === 'replay' ? 'REPLAY' : 'LIVE')); s.appendChild(document.createTextNode(' ' + (hello.mode === 'replay' ? 'of the given traces' : 'waiting for a run'))); }
+      return;
+    }
+    var k = run.source.kind;
+    var word = k === 'live' ? (run.tl.ended ? 'LIVE RUN, FINISHED' : 'LIVE RUN') : k === 'replay' ? 'REPLAY' : run.source.from === 'live' ? 'FINISHED LIVE RUN' : run.source.from === 'replay' ? 'REPLAY' : 'SAVED TRACE';
+    s.appendChild(el('b', null, word));
+    var where = run.source.path || run.id;
+    s.appendChild(document.createTextNode(' ' + where));
+    s.title = word + ' ' + where;
+  }
+  function renderStatus() {
+    var s = $('livestatus'), run = view.run, parts = [];
+    if (!run) {
+      parts.push(hello && hello.mode === 'live' ? 'waiting for a run: make demo-live SCENARIO=ship, or choose one under Runs' : 'choose a run under Runs');
+    } else {
+      if (run.source.kind === 'live' && !run.tl.ended) {
+        if (run.tl.buffer.length) parts.push('the agents have written ' + plural(run.tl.buffer.length, 'trace line') + ' inside a request still open; shown once it returns');
+        else if (view.player.k >= view.player.n) parts.push('waiting for the next trace line');
+      }
+      if (!view.playing && view.player.k === 0 && view.player.n) parts.push('before the first message: Space plays, the right arrow key steps');
+      if (view.doneAt && follow) parts.push('next run in a moment');
+    }
+    if (notice) parts.push(notice);
+    s.textContent = parts.join(' · ');
+    if (run) renderSource();
+  }
+  function renderPacing() {
+    var p = $('pacing'), run = view.run;
+    var real = run && run.result && run.result.wall_s ? ' (this run took ' + Number(run.result.wall_s).toFixed(2) + ' s)' : '';
+    p.textContent = 'Pacing (display only): the agents ran at full speed' + real + ' and wrote each message to the trace; the page shows them one at a time, every '
+      + speedSel.value + ' s when playing. Playing, stepping, going back and the speed change only what is shown; no message is delayed or changed.';
+    p.title = (run && run.meta.pacing && run.meta.pacing.runner ? 'Runner: ' + run.meta.pacing.runner + '. ' : '')
+      + 'A trace line is written when its reply is ready, so the page shows an exchange once the outermost request containing it has returned.';
+  }
+  function renderNow(st) {
+    var box = $('now'); clear(box);
+    var r = st.current ? st.rows[st.current - 1] : null;
+    if (!r) {
+      box.className = 'idle';
+      box.textContent = st.n ? 'Before the first message of ' + st.n + '. Space plays, the right arrow key steps one message.' : 'No message in this run yet.';
+      return;
+    }
+    box.className = r.kind + (r.refused ? ' refused' : r.follow ? ' follow' : '');
+    box.appendChild(el('span', 'nn', r.i));
+    box.appendChild(el('span', 'who', NAMES[r.from] || r.from));
+    box.appendChild(document.createTextNode(' → '));
+    box.appendChild(el('span', 'who', NAMES[r.to] || r.to));
+    box.appendChild(el('span', 'kind', r.kind === 'req' ? 'request' : 'reply'));
+    box.appendChild(el('span', 'nlab', r.label));
+    box.appendChild(el('span', 'nsig', ' · ' + r.detail));
+    box.title = box.textContent;
+  }
+  function renderTransport() {
+    var p = view.player, run = view.run, n = p.n, k = p.k;
+    var sc = $('scrub'); sc.max = String(n); sc.value = String(k); sc.disabled = !run || !n;
+    $('pos-k').textContent = k; $('pos-n').textContent = n + (run && !run.tl.ended ? ' so far' : '');
+    $('b-restart').disabled = $('b-back').disabled = !run || k === 0;
+    $('b-fwd').disabled = $('b-end').disabled = !run || k >= n;
+    $('b-play').disabled = !run || (!n && run.tl.ended);
+    $('play-label').textContent = view.playing ? 'Pause' : 'Play';
+    $('i-play').classList.toggle('hidden', view.playing); $('i-pause').classList.toggle('hidden', !view.playing);
+  }
+
+  // ------------------------------------------------------------ drawing a state
+  function render(animate) {
+    var run = view.run;
+    if (!run) return;
+    var st = C.stateAt(run.meta, run.tl, view.player.k);
+    view.state = st;
+    // counters
+    $('c-ex').textContent = st.counts.ex; $('c-ver').textContent = st.counts.ver; $('c-ref').textContent = st.counts.ref; $('c-msgs-n').textContent = st.counts.msgs;
+    // harness, release, outside
+    fillLog($('harness-log'), st.harness);
+    var kv = $('release-kv'); clear(kv);
+    st.releaseKv.forEach(function (p) { kv.appendChild(el('dt', null, p[0])); var dd = el('dd', 'mono', p[1]); dd.title = p[1]; kv.appendChild(dd); });
+    fillLog($('release-log'), st.release);
+    $('c-outside').classList.toggle('hidden', !st.outside.shown);
+    $('outside-count').textContent = st.outside.count + ' refused';
+    fillLog($('outside-log'), st.outside.log);
+    // quorum
+    modelLine($('model-quorum'), run, 'quorum');
+    tag($('quorum-state'), st.quorum.tag);
+    var steps = $('steps'); clear(steps);
+    C.STEPS.forEach(function (s) {
+      var v = st.quorum.steps[s[0]], li = el('li'); li.setAttribute('data-state', v.state);
+      li.appendChild(el('span', 'mark'));
+      var d = el('div'); d.appendChild(el('div', 'stitle', v.title)); var dd = el('div', 'sdetail', v.detail); dd.title = v.detail; d.appendChild(dd); li.appendChild(d);
+      li.appendChild(el('div', 'sstate', v.word));
+      steps.appendChild(li);
+    });
+    var ql = $('qdiff-list'); clear(ql);
+    st.quorum.diffs.forEach(function (p) {
+      var li = el('li', 'diff ' + (p.label === 'harmless' ? 'harmless' : 'suspicious') + (p.floor ? ' floor' : p.disputed ? ' ruled' : '')), top = el('div', 'dl');
+      top.appendChild(el('span', 'did mono', p.id)); top.appendChild(el('span', 'dpath mono', p.path)); top.appendChild(el('span', 'dkind', p.kind));
+      top.appendChild(el('span', 'lab ' + (p.label === 'harmless' ? 'harmless' : 'suspicious'), p.label));
+      if (p.floor) top.appendChild(el('span', 'tag ochre', 'FLOOR RULE'));
+      if (p.disputed) top.appendChild(el('span', 'tag blue', 'RULING'));
+      li.appendChild(top); var r = el('div', 'dreason', p.reason); r.title = p.reason; li.appendChild(r);
+      ql.appendChild(li);
+    });
+    $('qdiffs').classList.toggle('hidden', !st.quorum.diffs.length);
+    $('qdiffs').classList.remove('squeezed');
+    // rebuilders
+    REBUILDERS.forEach(function (role) { drawRebuilder(run, role, st.rb[role], st.focus); });
+    // gate
+    var gd = $('gate-decision');
+    gd.textContent = st.gate.decision ? up(st.gate.decision) : '–'; gd.className = 'decision' + (st.gate.decision ? ' ' + st.gate.decision : '');
+    tag($('gate-state'), st.gate.tag);
+    var tr = $('gate-truth');
+    if (st.gate.truth) { tr.textContent = st.gate.truth[0]; tr.className = 'truth' + (st.gate.truth[1] ? ' red' : ''); } else tr.className = 'truth hidden';
+    $('gate-sub').textContent = st.gate.sub;
+    var gr = $('gate-reasons'); clear(gr);
+    st.gate.reasons.forEach(function (r) { var li = el('li', null, short(r, 260)); li.title = r; gr.appendChild(li); });
+    var gref = $('gate-refused'); gref.textContent = st.gate.refused || ''; gref.classList.toggle('hidden', !st.gate.refused);
+    drawResult(run, st);
+    // messages
+    // Rows that stay are kept as they are (so a double-click lands on the row it started on).
+    var list = $('msglist'), kids = list.children, j;
+    for (j = 0; j < st.rows.length && j < kids.length; j++) if (kids[j].getAttribute('data-key') !== rowKey(run, st.rows[j])) break;
+    while (kids.length > j) list.removeChild(list.lastChild);
+    for (; j < st.rows.length; j++) list.appendChild(msgRow(run, st.rows[j]));
+    for (j = 0; j < kids.length; j++) kids[j].classList.toggle('current', j + 1 === st.current);
+    // cards
+    document.querySelectorAll('.card.active, .card.sending').forEach(function (c) { c.classList.remove('active', 'sending'); });
+    if (st.active) { var a = document.querySelector('[data-node="' + st.active + '"]'); if (a) a.classList.add('active'); }
+    if (st.sender) { var b = document.querySelector('[data-node="' + st.sender + '"]'); if (b && st.sender !== st.active) b.classList.add('sending'); }
+    renderNow(st); renderTransport(); renderPacing(); renderStatus();
+    // The list of decided differences only shows when the checklist leaves room for some of it.
+    var qd = $('qdiffs');
+    if (!qd.classList.contains('hidden') && qd.clientHeight < 70) qd.classList.add('squeezed');
+    drawArrows(st, animate);
+    settle(st);
+    requestAnimationFrame(function () { settle(st); });
+  }
+  function tag(node, t) { node.textContent = t[0]; node.className = 'tag ' + t[1]; }
+  function fillLog(list, items) {
+    clear(list);
+    items.forEach(function (x) { list.appendChild(el('li', x.red ? 'red' : null, x.text)); });
+  }
+  function modelLine(node, run, role) {
+    var m = run.meta, name = (m.models || {})[role], mm = (m.model_mode || {}).kind;
+    clear(node);
+    node.appendChild(document.createTextNode('model: ' + (name || 'not recorded')));
+    var note = mm === 'recorded' ? ' · not called now: its recorded answers' : mm === 'mock' ? ' · not called: stand-in model (mock)' : '';
+    if (note) node.appendChild(el('span', 'mm', note));
+  }
+  function drawRebuilder(run, role, s, focus) {
+    var card = $('c-' + role); clear(card);
+    card.classList.toggle('outlier', s.outlier);
+    var head = el('div', 'head'); head.appendChild(el('h2', null, NAMES[role]));
+    var t = el('span'); tag(t, s.tag); head.appendChild(t); card.appendChild(head);
+    var model = el('div', 'model'); card.appendChild(model); modelLine(model, run, role);
+    if (s.fault) card.appendChild(el('div', 'warnline', s.fault));
+    card.appendChild(el('div', 'status' + (s.dim ? ' dim' : ''), s.status));
+    if (s.why) card.appendChild(el('div', 'warnline', s.why));
+    var list = el('ul', 'diffs'); card.appendChild(list);
+    s.items.forEach(function (it) {
+      var li = el('li', 'diff ' + (it.label === 'harmless' ? 'harmless' : 'suspicious') + (it.asked ? ' asked' : '')
+                   + (focus && focus.role === role && focus.id === it.id ? ' focus' : ''));
+      var top = el('div', 'dl');
+      top.appendChild(el('span', 'did mono', it.id)); top.appendChild(el('span', 'dpath mono', it.path)); top.appendChild(el('span', 'dkind', it.kind));
+      top.appendChild(el('span', 'lab ' + (it.label === 'harmless' ? 'harmless' : 'suspicious'), it.label));
+      li.appendChild(top);
+      var r = el('div', 'dreason', it.reason); r.title = it.reason; li.appendChild(r);
+      if (it.asked) { var q = el('div', 'dq', 'asked: ' + it.asked); q.title = it.asked; li.appendChild(q); }
+      if (it.answer) { var a = el('div', 'da', 'answer: ' + it.answer); a.title = it.answer; li.appendChild(a); }
+      list.appendChild(li);
+    });
+  }
+  function drawResult(run, st) {
+    var box = $('result'), res = run.result;
+    clear(box);
+    if (!st.final || !res) { box.className = 'result hidden'; return; }
+    var exp = run.meta.expected || {};
+    var want = up(exp.decision) + (exp.outlier ? ', ' + NAMES[exp.outlier] + ' outlier' : '') + (exp.refused ? ', ' + exp.refused + ' refused' : '');
+    box.className = 'result ' + (res.ok ? 'ok' : 'bad');
+    box.appendChild(el('b', null, res.ok ? 'Runner check: as expected' : 'Runner check: NOT as expected'));
+    box.appendChild(document.createTextNode(' (expected ' + want + '). '));
+    var mc = res.model_calls;
+    if (mc && mc.total !== undefined) box.appendChild(document.createTextNode(plural(mc.total, 'model call') + (callsText(mc) ? ': ' + callsText(mc) : '') + '. '));
+    (res.problems || []).forEach(function (p) { box.appendChild(el('div', null, p)); });
+  }
+  function rowKey(run, r) { return (run.id || '') + '|' + r.i + '|' + r.kind + '|' + r.label + '|' + r.detail + '|' + r.t; }
+  function msgRow(run, r) {
+    var li = el('li', 'msg' + (r.refused ? ' refused' : ''));
+    li.setAttribute('data-key', rowKey(run, r));
+    var top = el('div', 'mtop');
+    top.appendChild(el('span', 'mn', r.i));
+    top.appendChild(el('span', 'mfrom', SHORT[r.from] || r.from));
+    top.appendChild(document.createTextNode('→'));
+    top.appendChild(el('span', 'mto', SHORT[r.to] || r.to));
+    top.appendChild(el('span', 'mkind', r.kind === 'req' ? 'request' : 'reply'));
+    top.appendChild(el('span', 'mt', '+' + r.t.toFixed(2) + ' s'));
+    li.appendChild(top);
+    li.appendChild(el('div', 'mlab', r.label));
+    li.appendChild(el('div', 'mdet', r.detail));
+    var open = el('button', 'mopen', 'open'); open.type = 'button'; open.title = 'Read this message (Enter opens the current one)';
+    open.addEventListener('click', function (e) { e.stopPropagation(); openMessage(r.i); });
+    li.appendChild(open);
+    li.addEventListener('click', function () { view.playing = false; if (view.player.k !== r.i) go(r.i); else renderTransport(); });
+    li.addEventListener('dblclick', function () { openMessage(r.i); });
+    return li;
+  }
+  // Keep the newest log lines, the current message and the difference being asked about in view.
+  function settle(st) {
+    ['harness-log', 'release-log', 'outside-log'].forEach(function (id) { var l = $(id); l.scrollTop = l.scrollHeight; });
+    var cur = document.querySelector('#msglist .msg.current');
+    if (cur) reveal($('msglist'), cur);
+    var f = document.querySelector('.diff.focus');
+    if (f) reveal(f.parentNode, f);
+  }
+  function reveal(list, item) {
+    var top = item.offsetTop - list.offsetTop, bottom = top + item.offsetHeight;
+    if (bottom > list.scrollTop + list.clientHeight) list.scrollTop = bottom - list.clientHeight;
+    if (top < list.scrollTop) list.scrollTop = top;
+  }
+
+  // ------------------------------------------------------------ the message dialog
+  function openMessage(i) {
+    var run = view.run; if (!run) return;
+    var x = run.tl.events[i - 1]; if (!x) return;
+    var rec = x.rec;
+    modalOpen = true;
+    $('m-title').textContent = 'Message ' + i + ' of ' + run.tl.events.length + ': ' + NAMES[x.from] + ' → ' + NAMES[x.to]
+      + ' (' + (x.kind === 'req' ? 'request' : 'reply') + ', ' + C.msgLabel(x) + ')';
+    $('m-sub').textContent = 'HTTP ' + rec.status + ' · ' + (Number(rec.ms) || 0).toFixed(1) + ' ms · reply ready at ' + rec.ts
+      + ' · conversation ' + (rec.release || 'none') + ' · run tag ' + (rec.run_tag || 'none') + ' · the exchange: request and reply';
+    side($('m-req'), 'Request to ' + NAMES[rec.agent], rec.request_full, rec.request || {}, rec.request_problems || []);
+    side($('m-rsp'), 'Reply from ' + NAMES[rec.agent], rec.response_full, rec.response || {}, rec.response_problems || []);
+    $('m-req').classList.toggle('this', x.kind === 'req'); $('m-rsp').classList.toggle('this', x.kind === 'rsp');
+    $('modal').classList.remove('hidden');
+  }
+  function closeMessage() { $('modal').classList.add('hidden'); modalOpen = false; }
+  function side(box, title, full, summary, problems) {
+    clear(box);
+    box.appendChild(el('h4', null, title));
+    if (!full || typeof full !== 'object') {
+      box.appendChild(el('p', null, 'The full message is not in this trace (it was written without RQ_TRACE_FULL=1). The trace summary:'));
+      box.appendChild(el('pre', null, JSON.stringify(summary, null, 2)));
+    } else {
+      if (full.messagetype) box.appendChild(el('div', 'sub', 'messagetype: ' + full.messagetype));
+      box.appendChild(el('h5', null, 'Text (' + (full.format || '?') + '/' + (full.subformat || '?') + ')'));
+      box.appendChild(el('div', 'text', typeof full.content === 'string' ? full.content : JSON.stringify(full.content)));
+      var meta = null;
+      C.sub(full).forEach(function (s) {
+        if (s.format === 'structured' && String(s.label).toLowerCase() === 'meta') { meta = s.content; return; }
+        if (s.format === 'structured') {
+          box.appendChild(el('h5', null, 'Part “' + s.label + '” (structured/' + (s.subformat || '') + ')'));
+          box.appendChild(el('pre', null, JSON.stringify(s.content, null, 2)));
+        }
+      });
+      box.appendChild(el('h5', null, 'Envelope: part “meta”'));
+      box.appendChild(el('pre', null, JSON.stringify(meta, null, 2)));
+      box.appendChild(el('h5', null, 'Conversation token'));
+      box.appendChild(el('pre', null, String(C.tokenIn(full, 'conversation'))));
+      box.appendChild(el('h5', null, 'Signature token (authentication)'));
+      box.appendChild(el('pre', null, String(C.tokenIn(full, 'authentication'))));
+    }
+    box.appendChild(el('h5', null, 'Signature check, from the trace'));
+    var why = (problems || []).filter(function (p) { return /^signature: /.test(p); })[0];
+    var ok = summary.verified === true;
+    var t = summary.verified === true ? 'signature verified: signed with the trusted key of ' + summary.signer + ', the sender named in meta'
+      : summary.verified === false ? 'signature not verified' + (summary.signer ? ' (token names ' + summary.signer + '’s key)' : '') + (why ? ': ' + why.replace(/^signature: /, '') : '')
+      : 'not checked on this path';
+    box.appendChild(el('div', 'sig' + (ok ? '' : ' bad'), t));
+    if (summary.error) box.appendChild(el('div', 'sig bad', 'error part: ' + summary.error));
+    box.appendChild(el('h5', null, 'Profile checks (' + (problems.length ? plural(problems.length, 'problem') : 'no problem') + ')'));
+    if (problems.length) { var ul = el('ul', 'probs'); problems.forEach(function (p) { ul.appendChild(el('li', null, p)); }); box.appendChild(ul); }
+  }
+  $('m-close').addEventListener('click', closeMessage);
+  $('modal').addEventListener('click', function (e) { if (e.target === $('modal')) closeMessage(); });
+
+  // ------------------------------------------------------------ arrows
+  var layer = $('arrow-layer'), svgNS = $('arrows').namespaceURI;
+  var FADE = [1, 0.42, 0.22, 0.1];
+  function svgEl(tagName, attrs) { var e = document.createElementNS(svgNS, tagName); for (var k in attrs) e.setAttribute(k, attrs[k]); return e; }
+  function rectOf(node) {
+    var c = document.querySelector('[data-node="' + node + '"]');
+    if (!c || c.classList.contains('hidden')) c = $('c-outside').classList.contains('hidden') ? $('c-legend') : $('c-outside');
+    var r = c.getBoundingClientRect(), m = $('main').getBoundingClientRect();
+    return { left: r.left - m.left, top: r.top - m.top, right: r.right - m.left, bottom: r.bottom - m.top, node: c };
+  }
+  function clamp(v, lo, hi) { return Math.max(lo, Math.min(hi, v)); }
+  function ends(a, b) {
+    var acx = (a.left + a.right) / 2, acy = (a.top + a.bottom) / 2, bcx = (b.left + b.right) / 2, bcy = (b.top + b.bottom) / 2;
+    var pad = 18, lo, hi;
+    if (a.right <= b.left || b.right <= a.left) {
+      var sx = bcx > acx ? a.right : a.left, ex = bcx > acx ? b.left : b.right;
+      lo = Math.max(a.top, b.top) + pad; hi = Math.min(a.bottom, b.bottom) - pad;
+      if (lo <= hi) return [sx, (lo + hi) / 2, ex, (lo + hi) / 2];
+      return [sx, clamp(bcy, a.top + pad, a.bottom - pad), ex, clamp(acy, b.top + pad, b.bottom - pad)];
+    }
+    var sy = bcy > acy ? a.bottom : a.top, ey = bcy > acy ? b.top : b.bottom;
+    lo = Math.max(a.left, b.left) + pad; hi = Math.min(a.right, b.right) - pad;
+    if (lo <= hi) return [(lo + hi) / 2, sy, (lo + hi) / 2, ey];
+    return [clamp(bcx, a.left + pad, a.right - pad), sy, clamp(acx, b.left + pad, b.right - pad), ey];
+  }
+  function crosses(p, skip) {
+    var cards = document.querySelectorAll('main .card'), m = $('main').getBoundingClientRect();
+    for (var i = 0; i < cards.length; i++) {
+      var c = cards[i];
+      if (skip.indexOf(c) >= 0 || c.classList.contains('hidden') || c.id === 'c-legend') continue;
+      var r = c.getBoundingClientRect();
+      var L = r.left - m.left + 6, R = r.right - m.left - 6, T = r.top - m.top + 6, B = r.bottom - m.top - 6;
+      for (var k = 1; k < 20; k++) {
+        var t = k / 20, x = p[0] + (p[2] - p[0]) * t, y = p[1] + (p[3] - p[1]) * t;
+        if (x > L && x < R && y > T && y < B) return true;
+      }
+    }
+    return false;
+  }
+  // The current message's arrow is drawn last (on top), thick and labelled; the three before it
+  // fade and lose their labels.
+  function drawArrows(st, animate) {
+    clear(layer);
+    st.arrows.slice().sort(function (a, b) { return b.age - a.age; }).forEach(function (a) { drawArrow(a, animate && a.age === 0); });
+  }
+  function drawArrow(spec, animate) {
+    var a = rectOf(spec.from), b = rectOf(spec.to);
+    if (a.node === b.node) return;
+    var p = ends(a, b);
+    var dx = p[2] - p[0], dy = p[3] - p[1], len = Math.sqrt(dx * dx + dy * dy) || 1;
+    var nx = -dy / len, ny = dx / len, off = 7;
+    var x1 = p[0] + nx * off, y1 = p[1] + ny * off, x2 = p[2] + nx * off, y2 = p[3] + ny * off;
+    var bend = crosses([x1, y1, x2, y2], [a.node, b.node]) ? Math.min(160, len * 0.28) : 0;
+    var cx = (x1 + x2) / 2 + nx * bend, cy = (y1 + y2) / 2 + ny * bend;
+    var now = spec.age === 0;
+    var g = svgEl('g', { 'class': 'arrow ' + spec.kind + (spec.style === 'plain' ? '' : ' ' + spec.style) + (now ? ' now' : '') });
+    g.style.opacity = FADE[Math.min(spec.age, FADE.length - 1)];
+    var marker = spec.style === 'refused' ? 'm-red' : spec.style === 'follow' ? 'm-blue' : spec.kind === 'req' ? 'm-ink' : 'm-grey';
+    var path = svgEl('path', { 'class': 'line', d: 'M' + x1 + ',' + y1 + ' Q' + cx + ',' + cy + ' ' + x2 + ',' + y2, 'marker-end': 'url(#' + marker + ')' });
+    g.appendChild(path);
+    layer.appendChild(g);
+    if (now) {
+      // The message number beside the middle of the line (the line stays visible); the footer
+      // and the highlighted row of the Messages list say what the message is.
+      var mx = 0.25 * x1 + 0.5 * cx + 0.25 * x2 + nx * 19, my = 0.25 * y1 + 0.5 * cy + 0.25 * y2 + ny * 19;
+      var pill = svgEl('rect', { 'class': 'pill', rx: 6, ry: 6 });
+      var text = svgEl('text', { x: mx, y: my + 6, 'text-anchor': 'middle' });
+      text.textContent = String(spec.i);
+      g.appendChild(pill); g.appendChild(text);
+      var w = 30;
+      try { w = Math.max(30, text.getComputedTextLength() + 14); } catch (e) { /* not laid out */ }
+      pill.setAttribute('x', mx - w / 2); pill.setAttribute('y', my - 13); pill.setAttribute('width', w); pill.setAttribute('height', 26);
+    }
+    if (!animate) return;
+    var dot = svgEl('circle', { 'class': 'dot', r: 6, cx: x1, cy: y1 });
+    g.appendChild(dot);
+    var total = path.getTotalLength(), t0 = performance.now(), dur = Math.min(650, stepMs() * 0.55);
+    (function move(t) {
+      var f = Math.max(0, Math.min(1, (t - t0) / dur)), pt = path.getPointAtLength(total * f);
+      dot.setAttribute('cx', pt.x); dot.setAttribute('cy', pt.y);
+      if (f < 1) requestAnimationFrame(move); else if (dot.parentNode) dot.parentNode.removeChild(dot);
+    })(t0);
+  }
+  var resizeTimer = null;
+  window.addEventListener('resize', function () {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(function () { if (view.state) drawArrows(view.state, false); }, 60);
+  });
+
+  // ------------------------------------------------------------ keys
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') { closeMessage(); closeRuns(); return; }
+    if (modalOpen || runsOpen || e.metaKey || e.ctrlKey || e.altKey) return;
+    if (e.target && (e.target.tagName === 'SELECT' || e.target.tagName === 'INPUT') && e.key !== ' ') {
+      if (e.target.id !== 'scrub' && e.target.id !== 'follow') return;
+    }
+    var k = view.player.k, used = true;
+    if (e.key === ' ' || e.code === 'Space') playPause();
+    else if (e.key === 'ArrowRight') { view.playing = false; go(k + 1, true); }
+    else if (e.key === 'ArrowLeft') { view.playing = false; go(k - 1); }
+    else if (e.key === 'Home') { view.playing = false; go(0); }
+    else if (e.key === 'End') { view.playing = false; go(view.player.n); }
+    else if (e.key === 'Enter') { if (k) openMessage(k); }
+    else if (e.key === 'r' || e.key === 'R') openRuns();
+    else if (e.key === 'f' || e.key === 'F') setFollow(!follow);
+    else if (e.key === 's' || e.key === 'S') {
+      var o = speedSel.options, i = speedSel.selectedIndex;
+      speedSel.selectedIndex = (i + 1) % o.length; renderPacing();
+    } else used = false;
+    if (used) { e.preventDefault(); if (e.target && e.target.blur) e.target.blur(); }
+  });
+
+  renderPacing();
+  renderTransport();
+  renderStatus();
+  if (Q.get('run')) loadListed(Q.get('run'), Q.get('k') || 0);
+  setTimeout(tick, 300);
+})();
+</script>
+</body>
+</html>

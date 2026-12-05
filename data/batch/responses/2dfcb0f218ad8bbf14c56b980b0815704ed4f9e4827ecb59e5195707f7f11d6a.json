@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.00696,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "2dfcb0f218ad8bbf14c56b980b0815704ed4f9e4827ecb59e5195707f7f11d6a",
+  "model": "claude-fable-5-2",
+  "prompt_key": "54e8b473b8efa123fb2407174a59ff8f356a98d46a33a903308024dc0d3cfd14",
+  "provider": "anthropic",
+  "release": "colorama-0.4.5-r029",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d9\", \"label\": \"harmless\", \"reason\": \"build.ps1 is a maintainer-only helper for producing the sdist/wheel that is simply left out of the published tarball (not in the sdist manifest); its absence adds no code and does not change what is built, installed or run from the tarball.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1230,
+    "output_tokens": 102,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

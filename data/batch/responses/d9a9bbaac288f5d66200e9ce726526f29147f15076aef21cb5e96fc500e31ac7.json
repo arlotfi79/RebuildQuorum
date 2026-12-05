@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.018652,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "d9a9bbaac288f5d66200e9ce726526f29147f15076aef21cb5e96fc500e31ac7",
+  "model": "claude-fable-5-2",
+  "prompt_key": "7eb756e0f73f7a90b2241ca969ff304420a4a4cc67d976ecc3a84489cc12a298",
+  "provider": "anthropic",
+  "release": "pyasn1-0.6.5-t100",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d11\", \"label\": \"harmless\", \"reason\": \"SOURCES.txt is a setuptools-generated manifest produced by the sdist step; it lists only the project's expected docs, package modules, tests and egg-info metadata and does not affect what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4183,
+    "output_tokens": 96,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

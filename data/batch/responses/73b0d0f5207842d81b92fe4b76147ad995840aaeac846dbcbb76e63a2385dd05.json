@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00489515,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "73b0d0f5207842d81b92fe4b76147ad995840aaeac846dbcbb76e63a2385dd05",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "a4cb8b21bc60a155147f65e1e0aac4223a100a297e3c290a9ec4e46e6630430e",
+  "provider": "openai",
+  "release": "wrapt-2.5.2-t047",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted devcontainer configuration and install script provision a development environment, not the package installation.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"Funding metadata and GitHub Actions workflows are repository-side files that are not executed when building or installing the tarball.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted Git ignore rules govern untracked files in a checkout, not the contents or behavior of the published tarball.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted Python version pin is for local development tooling and does not set the package's Python requirement.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The configuration controls the hosted Sphinx documentation build, not the package build or installation.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted VS Code settings affect the editor workspace, not package behavior.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The removed file is contributor guidance, not an input to the package build or installation.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The removed file only points to contributor guidance and is not loaded by the package.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted Justfile provides maintainer commands for development and release preparation; it is not invoked when installing the existing source distribution.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The root PKG-INFO contains conventional release metadata and a package description, with dependencies declared only for the optional dev extra.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The removed testing guide documents contributor workflows without supplying code or configuration consumed by the package.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted blog articles are explanatory material and are not built or installed as package code.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The omitted Makefile, Sphinx configuration, and benchmark scripts support documentation and benchmarking, not the package build.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The omitted Python files are standalone examples, not installed modules or entry points.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The removed pytest settings concern test discovery and options, not the package build, installation, or runtime.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The egg-info copy matches the root PKG-INFO and introduces no additional dependencies or hooks.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The generated manifest lists the expected package sources, stubs, tests, and packaging files without referencing an unexpected payload.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The file is blank and supplies no alternate dependency locations.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"This is a standard setuptools marker for a package that is not zip-safe; it contains no code or hook.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The dependency list matches the release metadata: pytest and setuptools are listed only under the optional dev extra.\"},\n    {\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"The file names the existing package and stub package without defining an entry point or adding code.\"},\n    {\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"The omitted allowlist affects only the optional stub consistency check, not the installed stubs or runtime behavior.\"},\n    {\"id\":\"d23\",\"label\":\"harmless\",\"reason\":\"The uv lockfile pins the repository's development environment; standard installation of the source distribution uses package metadata instead.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 10343,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 10691,
+    "output_tokens": 806,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

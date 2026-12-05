@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.005974800000000001,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "de3596cc1289eb4da7ba1997f4c2e202858f92a0b4da25b90d9a10a13012dd35",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "f9045357b612dfc4511d7205547fa868f7c37fee8e8cc6c652ab2661bbdb21dc",
+  "provider": "openai",
+  "release": "fsspec-2026.9.0-t093",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"suspicious\", \"reason\": \"Although generated, PKG-INFO declares Python compatibility and optional dependencies that can affect installation and dependency resolution.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The generated module contains only version constants matching the release and a null commit ID.\"},\n    {\"id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"This removes a runtime module defining ChainedFileSystem, so imports from that module can fail in the published release.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The removed directory contains implementation tests and fixtures, consistent with the packaging rule that excludes tests.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"This is an empty initializer for the test package, omitted along with the surrounding test suite.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The removed conftest provides pytest fixtures for the omitted suite, not runtime initialization for fsspec.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The removed HTML file is a fixture read by the omitted test configuration.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"This removes API tests for the memory filesystem, not the API implementation.\"},\n    {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"This removes async filesystem tests without changing the async implementation.\"},\n    {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"The removed module uses dummy filesystems to test caching across threads; it is not part of the runtime cache.\"},\n    {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"The removed module tests cache behavior rather than implementing it.\"},\n    {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"This omits callback tests without changing the callback implementation.\"},\n    {\"id\": \"d13\", \"label\": \"harmless\", \"reason\": \"This removes the chaining tests and their dummy filesystems, not a runtime filesystem module.\"},\n    {\"id\": \"d14\", \"label\": \"harmless\", \"reason\": \"The removed module tests compression registration and inference; it is not the compression implementation.\"},\n    {\"id\": \"d15\", \"label\": \"harmless\", \"reason\": \"This omits tests for configuration parsing without changing the configuration loader.\"},\n    {\"id\": \"d16\", \"label\": \"harmless\", \"reason\": \"The removed module contains core API tests and test fixtures, not core library code.\"},\n    {\"id\": \"d17\", \"label\": \"harmless\", \"reason\": \"This omits downstream integration tests, not the runtime integrations they exercise.\"},\n    {\"id\": \"d18\", \"label\": \"harmless\", \"reason\": \"The removed module uses an FTP test fixture to exercise the buffered file API without implementing it.\"},\n    {\"id\": \"d19\", \"label\": \"harmless\", \"reason\": \"The removed subprocess and mount operations belong to the FUSE test harness, not the production FUSE entry point.\"},\n    {\"id\": \"d20\", \"label\": \"harmless\", \"reason\": \"This removes tests and fixtures for generic filesystem operations, not the operations themselves.\"},\n    {\"id\": \"d21\", \"label\": \"harmless\", \"reason\": \"The removed module contains GUI smoke tests and does not implement the GUI.\"},\n    {\"id\": \"d22\", \"label\": \"harmless\", \"reason\": \"This omits filesystem mapping tests without changing the mapping implementation.\"},\n    {\"id\": \"d23\", \"label\": \"harmless\", \"reason\": \"The removed module tests Parquet helpers with optional engines; it is not the runtime Parquet code.\"},\n    {\"id\": \"d24\", \"label\": \"harmless\", \"reason\": \"This removes prefetcher tests and mocks, not the background prefetcher implementation.\"},\n    {\"id\": \"d25\", \"label\": \"harmless\", \"reason\": \"The removed pytest fixtures and assertions exercise the registry without changing its runtime code.\"},\n    {\"id\": \"d26\", \"label\": \"harmless\", \"reason\": \"This omits filesystem specification tests and fixture data, not the classes under test.\"},\n    {\"id\": \"d27\", \"label\": \"harmless\", \"reason\": \"The removed module tests utility functions; the functions themselves are not changed by this difference.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 12636,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 12984,
+    "output_tokens": 999,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

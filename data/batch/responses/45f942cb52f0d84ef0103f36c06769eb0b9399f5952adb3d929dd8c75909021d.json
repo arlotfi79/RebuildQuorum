@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00197775,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "45f942cb52f0d84ef0103f36c06769eb0b9399f5952adb3d929dd8c75909021d",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "7dd42be699d6c639f87a320628b72c0076f2d768caebccd3bbe317dfa882efb7",
+  "provider": "gemini",
+  "release": "websockets-17.4-t099",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d16\", \"label\": \"harmless\", \"reason\": \"SOURCES.txt is standard setuptools sdist metadata listing the packaged source files, which is expected when building a Python release tarball.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1547,
+    "output_tokens": 218,
+    "reasoning_tokens": 171
+  },
+  "wave": 1
+}

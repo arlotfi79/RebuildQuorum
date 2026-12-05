@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.0014175,
+  "job": "batches/i0ikbi2mxahx1s44618gyzytdzkoixqv8vvh",
+  "key": "cf77e1af542e8f0310aae0f88dff924c9c80484fde9ea8d1579698bca5fb06ae",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "3e540d685ec673b11c3ca6f2ceb81f793bac5f51aa6065c4bb82b0190171eb3c",
+  "provider": "gemini",
+  "release": "colorama-0.4.5-r029",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d9\", \"label\": \"harmless\", \"reason\": \"Removing a maintainer PowerShell build script from the published tarball is normal packaging behavior and poses no security risk.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 765,
+    "output_tokens": 225,
+    "reasoning_tokens": 180
+  },
+  "wave": 1
+}

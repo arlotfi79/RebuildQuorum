@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006688,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "2fade70ddae9a8e761f900e957e360468195ffe486e11a317b7e3751a66f66c2",
+  "model": "claude-fable-5-2",
+  "prompt_key": "3d8e7e9c487ae30b51b24e60146ed9b95bcf8efa8697fc1e1fbbc19c22fd8413",
+  "provider": "anthropic",
+  "release": "jmespath-1.0.1-t071",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d16\", \"label\": \"harmless\", \"reason\": \"The file is a development/test dependency pin list that is tracked in git but simply not included in the sdist (ordinary manifest omission); its absence adds no content and does not change what is built, installed or run from the package.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1217,
+    "output_tokens": 91,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

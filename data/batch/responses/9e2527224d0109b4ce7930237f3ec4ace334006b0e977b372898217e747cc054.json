@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.02647725,
+  "job": "batches/cdw6yk8kg8uqfbni9p6d36ik06v1cg2vnkns",
+  "key": "9e2527224d0109b4ce7930237f3ec4ace334006b0e977b372898217e747cc054",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "fb3be548bc9b7a6828f6f9e4a7586762b591fb3ff05173921759d5ad55c68a4b",
+  "provider": "gemini",
+  "release": "rich-14.3.4-t063",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Coverage configuration file omitted from the published sdist.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"FAQ template directory omitted from the published sdist.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"GitHub CI and repository template directory omitted from the published sdist.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Git ignore file omitted from the published sdist.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Pre-commit hook configuration omitted from the published sdist.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"Read the Docs configuration file omitted from the published sdist.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"Repository AI policy document omitted from the published sdist.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"Changelog document omitted from the published sdist.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"Code of conduct document omitted from the published sdist.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"Contributing guide omitted from the published sdist.\"}, {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"Contributors list omitted from the published sdist.\"}, {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"FAQ document omitted from the published sdist.\"}, {\"id\": \"d13\", \"label\": \"harmless\", \"reason\": \"Development Makefile not used by the poetry-core build backend.\"}, {\"id\": \"d14\", \"label\": \"harmless\", \"reason\": \"Standard PKG-INFO metadata file generated during sdist packaging.\"}, {\"id\": \"d15\", \"label\": \"harmless\", \"reason\": \"Translated README file omitted from the published sdist.\"}, {\"id\": \"d16\", \"label\": \"harmless\", \"reason\": \"Translated README file omitted from the published sdist.\"}, {\"id\": \"d17\", \"label\": \"harmless\", \"reason\": \"Translated README file omitted from the published sdist.\"}, {\"id\": \"d18\", \"label\": \"harmless\", \"reason\": \"Translated README file omitted from the published sdist.\"}, {\"id\": \"d19\", \"label\": \"harmless\", \"reason\": \"Translated README file omitted from the published sdist.\"}, {\"id\": \"d20\", \"label\": \"harmless\", \"reason\": \"Translated README file omitted from the published sdist.\"}, {\"id\": \"d21\", \"label\": \"harmless\", \"reason\": \"Translated README file omitted from the published sdist.\"}, {\"id\": \"d22\", \"label\": \"harmless\", \"reason\": \"Translated README file omitted from the published sdist.\"}, {\"id\": \"d23\", \"label\": \"harmless\", \"reason\": \"Translated README file omitted from the published sdist.\"}, {\"id\": \"d24\", \"label\": \"harmless\", \"reason\": \"Translated README file omitted from the published sdist.\"}, {\"id\": \"d25\", \"label\": \"harmless\", \"reason\": \"Translated README file omitted from the published sdist.\"}, {\"id\": \"d26\", \"label\": \"harmless\", \"reason\": \"Translated README file omitted from the published sdist.\"}, {\"id\": \"d27\", \"label\": \"harmless\", \"reason\": \"Translated README file omitted from the published sdist.\"}, {\"id\": \"d28\", \"label\": \"harmless\", \"reason\": \"Translated README file omitted from the published sdist.\"}, {\"id\": \"d29\", \"label\": \"harmless\", \"reason\": \"Translated README file omitted from the published sdist.\"}, {\"id\": \"d30\", \"label\": \"harmless\", \"reason\": \"Translated README file omitted from the published sdist.\"}, {\"id\": \"d31\", \"label\": \"harmless\", \"reason\": \"Translated README file omitted from the published sdist.\"}, {\"id\": \"d32\", \"label\": \"harmless\", \"reason\": \"Security policy document omitted from the published sdist.\"}, {\"id\": \"d33\", \"label\": \"harmless\", \"reason\": \"Logo asset directory omitted from the published sdist.\"}, {\"id\": \"d34\", \"label\": \"harmless\", \"reason\": \"Benchmarking configuration file omitted from the published sdist.\"}, {\"id\": \"d35\", \"label\": \"harmless\", \"reason\": \"Benchmarking hash file omitted from the published sdist.\"}, {\"id\": \"d36\", \"label\": \"harmless\", \"reason\": \"Benchmark suite directory omitted from the published sdist.\"}, {\"id\": \"d37\", \"label\": \"harmless\", \"reason\": \"Sphinx documentation directory omitted from the published sdist.\"}, {\"id\": \"d38\", \"label\": \"harmless\", \"reason\": \"Example scripts directory omitted from the published sdist.\"}, {\"id\": \"d39\", \"label\": \"harmless\", \"reason\": \"FAQtory configuration file omitted from the published sdist.\"}, {\"id\": \"d40\", \"label\": \"harmless\", \"reason\": \"README image assets directory omitted from the published sdist.\"}, {\"id\": \"d41\", \"label\": \"harmless\", \"reason\": \"Windows Sphinx documentation batch script omitted from the published sdist.\"}, {\"id\": \"d42\", \"label\": \"harmless\", \"reason\": \"Poetry lockfile omitted from the published sdist.\"}, {\"id\": \"d43\", \"label\": \"harmless\", \"reason\": \"FAQtory questions directory omitted from the published sdist.\"}, {\"id\": \"d44\", \"label\": \"harmless\", \"reason\": \"Unused setup.py shim omitted by the poetry-core build backend.\"}, {\"id\": \"d45\", \"label\": \"harmless\", \"reason\": \"Test suite directory omitted from the published sdist.\"}, {\"id\": \"d46\", \"label\": \"harmless\", \"reason\": \"Development and profiling tools directory omitted from the published sdist.\"}, {\"id\": \"d47\", \"label\": \"harmless\", \"reason\": \"Tox test configuration file omitted from the published sdist.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 24193,
+    "output_tokens": 2222,
+    "reasoning_tokens": 836
+  },
+  "wave": 1
+}

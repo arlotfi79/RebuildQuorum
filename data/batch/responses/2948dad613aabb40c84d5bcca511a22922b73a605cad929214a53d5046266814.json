@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.033556,
+  "job": "msgbatch_01BCn42qGkVj9jEF7gtAsyRY",
+  "key": "2948dad613aabb40c84d5bcca511a22922b73a605cad929214a53d5046266814",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "327b7af1ba9c0e5e2fa6852682884daf60fb288fcd3d164b85b864f067123e6b",
+  "provider": "anthropic",
+  "release": "colorama-0.4.6-r039",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "RS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"CI and funding config in .github, not shipped in the sdist and not used by the build.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"Enterprise documentation file left out of the tarball.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"Developer Makefile cheatsheet. The backend is hatchling and no build file mentions it.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is generated metadata added by the packaging step, and its content matches the project description.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"Contributor documentation left out of the tarball.\"},{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"Security policy document, not part of the build.\"},{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"Developer PowerShell bootstrap script, not used in the build.\"},{\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"Developer build helper script left out of the tarball.\"},{\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"Developer clean script left out of the tarball.\"},{\"id\":\"d10\",\"label\":\"suspicious\",\"reason\":\"colorama/winterm.py is a runtime source module that is missing from the published package. Windows functionality would break or change, so this needs investigation.\"},{\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"Executable bit set on the demo shell script. Not part of the installed package.\"},{\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"Developer release upload script, not part of the build.\"},{\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"Development requirements file, not used at install time.\"},{\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"Requirements file containing only the comment '# none'.\"},{\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"Screenshot images used for documentation.\"},{\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"Developer release testing script, not part of the build.\"},{\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"Developer release testing script for PowerShell, not part of the build.\"},{\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"Developer test runner script, not part of the build.\"},{\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"tox configuration for testing, not used by the build.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 14881,
+    "cache_write_ttl": "1h",
+    "input_tokens": 14885,
+    "output_tokens": 758,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0019395,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "e772b7e68833713681204a1244185eb429be8800da5f0c4f854aac44ef007bd3",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "be5debe0d69ab8e728b49da96eedc36e102579a274b6d9fee91e63429c777c42",
+  "provider": "openai",
+  "release": "httpx-0.28.1-t036",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and repository administration files are not used to build or install the package from the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"PKG-INFO contains standard generated metadata for HTTPX 0.28.1, with expected dependencies, optional extras, and release notes. It shows no unexpected dependency or install directive.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted files are documentation and site assets. The build-file reference matches image URLs in descriptive text, and the generated metadata already points those images to remote URLs.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The visible configuration is for the MkDocs documentation site, which is also omitted, rather than for building or installing HTTPX.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The removed file sets up a contributor environment for testing, documentation, and release tooling. It is not the package's dependency declaration.\"},\n    {\"id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"The omitted executable scripts include build, install, and version-sync entry points. The directory listing alone does not establish whether any of them affect packaging.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 3930,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4278,
+    "output_tokens": 279,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

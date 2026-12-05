@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.0015075,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "a2d01f7da9b57efdeae25cd45798eaf86d148f3162363b50b1f93ede6797c9d7",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "ba567a2010ce49d1677f0e104502707c932c740eacca44ab8ae74495078408d4",
+  "provider": "gemini",
+  "release": "anyio-4.16.0-t085",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d10\", \"label\": \"suspicious\", \"reason\": \"A core source file (src/anyio/_core/_resources.py) present in the git commit was removed from the published tarball without explanation.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 875,
+    "output_tokens": 227,
+    "reasoning_tokens": 175
+  },
+  "wave": 1
+}

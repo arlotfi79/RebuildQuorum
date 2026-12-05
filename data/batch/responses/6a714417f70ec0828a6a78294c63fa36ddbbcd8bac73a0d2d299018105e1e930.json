@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.00554925,
+  "job": "batches/a1ievdsbhf8no5r7wzaczaelvkiw81b0mmv2",
+  "key": "6a714417f70ec0828a6a78294c63fa36ddbbcd8bac73a0d2d299018105e1e930",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "d6f141fbab9ce4bad6b1ba96a1fb9c635cf7f29ddb7c6d63c9e2e70a8490b7a6",
+  "provider": "gemini",
+  "release": "six-1.14.0-r007",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Git ignore file is normally excluded from release tarballs.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Travis CI configuration file is normally excluded from release tarballs.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Contributors list is a non-code file omitted from the release tarball.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is standard package metadata generated during Python sdist creation.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"six.egg-info/PKG-INFO is standard package metadata generated during Python sdist creation.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"six.egg-info/SOURCES.txt is standard package metadata generated during Python sdist creation.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"six.egg-info/dependency_links.txt is standard package metadata generated during Python sdist creation.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"six.egg-info/top_level.txt is standard package metadata generated during Python sdist creation.\"}, {\"id\": \"d9\", \"label\": \"suspicious\", \"reason\": \"Unexplained code modification in six.py changing MAXSIZE from sys.maxsize to sys.maxsize - 1.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"Tox configuration file is normally excluded from release tarballs.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 3974,
+    "output_tokens": 685,
+    "reasoning_tokens": 327
+  },
+  "wave": 1
+}

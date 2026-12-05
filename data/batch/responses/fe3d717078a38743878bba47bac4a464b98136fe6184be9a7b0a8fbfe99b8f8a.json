@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.01729,
+  "job": "batch_6b0e5ea7ac048190aaab131a0ce5b451",
+  "key": "fe3d717078a38743878bba47bac4a464b98136fe6184be9a7b0a8fbfe99b8f8a",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "0c19866ce0fe551129d4a99ad6f8952392222d8af0997f61644a5e68bf96d197",
+  "provider": "openai",
+  "release": "fsspec-2026.9.0-t068",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The added PKG-INFO is standard source-distribution metadata. The visible dependencies are scoped to optional extras, and the file declares no base dependency or build hook.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The generated module only defines version and commit metadata. It reports the expected release version and contains no operational logic.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The removed directory contains backend tests and fixtures, including the binary test archive. Its omission matches the test exclusion shown in pyproject.toml.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The empty initializer belongs to the excluded test package and contains no code.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The removed conftest supplies pytest fixtures for the excluded tests. The cited setup.cfg reference is a type-checking exclusion, not a build dependency.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The removed HTML file is a fixture loaded by the excluded test configuration, not a runtime resource.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The removed file tests the filesystem API using the memory backend; it does not implement that API.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The removed file tests async and sync filesystem behavior without changing either implementation.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The removed file uses dummy filesystem classes to test cache behavior across threads; it does not change the runtime cache.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The removed file contains cache tests, not the cache implementations.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The removed file contains callback assertions and test helpers, not production callback hooks.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The removed file uses mock filesystem classes to test protocol chaining; it does not change production chaining behavior.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The removed file tests compression inference and registration; it does not change the production compression registry.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The removed file tests configuration parsing with synthetic inputs; the runtime configuration loader is unchanged.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The removed file tests core file operations using temporary fixtures; it does not change the core implementation.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The removed file contains downstream integration tests, not installed S3 or downstream library integrations.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The removed file tests the buffered-file API using an FTP test fixture; it does not remove the FTP backend.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The removed file exercises FUSE mounting in tests; it does not change the installed FUSE implementation.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The removed file exercises generic filesystem operations using test backends and fixtures; it does not change runtime dispatch.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The removed file tests GUI construction and option handling; the GUI implementation is unchanged.\"},\n    {\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"The removed file tests filesystem mappings with temporary data; it does not change the mapping implementation.\"},\n    {\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"The removed file contains Parquet tests for optional engines, not production Parquet-reading code.\"},\n    {\"id\":\"d23\",\"label\":\"harmless\",\"reason\":\"The removed file tests prefetching with mock fetchers and pytest fixtures; it does not change the production prefetcher.\"},\n    {\"id\":\"d24\",\"label\":\"harmless\",\"reason\":\"The removed file tests registry behavior in an isolated test setup; it does not change production filesystem registrations.\"},\n    {\"id\":\"d25\",\"label\":\"harmless\",\"reason\":\"The removed file tests filesystem specification behavior; it does not remove the specification or backend implementations.\"},\n    {\"id\":\"d26\",\"label\":\"harmless\",\"reason\":\"The removed file contains assertions for utility functions, not the utility functions themselves.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 12705,
+    "output_tokens": 917,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

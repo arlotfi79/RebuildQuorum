@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.01162575,
+  "job": "batches/k7ww0m0dbxna2f160xs9ybnx07yfhpqu2zeb",
+  "key": "b08e5a767b0e283a0266e4051afecce1046d72709d711925b469433893186e4c",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "b35d04e1b9ab65804d812024bd51c3ea6d68e94a5daa372af3195b536f2046e0",
+  "provider": "gemini",
+  "release": "requests-2.34.1-w011",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Coverage configuration file is a development artifact omitted from the source distribution.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Git blame ignore file is a repository-only artifact omitted from the source distribution.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"GitHub workflows and community templates are repository-only files omitted from the source distribution.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Git ignore file is a repository-only artifact omitted from the source distribution.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Pre-commit configuration is a development tool file omitted from the source distribution.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"Read the Docs configuration is a documentation build file omitted from the source distribution.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"Authors list is a documentation file omitted from the source distribution.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"Developer Makefile is a convenience script omitted from the source distribution.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is standard package metadata generated during source distribution packaging.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"Documentation directory is explicitly excluded in pyproject.toml.\"}, {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"External assets directory is explicitly excluded in pyproject.toml.\"}, {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"egg-info PKG-INFO is standard metadata generated during packaging.\"}, {\"id\": \"d13\", \"label\": \"harmless\", \"reason\": \"egg-info SOURCES.txt is a standard manifest generated during packaging.\"}, {\"id\": \"d14\", \"label\": \"harmless\", \"reason\": \"egg-info dependency_links.txt is a standard file generated during packaging.\"}, {\"id\": \"d15\", \"label\": \"harmless\", \"reason\": \"egg-info requires.txt is a standard dependency list generated during packaging.\"}, {\"id\": \"d16\", \"label\": \"harmless\", \"reason\": \"egg-info top_level.txt is a standard package list generated during packaging.\"}, {\"id\": \"d17\", \"label\": \"suspicious\", \"reason\": \"Source code in src/requests/models.py was modified to change DEFAULT_REDIRECT_LIMIT from 30 to 29 without being in git.\"}, {\"id\": \"d18\", \"label\": \"harmless\", \"reason\": \"tox.ini is a test runner configuration file omitted from the source distribution.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 9076,
+    "output_tokens": 1285,
+    "reasoning_tokens": 676
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00155475,
+  "job": "batches/508phi83yvcr3gjd3jxhd0kkccqg0wbplffx",
+  "key": "df494c89486dea5138983e3c44f910f5f84bc684f156729170b478b0fbfcf04b",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "50c033678afe01f8a965ec44a949f0b1f25a08a8e6a8c7aa4048830be3c4f47b",
+  "provider": "gemini",
+  "release": "requests-2.34.2-w040",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "WE9",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d17\", \"label\": \"suspicious\", \"reason\": \"A core source module (src/requests/structures.py) is missing from the published tarball, which is an unexplained removal of essential package code.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1003,
+    "output_tokens": 214,
+    "reasoning_tokens": 162
+  },
+  "wave": 1
+}

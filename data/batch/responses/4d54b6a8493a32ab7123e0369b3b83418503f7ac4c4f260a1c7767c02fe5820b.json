@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007228,
+  "job": "msgbatch_01WuyAyMza3fah3ikvRDfQ8J",
+  "key": "4d54b6a8493a32ab7123e0369b3b83418503f7ac4c4f260a1c7767c02fe5820b",
+  "model": "claude-fable-5-2",
+  "prompt_key": "8c8f6b6a0544e8d9e0ebf0e81f528b0e90a3362db87d33b52c24515341d8e0bb",
+  "provider": "anthropic",
+  "release": "jinja2-3.1.5-w021",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "WS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d13\", \"label\": \"suspicious\", \"reason\": \"The published tarball changes a source line (bc_version 5 to 6) in a runtime module, altering the bytecode cache magic and cache-loading behaviour; no packaging step explains a source edit not present in git.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1332,
+    "output_tokens": 95,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

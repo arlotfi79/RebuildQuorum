@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00418255,
+  "job": "batch_6b0d5bf56fcc8190b56ff960de5171e0",
+  "key": "d23a63d96f822e7aca0f6ab29ee4991c82faddb6e524a267c40c52fde0a96983",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "e45c21a373dee7f08d5dd6c3e1c692a7957aff4aa4435e041b32bf7b131ad0d9",
+  "provider": "openai",
+  "release": "colorama-0.4.6-r039",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub funding and CI files are repository infrastructure, not part of the tarball's build or runtime.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted enterprise support documentation does not affect the build, installation, or runtime.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The Makefile provides manual developer shortcuts and delegates packaging to python -m build. The tarball uses Hatchling and has no build-file references to the Makefile.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"PKG-INFO contains standard generated distribution metadata and the project description, with no added dependency declarations or executable hooks.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted contributor guide documents development workflows but does not implement them.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted security policy provides reporting contact information and does not affect package behavior.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted script bootstraps a maintainer's development environment, not the package installation.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted PowerShell helper invokes the standard build frontend; it does not configure or replace the Hatchling backend.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted PowerShell script cleans local development artifacts and is not a package build or installation hook.\"},\n    {\"id\":\"d10\",\"label\":\"suspicious\",\"reason\":\"The tarball omits a runtime module that implements Windows console support. This can break imports and prevent the installed library from running.\"},\n    {\"id\":\"d11\",\"label\":\"suspicious\",\"reason\":\"The mode change makes the demo shell script directly executable even though its contents are unchanged.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted maintainer script uploads already-built artifacts and does not change their contents or installation.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file provisions a developer environment; it does not declare dependencies for consumers of the distribution.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file contains only a comment and declares no dependencies.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The omitted PNG files are documentation screenshots, not runtime or build assets.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The omitted shell script is a maintainer smoke test for already-built artifacts, not a hook run when building or installing the tarball.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The omitted PowerShell script tests a release via TestPyPI and is not invoked by the package build or installation process.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The omitted PowerShell helper manually runs unit tests and does not affect the distributed package.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The omitted tox configuration defines developer test environments, not package build or runtime requirements.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 9091,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 9439,
+    "output_tokens": 676,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

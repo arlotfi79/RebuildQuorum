@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.008988,
+  "job": "msgbatch_014f4oZWFjzzd6AmWxteZNKs",
+  "key": "ab6b33de7357d5a4d7d6355e7bd664681cb45dd19cb551ced55738a381aeb088",
+  "model": "claude-fable-5-2",
+  "prompt_key": "d3d4228928e4455596a6c75bde9797ea4fe02a6ba9fe2120c239018b4d4aa27a",
+  "provider": "anthropic",
+  "release": "urllib3-2.8.0-w041",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "WE9",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d15\", \"label\": \"suspicious\", \"reason\": \"A tracked core source module (src/urllib3/filepost.py) is missing from the published tarball; no ordinary packaging step drops it, and its absence changes what is installed and run (imports and multipart encoding would break or be satisfied from elsewhere).\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1697,
+    "output_tokens": 110,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

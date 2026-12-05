@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.035376,
+  "job": "batch_6b0e5ea7ac048190aaab131a0ce5b451",
+  "key": "1c16873c2654899e19c4d8ab2ce76c8ba6b9317796939f4bd307c52df04b3ba8",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "419892182bf06c1589986f4e635e127fd4ffec3c5040577e8cba24e28a3b3d40",
+  "provider": "openai",
+  "release": "python_dotenv-1.2.3-t059",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted GitHub workflows and repository policy files support the source repository and do not participate in building or installing the tarball.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The tarball omits .gitignore, which controls Git's handling of untracked files rather than package installation or runtime behavior. The diff is truncated, but the file is removed in full.\"},\n    {\"id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"The added PKG-INFO includes installer-facing metadata that can affect Python version eligibility and pull in Click when the cli extra is selected.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The changelog symlink is replaced by a regular, non-executable Markdown file containing changelog text.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The contributing-guide symlink is replaced by regular documentation. Its example commands are not executed by the package build or installer.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The documentation index symlink is replaced by a regular Markdown file containing README text and illustrative examples, not executable package code.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The license symlink is replaced by a regular file containing license text, with no build or runtime instructions.\"},\n    {\"id\": \"d8\", \"label\": \"suspicious\", \"reason\": \"The egg-info copy of PKG-INFO contains Python compatibility and optional dependency declarations that package tooling can use.\"},\n    {\"id\": \"d9\", \"label\": \"suspicious\", \"reason\": \"SOURCES.txt is a packaging manifest that can influence which files setuptools includes when building a distribution.\"},\n    {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"The dependency-links file contains only a blank line and supplies no dependency locations.\"},\n    {\"id\": \"d11\", \"label\": \"suspicious\", \"reason\": \"The entry-point declaration can cause an installer to create a dotenv command that invokes dotenv.__main__:cli.\"},\n    {\"id\": \"d12\", \"label\": \"suspicious\", \"reason\": \"The requirements metadata declares click>=5.0 for the cli extra, which can affect what gets installed when that extra is requested.\"},\n    {\"id\": \"d13\", \"label\": \"harmless\", \"reason\": \"The file records dotenv as the top-level import name; it does not add a module, dependency, or execution hook.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 32436,
+    "output_tokens": 588,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

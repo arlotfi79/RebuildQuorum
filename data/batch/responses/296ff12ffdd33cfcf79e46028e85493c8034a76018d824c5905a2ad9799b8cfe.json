@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0078455,
+  "job": "batch_6b0e4a1ff4648190ab287ef0099042f5",
+  "key": "296ff12ffdd33cfcf79e46028e85493c8034a76018d824c5905a2ad9799b8cfe",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "8f7fbe4d9e5d0b260e38a0538afa807bfc984a15e4a8c8bb55a0ba457e6c4f15",
+  "provider": "openai",
+  "release": "pyjwt-2.15.0-t079",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and repository administration files are not used to build or install from the source distribution.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore controls Git's handling of untracked files, not package installation or runtime behavior.\"},\n    {\"id\":\"d3\",\"label\":\"suspicious\",\"reason\":\"The generated PKG-INFO declares dependencies, an optional extra, and a Python version requirement that can affect installation.\"},\n    {\"id\":\"d4\",\"label\":\"suspicious\",\"reason\":\"This egg-info copy contains installation-relevant dependency and Python compatibility metadata, not just descriptive text.\"},\n    {\"id\":\"d5\",\"label\":\"suspicious\",\"reason\":\"Setuptools can use SOURCES.txt as a cached manifest, so its entries can influence which files a subsequent source build includes.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The file is blank and provides no alternate dependency locations.\"},\n    {\"id\":\"d7\",\"label\":\"suspicious\",\"reason\":\"The marker's presence, even with blank contents, can affect whether legacy setuptools tooling installs the package as a zipped or unpacked egg.\"},\n    {\"id\":\"d8\",\"label\":\"suspicious\",\"reason\":\"The file declares conditional and optional dependencies that tooling can use to decide what to install.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The generated file records the existing jwt import name without changing package discovery or adding executable content.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"MANIFEST.in explicitly excludes this Codecov configuration, which governs coverage reporting rather than package builds or installation.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4506,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4854,
+    "output_tokens": 373,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

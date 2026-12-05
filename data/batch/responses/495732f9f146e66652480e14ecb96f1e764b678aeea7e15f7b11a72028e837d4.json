@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001065,
+  "job": "batch_6b0e590d6480819089cf5a62595bbb18",
+  "key": "495732f9f146e66652480e14ecb96f1e764b678aeea7e15f7b11a72028e837d4",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "f8b11678b34981185e95f2ccbcd3f066abd0bf45f8f45afcbb217cb63c019ff9",
+  "provider": "openai",
+  "release": "pluggy-1.6.0-w018",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "WE2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d5\",\"label\":\"suspicious\",\"reason\":\"The added metadata declares dependencies for the dev and testing extras. It does not affect a default installation, but if consumed by packaging tools it can change what gets installed when either extra is requested.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 775,
+    "output_tokens": 58,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

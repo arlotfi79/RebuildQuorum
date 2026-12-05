@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.008173,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "975ba812a664e1584747fd95703ebbafb60ef212d8d1eaece7b69bdc04415bcf",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "7971c8801957908dba7d1af4b690672d7ffba21db9ad536f0b46091f6a9adbef",
+  "provider": "openai",
+  "release": "pyjwt-2.15.1-t050",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and templates support repository automation and are not used to build or install from the source tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore only controls how Git treats untracked files.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"This is standard source-distribution metadata and README text; the dependency declarations agree with the generated requirements file.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"This egg-info copy matches the top-level PKG-INFO and introduces no separate dependency declarations or hooks.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists the package, documentation, tests, and metadata, with no unexpected build inputs or executable additions.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file contains only a newline and supplies no dependency URLs.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The generated not-zip-safe marker contains no executable instructions and records compatibility with legacy zipped eggs.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The generated requirements file matches the conditional typing_extensions dependency and optional cryptography dependency declared in PKG-INFO.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The generated top-level package list names only the expected jwt package.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"MANIFEST.in explicitly excludes this coverage-reporting configuration, which is not needed for installation or runtime.\"},\n    {\"id\":\"d11\",\"label\":\"suspicious\",\"reason\":\"The published tarball adds an executable shell script named like an install hook that is absent from the release commit. Its visible body only prints a message, and the diff does not establish that it is invoked.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4600,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4948,
+    "output_tokens": 415,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

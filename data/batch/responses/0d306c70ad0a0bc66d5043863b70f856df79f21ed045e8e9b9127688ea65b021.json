@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.00836,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "0d306c70ad0a0bc66d5043863b70f856df79f21ed045e8e9b9127688ea65b021",
+  "model": "claude-fable-5-2",
+  "prompt_key": "9383302fe72a02511b5c6c348bb1806a4e6799f134b58a37b5fb823c5d23a7a4",
+  "provider": "anthropic",
+  "release": "platformdirs-4.14.9-t092",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d11\", \"label\": \"harmless\", \"reason\": \"A tracked development lockfile (pylock.toml) was simply left out of the published sdist, a routine packaging exclusion; the build backend does not read it and its absence adds no code or instructions that could alter what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1590,
+    "output_tokens": 100,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

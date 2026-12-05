@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.0096255,
+  "job": "batches/tn1xgzp8u5u2gako2miv8ekx9hwfv5ukcvh5",
+  "key": "5d7bbddbf69f232030c18bcd46a9be3e7e9cce21dd5255488c3c7d2a0c40ea56",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "71f4b72f3f876cb2bd3ae465894a67704ab5d9c0093d3688df2eeb78466eabff",
+  "provider": "gemini",
+  "release": "python_dotenv-1.2.3-t059",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d8\", \"label\": \"harmless\", \"reason\": \"This is a standard PKG-INFO metadata file generated during Python packaging containing only package metadata, README, and changelog text.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 11704,
+    "output_tokens": 226,
+    "reasoning_tokens": 181
+  },
+  "wave": 2
+}

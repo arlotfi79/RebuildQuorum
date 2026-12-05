@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.0025775,
+  "job": "batch_6b0e42dec4fc8190a8e00561500e54c9",
+  "key": "06fa1f5e41d7bed42c3f11648b7b5db249452854543ed2de2a2ec84f9af106b3",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "4fe2a38efce1657b25c9464a2263c02f5c63d356e57e22976ec76d4f23ba5093",
+  "provider": "openai",
+  "release": "anyio-4.15.1-t080",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d3\",\"label\":\"harmless\",\"reason\":\"This is a generated source-distribution manifest listing ordinary project files and packaging metadata. It records archive contents without adding code, hooks, or unexpected paths.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 1622,
+    "cache_write_ttl": "30m",
+    "input_tokens": 1927,
+    "output_tokens": 49,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

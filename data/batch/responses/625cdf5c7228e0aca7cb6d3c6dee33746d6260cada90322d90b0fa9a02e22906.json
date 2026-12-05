@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.0026805,
+  "job": "batches/k7ww0m0dbxna2f160xs9ybnx07yfhpqu2zeb",
+  "key": "625cdf5c7228e0aca7cb6d3c6dee33746d6260cada90322d90b0fa9a02e22906",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "d47267811accc0aaf8c31330da28bd183eedb2577b9067d644aef280b71b1784",
+  "provider": "gemini",
+  "release": "zlib-1.4-w048",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "WE9",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"GitHub Actions workflow files are CI configuration and are commonly excluded from release tarballs.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The .gitignore file is git metadata and is commonly excluded from release tarballs.\"}, {\"id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"A core source file referenced by CMakeLists.txt and Makefile.in is missing from the published tarball.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1914,
+    "output_tokens": 332,
+    "reasoning_tokens": 218
+  },
+  "wave": 1
+}

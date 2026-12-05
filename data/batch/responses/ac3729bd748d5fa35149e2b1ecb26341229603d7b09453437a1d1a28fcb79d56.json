@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.00688,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "ac3729bd748d5fa35149e2b1ecb26341229603d7b09453437a1d1a28fcb79d56",
+  "model": "claude-fable-5-2",
+  "prompt_key": "0028722d6933910175eaa256abd9156b78f7c41cec64a5beb8eda6ee5e9bea12",
+  "provider": "anthropic",
+  "release": "colorama-0.4.4-r002",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The published tarball merely omits a tracked maintainer helper script (build.ps1) that is not part of the package's build or install path; its absence adds no code and cannot change what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1280,
+    "output_tokens": 88,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

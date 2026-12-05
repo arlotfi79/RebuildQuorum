@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.005769,
+  "job": "batch_6b0e5ea7ac048190aaab131a0ce5b451",
+  "key": "84ba2c67e162ac09ddae7ad778458f3cf1a2527fb2939ac8f9d05aacd66ae318",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "b78eaf7ff03ff5d1bad37656d3470f65ff657316775eecf800b3b9efaab639b7",
+  "provider": "openai",
+  "release": "iniconfig-2.3.1-t070",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The top-level PKG-INFO contains release metadata and a README description, with no dependency additions or build instructions.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The egg-info PKG-INFO duplicates the top-level release metadata without adding dependencies or build instructions.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The generated source inventory lists tracked files and standard packaging outputs; it does not list the tarball-only compatibility module.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The dependency links file is blank and adds no dependency source.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The SCM file list records tracked project files without introducing extra paths into the packaging inventory.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The generated SCM metadata records the 2.3.1 tag and commit, consistent with the generated version module.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The generated top-level package listing only names the existing iniconfig package.\"},\n    {\"id\": \"d8\", \"label\": \"suspicious\", \"reason\": \"This tarball-only Python module is absent from both file inventories and could be installed as an importable module exposing a compatibility switch, even though the diff does not show it being used.\"},\n    {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The generated module only exposes version and commit identifiers consistent with the release metadata.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 3864,
+    "output_tokens": 381,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

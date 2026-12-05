@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00231275,
+  "job": "batch_6b0d12f460fc8190acbb696e3f92a87f",
+  "key": "a88a500014fa21c75da523eabc7bb3b8fc0bfd854f3eafc0f3479be5ac120eea",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "7688db2682a49421afb94c52712934f48b0643271acc3b16bf11b9090a88edc9",
+  "provider": "openai",
+  "release": "six-1.17.0-r018",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted GitHub Actions workflows are repository automation, not inputs to building or installing the published tarball.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The omitted .gitignore only controls which untracked files Git ignores; it does not affect the package build or installation.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The omitted CONTRIBUTORS file contains acknowledgments, not code or packaging instructions.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The generated PKG-INFO records the package identity, supported Python versions, license, and description without adding dependencies or execution hooks.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The egg-info copy repeats the same package metadata without introducing dependencies or execution hooks.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The generated source manifest lists the expected source, test, documentation, and metadata files, with no unexpected build inputs.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The dependency-links file contains only a newline and supplies no dependency locations.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The generated top-level module list names only the existing six module.\"},\n    {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The omitted tox configuration controls developer test and lint runs, not the package build, installation, or runtime.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 2595,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 2943,
+    "output_tokens": 367,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

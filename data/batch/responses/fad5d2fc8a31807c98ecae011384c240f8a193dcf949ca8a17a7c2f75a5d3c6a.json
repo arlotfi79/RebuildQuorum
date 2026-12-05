@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007528,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "fad5d2fc8a31807c98ecae011384c240f8a193dcf949ca8a17a7c2f75a5d3c6a",
+  "model": "claude-fable-5-2",
+  "prompt_key": "96456c49cf3f1056e6d0bd4a4f3b1ed07ebc676a91418bad23ad8051386cc72e",
+  "provider": "anthropic",
+  "release": "jmespath-1.1.0-t055",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d16\", \"label\": \"harmless\", \"reason\": \"The scripts/ directory holds developer maintenance tooling omitted from the sdist; the only build-file match is setup.py's scripts= keyword pointing at bin/jp.py, so nothing built, installed or run depends on the removed directory.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1357,
+    "output_tokens": 105,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

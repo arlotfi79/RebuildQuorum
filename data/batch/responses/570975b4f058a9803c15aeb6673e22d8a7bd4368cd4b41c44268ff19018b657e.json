@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.012835,
+  "job": "batch_6b0e5ea7ac048190aaab131a0ce5b451",
+  "key": "570975b4f058a9803c15aeb6673e22d8a7bd4368cd4b41c44268ff19018b657e",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "00cdf50a356fe4ab18155e07da8592c19200823c9a5d398df5e804c192aa5f0a",
+  "provider": "openai",
+  "release": "pyasn1-0.6.5-t010",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted Bandit configuration controls repository lint checks, not package builds, installation, or runtime.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The funding and GitHub Actions files are repository infrastructure; their omission from the tarball does not change the workflows in Git or the package payload.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted Git ignore rules affect working-tree bookkeeping, not the distributed package.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted Read the Docs configuration controls hosted documentation builds, not the Python package build.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The root PKG-INFO contains standard package metadata and README text, with no dependency entries or execution hooks.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted file is a contributor acknowledgment list with no build or runtime role.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file lists only Sphinx for documentation development, not package installation dependencies.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted CSS affects documentation styling, not the installed library.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The binary difference is the omission of a documentation favicon, not an executable or package runtime asset.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The egg-info PKG-INFO repeats the root metadata and README text without adding dependencies or hooks.\"},\n    {\"id\":\"d11\",\"label\":\"suspicious\",\"reason\":\"The generated source manifest omits the release-only pyasn1/_release_compat.py even though the module is present in the tarball. This mismatch can affect which files are carried into a repackaged source distribution.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The dependency-links file contains only a blank line and adds no dependency source.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The generated metadata names the existing top-level pyasn1 package without introducing another import target.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The zip-safe file is a standard setuptools marker and contains no code or custom installation instructions.\"},\n    {\"id\":\"d15\",\"label\":\"suspicious\",\"reason\":\"The tarball adds a Python module absent from the release commit. Even though it only defines a constant, it adds importable code that could be installed and used to select compatibility behavior.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file was empty, so no dependency declarations were removed.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The omitted tox file configures maintainer checks and invokes the package build as a test; it does not define the package build backend or installation behavior.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 9670,
+    "output_tokens": 633,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

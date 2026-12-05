@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006708,
+  "job": "msgbatch_014f4oZWFjzzd6AmWxteZNKs",
+  "key": "f8618cb9b5ba60af4c80a16be92a3fc53c31ff3aad0809178732d3383f54f56d",
+  "model": "claude-fable-5-2",
+  "prompt_key": "bd12396f477a62771c101f965ee6f295be2ef8e2740ffa350f71828350ce5901",
+  "provider": "anthropic",
+  "release": "jinja2-3.1.5-w013",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "WE2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The .github/ directory contains only issue/PR templates and GitHub CI workflows, which are repository-hosting metadata normally excluded from an sdist; their absence cannot affect what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1207,
+    "output_tokens": 94,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

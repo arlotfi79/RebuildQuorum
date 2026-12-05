@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001076,
+  "job": "batch_6b0e4ef49884819092de13c3d14718ad",
+  "key": "89eca53710cbe73b194649a0e3d19e485e93582fecdf3afab1e1233c05a02964",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "2219a10492f807382849fab25201652d62b315da0c505ba8a54a1276c703b821",
+  "provider": "openai",
+  "release": "jmespath-1.0.1-t071",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The published tarball omits the standalone performance benchmark runner and its JSON fixtures. This removes the ability to run those benchmarks from the tarball but does not affect how the library is built, installed, or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 766,
+    "output_tokens": 62,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

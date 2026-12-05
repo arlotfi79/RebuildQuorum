@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00189525,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "22fc6d8ea35b109d6a9b65abc03ff40df0ab866a935672da91b9ddffb0d6d90e",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "8a6b84f5cba7f4103e00afcb7f60f502cde04b03d94f2d2686d181107972fccd",
+  "provider": "gemini",
+  "release": "websockets-17.4-t099",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d20\", \"label\": \"suspicious\", \"reason\": \"A tracked Python source file (src/websockets/auth.py) was removed from the published tarball, which is an unexplained change to the package's runtime code.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 912,
+    "output_tokens": 323,
+    "reasoning_tokens": 266
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006844,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "657e6bd073835bacc3adee4349cbea275b24001b8819a8d91be9badad4711af0",
+  "model": "claude-fable-5-2",
+  "prompt_key": "c1313d3784f534f2665192ae152ccd2d9c353c2988336b657cf4ce4c8e334c08",
+  "provider": "anthropic",
+  "release": "httpx-0.28.1-t013",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The scripts/ directory holds developer helper scripts (build, lint, test, publish) that the hatchling sdist configuration ordinarily excludes; their absence from the published tarball adds no content and does not change what is built, installed or run from the package.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1186,
+    "output_tokens": 105,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

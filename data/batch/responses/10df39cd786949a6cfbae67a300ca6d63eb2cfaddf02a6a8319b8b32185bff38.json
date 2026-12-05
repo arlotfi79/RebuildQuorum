@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001249,
+  "job": "msgbatch_01URkoT5UbS4XeLbiAcQUGzP",
+  "key": "10df39cd786949a6cfbae67a300ca6d63eb2cfaddf02a6a8319b8b32185bff38",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "2e57032eb53f7561876ee82e1b154421b6a13dd5ba713d505a39c20dd903c3cb",
+  "provider": "anthropic",
+  "release": "jmespath-1.0.1-t067",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d14\", \"label\": \"suspicious\", \"reason\": \"The published parser.py changes _PROJECTION_STOP from 10 to 11, which alters parsing behavior (when projections stop) and does not match the git commit. No packaging step explains a source constant change, so it needs scrutiny.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 734,
+    "output_tokens": 103,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.0037725,
+  "job": "batches/gvlqrby6wqyotaj18u565pzlt0gdhuhlegfo",
+  "key": "24a41176f156588e1ef028c3b5a647b67de5297edc626d4e974f94bc3d2db951",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "dc53833684d49213f6516278efbd8aa442ec62b4e7816239a922585abe12d54e",
+  "provider": "gemini",
+  "release": "uredir-3.3-r040",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "RS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Git ignore files are commonly excluded from release tarballs.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Travis CI configuration files are not needed in release tarballs.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The autogen.sh bootstrap script is not needed when configure is already generated in the tarball.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Debian packaging files are commonly omitted from upstream release tarballs.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Design documentation is not required for building or running the software.\"}, {\"id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"A C source file (youdp.c) was removed from the tarball even though Makefile.am and Makefile.in still reference it.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 2500,
+    "output_tokens": 506,
+    "reasoning_tokens": 295
+  },
+  "wave": 1
+}

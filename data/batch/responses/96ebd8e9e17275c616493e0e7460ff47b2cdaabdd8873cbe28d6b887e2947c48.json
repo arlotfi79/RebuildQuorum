@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.001271,
+  "job": "batch_6b0e44932c5c8190bba6bc99ea119c4d",
+  "key": "96ebd8e9e17275c616493e0e7460ff47b2cdaabdd8873cbe28d6b887e2947c48",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "72700de6bc50fc2f056c65bdf197386d85527a348254d963444990d5e3e69301",
+  "provider": "openai",
+  "release": "jmespath-1.1.0-t094",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d13\",\"label\":\"suspicious\",\"reason\":\"The published tarball omits a tracked Python module that constructs AST nodes. If the parser still imports it, the installed package could fail to import or parse expressions.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1006,
+    "output_tokens": 53,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.0016788,
+  "job": "msgbatch_01Q8B1LWUdb817Wcumb4xpap",
+  "key": "a65fb8287ba8bb46f4668e5bd74af76813370e4cdb84ad730c2b84cbe521e93e",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "fe3817cb634bf600e137124c907071f83c848ca4cdf14355866750ef1bc34603",
+  "provider": "anthropic",
+  "release": "uredir-3.3-r040",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "RS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The .gitignore is a dev-only file and has no effect on the build.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The .travis.yml CI config is not part of the build or install.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"autogen.sh only runs autoreconf, and tarball users get a generated configure.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The debian/ packaging directory is not used by the upstream build, and its omission from the tarball is common.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"design.md is documentation only.\"},{\"id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"youdp.c is a source file that Makefile.am and Makefile.in list in uredir_SOURCES. Its absence from the tarball means the build would fail or use different code, so this needs checking.\"}]}",
+  "usage": {
+    "cache_read_tokens": 3196,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 3200,
+    "output_tokens": 303,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

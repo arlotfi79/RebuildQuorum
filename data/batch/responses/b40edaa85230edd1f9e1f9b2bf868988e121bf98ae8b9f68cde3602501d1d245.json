@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0017099,
+  "job": "batch_6b0d12f460fc8190acbb696e3f92a87f",
+  "key": "b40edaa85230edd1f9e1f9b2bf868988e121bf98ae8b9f68cde3602501d1d245",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "b6c2dd41ba223a5b2a48e553a3682cd2087f895069caf579d6b6054368288a48",
+  "provider": "openai",
+  "release": "uredir-3.3-r022",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Removing .gitignore changes which untracked files Git reports, not what the release builds, installs, or runs.\"},\n    {\"id\": \"d2\", \"label\": \"suspicious\", \"reason\": \"Removing the Travis configuration removes CI instructions that fetch a dependency and build, install, and check the project. The diff is truncated, so not all removed commands are visible.\"},\n    {\"id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"The tarball omits an executable bootstrap script that runs autoreconf, removing the project's provided way to regenerate its build files.\"},\n    {\"id\": \"d4\", \"label\": \"suspicious\", \"reason\": \"The omitted Debian packaging directory includes debian/rules and package metadata, so the tarball no longer provides the tracked Debian build and packaging workflow.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The omitted file is a design note whose visible content describes socket event flow, not build or runtime instructions. The diff does not show the full note.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 1338,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1686,
+    "output_tokens": 259,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

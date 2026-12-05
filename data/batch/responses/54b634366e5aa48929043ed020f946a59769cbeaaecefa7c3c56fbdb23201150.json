@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007236,
+  "job": "msgbatch_01WuyAyMza3fah3ikvRDfQ8J",
+  "key": "54b634366e5aa48929043ed020f946a59769cbeaaecefa7c3c56fbdb23201150",
+  "model": "claude-fable-5-2",
+  "prompt_key": "294b0930233e926f7d4bd2be5cfd325b94c9506e2b9694d2cd783b48cf27009a",
+  "provider": "anthropic",
+  "release": "markupsafe-3.0.3-w016",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "WS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d13\", \"label\": \"suspicious\", \"reason\": \"The published file changes a source line in library code, altering the default tabsize of Markup.expandtabs from 8 to 7, which changes runtime behaviour and is not explained by git or any packaging step.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1359,
+    "output_tokens": 90,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001521,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "32b0ecafe5823ad0378ff2cea7c23e692bb09d82f45b7c44bba8f634715c3fcf",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "859c62cbedbf269ec631d13f58930c1be8ace2f50f4732090f96979ad813fda2",
+  "provider": "gemini",
+  "release": "python_dotenv-1.2.3-t059",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d7\", \"label\": \"harmless\", \"reason\": \"This is a standard setuptools egg-info metadata file generated during packaging that defines the expected dotenv console script entry point.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 768,
+    "output_tokens": 252,
+    "reasoning_tokens": 208
+  },
+  "wave": 1
+}

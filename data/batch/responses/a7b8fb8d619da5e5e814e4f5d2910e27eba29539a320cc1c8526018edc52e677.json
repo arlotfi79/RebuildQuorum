@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.0020925,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "a7b8fb8d619da5e5e814e4f5d2910e27eba29539a320cc1c8526018edc52e677",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "13e06b6292f9804ef1cc9ac545ba6fb574398858582a934235ca90cc2118e04e",
+  "provider": "gemini",
+  "release": "jmespath-1.1.0-t019",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d15\", \"label\": \"harmless\", \"reason\": \"The omitted scripts/ directory contains only maintainer and development utilities (such as release and bumpversion) that are normally excluded from published source tarballs.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 795,
+    "output_tokens": 399,
+    "reasoning_tokens": 348
+  },
+  "wave": 1
+}

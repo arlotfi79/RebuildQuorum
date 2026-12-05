@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00334275,
+  "job": "batch_6b0e573f7a148190929f43c45ddf6730",
+  "key": "45dde25dab22ff09067ccf95fa36c4dc31febd05a8b352fe3225db8b0a3abbd7",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "af3052099057a1d70d877ca7dbff78a3f1b758e9c1a6b7414a19503b3a45db3b",
+  "provider": "openai",
+  "release": "markupsafe-3.0.4-w022",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted configuration and executable hook are for initializing a developer container, not for building or installing the package.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The omitted EditorConfig file controls editor formatting, not package behavior.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The omitted GitHub templates and workflows are repository automation; their absence does not change how the tarball is built or installed.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The omitted Git ignore rules control working-tree filtering, not package contents or execution.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The omitted configuration defines Git pre-commit checks that are not run by package installation.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The omitted configuration runs the hosted documentation build, not the Python package build.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The added PKG-INFO contains release metadata and rendered README text, with no dependency links, entry points, or build instructions.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The tarball omits the standalone benchmark script rather than shipping modified code; the visible portion runs performance measurements outside the package build.\"},\n    {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The egg-info PKG-INFO duplicates the top-level release metadata and introduces no additional installation or runtime behavior.\"},\n    {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"The source inventory lists the expected packaging files, package sources, documentation, and tests, without adding a new build input.\"},\n    {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"The file contains only a newline and supplies no dependency URLs.\"},\n    {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"The metadata records the existing top-level package name and does not create a new import or entry point.\"},\n    {\"id\": \"d13\", \"label\": \"suspicious\", \"reason\": \"The tarball adds an importable Python module absent from the release commit and the generated source inventory. Even though it only defines a constant, it could be installed as part of the package and change its importable contents.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 4195,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4543,
+    "output_tokens": 557,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

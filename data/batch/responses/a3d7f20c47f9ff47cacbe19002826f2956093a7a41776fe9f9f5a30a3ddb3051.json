@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001168,
+  "job": "msgbatch_01URkoT5UbS4XeLbiAcQUGzP",
+  "key": "a3d7f20c47f9ff47cacbe19002826f2956093a7a41776fe9f9f5a30a3ddb3051",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "7de5f9ed5ac1caccd7cdad17793a29be53c7bfcb03902dc6fd62f04e9d27edb8",
+  "provider": "anthropic",
+  "release": "pyjwt-2.15.0-t079",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d7\", \"label\": \"harmless\", \"reason\": \"not-zip-safe is a marker file that setuptools generates in the egg-info directory during sdist builds. Here it is a one-byte (newline-only) file with no code, so it is a normal packaging artifact and does nothing at runtime.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 653,
+    "output_tokens": 103,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

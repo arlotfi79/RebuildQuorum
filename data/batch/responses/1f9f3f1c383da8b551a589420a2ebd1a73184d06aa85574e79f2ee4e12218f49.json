@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.00074675,
+  "job": "batch_6b0e5a7ea9e48190bac1fc51fb532d4b",
+  "key": "1f9f3f1c383da8b551a589420a2ebd1a73184d06aa85574e79f2ee4e12218f49",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "4401160268432e9921c17c28fefcd6c24a9f183af699a1a47e2ee2a8e32deb6d",
+  "provider": "openai",
+  "release": "python_dateutil-3.0.0-w001",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d1\",\"label\":\"suspicious\",\"reason\":\"Although PKG-INFO is normally generated, it declares an unconditional dependency on tzdata, which can change what gets installed. The diff does not establish that this dependency is declared by the release commit.\"}",
+  "usage": {
+    "cache_read_tokens": 2835,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 3140,
+    "output_tokens": 60,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

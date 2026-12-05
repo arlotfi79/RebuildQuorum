@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0024821500000000002,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "9dbf51d18e5e47cd7f3faf49ef5872f5427b3f4cf8cd0edbb31438de961d02b6",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "65a40117f8b642bb6225e1b7aebf3ae35c91e026252f40e2bf13bc9b4c659588",
+  "provider": "openai",
+  "release": "anyio-4.16.0-t043",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"suspicious\",\"reason\":\"The added distribution metadata declares dependencies, an optional extra, and a Python version constraint that can affect installation.\"},\n    {\"id\":\"d2\",\"label\":\"suspicious\",\"reason\":\"The egg-info copy repeats the dependency and Python compatibility declarations, which packaging tools can use for installation decisions.\"},\n    {\"id\":\"d3\",\"label\":\"suspicious\",\"reason\":\"The source manifest can determine which files are included when the source distribution is rebuilt.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The file contains only a newline and adds no dependency links or alternate download locations.\"},\n    {\"id\":\"d5\",\"label\":\"suspicious\",\"reason\":\"The pytest11 entry point allows pytest to discover and automatically load anyio.pytest_plugin.\"},\n    {\"id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"The file declares dependency versions, environment markers, and a Trio extra that can change what gets installed.\"},\n    {\"id\":\"d7\",\"label\":\"suspicious\",\"reason\":\"The SCM file list can influence which source files the build backend includes when packaging from the tarball.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"This records a clean, zero-distance SCM version stamp for the expected 4.16.0 tag.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The file records the existing anyio top-level import name without adding a package or registering a hook.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 9783,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 10131,
+    "output_tokens": 329,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.013296,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "26bc2a4117adfeb2fc277718048495f2418d1e60be3efe7552addca1ee997140",
+  "model": "claude-fable-5-2",
+  "prompt_key": "c23464486f86667dc32b111c731c2342cf5638359843df1beb46ac90368fa9e3",
+  "provider": "anthropic",
+  "release": "jmespath-1.1.0-t094",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The published tarball only leaves out a tracked developer compliance test runner, which is an ordinary sdist exclusion. The omission adds no code and does not alter the library or anything that is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1479,
+    "output_tokens": 369,
+    "reasoning_tokens": 278
+  },
+  "wave": 1
+}

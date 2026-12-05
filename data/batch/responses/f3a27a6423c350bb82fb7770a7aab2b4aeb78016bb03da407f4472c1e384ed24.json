@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00147525,
+  "job": "batches/i0ikbi2mxahx1s44618gyzytdzkoixqv8vvh",
+  "key": "f3a27a6423c350bb82fb7770a7aab2b4aeb78016bb03da407f4472c1e384ed24",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "4da98e0048833a76dc77b22b3433f1ac071dccdc94d8e2daf9b82693d3a000eb",
+  "provider": "gemini",
+  "release": "idna-3.7-r028",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"The published tarball alters core validation logic in idna/core.py by changing the maximum label length check from 63 to 64.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 772,
+    "output_tokens": 239,
+    "reasoning_tokens": 185
+  },
+  "wave": 1
+}

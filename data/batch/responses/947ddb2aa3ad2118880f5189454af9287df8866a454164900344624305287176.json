@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.048969,
+  "job": "msgbatch_01335ZiYq41L8QddiC9Zimsn",
+  "key": "947ddb2aa3ad2118880f5189454af9287df8866a454164900344624305287176",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "de7fc726dead73562b485add536a27f24242e6b876b8173db992b3fd6db93fdb",
+  "provider": "anthropic",
+  "release": "requests-2.34.2-w040",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "WB4",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Coverage config, dev-only, not part of runtime.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"git blame config file, irrelevant to build.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"GitHub metadata and workflows, not shipped in sdist.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\".gitignore is repo-only.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"pre-commit config, dev tooling.\"},{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"Read the Docs config, docs hosting only.\"},{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"Authors list omitted from sdist; no code effect.\"},{\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"Dev Makefile not referenced by build files; backend is setuptools.\"},{\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"Standard generated PKG-INFO metadata matching the project.\"},{\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"Docs excluded intentionally via pyproject exclude.\"},{\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"Images/logos excluded intentionally via pyproject exclude.\"},{\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"Generated egg-info PKG-INFO, standard for setuptools sdist.\"},{\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"Generated SOURCES.txt listing expected files.\"},{\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"Generated egg-info file, empty.\"},{\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"Generated requires.txt matches declared dependencies.\"},{\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"Generated top_level.txt lists requests.\"},{\"id\":\"d17\",\"label\":\"suspicious\",\"reason\":\"Source module src/requests/structures.py is missing from the published tarball, yet it is imported by the package and listed in neither SOURCES.txt. This would break or alter runtime behavior.\"},{\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"Test cert symlink materialized as a real directory in the tarball; test data only.\"},{\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"Test cert dir contents from resolved symlink, same as expired/ca.\"},{\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"Test CA key duplicated from the symlink target; test fixture only.\"},{\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"Test fixture copy from symlink resolution.\"},{\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"Test fixture certificate copy from symlink resolution.\"},{\"id\":\"d23\",\"label\":\"harmless\",\"reason\":\"Test fixture serial file copy.\"},{\"id\":\"d24\",\"label\":\"harmless\",\"reason\":\"Symlink replaced by real directory in the sdist; test data.\"},{\"id\":\"d25\",\"label\":\"harmless\",\"reason\":\"Test fixture copy from symlink resolution.\"},{\"id\":\"d26\",\"label\":\"harmless\",\"reason\":\"Test fixture key identical to the symlink target's.\"},{\"id\":\"d27\",\"label\":\"harmless\",\"reason\":\"Test fixture copy.\"},{\"id\":\"d28\",\"label\":\"harmless\",\"reason\":\"Test fixture copy.\"},{\"id\":\"d29\",\"label\":\"harmless\",\"reason\":\"Test fixture copy.\"},{\"id\":\"d30\",\"label\":\"harmless\",\"reason\":\"tox config, dev-only.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 21615,
+    "cache_write_ttl": "1h",
+    "input_tokens": 21619,
+    "output_tokens": 1147,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

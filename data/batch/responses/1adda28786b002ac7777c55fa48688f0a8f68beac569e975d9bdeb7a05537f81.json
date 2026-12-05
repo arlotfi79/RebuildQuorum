@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.008036,
+  "job": "msgbatch_014f4oZWFjzzd6AmWxteZNKs",
+  "key": "1adda28786b002ac7777c55fa48688f0a8f68beac569e975d9bdeb7a05537f81",
+  "model": "claude-fable-5-2",
+  "prompt_key": "a9ec94d18eeae56fc06a2705d196de4615bb444073a798ef5707699253c67f67",
+  "provider": "anthropic",
+  "release": "pyyaml-6.0.4-w045",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "WE9",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d9\", \"label\": \"suspicious\", \"reason\": \"The published tarball omits lib/yaml/serializer.py, a tracked core source module that the package imports; no ordinary packaging step explains dropping it, and its absence changes what is installed and run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1559,
+    "output_tokens": 90,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

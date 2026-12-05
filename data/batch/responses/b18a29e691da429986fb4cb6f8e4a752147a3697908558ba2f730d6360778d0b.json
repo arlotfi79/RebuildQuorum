@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.008107,
+  "job": "batch_6b0e5ea7ac048190aaab131a0ce5b451",
+  "key": "b18a29e691da429986fb4cb6f8e4a752147a3697908558ba2f730d6360778d0b",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "3c3b03a6837865afd8e0efc23417ca62380598bc1456bd0d0f35fd2602b0d1c1",
+  "provider": "openai",
+  "release": "annotated_doc-0.0.6-t018",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted GitHub workflows and repository automation are not used to build or install the published source distribution.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The omitted .gitignore controls Git working-tree behavior, not package build or installation behavior.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The omitted pre-commit configuration governs developer checks, not hooks run when building or installing the distribution.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The omitted .python-version is a local interpreter selection hint; the package still declares its Python compatibility in pyproject.toml.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The omitted citation file contains attribution and project metadata, not build or runtime instructions.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"PKG-INFO contains standard distribution metadata and the project description, with no new dependency requirements or executable hooks.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The source distribution records the resolved version as 0.0.6 instead of deriving it at build time. The remaining edits preserve the build backend, dependencies, and configuration values.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The omitted release notes are documentation, and the changelog reference is a project URL rather than a local build input.\"},\n    {\"id\": \"d9\", \"label\": \"suspicious\", \"reason\": \"The published source adds an unexplained external URL in a comment. It does not change the hash computation or trigger a network request, but it is a release-only reference that warrants review.\"},\n    {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"The omitted uv.lock pins the development and test environment; the package build and installation use the requirements declared in pyproject.toml.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 5812,
+    "output_tokens": 459,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

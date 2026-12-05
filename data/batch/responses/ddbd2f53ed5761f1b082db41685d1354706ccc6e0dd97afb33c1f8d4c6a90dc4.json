@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.009931,
+  "job": "batch_6b0e5ea7ac048190aaab131a0ce5b451",
+  "key": "ddbd2f53ed5761f1b082db41685d1354706ccc6e0dd97afb33c1f8d4c6a90dc4",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "5e212cda8b3dbcf06aaf08ed96492e6af3b56ff2e428eb599e91b8519822b63e",
+  "provider": "openai",
+  "release": "httpcore-1.0.8-t005",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"These GitHub templates and workflows configure repository automation, not the build or installation of the unpacked tarball.\"},\n    {\"id\": \"d2\", \"label\": \"suspicious\", \"reason\": \"The added PKG-INFO declares Python version constraints, dependencies, and extras that can affect installation. The diff does not establish that those declarations match the tracked packaging configuration.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The omitted files are Markdown documentation; their absence does not change the installed library or its execution.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The omitted MkDocs configuration controls the documentation site, not the Python package build or installation.\"},\n    {\"id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"The removed file contains an editable install directive with all extras and pins packaging tools. Its absence changes what can be installed through the project's requirements-file workflow.\"},\n    {\"id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"The tarball omits executable build and install helpers as well as unasync.py. This removes build and source-generation tooling, and the directory listing does not establish that the package build is independent of it.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 8421,
+    "output_tokens": 302,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

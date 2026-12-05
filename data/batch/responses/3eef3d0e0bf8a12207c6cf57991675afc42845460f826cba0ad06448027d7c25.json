@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.02195175,
+  "job": "batch_6b0d5abf77208190be37769ac2a375fc",
+  "key": "3eef3d0e0bf8a12207c6cf57991675afc42845460f826cba0ad06448027d7c25",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "129a557d49de0dc70107b1f0493df13f5229c5f5320b7a005ee56d63b24fd670",
+  "provider": "openai",
+  "release": "colorama-0.4.5-r020",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The GitHub workflows and funding configuration are repository files that are not used when building or installing the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"Omitting Git ignore rules does not affect the contents or behavior of the installed package.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The tarball omits a commercial-support document, not package code or configuration.\"},\n    {\"id\":\"d4\",\"label\":\"suspicious\",\"reason\":\"Removing the Makefile removes executable build, test, and release targets. The standard setup.py build appears independent of it, but the Makefile-based build is no longer available from the tarball.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"This is standard package metadata and README text for Colorama 0.4.5, with no dependency additions or executable hooks.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted developer guide contains instructions for contributors, not configuration consumed by the package build.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omission removes a copy of the vulnerability-reporting policy but does not affect build, installation, or runtime behavior.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted PowerShell script sets up a maintainer's development environment and is not needed to install the distribution.\"},\n    {\"id\":\"d9\",\"label\":\"suspicious\",\"reason\":\"The omitted PowerShell script is a build entry point that upgrades setuptools and wheel before producing the sdist and wheel. Its removal changes the build workflow available from the archive.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"This omits a manually invoked developer cleanup script, not a step the package installer runs.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The egg-info copy contains standard package metadata and README text, with no added dependency or execution hooks.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists the ordinary package sources, distribution files, and demos. It does not list the unexplained release-only module in d15.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file is blank and adds no dependency source.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The generated top-level listing names only the expected colorama package.\"},\n    {\"id\":\"d15\",\"label\":\"suspicious\",\"reason\":\"The tarball adds a Python module absent from both the tracked source and the generated source inventory. Although it only defines a constant, it adds importable code under the colorama namespace if packaged.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The omitted files are the test suite and its helpers, not modules needed by the installed library.\"},\n    {\"id\":\"d17\",\"label\":\"suspicious\",\"reason\":\"The mode changes from 0644 to 0775, making the shipped demo directly executable and group-writable even though its contents are unchanged.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The omitted PowerShell script uploads already-built artifacts to PyPI and is not used to build or install the package from the tarball.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file is for development and does not define dependencies for a normal package installation.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The removed requirements file contains only a comment and declares no dependencies.\"},\n    {\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"The omitted binary files are documentation screenshots, not executable binaries or runtime assets.\"},\n    {\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"The omitted shell script is a maintainer smoke-test helper for already-built releases, not part of the package's build or installation path.\"},\n    {\"id\":\"d23\",\"label\":\"harmless\",\"reason\":\"The omitted PowerShell script tests an already-built release through TestPyPI and is not invoked during normal installation.\"},\n    {\"id\":\"d24\",\"label\":\"harmless\",\"reason\":\"The omitted PowerShell wrapper only runs the repository's unit tests and is not a package entry point.\"},\n    {\"id\":\"d25\",\"label\":\"harmless\",\"reason\":\"The omitted tox configuration defines development test environments and does not govern the distributed package's installation or runtime.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 13471,
+    "cache_write_ttl": "30m",
+    "input_tokens": 13819,
+    "output_tokens": 953,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

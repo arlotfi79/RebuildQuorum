@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0056255,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "6e79525aa1a3bdcbd32f01392e9b41075e166156168aa87b62b7598feffa4c1e",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "ee20e64a162cc05c2b33d992eb99467927264b87d7ed6d2998be40a7aedd436d",
+  "provider": "openai",
+  "release": "iniconfig-2.3.0-t039",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The top-level PKG-INFO contains standard release metadata and the project description, with no dependency additions or build instructions.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The egg-info PKG-INFO duplicates the top-level release metadata and adds no separate instructions.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The generated source manifest inventories the expected project and packaging files without introducing a new build input or hook.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The generated dependency-links file contains only a newline, so it does not redirect dependency resolution.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The generated top-level package listing names only the existing iniconfig package.\"},\n    {\"id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"The published parser source adds an unexplained external URL in a comment. Python does not execute the comment, and the parser constant is unchanged, but the URL is a release-only source edit.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The setuptools-scm module exposes version and commit stamps without adding build hooks, network access, or other behavior.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 2974,
+    "cache_write_ttl": "30m",
+    "input_tokens": 3322,
+    "output_tokens": 312,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

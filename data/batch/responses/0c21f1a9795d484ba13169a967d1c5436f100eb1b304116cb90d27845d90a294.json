@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007124,
+  "job": "msgbatch_01WuyAyMza3fah3ikvRDfQ8J",
+  "key": "0c21f1a9795d484ba13169a967d1c5436f100eb1b304116cb90d27845d90a294",
+  "model": "claude-fable-5-2",
+  "prompt_key": "aa8555cf74e53f95d8f5252d0ad7930b03f5fad80f1ce10a86d4e502dff12996",
+  "provider": "anthropic",
+  "release": "pluggy-1.6.0-w036",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "WS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d2\", \"label\": \"suspicious\", \"reason\": \"The published pyproject.toml adds a build-system requirement fetched from an external URL that is not in the git source, so building the tarball would download and execute third-party code; no ordinary packaging step explains this.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1326,
+    "output_tokens": 91,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

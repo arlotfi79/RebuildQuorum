@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.0018017,
+  "job": "msgbatch_01Q8B1LWUdb817Wcumb4xpap",
+  "key": "59ec3da222604f8b8d6db91410cc3d75a9ad592cf7e3142c81f2f1e3c9940dc4",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "429596ed674741ac4038b4a2dd43f3be97e03f446fe1325b3afe49a7df776a48",
+  "provider": "anthropic",
+  "release": "uredir-3.2-r016",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "RB2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The .gitignore is a git-only file and does not affect the build.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The Travis CI config is not used when building or installing, so leaving it out of the tarball changes nothing.\"},{\"id\":\"d3\",\"label\":\"suspicious\",\"reason\":\"The published Makefile.am installs uredir to sbin instead of bin, which changes where the binary is installed. The direction of the change (published uses sbin) differs from git and is not explained by any generated step.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"autogen.sh is a developer helper that only runs autoreconf, and a release tarball does not need it.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The debian/ packaging directory is commonly left out of upstream tarballs and is not part of the build.\"},{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"design.md is a documentation file, and leaving it out does not change what is built.\"}]}",
+  "usage": {
+    "cache_read_tokens": 2354,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 2358,
+    "output_tokens": 336,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

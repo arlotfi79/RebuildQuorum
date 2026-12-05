@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00241915,
+  "job": "batch_6b0d12f460fc8190acbb696e3f92a87f",
+  "key": "b66f21652e5e5b5ae1791d7da94355bd24806435ee707290a338d517b81e26ef",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "f4931d758cb2cf07b520bb16b76bc9c3111ac45cc0f88939f81efaf933f67dc6",
+  "provider": "openai",
+  "release": "six-1.14.0-r030",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted .gitignore only controls Git's handling of untracked files; it does not affect building, installing, or running six.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The omitted Travis configuration defines repository CI jobs, not build or install steps invoked by consumers of the source tarball.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The omitted CONTRIBUTORS file contains acknowledgments, not code or packaging instructions.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The added PKG-INFO records the release identity, description, and declared Python compatibility without adding dependencies or install hooks.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"This egg-info file duplicates the top-level release metadata and adds no separate dependency or execution instructions.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The generated manifest lists the expected source, test, documentation, and metadata files without introducing an unexpected build input.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The dependency-links file contains only a blank line, so it supplies no download locations.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The generated top-level module list identifies the existing six module without adding or redirecting an import.\"},\n    {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The omitted tox configuration defines optional developer test and lint jobs, not the package's build, install, or runtime behavior.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 3023,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 3371,
+    "output_tokens": 384,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

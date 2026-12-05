@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.0011545499999999998,
+  "job": "msgbatch_012ipjcKjM95sVYMXzWuWTQe",
+  "key": "aa635d9547290877c8687e9ec3d85780b5a5f10a254350b6f2d0c658dd7f6131",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "d55da7fe4091da1be04af35861610928fa184dc739caff19a3345f8668982622",
+  "provider": "anthropic",
+  "release": "zlib-1.3.2-w004",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The .github/ directory holds only CI workflow files. These are normally left out of release tarballs and do not affect the built library.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The .gitignore file only lists patterns for git to ignore. It has no effect on the build or on what gets installed.\"},{\"id\":\"d3\",\"label\":\"suspicious\",\"reason\":\"The published deflate.c changes the TOO_FAR constant from 4096 to 4095. This is a source change that alters the compression algorithm's behavior and output. It is not explained by packaging, so it needs investigation.\"}]}",
+  "usage": {
+    "cache_read_tokens": 1511,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1515,
+    "output_tokens": 215,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

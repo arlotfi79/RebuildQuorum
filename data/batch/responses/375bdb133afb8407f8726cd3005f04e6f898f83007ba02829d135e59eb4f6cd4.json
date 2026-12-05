@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0181305,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "375bdb133afb8407f8726cd3005f04e6f898f83007ba02829d135e59eb4f6cd4",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "341e004438c38607df42176e7802852524bf2a583320e61d366107d6173f02f5",
+  "provider": "openai",
+  "release": "wrapt-2.5.2-t103",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"suspicious\",\"reason\":\"The omission removes an executable install script and its devcontainer configuration, changing how the development environment can be provisioned.\"},\n    {\"id\":\"d2\",\"label\":\"suspicious\",\"reason\":\"The omitted directory contains the build, test, and release workflow, which controls which commands run when that workflow is used.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore controls tracking in a Git checkout, not package build or installation behavior.\"},\n    {\"id\":\"d4\",\"label\":\"suspicious\",\"reason\":\"Removing .python-version can change the interpreter selected by tools that honor it, affecting local builds or test runs.\"},\n    {\"id\":\"d5\",\"label\":\"suspicious\",\"reason\":\"The omitted Read the Docs configuration selects the build environment and specifies dependencies to install for documentation builds.\"},\n    {\"id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"Only the filename is shown, so it is unclear whether the omitted editor settings affect interpreter selection or test execution.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted file is contributor guidance, not an executable test or build configuration.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted file only points to contributor guidance and does not change package behavior.\"},\n    {\"id\":\"d9\",\"label\":\"suspicious\",\"reason\":\"The omitted Justfile defines executable recipes for building the source distribution and installing the package.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The package metadata adds no evident runtime dependency, entry point, or install hook; pytest and setuptools are listed only under the optional dev extra.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted testing guide documents test conventions but does not configure or execute tests.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted blog articles are documentation and do not participate in building or installing wrapt.\"},\n    {\"id\":\"d13\",\"label\":\"suspicious\",\"reason\":\"The omission removes the documentation Makefile, Sphinx configuration, dependency list, and benchmark scripts, affecting what can be built or run from the tarball.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The omitted files are standalone examples, with no evidence that package builds, installation, or runtime load them.\"},\n    {\"id\":\"d15\",\"label\":\"suspicious\",\"reason\":\"Removing pytest.ini can change test configuration discovery and therefore what runs when pytest is invoked from the tarball.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"This egg-info copy matches the top-level package metadata and shows no additional runtime dependency or execution hook.\"},\n    {\"id\":\"d17\",\"label\":\"suspicious\",\"reason\":\"The source inventory can influence subsequent packaging and lists src/wrapt/__wrapt__.py even though that runtime module is absent from the tarball.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The dependency-links file contains only a blank line and adds no resolution targets.\"},\n    {\"id\":\"d19\",\"label\":\"suspicious\",\"reason\":\"Although blank, the marker's presence tells legacy egg tooling not to use a zipped installation.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The file mirrors the dev-extra requirements in PKG-INFO and specifies no default dependencies or alternate sources.\"},\n    {\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"The file lists the existing package and stubs namespaces without adding code or an execution hook.\"},\n    {\"id\":\"d22\",\"label\":\"suspicious\",\"reason\":\"The removed runtime module selects between the Python and C wrapper implementations; imports that depend on it may fail.\"},\n    {\"id\":\"d23\",\"label\":\"suspicious\",\"reason\":\"Removing the stubtest allowlist can break checks that reference it or change which discrepancies those checks tolerate.\"},\n    {\"id\":\"d24\",\"label\":\"suspicious\",\"reason\":\"Removing the lockfile drops pinned dependency versions and hashes, so uv-based workflows may resolve and install a different set of dependencies.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 10686,
+    "cache_write_ttl": "30m",
+    "input_tokens": 11034,
+    "output_tokens": 885,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

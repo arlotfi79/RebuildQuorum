@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0149705,
+  "job": "batch_6b0e4a1ff4648190ab287ef0099042f5",
+  "key": "018c47ecc30c3abe325d77f5a5d0769e77bf3d88daa1cb95cccd7a0889a93301",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "d919c3758130de1657f2b5ac5d67424bbf972bf87df0dc5714a90a7182240252",
+  "provider": "openai",
+  "release": "websockets-17.3-t004",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and repository settings are not used when building or installing from the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"Omitting Git ignore rules does not affect the build or installed package.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"This configuration is for the hosted documentation build, not the Python package build.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted contributor policy does not affect packaging or runtime behavior.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The Makefile provides developer shortcuts, including an in-place extension build. The tarball uses setuptools.build_meta, and no published build file references the Makefile.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The top-level package metadata contains descriptive fields, the Python requirement, and README text, with no dependency directives or executable hooks.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted security policy explains how to report vulnerabilities and does not control package behavior.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted compliance harness is for protocol testing and is not part of the installed library.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted files build and support the documentation site; the shown pyproject reference is a skip list, not a package build dependency.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted scripts and assets are standalone examples and deployment demos, not installed package components.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted experiments and benchmarks are development utilities outside the package source.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted fuzzing scripts are standalone test harnesses and do not change the parsers shipped in the package.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The omitted branding assets may leave a README image unavailable locally, but they do not affect installation or execution.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The egg-info copy matches the top-level package metadata and adds no separate dependency directives or hooks.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists package sources and standard packaging files, with no unexpected paths or added instructions.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The file is blank and supplies no dependency locations.\"},\n    {\"id\":\"d17\",\"label\":\"suspicious\",\"reason\":\"The entry-point metadata declares an installed command that executes websockets.cli:main. The supplied diff does not establish that this mapping matches the release commit's configuration.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The generated metadata identifies websockets as the top-level package and defines no executable hook.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The published manifest explicitly prunes the test suite. This prevents running those tests from the tarball but does not change the installed library.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The omitted tox configuration defines developer test and lint environments, not the package build or runtime dependencies.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 8858,
+    "cache_write_ttl": "30m",
+    "input_tokens": 9206,
+    "output_tokens": 710,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

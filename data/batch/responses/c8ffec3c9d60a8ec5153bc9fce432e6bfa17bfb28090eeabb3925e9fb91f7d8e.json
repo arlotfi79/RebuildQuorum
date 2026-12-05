@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00132675,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "c8ffec3c9d60a8ec5153bc9fce432e6bfa17bfb28090eeabb3925e9fb91f7d8e",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "4525cee786e23ed4a485f57ae7272a95cc1bbf23a640d36e364e5431bc9194d2",
+  "provider": "gemini",
+  "release": "wrapt-2.5.1-t015",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d20\", \"label\": \"harmless\", \"reason\": \"The added src/wrapt.egg-info/requires.txt is standard setuptools packaging metadata listing dev dependencies pytest and setuptools.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 754,
+    "output_tokens": 203,
+    "reasoning_tokens": 155
+  },
+  "wave": 1
+}

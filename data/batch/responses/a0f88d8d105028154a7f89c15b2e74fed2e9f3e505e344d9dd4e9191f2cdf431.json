@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.00221545,
+  "job": "msgbatch_01R1LL7EvUN5CLH9UG7t1ch8",
+  "key": "a0f88d8d105028154a7f89c15b2e74fed2e9f3e505e344d9dd4e9191f2cdf431",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "ef8a6fc3a3816256f8a1da1de533b60a06a462970c1b554397deae5b7a69b0f9",
+  "provider": "anthropic",
+  "release": "httpx-0.29.0-t049",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"GitHub config, CI workflows and issue templates are not part of the installed package.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is standard generated sdist metadata, and its contents match the project.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"Documentation files are left out of the tarball. The pyproject mention is only a docs/img pattern used for the README, not a build input.\"},{\"id\":\"d4\",\"label\":\"suspicious\",\"reason\":\"A new Python module inside the httpx package exists only in the tarball and has no source in git. It could change runtime behaviour, so it needs review even though its current content looks trivial.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"mkdocs.yml is documentation site configuration and does not affect the build or the installed package.\"},{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"requirements.txt is a development tooling pin list and is not used at install time.\"},{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"Developer helper scripts are left out of the tarball and are not part of the installed package.\"}]}",
+  "usage": {
+    "cache_read_tokens": 6529,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 6533,
+    "output_tokens": 377,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

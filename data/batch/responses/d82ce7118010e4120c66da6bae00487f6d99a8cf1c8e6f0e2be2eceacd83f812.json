@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007708,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "d82ce7118010e4120c66da6bae00487f6d99a8cf1c8e6f0e2be2eceacd83f812",
+  "model": "claude-fable-5-2",
+  "prompt_key": "ad9a5a82462e779b99576eef8a58b5211b57f154b838ab0d2eaef332f992b954",
+  "provider": "anthropic",
+  "release": "jmespath-1.1.0-t055",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d10\", \"label\": \"harmless\", \"reason\": \"SOURCES.txt is a standard setuptools-generated manifest listing only the project's expected source, test and metadata files; it contains no code, build instructions or unexpected paths.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1507,
+    "output_tokens": 84,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

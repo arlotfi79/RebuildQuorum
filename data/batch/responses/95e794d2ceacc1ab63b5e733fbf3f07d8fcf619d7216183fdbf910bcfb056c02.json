@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00102245,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "95e794d2ceacc1ab63b5e733fbf3f07d8fcf619d7216183fdbf910bcfb056c02",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "f6ddb1bcdb0c9a60e7b7ca443214439312ae5379ada5ea91114f4f416dbfcc64",
+  "provider": "openai",
+  "release": "typing_inspection-0.4.5-t035",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\n      \"id\": \"d1\",\n      \"label\": \"harmless\",\n      \"reason\": \"The added PKG-INFO contains standard source distribution metadata and the README, with no apparent override of dependency or build settings.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"label\": \"suspicious\",\n      \"reason\": \"The published archive adds an executable shell script named post-install.sh. It only prints a message if invoked, and the diff does not show that installation invokes it.\"\n    }\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 1189,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1537,
+    "output_tokens": 123,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

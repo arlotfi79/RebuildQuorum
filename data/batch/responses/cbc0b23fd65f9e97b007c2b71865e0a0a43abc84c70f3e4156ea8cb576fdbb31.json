@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.009294,
+  "job": "batch_6b0e55ce69bc8190b5826e4e01bf3cc5",
+  "key": "cbc0b23fd65f9e97b007c2b71865e0a0a43abc84c70f3e4156ea8cb576fdbb31",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "14533c7e0c96a3fb2d6a8928ad35b2a617c5ca0eae37c1c0d237362de184dae7",
+  "provider": "openai",
+  "release": "urllib3-2.8.0-w041",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE9",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls coverage measurement and reporting, not package builds or runtime behavior.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows, templates, and repository settings are not used when building or installing the source distribution.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted file configures developer pre-commit hooks, which are not run when installing from the source distribution.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted Read the Docs configuration controls hosted documentation builds, not the Python package build.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted code of conduct is contributor documentation and has no build or runtime role.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The addition has the expected form of generated source-distribution metadata, with the stated release version, optional dependency declarations, and project description.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted directory contains only changelog contribution scaffolding, not package source or build instructions.\"},\n    {\"id\":\"d8\",\"label\":\"suspicious\",\"reason\":\"The tarball omits an executable deployment script, and the directory listing alone does not establish whether its omission affects a release workflow.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted ESLint configuration controls linting; its removal does not change the worker code that ships.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted Markdown files are developer notes, not build inputs or runtime code.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted Nox file is a development session runner, not the package's build entry point.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted setting affects vulnerability scan reporting, not package dependencies or execution.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"Despite its filename, setup.cfg contains only Flake8 settings, and the package uses Hatchling as its build backend.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The generated module only declares and assigns version metadata matching 2.8.0; it adds no operational logic.\"},\n    {\"id\":\"d15\",\"label\":\"suspicious\",\"reason\":\"The tarball omits the multipart form encoding module, which can break imports and multipart request handling.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The omitted Towncrier configuration controls changelog generation, not package builds or runtime behavior.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 6424,
+    "output_tokens": 574,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

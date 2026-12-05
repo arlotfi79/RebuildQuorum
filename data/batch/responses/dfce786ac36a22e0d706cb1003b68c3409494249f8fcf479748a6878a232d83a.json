@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001027,
+  "job": "batch_6b0e4ef49884819092de13c3d14718ad",
+  "key": "dfce786ac36a22e0d706cb1003b68c3409494249f8fcf479748a6878a232d83a",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "36538be73779403a76fd160f99b0e50a3a9899763f2863e95c428174fd885966",
+  "provider": "openai",
+  "release": "wrapt-2.5.1-t015",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d20\",\"label\":\"suspicious\",\"reason\":\"The added metadata declares pytest and setuptools as dependencies of the optional dev extra. If packaging tools consume this metadata, it can affect what gets installed when that extra is selected.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 757,
+    "output_tokens": 54,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

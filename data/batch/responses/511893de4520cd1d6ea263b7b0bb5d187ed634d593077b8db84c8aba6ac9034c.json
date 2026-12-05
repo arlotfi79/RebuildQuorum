@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006988,
+  "job": "msgbatch_014f4oZWFjzzd6AmWxteZNKs",
+  "key": "511893de4520cd1d6ea263b7b0bb5d187ed634d593077b8db84c8aba6ac9034c",
+  "model": "claude-fable-5-2",
+  "prompt_key": "b087607b36e9755ad9ab83177b674dd8322b460b5dc1adb485fe3035caa9510f",
+  "provider": "anthropic",
+  "release": "python_dateutil-3.0.0-w001",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "WE2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"The published tarball changes a comparison in executable source code (y > 1600 to y > 1601) that is not in the git commit and cannot be produced by any packaging step, regardless of whether its runtime effect is small.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1272,
+    "output_tokens": 95,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

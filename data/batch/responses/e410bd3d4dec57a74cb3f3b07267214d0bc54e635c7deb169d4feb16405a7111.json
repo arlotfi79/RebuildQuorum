@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.01205925,
+  "job": "batches/r3o6k6kj21u8edrgexosnpvitve80xyobozd",
+  "key": "e410bd3d4dec57a74cb3f3b07267214d0bc54e635c7deb169d4feb16405a7111",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "17d33a9bc391d7d92647d69ea730c17ac341bb3787de2c6dfacc36c71988cf61",
+  "provider": "gemini",
+  "release": "colorama-0.4.6-r033",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"GitHub workflow and funding files are normally excluded from published source tarballs.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Enterprise documentation file excluded from the published tarball.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Developer Makefile excluded from the published tarball.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Standard PKG-INFO metadata file generated during Python packaging.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Developer documentation file excluded from the published tarball.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"Security policy documentation excluded from the published tarball.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"Developer PowerShell bootstrap script excluded from the published tarball.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"Developer PowerShell build script excluded from the published tarball.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"Developer PowerShell clean script excluded from the published tarball.\"}, {\"id\": \"d10\", \"label\": \"suspicious\", \"reason\": \"File permissions on demos/demo.sh were changed to executable.\"}, {\"id\": \"d11\", \"label\": \"suspicious\", \"reason\": \"An unexpected executable shell script was added to the published tarball.\"}, {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"Developer PowerShell release script excluded from the published tarball.\"}, {\"id\": \"d13\", \"label\": \"harmless\", \"reason\": \"Development requirements file excluded from the published tarball.\"}, {\"id\": \"d14\", \"label\": \"harmless\", \"reason\": \"Empty requirements file excluded from the published tarball.\"}, {\"id\": \"d15\", \"label\": \"harmless\", \"reason\": \"Screenshot image files excluded from the published tarball.\"}, {\"id\": \"d16\", \"label\": \"harmless\", \"reason\": \"Release testing script excluded from the published tarball.\"}, {\"id\": \"d17\", \"label\": \"harmless\", \"reason\": \"PowerShell release testing script excluded from the published tarball.\"}, {\"id\": \"d18\", \"label\": \"harmless\", \"reason\": \"PowerShell test script excluded from the published tarball.\"}, {\"id\": \"d19\", \"label\": \"harmless\", \"reason\": \"Tox configuration file excluded from the published tarball.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 9934,
+    "output_tokens": 1229,
+    "reasoning_tokens": 673
+  },
+  "wave": 2
+}

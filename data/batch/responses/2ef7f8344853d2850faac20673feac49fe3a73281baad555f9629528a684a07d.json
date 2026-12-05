@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0114605,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "2ef7f8344853d2850faac20673feac49fe3a73281baad555f9629528a684a07d",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "733fcc9cda74ed3f9eb7b207fc7d873913c075f92a2870453f918ab4f76bed0a",
+  "provider": "openai",
+  "release": "aiosignal-1.4.0-t101",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The cherry-picker configuration is for repository maintenance, not package builds or installation.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"Editor formatting settings do not affect the package build or runtime.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"GitHub workflows, actions, and templates are repository automation; the source distribution does not use them to build or install the package.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"Omitting Git ignore rules does not change how the published package is built or installed.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The removed mypy configuration controls developer type checks, not installed code.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The removed file configures Git pre-commit checks, which do not run during package installation.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The removed configuration drives Read the Docs builds, not builds or installations of the package itself.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The removed directory contains a changelog fragment template and Git ignore rules. The references in pyproject.toml are for changelog generation, and CHANGES.rst is already included.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The removed code of conduct is contributor documentation with no build or runtime role.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"This is standard source-distribution metadata with the expected release identity and dependency declarations; it adds no executable code or hooks.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The egg-info copy repeats the top-level package metadata without introducing different requirements or hooks.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The generated source inventory adds no executable payload. Its listing of the missing package module is a discrepancy with the archive contents, not a replacement for that module.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file is blank and cannot redirect dependency resolution.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The generated requirements list matches the dependencies and Python version marker in PKG-INFO.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The generated top-level package list names only aiosignal and adds no code or hooks.\"},\n    {\"id\":\"d16\",\"label\":\"suspicious\",\"reason\":\"The published archive omits aiosignal/__init__.py, which defines the public Signal class, even though SOURCES.txt lists it. A wheel built from the archive could lack the library implementation.\"},\n    {\"id\":\"d17\",\"label\":\"suspicious\",\"reason\":\"The omission removes executable tooling, including the wheel-build script. Release or downstream build workflows that invoke those scripts cannot run unchanged from the tarball.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 6358,
+    "cache_write_ttl": "30m",
+    "input_tokens": 6706,
+    "output_tokens": 633,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

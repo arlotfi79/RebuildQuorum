@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.0015555,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "90c3b4dc06a78c1119443d4a03374cfa19d5cb94fac5289dcf7d3617252695c1",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "83b31fdb2d1807eb918b0ff93e7dbd3f9595dce2413b2b3fc1598e066c31ebdf",
+  "provider": "gemini",
+  "release": "annotated_doc-0.0.7-t098",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d8\", \"label\": \"suspicious\", \"reason\": \"The core source file src/annotated_doc/main.py is missing from the published tarball, which is an unexplained removal of package code.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 999,
+    "output_tokens": 215,
+    "reasoning_tokens": 165
+  },
+  "wave": 1
+}

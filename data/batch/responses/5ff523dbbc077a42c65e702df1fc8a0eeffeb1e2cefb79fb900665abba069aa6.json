@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.014803,
+  "job": "batch_6b0e4a1ff4648190ab287ef0099042f5",
+  "key": "5ff523dbbc077a42c65e702df1fc8a0eeffeb1e2cefb79fb900665abba069aa6",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "cb5bea59a445015708798e6785cc438d6cde796cbc47e4206c9d243e28f86bfd",
+  "provider": "openai",
+  "release": "pyasn1-0.6.4-t026",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted Bandit configuration only sets options for repository security scans; it does not affect package builds, installation, or runtime.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted funding and GitHub Actions files are used by the repository, not by consumers building or installing the source tarball.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted Git ignore rules only affect which untracked files Git displays or stages.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted Read the Docs configuration controls hosted documentation builds, not the Python package build or runtime.\"},\n    {\"id\":\"d5\",\"label\":\"suspicious\",\"reason\":\"The generated metadata declares a Python version requirement that can affect installation eligibility, and its issue-reporting link points to a different GitHub owner than the declared project repository.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted file contains only contributor acknowledgments.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted development requirements list only Sphinx for documentation work, not an installation or runtime dependency of pyasn1.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted stylesheet affects only the appearance of the documentation.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The binary is an omitted documentation favicon, not a modified binary shipped with the package.\"},\n    {\"id\":\"d10\",\"label\":\"suspicious\",\"reason\":\"This egg-info copy also declares a Python version requirement and contains an issue-reporting link whose GitHub owner differs from the declared project repository.\"},\n    {\"id\":\"d11\",\"label\":\"suspicious\",\"reason\":\"Setuptools can reuse this generated source manifest when rebuilding a distribution, so its entries can affect which files are packaged.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file contains only a blank line and introduces no dependency sources.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The generated metadata identifies the existing pyasn1 top-level package; it does not add an import hook or change an installation path.\"},\n    {\"id\":\"d14\",\"label\":\"suspicious\",\"reason\":\"The presence of this marker can affect whether legacy setuptools tooling installs the package as a zipped egg.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file is empty, so no dependency declarations are removed.\"},\n    {\"id\":\"d16\",\"label\":\"suspicious\",\"reason\":\"Removing the tox configuration removes runnable test, security scan, and release build commands from the tarball. The truncated diff prevents a full assessment of the removed commands.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 9180,
+    "cache_write_ttl": "30m",
+    "input_tokens": 9528,
+    "output_tokens": 596,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

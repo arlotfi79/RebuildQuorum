@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.004017,
+  "job": "batch_6b0e573f7a148190929f43c45ddf6730",
+  "key": "b275b9631a922538b6f31c7d17c1c3638927c41fe7a8bdc094cbafe7fcc121a9",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "7aab571ed2e33ad34789ce7d88a91104e8e2f85052e8ec252c7b0d6d57101bbc",
+  "provider": "openai",
+  "release": "requests-2.34.1-w011",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"This omission affects coverage reporting, not the package build, installation, or runtime.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The file only configures which revisions Git blame ignores.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and repository administration files are used in the source repository, not when building or installing the tarball.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The Git ignore rules affect local tracking of untracked files, not the published package.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted pre-commit configuration controls developer checks and formatting, not package installation or runtime.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted configuration is for the hosted documentation build, not the Python package build.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted file is a contributor credit list, not code or build configuration.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The Makefile provides maintainer targets, including one that invokes the package build. The declared setuptools backend does not reference the Makefile, so its absence does not change the standard build.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"This is standard source-distribution metadata containing package identity, dependency declarations, and the README; the visible content shows no unexpected dependency source or executable instructions.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted files are Sphinx documentation sources and assets, not inputs to the Python package build.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted directory contains artwork and its license, not package code or runtime assets.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The egg-info metadata matches the top-level PKG-INFO and introduces no separate dependency declarations or hooks.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The generated manifest lists package sources, metadata, and test fixtures already present in the distribution; it does not add executable content or unexpected paths.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The generated file contains only a blank line and supplies no dependency links.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The generated requirements list mirrors the dependencies and extras in PKG-INFO, with no alternate sources or additional packages.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The generated file simply identifies requests as the top-level import package.\"},\n    {\"id\":\"d17\",\"label\":\"suspicious\",\"reason\":\"The published Python source lowers the default redirect limit from 30 to 29, so requests that need 30 redirects can now fail under the default settings.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The missing tox configuration affects how contributors invoke the test matrix, not the package build, installation, or runtime.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 7580,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 7928,
+    "output_tokens": 658,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

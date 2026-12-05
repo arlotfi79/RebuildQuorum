@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001098,
+  "job": "batch_6b0e4ef49884819092de13c3d14718ad",
+  "key": "6373d30affbf2d156ef214a9f525c6f51f8bee0fa5c64668da89be7eb8c3d1e5",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "76c976f420182cba7eb8c590efde550edfb71eb0f8d691def41ee18fe90bfdbd",
+  "provider": "openai",
+  "release": "websockets-17.3-t004",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d17\",\"label\":\"suspicious\",\"reason\":\"The added metadata declares a console entry point that can cause installation to create a `websockets` command that runs `websockets.cli:main`. That can affect what is installed and executed, even though the file is generated.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 763,
+    "output_tokens": 67,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

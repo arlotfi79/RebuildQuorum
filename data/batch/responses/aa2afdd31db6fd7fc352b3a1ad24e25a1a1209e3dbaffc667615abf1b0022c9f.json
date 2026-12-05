@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001206,
+  "job": "msgbatch_01URkoT5UbS4XeLbiAcQUGzP",
+  "key": "aa2afdd31db6fd7fc352b3a1ad24e25a1a1209e3dbaffc667615abf1b0022c9f",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "a9324a8a3399f6a94f9ad82e7f17554ae65429b1145778a7b6c545fc43b2a34b",
+  "provider": "anthropic",
+  "release": "aiosignal-1.3.2-t028",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d20\", \"label\": \"harmless\", \"reason\": \"The tools/ directory holds only maintainer helper scripts (wheel building, changelog check, branch cleanup, docker runner) that are tracked in git but normally left out of the sdist. Omitting them from the tarball adds no code and changes nothing at runtime or install time.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 631,
+    "output_tokens": 115,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

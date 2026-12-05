@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00293925,
+  "job": "batch_6b0e4a1ff4648190ab287ef0099042f5",
+  "key": "329f5c5a96c0ac15158dc618bfe6b47c5ca7053b3ba94099efe83e27da241c47",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "70ca0938027ba0bde90d174506ace288ee7940077d4dff296b31817c79984cf7",
+  "provider": "openai",
+  "release": "typing_inspection-0.4.4-t011",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\n      \"id\": \"d1\",\n      \"label\": \"harmless\",\n      \"reason\": \"The added PKG-INFO is standard source-distribution metadata and README text, with no build hooks or executable code.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"label\": \"suspicious\",\n      \"reason\": \"The published pyproject.toml adds a build dependency from a direct external URL. Building from the tarball can fetch and execute code from that dependency.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"label\": \"harmless\",\n      \"reason\": \"The lockfile updates the local editable project's version to 0.4.4 without changing its source or dependencies.\"\n    }\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 1401,
+    "cache_write_ttl": "30m",
+    "input_tokens": 1749,
+    "output_tokens": 168,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

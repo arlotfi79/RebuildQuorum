@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.0006420499999999999,
+  "job": "msgbatch_01FneFiekAehwZSstK7y4QsF",
+  "key": "d02e96d9dbf349b7550b8c6013c9d54ed27be09f303a5ad77343e9a95c1b36eb",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "e7c499d9ebe8bfb06c7650cc0267e25ae6217bf619bfd3e350d27945b9a9420c",
+  "provider": "anthropic",
+  "release": "anyio-4.15.1-t080",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The file is a generated setuptools-scm style list of git-tracked file paths (workflows, docs, sources, tests). It contains only ordinary project paths, no code or URLs, and it does not affect runtime behavior.\"}",
+  "usage": {
+    "cache_read_tokens": 3061,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 3065,
+    "output_tokens": 97,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0061284,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "a491df1c6f77244406470d239123291391669b1dc0b5c6a1c6a46353ae31e733",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "f51defa42300b6750739f5451427552f6cf4364cd2ee54b910cefff4c06562e9",
+  "provider": "openai",
+  "release": "wrapt-2.5.1-t081",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The tarball omits development-container setup files, including a script for provisioning that container, rather than changing the package installer.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The funding metadata and GitHub Actions workflow are repository files; omitting them from the tarball does not change how the package builds or installs.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The omitted Git ignore rules control which files Git reports as untracked, not what the published tarball builds or installs.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The omitted file pins the local development interpreter, not the package's declared Python requirement.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The omitted Read the Docs configuration controls the hosted documentation build, not the package build.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The omitted VS Code settings are editor configuration and are not inputs to package installation.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The tarball omits a contributor guidance document, not a build or test runner. The excerpt is truncated, but the recorded change is deletion of the entire document.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The removed file only points to a contributor guidance document and has no packaging role.\"},\n    {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The omitted Justfile provides manually invoked development recipes. The shown packaging recipe delegates to setup.py, and the release's declared build backend does not invoke Just.\"},\n    {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"The added package metadata contains the release description and declares pytest and setuptools only for the optional dev extra, with no unconditional runtime dependency.\"},\n    {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"The removed testing guide documents contributor workflows but does not configure or execute the tests.\"},\n    {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"The omitted blog posts are explanatory material, not build inputs or installed modules.\"},\n    {\"id\": \"d13\", \"label\": \"harmless\", \"reason\": \"The omitted Makefile, Sphinx configuration, and benchmark scripts are part of the documentation tree, not the package build or installation path shown.\"},\n    {\"id\": \"d14\", \"label\": \"harmless\", \"reason\": \"The omitted Python files are standalone examples, not installed package modules or build hooks.\"},\n    {\"id\": \"d15\", \"label\": \"suspicious\", \"reason\": \"The published pyproject.toml adds a build dependency fetched as a source archive from an external URL without a declared hash. A normal isolated source build could fetch and execute that dependency's build code before building wrapt.\"},\n    {\"id\": \"d16\", \"label\": \"harmless\", \"reason\": \"The omitted file contains test discovery and verbosity settings; it does not affect the package build, installation, or runtime.\"},\n    {\"id\": \"d17\", \"label\": \"harmless\", \"reason\": \"The egg-info metadata duplicates the top-level release metadata and declares no additional dependency or hook.\"},\n    {\"id\": \"d18\", \"label\": \"harmless\", \"reason\": \"The generated source inventory lists the package sources, packaging files, metadata, and tests, with no unexpected build hook or executable payload listed.\"},\n    {\"id\": \"d19\", \"label\": \"harmless\", \"reason\": \"The generated dependency-links file is empty and introduces no alternate download location.\"},\n    {\"id\": \"d20\", \"label\": \"harmless\", \"reason\": \"The generated marker records that the package should not be used as a zipped egg; it contains no code or hook.\"},\n    {\"id\": \"d21\", \"label\": \"harmless\", \"reason\": \"The generated requirements file mirrors the optional dev extra in PKG-INFO and adds no unconditional dependency.\"},\n    {\"id\": \"d22\", \"label\": \"harmless\", \"reason\": \"The generated metadata lists only the existing wrapt and wrapt-stubs top-level names; it does not register entry points.\"},\n    {\"id\": \"d23\", \"label\": \"harmless\", \"reason\": \"The omitted allowlist filters expected discrepancies in explicitly run stub tests; it does not affect installed stubs or runtime behavior.\"},\n    {\"id\": \"d24\", \"label\": \"harmless\", \"reason\": \"Omitting the uv lockfile removes the pinned resolution for the repository's uv workflow, but the declared setuptools build does not consume that lockfile.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 10508,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 10856,
+    "output_tokens": 1051,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

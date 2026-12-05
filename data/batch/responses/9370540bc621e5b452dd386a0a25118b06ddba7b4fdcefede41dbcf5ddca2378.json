@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.062508,
+  "job": "msgbatch_01WuyAyMza3fah3ikvRDfQ8J",
+  "key": "9370540bc621e5b452dd386a0a25118b06ddba7b4fdcefede41dbcf5ddca2378",
+  "model": "claude-fable-5-2",
+  "prompt_key": "f9ff2993aa343a904e502bf7184880d88018d00273390b566f21d7017147c78b",
+  "provider": "anthropic",
+  "release": "python_dateutil-3.0.0-w001",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "WS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d1\", \"label\": \"harmless\", \"reason\": \"NEWS is a documentation changelog; all 1098 lines differ with a size delta of exactly 1098 bytes (one byte per line), consistent with a line-ending conversion that cannot affect what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 15132,
+    "output_tokens": 99,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

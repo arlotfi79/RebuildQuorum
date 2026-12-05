@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0170005,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "33ff7df5d90428036cf0b15e7201736c714ddcae745ef49cc68748fcc31fb6f3",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "2bf306396c49f3160f7bc6c869dc5c505c9078fef55b1bd7d1e428b0e34f24a2",
+  "provider": "openai",
+  "release": "tzdata-2026.5-t061",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted file controls which untracked files Git ignores; it does not configure the package build or runtime.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The added PKG-INFO contains ordinary source-distribution metadata and the project description, with no new dependency or execution hook.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The visible code identifies this as a maintainer tool for updating release versions, not a build or install hook. The diff is truncated, but the published archive removes the script rather than modifying it.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The omitted requirements file declares only documentation tooling, not dependencies for building or installing tzdata.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The omitted files are release-note fragments, not package code or time-zone data.\"},\n    {\"id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"The published tarball adds a build dependency fetched directly from an external URL. Building from source can execute code from that dependency before tzdata is installed.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The added setuptools inventory lists the expected project files and time-zone data, with no apparent unexpected payload or path redirection.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The visible code identifies this as a maintainer tool for fetching and updating upstream time-zone data, not an installation step. The diff is truncated, but the published archive omits the script rather than adding or altering its code.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 11746,
+    "cache_write_ttl": "30m",
+    "input_tokens": 12094,
+    "output_tokens": 394,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.0067003,
+  "job": "msgbatch_01YLj6jcJvcAASg75BLTJJYJ",
+  "key": "62246d768e1ead2635a429e9dde496257bc3cd694da9fb306a2ab55d8833840a",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "28912d7a77d62dc3ffd4d635e9f1af58d1946927e1717741242ef6b9658fec0c",
+  "provider": "anthropic",
+  "release": "requests-2.34.2-w012",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "WB2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Coverage config left out of sdist; not used at install.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"git blame config, dev-only.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\".github CI/community files are not part of the package.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\".gitignore is not part of the build.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"pre-commit config is dev tooling.\"},{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"Read the Docs config is not part of the build.\"},{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"Authors list omitted; documentation only.\"},{\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"Dev Makefile not used by the setuptools backend; no mentions in build files.\"},{\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"Standard sdist-generated PKG-INFO matching the project's metadata.\"},{\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"Docs excluded explicitly in pyproject.toml; not installed.\"},{\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"Images excluded explicitly in pyproject.toml; not installed.\"},{\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"Standard setuptools egg-info metadata, consistent with PKG-INFO.\"},{\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"Generated SOURCES.txt listing; lists expected project files.\"},{\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"Generated egg-info file, trivial.\"},{\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"Generated requires.txt matches declared dependencies.\"},{\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"Generated top_level.txt names requests.\"},{\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"Symlink to the test CA dir was resolved to a real directory by packaging; only test fixtures are affected.\"},{\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"Test cert Makefile materialized from the symlinked directory, identical to the expired/ca content.\"},{\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"Test CA key from the symlink target, the same key as in the repo test fixtures.\"},{\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"Test cert config from the dereferenced symlink.\"},{\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"Test CA certificate from the dereferenced symlink.\"},{\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"Test serial file from the dereferenced symlink.\"},{\"id\":\"d23\",\"label\":\"harmless\",\"reason\":\"Symlink was replaced by a real directory in the sdist; only test fixtures are affected.\"},{\"id\":\"d24\",\"label\":\"harmless\",\"reason\":\"Dereferenced symlink content, the same as expired/ca.\"},{\"id\":\"d25\",\"label\":\"harmless\",\"reason\":\"Same test key as the other fixture copies.\"},{\"id\":\"d26\",\"label\":\"harmless\",\"reason\":\"Dereferenced test config.\"},{\"id\":\"d27\",\"label\":\"harmless\",\"reason\":\"Dereferenced test certificate, the same as the other copies.\"},{\"id\":\"d28\",\"label\":\"harmless\",\"reason\":\"Dereferenced test serial file.\"},{\"id\":\"d29\",\"label\":\"harmless\",\"reason\":\"tox.ini is dev test config, not used in the build.\"}]}",
+  "usage": {
+    "cache_read_tokens": 21026,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 21030,
+    "output_tokens": 1129,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

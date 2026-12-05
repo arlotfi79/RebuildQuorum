@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.01034475,
+  "job": "batches/508phi83yvcr3gjd3jxhd0kkccqg0wbplffx",
+  "key": "385c60ec229967c81ffffc8395a505ac12f3b1cf57d162444bd1cd5980e6c7db",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "b5bf3afd5c6204800c67bef208116059386263f26cf4917a53543b26696611a0",
+  "provider": "gemini",
+  "release": "pyyaml-6.0.4-w023",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d6\", \"label\": \"harmless\", \"reason\": \"lib/PyYAML.egg-info/SOURCES.txt is a standard setuptools-generated manifest listing the files included in the source distribution.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 12933,
+    "output_tokens": 172,
+    "reasoning_tokens": 123
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00450055,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "989239b81049049e9b425c0d35dd065d884b5a8201ecf2bc4567614006ed31f3",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "2bccfaa785c2eb3b730f8874afa101a6d9b8b59ef1cf52f9aef8f5038a9926c0",
+  "provider": "openai",
+  "release": "jmespath-1.1.0-t055",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted coverage configuration controls measurement and reporting, not the package build or runtime.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub configuration and workflows are repository automation, not hooks run when building or installing the tarball.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore controls Git working-tree visibility and has no effect on the packaged code.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted .gitmodules file is empty and declares no submodules.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted file is the changelog; the visible content is release documentation, with no indication that packaging consumes it.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The generated PKG-INFO contains standard release metadata and documentation, with Python compatibility matching the visible release notes and no added dependencies or hooks.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted executable is a standalone compliance test runner, not the CLI that setup.py installs.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted directory contains an auxiliary Hypothesis test, not package code or a build hook.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"This generated egg-info record duplicates the visible root PKG-INFO and adds no dependency or execution directives.\"},\n    {\"id\":\"d10\",\"label\":\"suspicious\",\"reason\":\"This generated source manifest can affect file selection in subsequent packaging and omits the tarball-only Python module present in the archive.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file is blank and introduces no package sources.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The generated top-level package list names only the existing jmespath package.\"},\n    {\"id\":\"d13\",\"label\":\"suspicious\",\"reason\":\"The tarball adds an importable Python module that defines a compatibility constant absent from the tracked source; it may be installed even though it is not in SOURCES.txt.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The omitted benchmark harness and fixtures are development tools, with no indication they participate in building or installing the package.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file lists development test and packaging tools; no supplied build reference indicates that the tarball uses it to resolve dependencies.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The omitted executables are maintainer utilities; the setup.py reference installs bin/jp.py, not anything in the removed directory.\"},\n    {\"id\":\"d17\",\"label\":\"suspicious\",\"reason\":\"Removing the test package initializer also removes a shared assertion helper, which can break imports when running tests retained in the tarball.\"},\n    {\"id\":\"d18\",\"label\":\"suspicious\",\"reason\":\"The tarball retains the compliance test module but omits its JSON cases, which can cause tests to fail or run without the intended coverage.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The omitted file is a legacy test fixture, with no indicated role in the package build or runtime.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The omitted tox configuration is a repository-level test matrix, not a build or installation hook.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 8051,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 8399,
+    "output_tokens": 750,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

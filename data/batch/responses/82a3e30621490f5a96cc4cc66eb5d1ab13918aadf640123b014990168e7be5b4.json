@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0021575500000000003,
+  "job": "batch_6b0d5bf56fcc8190b56ff960de5171e0",
+  "key": "82a3e30621490f5a96cc4cc66eb5d1ab13918aadf640123b014990168e7be5b4",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "1881f7cacb15d24748ebc2b1830a7c8c0ccc70adb518f63674330b56e6ca1c25",
+  "provider": "openai",
+  "release": "idna-3.8-r021",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The source distribution explicitly excludes .github/. Those repository workflows are not used to build or install the package from the tarball.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The source distribution explicitly excludes .gitignore, which controls Git's handling of untracked files, not package installation.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"PKG-INFO contains standard generated release metadata and README text. The commands are documentation examples, not build or install hooks, and no dependency or entry-point changes are shown.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Removing SECURITY.md omits vulnerability-reporting guidance but does not change what is built, installed, or run.\"},\n    {\"id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"The tarball adds an importable Python module that is absent from the release commit. Even though it only defines a constant, it changes the package contents and exposes a value that consumers could use to alter behavior.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The tarball uses Flit, which does not read setuptools metadata or package-discovery settings from setup.cfg. Removing the unused configuration does not affect the declared build.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 4591,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4939,
+    "output_tokens": 316,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

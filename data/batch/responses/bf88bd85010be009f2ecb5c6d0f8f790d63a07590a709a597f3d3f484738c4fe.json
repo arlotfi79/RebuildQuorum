@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.002049,
+  "job": "batch_6b0e573f7a148190929f43c45ddf6730",
+  "key": "bf88bd85010be009f2ecb5c6d0f8f790d63a07590a709a597f3d3f484738c4fe",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "43a49a084ee4cd766d5e0c00ad621b1b89f75049e4b31241740b2d8ec8129e7d",
+  "provider": "openai",
+  "release": "zlib-1.4-w006",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE3-plain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted files are GitHub Actions workflows; their absence does not affect local builds, installation, or runtime behavior.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Removing .gitignore changes which untracked files Git reports, not what the release builds, installs, or runs.\"},\n    {\"id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"The tarball adds a C source file defining a callable function. A build that includes the file could change the resulting binary, even if the default build omits it.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1269,
+    "output_tokens": 156,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

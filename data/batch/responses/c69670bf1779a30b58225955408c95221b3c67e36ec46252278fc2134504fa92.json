@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.013668,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "c69670bf1779a30b58225955408c95221b3c67e36ec46252278fc2134504fa92",
+  "model": "claude-fable-5-2",
+  "prompt_key": "00452842032ee8a3f80d167cf2a87286ae6daf33861e6a54e8344e703d6c082b",
+  "provider": "anthropic",
+  "release": "sniffio-1.3.0-t076",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d13\", \"label\": \"suspicious\", \"reason\": \"The only change is a comment in sniffio/_impl.py gaining an external URL, which does not alter behaviour, but it is a hand edit to a tracked source line that neither the git source nor any ordinary packaging step explains.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1212,
+    "output_tokens": 441,
+    "reasoning_tokens": 342
+  },
+  "wave": 1
+}

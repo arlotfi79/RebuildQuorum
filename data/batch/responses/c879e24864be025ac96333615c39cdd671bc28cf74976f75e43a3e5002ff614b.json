@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.006108,
+  "job": "batches/k7ww0m0dbxna2f160xs9ybnx07yfhpqu2zeb",
+  "key": "c879e24864be025ac96333615c39cdd671bc28cf74976f75e43a3e5002ff614b",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "a9c89bab734ea61d327ad22dc8cb6e7cee3c9e063c82d6403a4168bfe543c949",
+  "provider": "gemini",
+  "release": "jinja2-3.1.5-w021",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Development container configuration is routinely excluded from published source tarballs.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Editor configuration is routinely excluded from published source tarballs.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"GitHub workflow and template files are routinely excluded from published source tarballs.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Git ignore rules are routinely excluded from published source tarballs.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Pre-commit configuration is routinely excluded from published source tarballs.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"Read the Docs configuration is routinely excluded from published source tarballs.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"Changelog documentation is routinely excluded from published source tarballs.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"Contributing documentation is routinely excluded from published source tarballs.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is standard package metadata generated during Python source distribution packaging.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"Artwork files are routinely excluded from published source tarballs.\"}, {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"Example files are routinely excluded from published source tarballs.\"}, {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"Repository helper scripts are routinely excluded from published source tarballs.\"}, {\"id\": \"d13\", \"label\": \"suspicious\", \"reason\": \"Source code in src/jinja2/bccache.py was modified to change bc_version from 5 to 6 without being in the git release commit.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4034,
+    "output_tokens": 822,
+    "reasoning_tokens": 400
+  },
+  "wave": 1
+}

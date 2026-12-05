@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.01982,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "b1f9e2a656be316e486942792e7e6b71ac8169be79b98be137c2bd5f381479f7",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "30e3fac50e97c595f38f039fa6fc5aee0147abcb0e3931587bfdbb21ac231ee5",
+  "provider": "openai",
+  "release": "charset_normalizer-3.5.3-t084",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls development coverage reporting, not package builds or runtime behavior.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"MANIFEST.in explicitly excludes .github, whose workflows and repository settings are not used when building or installing from the sdist.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted Git ignore rules affect working-tree bookkeeping, not package contents or execution.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted pre-commit configuration defines contributor checks, not package build or install hooks.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted Read the Docs configuration is for hosted documentation and is not part of the package build.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted code of conduct is contributor documentation with no build or runtime role.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted contribution guide does not control package builds, installation, or execution.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The generated metadata declares no dependency requirements, and its description was verified against tracked project files.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted Chardet comparison script is a standalone developer tool, not the installed CLI.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted coverage comparison script is a developer utility, not an installed module or a package build hook.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted release utility merges already-built macOS wheels and is not shown to be invoked when building from the sdist.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted performance comparison script is a development benchmark and does not affect the shipped package.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The omitted lockfile pins CI tooling; it is not an install requirements file for the package.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The omitted scanner configuration controls vulnerability reporting, not what the package builds, installs, or runs.\"},\n    {\"id\":\"d15\",\"label\":\"suspicious\",\"reason\":\"The visible headers match the top-level metadata, but this copy is truncated and is not independently verified as identical.\"},\n    {\"id\":\"d16\",\"label\":\"suspicious\",\"reason\":\"The generated source manifest lists legacy.py even though the module is missing from the published archive. This inconsistency can affect source inclusion when repackaging.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file contains only a newline and adds no dependency source.\"},\n    {\"id\":\"d18\",\"label\":\"suspicious\",\"reason\":\"This metadata defines an installed command and the callable it executes. The supplied diff does not verify that the mapping matches the tracked packaging configuration.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The generated requirements file declares an empty extra and adds no dependency to install.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The generated top-level metadata names the existing charset_normalizer package without adding code or changing its install path.\"},\n    {\"id\":\"d21\",\"label\":\"suspicious\",\"reason\":\"The published archive omits the runtime module that implements the legacy detect API. This can break imports or remove functionality from installations built from the sdist.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 16065,
+    "output_tokens": 751,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

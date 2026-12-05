@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00237675,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "4a716d48de1a3f67aca86a18b9b36878d4dec8251a5d0b2ce03daa0072892036",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "6371463aabc61264b44296ec76c3a20f27f11c97d676972a2c6bc118c24a0011",
+  "provider": "gemini",
+  "release": "anyio-4.15.1-t080",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d7\", \"label\": \"harmless\", \"reason\": \"This is a standard setuptools-scm metadata file generated during packaging that simply lists the tracked files in the repository.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 2339,
+    "output_tokens": 166,
+    "reasoning_tokens": 123
+  },
+  "wave": 1
+}

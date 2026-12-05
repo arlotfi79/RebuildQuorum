@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.0126945,
+  "job": "batches/7q6v5wbxitm1ay1m7quhzjszkanjcj2bucqc",
+  "key": "b0521af29c1b3aaf276312c530afa111a96b1ce04f9fbee39cf3bc20a601d763",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "b19b37628eb4d8d66db724de774f67e93b822036b2abe83dfc8c27f7d7b26193",
+  "provider": "gemini",
+  "release": "jmespath-1.1.0-t094",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Test coverage configuration file omitted from the published tarball.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"GitHub Actions and Dependabot configuration files omitted from the published tarball.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Git ignore file omitted from the published tarball.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Empty git submodules file omitted from the published tarball.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Changelog documentation file omitted from the published tarball.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"Standard Python package metadata file generated during sdist packaging.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"Compliance test runner script omitted from the published tarball.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"Extra Hypothesis test file omitted from the published tarball.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"Standard egg-info metadata file generated during sdist packaging.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"Standard egg-info SOURCES.txt file generated during sdist packaging.\"}, {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"Standard empty egg-info dependency_links.txt file generated during sdist packaging.\"}, {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"Standard egg-info top_level.txt file generated during sdist packaging.\"}, {\"id\": \"d13\", \"label\": \"suspicious\", \"reason\": \"Core library source file jmespath/ast.py is missing from the published tarball despite being tracked in git.\"}, {\"id\": \"d14\", \"label\": \"harmless\", \"reason\": \"Performance benchmark directory omitted from the published tarball.\"}, {\"id\": \"d15\", \"label\": \"harmless\", \"reason\": \"Development requirements file omitted from the published tarball.\"}, {\"id\": \"d16\", \"label\": \"harmless\", \"reason\": \"Maintainer and release scripts directory omitted from the published tarball.\"}, {\"id\": \"d17\", \"label\": \"harmless\", \"reason\": \"Test suite helper file omitted from the published tarball.\"}, {\"id\": \"d18\", \"label\": \"harmless\", \"reason\": \"Compliance test JSON data directory omitted from the published tarball.\"}, {\"id\": \"d19\", \"label\": \"harmless\", \"reason\": \"Legacy test JSON data directory omitted from the published tarball.\"}, {\"id\": \"d20\", \"label\": \"harmless\", \"reason\": \"Tox test configuration file omitted from the published tarball.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 9991,
+    "output_tokens": 1387,
+    "reasoning_tokens": 773
+  },
+  "wave": 2
+}

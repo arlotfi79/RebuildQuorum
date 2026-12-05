@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.0029895,
+  "job": "batches/i0ikbi2mxahx1s44618gyzytdzkoixqv8vvh",
+  "key": "9019501dab5af8d2b2f17be29802edbbac51d60b1541a56ec56a3680396da013",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "8e92913810e07186133124213e98ef1e6bda061696c58521279998956a75a1e1",
+  "provider": "gemini",
+  "release": "idna-3.7-r026",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "RS7-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"Removing the build configuration file setup.cfg alters how the package is built and its metadata.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 976,
+    "output_tokens": 602,
+    "reasoning_tokens": 560
+  },
+  "wave": 1
+}

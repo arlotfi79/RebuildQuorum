@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.035284,
+  "job": "batch_6b0e5ea7ac048190aaab131a0ce5b451",
+  "key": "c80ffbe6e2777b39a699541556c3c600dc742b21911fca248e951b6b782d611f",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "a52e3a5e35a3e618d17b4d9414991ae376ce7f43dde64504cb7f1486a7a4e3a0",
+  "provider": "openai",
+  "release": "python_dotenv-1.2.3-t078",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The tarball omits GitHub workflows and repository administration files, none of which are used to build or install the package from the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The truncated diff shows a complete removal of .gitignore, which controls Git's handling of untracked files rather than package installation or runtime behavior.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The root PKG-INFO records the release metadata and documentation, with the optional Click dependency consistent with the CLI extra.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The changelog symlink is replaced by a regular Markdown file containing the changelog text.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The contributor guide symlink is replaced by a regular Markdown file; its example commands are documentation, not build hooks.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The docs index symlink is replaced by a regular Markdown copy of the README, with no effect on the installed package.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The documentation symlink to LICENSE is replaced by a regular file containing the license text.\"},\n    {\"id\":\"d8\",\"label\":\"suspicious\",\"reason\":\"Starting the interpolation cursor at 1 instead of 0 can silently drop the first character of a literal value or prefix, changing the configuration returned at runtime.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The egg-info PKG-INFO repeats the root package metadata and documentation without introducing a different dependency or executable hook.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The generated source manifest lists the expected project files and packaging metadata, with no unexpected payload or path.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The dependency-links file contains only a newline and provides no alternate download locations.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The generated entry-point metadata records the expected dotenv console command and points it to the existing CLI module.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The generated requirements file repeats the Click requirement for the optional cli extra and does not add a mandatory dependency.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The top-level metadata lists the existing dotenv import package without adding or redirecting any module.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 32594,
+    "output_tokens": 538,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

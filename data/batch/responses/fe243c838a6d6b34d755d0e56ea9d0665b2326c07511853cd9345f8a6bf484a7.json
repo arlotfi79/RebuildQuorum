@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.00694,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "fe243c838a6d6b34d755d0e56ea9d0665b2326c07511853cd9345f8a6bf484a7",
+  "model": "claude-fable-5-2",
+  "prompt_key": "6cd4e6a142f0e94e7c2d53d64f3be8f4103c77ff145cdeda14de198b1cc7f6eb",
+  "provider": "anthropic",
+  "release": "platformdirs-4.14.8-t042",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d12\", \"label\": \"suspicious\", \"reason\": \"The published tarball changes a source line in a path-safety routine (initial symlink counter 0 to 1), altering runtime behavior in a way that neither the git source nor any ordinary packaging step explains.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1275,
+    "output_tokens": 92,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

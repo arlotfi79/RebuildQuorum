@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007288,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "49774df82c77df5096d53aaa7594e5b53b77dddf6e43290aa8d16f4248cc656f",
+  "model": "claude-fable-5-2",
+  "prompt_key": "4687553daa2c93e5e7f85bac3c391c4f30fab43bdf8a6d07efb265bb1843116b",
+  "provider": "anthropic",
+  "release": "platformdirs-4.14.8-t042",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d12\", \"label\": \"suspicious\", \"reason\": \"The published tarball changes a line of executable Python source (symlink counter initialised to 1 instead of 0 in path-validation logic), which no packaging step explains and which alters runtime behaviour.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1372,
+    "output_tokens": 90,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

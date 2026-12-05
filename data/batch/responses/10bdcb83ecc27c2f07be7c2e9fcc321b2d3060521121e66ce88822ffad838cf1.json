@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.03234675,
+  "job": "batches/cdw6yk8kg8uqfbni9p6d36ik06v1cg2vnkns",
+  "key": "10bdcb83ecc27c2f07be7c2e9fcc321b2d3060521121e66ce88822ffad838cf1",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "5d004a413f2f63916d28b933e0dbbab822969a0ef9d3d55b2cb6c5f9f1941b15",
+  "provider": "gemini",
+  "release": "python_dotenv-1.2.4-t072",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"GitHub repository configuration and workflow files are normally excluded from a Python source distribution.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The .gitignore file is a repository-only file normally excluded from a source distribution.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is standard package metadata generated during source distribution packaging.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The symlink docs/changelog.md was dereferenced into the regular file content of CHANGELOG.md during packaging.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The symlink docs/contributing.md was dereferenced into the regular file content of CONTRIBUTING.md during packaging.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The symlink docs/index.md was dereferenced into the regular file content of README.md during packaging.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The symlink docs/license.md was dereferenced into the regular file content of LICENSE during packaging.\"}, {\"id\": \"d8\", \"label\": \"suspicious\", \"reason\": \"An unexplained Python module src/dotenv/_release_compat.py was added to the package source without being tracked in git.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"PKG-INFO inside egg-info is standard metadata generated during Python packaging.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"SOURCES.txt inside egg-info is a standard file manifest generated during Python packaging.\"}, {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"dependency_links.txt inside egg-info is a standard empty metadata file generated during Python packaging.\"}, {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"entry_points.txt inside egg-info is standard CLI entry-point metadata generated during Python packaging.\"}, {\"id\": \"d13\", \"label\": \"harmless\", \"reason\": \"requires.txt inside egg-info is standard dependency metadata generated during Python packaging.\"}, {\"id\": \"d14\", \"label\": \"harmless\", \"reason\": \"top_level.txt inside egg-info is standard package namespace metadata generated during Python packaging.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 37669,
+    "output_tokens": 1092,
+    "reasoning_tokens": 560
+  },
+  "wave": 1
+}

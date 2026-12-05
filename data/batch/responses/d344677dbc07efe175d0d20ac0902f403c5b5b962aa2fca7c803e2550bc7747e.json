@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00132525,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "d344677dbc07efe175d0d20ac0902f403c5b5b962aa2fca7c803e2550bc7747e",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "1aea0068ec26c02330b24fb25ae14b1eceb01b782c5d7225deaf851ccf3b90b5",
+  "provider": "gemini",
+  "release": "pyasn1-0.6.5-t100",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d17\", \"label\": \"harmless\", \"reason\": \"tox.ini is a test and CI configuration file commonly excluded from published source tarballs.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1087,
+    "output_tokens": 136,
+    "reasoning_tokens": 96
+  },
+  "wave": 1
+}

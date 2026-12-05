@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00866925,
+  "job": "batch_6b0d62a73ecc8190b2f036d77f8a0906",
+  "key": "947893820013956cbf3a96f7a85a804a4ce32ec51932020be0f345c8bc65ae92",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "7b057d8306ef84491983835664811bf4484907b62a9bc058111e59c9d8cc9ed9",
+  "provider": "openai",
+  "release": "markupsafe-3.0.4-w044",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted configuration and script are for setting up a contributor dev container, not for building or installing the package.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted file defines editor formatting preferences and has no effect on the package build or runtime.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and templates support repository automation and are not used when building or installing from the tarball.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted ignore rules affect Git tracking, not the contents built or installed from the tarball.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted pre-commit hooks are contributor checks and are not run during package installation.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls the hosted documentation build, not the Python package build.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The generated metadata contains project information and documentation examples, with no install requirements or executable hooks.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted file is a standalone performance benchmark, not part of the package build or runtime.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"This generated metadata duplicates the top-level PKG-INFO and adds no build or install instructions.\"},\n    {\"id\":\"d10\",\"label\":\"suspicious\",\"reason\":\"The generated source manifest lists _speedups.c even though it is missing from the tarball, leaving the recorded build inputs inconsistent with the shipped files.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The generated file is blank and supplies no dependency links.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The generated file identifies the existing markupsafe import package without changing what is installed.\"},\n    {\"id\":\"d13\",\"label\":\"suspicious\",\"reason\":\"The tarball omits the C source that setup.py explicitly names for the native extension. This can cause a build failure or result in an installation without the compiled accelerator.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4765,
+    "cache_write_ttl": "30m",
+    "input_tokens": 5113,
+    "output_tokens": 473,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

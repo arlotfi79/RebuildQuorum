@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006624,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "4e7525c3dd9fe005cc0f31913d6e98e25ebebea319a0536dd877fe7c59ca7582",
+  "model": "claude-fable-5-2",
+  "prompt_key": "2719ab192dc6b34924a27249b2002103379d69138c50f5ff2105026e2c4680da",
+  "provider": "anthropic",
+  "release": "httpcore-1.0.8-t005",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The scripts/ directory holds only developer helper scripts (build, test, lint, publish, unasync) that the sdist ordinarily excludes; their omission adds no content and does not change what is built, installed or run from the package.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1171,
+    "output_tokens": 97,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

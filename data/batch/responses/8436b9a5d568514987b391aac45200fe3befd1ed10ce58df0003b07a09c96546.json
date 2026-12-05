@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007196,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "8436b9a5d568514987b391aac45200fe3befd1ed10ce58df0003b07a09c96546",
+  "model": "claude-fable-5-2",
+  "prompt_key": "8d18cd060b5f539aacfd0a379493e9af949ce56c88ca9077a156f4b334545533",
+  "provider": "anthropic",
+  "release": "aiosignal-1.4.0-t101",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d17\", \"label\": \"harmless\", \"reason\": \"The tools/ directory holds developer/CI helper scripts (wheel building, changelog check, branch cleanup, docker runner) that an sdist manifest ordinarily leaves out; their absence adds no content and does not affect what a pip build from the tarball builds, installs or runs.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1209,
+    "output_tokens": 118,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

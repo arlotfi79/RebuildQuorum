@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.0014295,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "c6ae14f37e51d69c8cf5c6051bc0101d7b213ddc69d4c2b90992c03d84dfe951",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "f4de10e53f251018a14c9fbe584113c6a8f8fca79ddd1d977375f7bde27699a4",
+  "provider": "gemini",
+  "release": "jmespath-1.0.1-t071",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d15\", \"label\": \"harmless\", \"reason\": \"Excluding the documentation requirements file requirements-docs.txt from the published release tarball is normal and does not affect the package.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 746,
+    "output_tokens": 232,
+    "reasoning_tokens": 186
+  },
+  "wave": 1
+}

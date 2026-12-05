@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.008136,
+  "job": "msgbatch_014f4oZWFjzzd6AmWxteZNKs",
+  "key": "7d00abc0c2aeced0a4af7a217c563369aa90075b88dd1ff340522da0e0b71539",
+  "model": "claude-fable-5-2",
+  "prompt_key": "9ae4e5490dd66753ff4d614e750c6153580f0a2b3a2397a514d03da05c63c821",
+  "provider": "anthropic",
+  "release": "jinja2-3.1.6-w042",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "WE9",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d12\", \"label\": \"suspicious\", \"reason\": \"A tracked runtime source module (jinja2/visitor.py, imported by the compiler) is missing from the published tarball; no ordinary packaging step omits a core source file, and its absence changes what is installed and run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1554,
+    "output_tokens": 96,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00293925,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "6ae9d753ecee601d1c74bcd9ac58db4344f2db0004b0e15bb39b6c557a1792e0",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "70ca0938027ba0bde90d174506ace288ee7940077d4dff296b31817c79984cf7",
+  "provider": "openai",
+  "release": "typing_inspection-0.4.4-t011",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"This is standard generated source-distribution metadata. It records the package's release information, dependency declaration, and README without adding a build hook or executable code.\"},\n    {\"id\": \"d2\", \"label\": \"suspicious\", \"reason\": \"The published build configuration adds a build dependency from a direct external URL. This can cause the build frontend to fetch and execute third-party code when building from the tarball.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The lockfile updates only the local editable package's version stamp to 0.4.4, leaving its source and dependencies unchanged.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 1401,
+    "cache_write_ttl": "30m",
+    "input_tokens": 1749,
+    "output_tokens": 168,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

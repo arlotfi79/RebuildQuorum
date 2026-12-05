@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0025963,
+  "job": "batch_6b0d12f460fc8190acbb696e3f92a87f",
+  "key": "f3a9bf8234245858ab7fa25cec5ce11d765e7131a6a7855bec0ed3d6e43de1d1",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "8bb7dfda83c5d4bd2b408bb466f1eb8e233de62aa987fe370ac9ee05d7b0b0ed",
+  "provider": "openai",
+  "release": "six-1.13.0-r034",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore controls Git's handling of untracked files and does not affect building, installing, or running the package from the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"suspicious\",\"reason\":\"The omitted Travis configuration defines commands for installing and testing the package, so its removal changes what runs if CI is invoked from the tarball. The diff is truncated, so the full configuration cannot be assessed.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted CONTRIBUTORS file contains acknowledgments and does not affect build, installation, or execution.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The added PKG-INFO contains package identity, description, and compatibility metadata, with no dependency additions or execution hooks.\"},\n    {\"id\":\"d5\",\"label\":\"suspicious\",\"reason\":\"The setup script replaces the ordinary pytest test requirement with a direct URL to an external archive. Tooling that resolves tests_require may fetch and run code from that archive.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"This egg-info file duplicates the top-level package metadata and adds no dependencies or execution hooks.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists the files already present in the release, including the packaging metadata, without introducing an unexpected path or file.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The file contains only a blank line and adds no dependency URLs.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The generated metadata identifies six as the existing top-level module and adds no executable behavior.\"},\n    {\"id\":\"d10\",\"label\":\"suspicious\",\"reason\":\"The omitted tox configuration defines test environments, dependencies, and commands. Its removal changes how tox can run tests and linting from the tarball.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 3266,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 3614,
+    "output_tokens": 417,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

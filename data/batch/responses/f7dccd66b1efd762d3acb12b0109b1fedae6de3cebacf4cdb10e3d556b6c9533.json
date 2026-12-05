@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.0019352,
+  "job": "msgbatch_01DqTSGQgU7Msxj4XFYAt1uo",
+  "key": "f7dccd66b1efd762d3acb12b0109b1fedae6de3cebacf4cdb10e3d556b6c9533",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "33cc58a089b4f3ceef2f399ab187fa4d60653de8966cf1798012f96d6cef9c79",
+  "provider": "anthropic",
+  "release": "iniconfig-2.3.0-t066",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Standard generated PKG-INFO metadata matching the project (name, version 2.3.0, MIT license, README text); no code or install hooks.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Generated egg-info copy of PKG-INFO, identical to the top-level metadata; no executable content.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Generated SOURCES.txt listing only expected project files; informational only.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Empty generated dependency_links.txt, normal for setuptools.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Generated top_level.txt naming the iniconfig package; normal.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"Standard setuptools-scm generated _version.py containing only version 2.3.0 and a commit id string; no executable logic beyond constants.\"}]}",
+  "usage": {
+    "cache_read_tokens": 4624,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4628,
+    "output_tokens": 340,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

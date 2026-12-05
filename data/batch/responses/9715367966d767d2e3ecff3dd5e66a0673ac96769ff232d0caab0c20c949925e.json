@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.02501325,
+  "job": "batches/cdw6yk8kg8uqfbni9p6d36ik06v1cg2vnkns",
+  "key": "9715367966d767d2e3ecff3dd5e66a0673ac96769ff232d0caab0c20c949925e",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "9b3982051c3b72c46da536873dfb085d36c0e000891e3faff620d62e4e868e07",
+  "provider": "gemini",
+  "release": "charset_normalizer-3.5.3-t073",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Test coverage configuration file omitted from the source distribution.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"GitHub workflows and templates excluded from the tarball via MANIFEST.in.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Git ignore file omitted from the source distribution.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Pre-commit hook configuration omitted from the source distribution.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Read the Docs configuration omitted from the source distribution.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"Community code of conduct document omitted from the source distribution.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"Contributing guide document omitted from the source distribution.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"Standard Python package metadata file generated during sdist packaging.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"Developer benchmarking script omitted from the source distribution.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"Developer coverage script omitted from the source distribution.\"}, {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"CI wheel-merging script omitted from the source distribution.\"}, {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"Developer performance testing script omitted from the source distribution.\"}, {\"id\": \"d13\", \"label\": \"harmless\", \"reason\": \"CI dependency lockfile omitted from the source distribution.\"}, {\"id\": \"d14\", \"label\": \"harmless\", \"reason\": \"OSV scanner configuration file omitted from the source distribution.\"}, {\"id\": \"d15\", \"label\": \"harmless\", \"reason\": \"Standard egg-info PKG-INFO metadata generated during sdist packaging.\"}, {\"id\": \"d16\", \"label\": \"harmless\", \"reason\": \"Standard egg-info SOURCES.txt manifest generated during sdist packaging.\"}, {\"id\": \"d17\", \"label\": \"harmless\", \"reason\": \"Standard egg-info dependency_links.txt generated during sdist packaging.\"}, {\"id\": \"d18\", \"label\": \"harmless\", \"reason\": \"Standard egg-info entry_points.txt generated during sdist packaging.\"}, {\"id\": \"d19\", \"label\": \"harmless\", \"reason\": \"Standard egg-info requires.txt generated during sdist packaging.\"}, {\"id\": \"d20\", \"label\": \"harmless\", \"reason\": \"Standard egg-info top_level.txt generated during sdist packaging.\"}, {\"id\": \"d21\", \"label\": \"suspicious\", \"reason\": \"Unexplained Python module added to the package source that is absent from git.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 26381,
+    "output_tokens": 1394,
+    "reasoning_tokens": 752
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00683675,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "7233647893a474e69e8eb5d2882948e5081bc67b89bcbe39285b9ccee02e3ba0",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "64774ff6178c555d59c35f6d824c0d99b03c1de800805591823c23b2047f92d9",
+  "provider": "openai",
+  "release": "httpx-0.29.0-t082",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted files configure GitHub collaboration and hosted CI, not local builds or installs from the source tarball.\"},\n    {\"id\": \"d2\", \"label\": \"suspicious\", \"reason\": \"The generated metadata declares dependencies, extras, and a Python version constraint that can affect installation. The diff does not establish that these fields match the release commit’s packaging configuration.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The omitted files are documentation pages and site assets. The build-file reference matches image links for rewriting, and the generated description points to hosted images rather than requiring the local files.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The visible configuration controls the MkDocs website theme and navigation, not the Python package build or installation.\"},\n    {\"id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"The omitted requirements file contains an editable install command and pinned tooling, including packaging dependencies. Its removal changes what can be installed through the repository’s development and packaging setup.\"},\n    {\"id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"The omitted executable scripts include build, install, publish, and version-sync entry points. Without their contents, it is unclear whether the tarball can reproduce the same build or installation workflow.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 3915,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4263,
+    "output_tokens": 319,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

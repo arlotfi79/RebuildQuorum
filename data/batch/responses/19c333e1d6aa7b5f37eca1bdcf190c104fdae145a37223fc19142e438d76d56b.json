@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00684675,
+  "job": "batch_6b0e4a1ff4648190ab287ef0099042f5",
+  "key": "19c333e1d6aa7b5f37eca1bdcf190c104fdae145a37223fc19142e438d76d56b",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "524e3cc76dd82436d03d506ec2fe7a75177bdbf5ba39324c70557a6910dc10e0",
+  "provider": "openai",
+  "release": "sniffio-1.3.1-t012",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The generated PKG-INFO contains package metadata and README text. It adds no dependencies, entry points, or build instructions.\"},\n    {\"id\": \"d2\", \"label\": \"suspicious\", \"reason\": \"The mode change prevents direct execution of ci.sh and makes it writable by group and other users. This changes how the script can be run even though its contents are unchanged.\"},\n    {\"id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"The mode change grants execute and write permissions to all users on a documentation build script. No build-file reference was found, but the script can still be invoked independently.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"This generated egg-info file duplicates the top-level PKG-INFO without adding dependencies, entry points, or build instructions.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The generated source manifest lists the release's source, documentation, tests, and packaging metadata. It does not introduce an unexpected file or executable payload.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The generated dependency-links file contains only a newline and adds no dependency source.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The generated top-level package listing names only the expected sniffio package.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 3875,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4223,
+    "output_tokens": 331,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

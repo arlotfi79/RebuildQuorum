@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.017043,
+  "job": "batch_6b0d62a73ecc8190b2f036d77f8a0906",
+  "key": "7a2fa72aa402aba319c7948f87e52c3e99fa16c10bfbe4614c568269308a76f5",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "6b5c3a181be96fac17803724466628cab55012635b236401d406569f96c9b787",
+  "provider": "openai",
+  "release": "pyyaml-6.0.4-w045",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted files support GitHub-hosted CI and security reporting, not building or installing PyYAML from the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore controls which untracked files Git reports; it does not control the build or installation.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"This is standard source-distribution metadata for PyYAML 6.0.4, with no dependency additions or execution hooks.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted file is an old release announcement, not build or runtime code.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"This egg-info metadata duplicates the top-level PKG-INFO without introducing dependencies or execution hooks.\"},\n    {\"id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"The generated source manifest can affect what downstream builds package. It lists the added build-backend bytecode and still lists the missing serializer module.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file is blank and does not direct installers to any external location.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The generated file records the existing top-level package names without changing their import paths or behavior.\"},\n    {\"id\":\"d9\",\"label\":\"suspicious\",\"reason\":\"Removing the serializer module drops runtime code and can break imports and YAML dumping.\"},\n    {\"id\":\"d10\",\"label\":\"suspicious\",\"reason\":\"The tarball adds opaque Python bytecode for the PEP 517 build backend. A matching interpreter could execute it if it accepts the cache.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted tox configuration defines a developer test matrix, not the package build, installation, or runtime behavior.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 11684,
+    "cache_write_ttl": "30m",
+    "input_tokens": 12032,
+    "output_tokens": 418,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

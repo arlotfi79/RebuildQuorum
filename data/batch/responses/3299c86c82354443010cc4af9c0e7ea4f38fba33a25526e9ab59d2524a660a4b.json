@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.01398675,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "3299c86c82354443010cc4af9c0e7ea4f38fba33a25526e9ab59d2524a660a4b",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "6debd5c74827b557b7190a9b7c8519d4856fbf8c076c0476ee399e76103897c4",
+  "provider": "openai",
+  "release": "jmespath-1.1.0-t019",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted coverage configuration controls measurement and reporting, not the package build or runtime.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub configuration is for repository CI, code scanning, and dependency maintenance; it does not run when the tarball is built or installed.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"Git ignore rules affect working-tree bookkeeping, not installation or execution from the tarball.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted .gitmodules file is empty and contains no submodule configuration.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted changelog is release documentation, not an input to package execution.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The generated metadata contains the expected package identity, Python compatibility information, and README text, with no added dependency or execution hook.\"},\n    {\"id\":\"d7\",\"label\":\"suspicious\",\"reason\":\"The tarball drops an executable compliance runner, so users can no longer run that tool from the release. The diff is truncated.\"},\n    {\"id\":\"d8\",\"label\":\"suspicious\",\"reason\":\"The omission removes an executable property-test module from the release, changing which tests can be run from it.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"This egg-info file duplicates the generated PKG-INFO metadata without introducing a dependency or execution hook.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists the files shipped in the tarball and does not introduce an unexpected source file or install hook.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file is blank and adds no dependency source.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The generated top-level package list contains only the expected jmespath package.\"},\n    {\"id\":\"d13\",\"label\":\"suspicious\",\"reason\":\"The omission removes the benchmark runner and its inputs, so the release cannot run the same performance suite as the checkout.\"},\n    {\"id\":\"d14\",\"label\":\"suspicious\",\"reason\":\"The omitted requirements file pins test and packaging tools, including setuptools. Workflows that install from it can no longer reproduce that environment from the tarball.\"},\n    {\"id\":\"d15\",\"label\":\"suspicious\",\"reason\":\"The omitted directory contains executable maintenance and release scripts. The setup.py reference names only bin/jp.py, so it does not show an installed CLI change, but the omitted scripts are no longer runnable from the release.\"},\n    {\"id\":\"d16\",\"label\":\"suspicious\",\"reason\":\"Removing the test package initializer also removes its AST assertion helper, which can break imports or execution of the retained tests.\"},\n    {\"id\":\"d17\",\"label\":\"suspicious\",\"reason\":\"The compliance test module remains in the tarball, but its JSON cases are missing, so it cannot exercise the same suite as the checkout.\"},\n    {\"id\":\"d18\",\"label\":\"suspicious\",\"reason\":\"The omission removes a legacy test fixture. The supplied diff does not establish whether a retained test still loads it.\"},\n    {\"id\":\"d19\",\"label\":\"suspicious\",\"reason\":\"The omitted tox configuration defines the Python test matrix, dependencies, and commands, so running tox from the release will not reproduce the checkout's test workflow.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 7931,
+    "cache_write_ttl": "30m",
+    "input_tokens": 8279,
+    "output_tokens": 745,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

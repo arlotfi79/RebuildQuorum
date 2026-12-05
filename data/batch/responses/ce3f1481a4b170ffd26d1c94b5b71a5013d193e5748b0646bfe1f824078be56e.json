@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.00224625,
+  "job": "batches/a1ievdsbhf8no5r7wzaczaelvkiw81b0mmv2",
+  "key": "ce3f1481a4b170ffd26d1c94b5b71a5013d193e5748b0646bfe1f824078be56e",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "90c09bb13d31bfbad52f24a1768a5ff5367c050ac6946aaa66708369cf535bc3",
+  "provider": "gemini",
+  "release": "uredir-3.0-r003",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The .gitignore file is git metadata that is normally excluded from release tarballs.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The .travis.yml file is a CI configuration file that is normally excluded from release tarballs.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The autogen.sh script is a git-checkout bootstrap script that is normally excluded from release tarballs.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1390,
+    "output_tokens": 321,
+    "reasoning_tokens": 201
+  },
+  "wave": 1
+}

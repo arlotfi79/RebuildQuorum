@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001425,
+  "job": "msgbatch_01URkoT5UbS4XeLbiAcQUGzP",
+  "key": "a67a8dee919472bb15a4bb18d901419716086ebb35944642c4a63a93711674d0",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "b7678fe60bd315b4e31121ad65f30d64f578f293bb72e4bb8949e77ee05eaf54",
+  "provider": "anthropic",
+  "release": "jmespath-1.0.1-t071",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d20\", \"label\": \"harmless\", \"reason\": \"The file is a plain unit test for custom functions, with no network, exec, or install-time behavior. Leaving a tracked test file out of the published tarball is a common packaging choice and does not affect the library's runtime.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 955,
+    "output_tokens": 94,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

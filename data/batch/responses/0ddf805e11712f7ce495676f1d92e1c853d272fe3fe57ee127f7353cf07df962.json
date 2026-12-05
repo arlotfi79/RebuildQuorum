@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.001255,
+  "job": "batch_6b0e4ef49884819092de13c3d14718ad",
+  "key": "0ddf805e11712f7ce495676f1d92e1c853d272fe3fe57ee127f7353cf07df962",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "bc563cf9d1c4e34e48f453a33a6ef514a58880691e5954a5ee5124e00f7e702c",
+  "provider": "openai",
+  "release": "jmespath-1.0.1-t071",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d22\",\"label\":\"suspicious\",\"reason\":\"The published tarball omits the lexer test module, so a test run against the tarball would skip those checks. This changes test execution even though the diff shows no change to the lexer implementation.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 955,
+    "output_tokens": 60,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

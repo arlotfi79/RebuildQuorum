@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.013713,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "5730eac14362b231db27635aca59ba408c4bc6eede3f3a94efbac1c5dcf3cc57",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "f56486085fa82561ace2d56dff91bc1f4273c594dbe9164b616e3f276e72a012",
+  "provider": "openai",
+  "release": "aiosignal-1.4.0-t003",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted cherry-picker configuration controls repository backports, not package builds or installation.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The omitted EditorConfig file sets editor formatting preferences and does not affect package execution.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The omitted GitHub workflows, actions, and templates are repository automation and are not invoked by installing or building the source distribution.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The omitted Git ignore rules govern tracking in a checkout, not the contents installed from this tarball.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The omitted mypy settings affect developer type checking, not the build or runtime behavior of the package.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The removed file configures repository pre-commit checks, not package build or install hooks.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The omitted Read the Docs configuration controls hosted documentation builds, not package installation.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The references in pyproject.toml point to changelog-generation inputs. The generated CHANGES.rst remains in the source distribution.\"},\n    {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The omitted code of conduct is contributor documentation with no build or runtime role.\"},\n    {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"This is standard source-distribution metadata and README text. Its dependency declarations agree with the accompanying egg-info requirements and specify no direct dependency URLs.\"},\n    {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"The generated egg-info metadata duplicates the top-level PKG-INFO without introducing a separate dependency or execution directive.\"},\n    {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"The generated source manifest inventories the standard package, build, documentation, test, and metadata files; it does not list the added executable script.\"},\n    {\"id\": \"d13\", \"label\": \"harmless\", \"reason\": \"The generated dependency-links file is blank and adds no dependency source.\"},\n    {\"id\": \"d14\", \"label\": \"harmless\", \"reason\": \"The generated requirements file records frozenlist and the conditional typing-extensions dependency consistently with PKG-INFO.\"},\n    {\"id\": \"d15\", \"label\": \"harmless\", \"reason\": \"The generated top-level package listing names only aiosignal and contains no executable instructions.\"},\n    {\"id\": \"d16\", \"label\": \"suspicious\", \"reason\": \"The tarball omits an executable wheel-building helper, so workflows that invoke it cannot run as written. The truncated diff limits verification of its full role.\"},\n    {\"id\": \"d17\", \"label\": \"harmless\", \"reason\": \"The omitted executable validates changelog fragments in a Git checkout and is referenced by the omitted pre-commit configuration, not by the package installer.\"},\n    {\"id\": \"d18\", \"label\": \"harmless\", \"reason\": \"The removed script only prunes remote-tracking branches and has no package build or install role.\"},\n    {\"id\": \"d19\", \"label\": \"suspicious\", \"reason\": \"The published tarball adds an executable shell script named like an installation hook that is absent from the tracked source and generated manifest. It only prints a message, and the diff does not show that installation invokes it.\"},\n    {\"id\": \"d20\", \"label\": \"suspicious\", \"reason\": \"The tarball omits an executable helper that prepares manylinux Docker containers for builds. The truncated diff leaves its full build role unverified.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 7228,
+    "cache_write_ttl": "30m",
+    "input_tokens": 7576,
+    "output_tokens": 866,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0033355,
+  "job": "batch_6b0cc8a8adb88190a7ef483fc6147453",
+  "key": "1cd85de2349c78717034500f062d82581fdf083dbd0eb792aafa1c6cc8c5ae79",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "9211c03c503c1543cab7985d3b47e0e55393af650e5a24271d92b965afe50423",
+  "provider": "openai",
+  "release": "uredir-3.2-r009",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Removing Git ignore rules changes how Git reports untracked files, not what the tarball builds, installs, or runs.\"},\n    {\"id\": \"d2\", \"label\": \"suspicious\", \"reason\": \"The omitted Travis configuration defines executable CI steps for downloading a dependency, building, installing, and checking the release. Its removal disables that workflow for CI jobs using the tarball.\"},\n    {\"id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"The omitted executable script is the Autotools bootstrap entry point. Removing it prevents users from regenerating the build files through that entry point.\"},\n    {\"id\": \"d4\", \"label\": \"suspicious\", \"reason\": \"The omitted Debian packaging directory includes build rules and package metadata. Its absence can prevent Debian package builds from the tarball or change how downstream packagers build and install it.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The visible content is a Markdown design note describing control flow. Omitting it removes documentation without changing the implementation or build instructions.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 1334,
+    "cache_write_ttl": "30m",
+    "input_tokens": 1682,
+    "output_tokens": 264,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

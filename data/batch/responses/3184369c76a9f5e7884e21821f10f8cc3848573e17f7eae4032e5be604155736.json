@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.0060765,
+  "job": "batches/gvlqrby6wqyotaj18u565pzlt0gdhuhlegfo",
+  "key": "3184369c76a9f5e7884e21821f10f8cc3848573e17f7eae4032e5be604155736",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "b9650a2ec2c6b146384141580ae5d207a82ca7f38519ec27a6f698332571e76d",
+  "provider": "gemini",
+  "release": "idna-3.8-r035",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The .github directory is explicitly excluded in pyproject.toml and only contains CI workflows.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The .gitignore file is explicitly excluded in pyproject.toml.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is a standard metadata file generated during Python sdist packaging.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"SECURITY.md is a documentation file not needed for building or running the package.\"}, {\"id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"setup.cfg is a build configuration file present in git that was removed from the published tarball without an explicit exclusion.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4792,
+    "output_tokens": 662,
+    "reasoning_tokens": 481
+  },
+  "wave": 1
+}

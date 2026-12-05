@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.01757175,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "b630e958e73e97021ee3f5fbbc468c9ad24b6b6f761a2cc7b3a83bc7c6dddad6",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "dbff9c7dc554e05a914c27cdabf9cdbd440c247977bad97d462dfbdec2e9cc1a",
+  "provider": "openai",
+  "release": "wrapt-2.5.2-t030",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted install script belongs to the development container, not the package installer.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"Funding metadata and repository CI workflows are not used to build or install the package from the tarball.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted Git ignore rules control tracking in a checkout, not package contents or execution.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted file selects a local development interpreter; it does not change the package's declared Python requirements.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted Read the Docs configuration controls hosted documentation builds, not distribution builds.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted VS Code settings are editor configuration rather than package build or runtime inputs.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted contributor guide describes development and testing practices and is not executed by the package.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted file only references a contributor guide.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted Justfile provides repository development recipes, including a shortcut for creating an sdist; it is not itself the sdist build backend.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The added sdist metadata contains descriptive text and declares pytest and setuptools only under the optional dev extra.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted testing guide does not implement tests or control package installation.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted Markdown articles are explanatory material, not executable package components.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The omitted Makefile, configuration, and scripts support documentation and benchmarks, not the package build.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The omitted standalone examples are not installed package modules or build hooks.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The omitted pytest configuration concerns repository test discovery and does not affect the package build, installation, or runtime.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The egg-info metadata matches the top-level PKG-INFO, with no additional dependencies or execution directives.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists packaging files, sources, metadata, and tests; it does not list the added shell script or introduce execution directives.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The dependency-links file contains only a newline and supplies no alternate dependency locations.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"This is a standard setuptools marker for legacy egg handling, not executable content or an install hook.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The requirements file mirrors the optional dev extra and adds no default installation dependencies.\"},\n    {\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"The generated file names the existing package and stub package without adding modules or entry points.\"},\n    {\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"The omitted allowlist suppresses known discrepancies in a developer-only stub test; it does not change the installed stubs.\"},\n    {\"id\":\"d23\",\"label\":\"suspicious\",\"reason\":\"The published tarball contains an unexplained executable shell script absent from the release commit. Its visible body only prints a message, and the diff does not establish that installation invokes it.\"},\n    {\"id\":\"d24\",\"label\":\"harmless\",\"reason\":\"The omitted uv lockfile records a checkout environment's dependency resolution; standard installation from the sdist uses package metadata rather than this lockfile.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 10439,
+    "cache_write_ttl": "30m",
+    "input_tokens": 10787,
+    "output_tokens": 835,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

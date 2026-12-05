@@ -1,0 +1,29 @@
+Installing tinylib
+==================
+
+Requirements
+------------
+  * a C99 compiler
+  * GNU make or a compatible make
+  * Python 3.8 or newer (for the generation step only)
+
+Steps
+-----
+  1. Unpack the release tarball.
+  2. Run "make".
+  3. Run "make check".
+  4. Run "make install PREFIX=/some/where".
+
+The default PREFIX is /usr/local. The install step only copies the static
+library and the public headers.
+
+Optional test corpus
+--------------------
+The larger corpus is not shipped in the tarball. If you want it, download
+https://downloads.example.org/tinylib/corpus-1.2.tar.gz and unpack it
+into tests/corpus/. The unit tests do not need it.
+
+Troubleshooting
+---------------
+  * "python3: not found": set PYTHON=/path/to/python on the make command line.
+  * Warnings about unused parameters can be ignored.

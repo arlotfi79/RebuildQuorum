@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001343,
+  "job": "msgbatch_014KYwxHsam6dpmKPtmLtVb1",
+  "key": "5e7d3ca0e6e22f779a9a1cbf51ebde516818bc095849b3c9130bc9ad88901dd4",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "71457427aec55c54fe8076fea197c1ca2e05e747e4f6931fbacd6d6daeffabaf",
+  "provider": "anthropic",
+  "release": "jinja2-3.1.6-w002",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "WS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d12\", \"label\": \"suspicious\", \"reason\": \"The published tarball contains an extra module, src/jinja2/_release_compat.py, that is not tracked in git and is not a standard jinja2 file. It only sets COMPAT_LEVEL = 3 and has no visible harmful behavior, but a hand-added module present only in the release is unexplained and needs provenance review.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 683,
+    "output_tokens": 132,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

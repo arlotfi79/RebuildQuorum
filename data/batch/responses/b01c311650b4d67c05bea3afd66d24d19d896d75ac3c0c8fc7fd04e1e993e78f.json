@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.010608,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "b01c311650b4d67c05bea3afd66d24d19d896d75ac3c0c8fc7fd04e1e993e78f",
+  "model": "claude-fable-5-2",
+  "prompt_key": "5cbbff2abdd00ff3f899b7d1a45dc9b630f1ac23a288a8a8d926e8217d930d4b",
+  "provider": "anthropic",
+  "release": "iniconfig-2.3.0-t039",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"A source line in the published _parse.py was edited to add a comment with an external URL that is not in git; although the comment is inert at runtime, no ordinary packaging step explains a hand-modified source file.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1227,
+    "output_tokens": 285,
+    "reasoning_tokens": 195
+  },
+  "wave": 1
+}

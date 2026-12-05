@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.001355,
+  "job": "batch_6b0e44932c5c8190bba6bc99ea119c4d",
+  "key": "46627f78e30b5819aa26fc1f02ff1852b76b4cad5a76132010f866ddec9b882a",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "c0042dd038e5e618062f21b87daf6342375935123003ca2bdb78509392c30579",
+  "provider": "openai",
+  "release": "platformdirs-4.14.8-t053",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d9\",\"label\":\"suspicious\",\"reason\":\"The published pyproject.toml still references README.md as an input to the fancy-pypi-readme metadata hook. Removing it could make wheel builds from the tarball fail or change the generated package metadata.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1045,
+    "output_tokens": 62,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

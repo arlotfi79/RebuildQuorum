@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.0030315,
+  "job": "batches/a1ievdsbhf8no5r7wzaczaelvkiw81b0mmv2",
+  "key": "7000e199f29ebe2bd01f8150d444fc5cb3f2a07bc6b5e40adb849e7b592749c3",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "1767111a6ded70b3d2867c51fd6d91a7cc4072fa4424622dbb6cd21749e1ca04",
+  "provider": "gemini",
+  "release": "uredir-3.2-r009",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Standard .gitignore file tracked in git and excluded from the release tarball.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Travis CI configuration file tracked in git and excluded from the release tarball.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Autotools bootstrap script only needed when building from git and excluded from the release tarball.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Debian packaging directory tracked in git and excluded from the upstream release tarball.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Design documentation file tracked in git and excluded from the release tarball.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1847,
+    "output_tokens": 439,
+    "reasoning_tokens": 268
+  },
+  "wave": 1
+}

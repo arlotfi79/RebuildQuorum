@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001023,
+  "job": "batch_6b0e42dec4fc8190a8e00561500e54c9",
+  "key": "9a4b98220530b33ce01538b66064317b94dea8330dc885e35a550fdca550fc37",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "c065e0097332012096568a539e06c656f46db69619d002b19decabbf560e61d7",
+  "provider": "openai",
+  "release": "wrapt-2.5.1-t015",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d1\",\"label\":\"suspicious\",\"reason\":\"The tarball omits an executable install.sh and its dev-container configuration. They appear to be development tooling, but the listing alone does not establish that they are unused by release build or install workflows.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 723,
+    "output_tokens": 60,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

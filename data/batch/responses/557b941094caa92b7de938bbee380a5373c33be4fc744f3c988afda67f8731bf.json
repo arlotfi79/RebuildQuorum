@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.007198,
+  "job": "batch_6b0e5ea7ac048190aaab131a0ce5b451",
+  "key": "557b941094caa92b7de938bbee380a5373c33be4fc744f3c988afda67f8731bf",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "7971c8801957908dba7d1af4b690672d7ffba21db9ad536f0b46091f6a9adbef",
+  "provider": "openai",
+  "release": "pyjwt-2.15.1-t050",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The tarball omits GitHub workflows, issue templates, and repository settings that are not used to build or install the package from the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore controls Git's handling of untracked files, not package builds or installation.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The generated package metadata contains the release description and dependency declarations consistent with the accompanying egg-info metadata, with no new hook or dependency source.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"This generated egg-info metadata duplicates the root PKG-INFO without adding distinct installation directives.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists package files, documentation, tests, and packaging metadata; it does not list the added shell script.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file contains only a newline and adds no dependency source.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"This is a standard setuptools marker for legacy egg packaging, with no executable content or install hook.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The generated requirements file mirrors PKG-INFO's conditional typing_extensions dependency and optional cryptography dependency without adding another requirement or source.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The generated top-level package listing names the existing jwt package and does not add an import or entry point.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"MANIFEST.in explicitly excludes this coverage-reporting configuration, which is not needed to build or install the package.\"},\n    {\"id\":\"d11\",\"label\":\"suspicious\",\"reason\":\"The published tarball adds an executable shell script named like a post-install hook. It only prints a message as shown, and the diff does not establish that it is invoked, but it is executable content absent from the release commit.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4948,
+    "output_tokens": 450,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007584,
+  "job": "msgbatch_014f4oZWFjzzd6AmWxteZNKs",
+  "key": "95cec540cb2b6e9b1f5d070b4b4589570840b510b2c57c6aa70b230723d2b58f",
+  "model": "claude-fable-5-2",
+  "prompt_key": "b8096c65119a4bf49884e58489bb2a59b6c123f7ea94a89b4d355fb2bd63ba74",
+  "provider": "anthropic",
+  "release": "markupsafe-3.0.4-w019",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d8\", \"label\": \"harmless\", \"reason\": \"bench.py is a standalone developer benchmark script tracked in git but omitted from the published sdist; its absence cannot change what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1521,
+    "output_tokens": 75,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

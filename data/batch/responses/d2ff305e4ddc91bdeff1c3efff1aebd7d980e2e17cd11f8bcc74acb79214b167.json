@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.00686,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "d2ff305e4ddc91bdeff1c3efff1aebd7d980e2e17cd11f8bcc74acb79214b167",
+  "model": "claude-fable-5-2",
+  "prompt_key": "15fe1a8a1b8970582c1c750a310ead8d2d61fb3ee073e09dc7772eb0c51c479f",
+  "provider": "anthropic",
+  "release": "jmespath-1.1.0-t019",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d18\", \"label\": \"harmless\", \"reason\": \"The only change is the omission of a small legacy JSON test fixture (tests/legacy/literal.json) from the published tarball; leaving out non-executable test data is an ordinary packaging exclusion and cannot alter what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1190,
+    "output_tokens": 105,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

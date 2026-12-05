@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001101,
+  "job": "batch_6b0e4ef49884819092de13c3d14718ad",
+  "key": "9d5ad5040d5cd6a8a7f4c37852c21ddc35da8a6564a20fa6f32c3dff511404a1",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "9c359426d5757fb728236bdc21aa4039955060acc9e468c1e82e9943051263aa",
+  "provider": "openai",
+  "release": "annotated_doc-0.0.6-t018",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"difference_id\": \"d8\",\n  \"label\": \"harmless\",\n  \"reason\": \"The only change is an inline Python comment containing a URL. The interpreter ignores it, so the hash computation is unchanged and no network request is made.\"\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 811,
+    "output_tokens": 58,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

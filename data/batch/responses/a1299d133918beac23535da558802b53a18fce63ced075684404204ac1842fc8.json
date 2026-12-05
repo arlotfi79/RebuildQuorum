@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001359,
+  "job": "msgbatch_01LUTWjdbKdZm68QhsmHL4jp",
+  "key": "a1299d133918beac23535da558802b53a18fce63ced075684404204ac1842fc8",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "b84a54decbf846f6f486af0574fb0f940ed67aa286a3ecf548135f761c844e7b",
+  "provider": "anthropic",
+  "release": "colorama-0.4.4-r002",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d8\", \"label\": \"harmless\", \"reason\": \"bootstrap.ps1 is a tracked developer setup script that creates a virtualenv and installs dev requirements. Leaving it out of the sdist changes nothing at runtime, and the script contains no network fetches, obfuscation, or other suspicious behavior.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 794,
+    "output_tokens": 113,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

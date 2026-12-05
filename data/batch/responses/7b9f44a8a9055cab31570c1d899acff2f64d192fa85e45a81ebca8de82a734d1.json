@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001018,
+  "job": "batch_6b0e4ef49884819092de13c3d14718ad",
+  "key": "7b9f44a8a9055cab31570c1d899acff2f64d192fa85e45a81ebca8de82a734d1",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "c065e0097332012096568a539e06c656f46db69619d002b19decabbf560e61d7",
+  "provider": "openai",
+  "release": "wrapt-2.5.1-t015",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d1\",\"label\":\"suspicious\",\"reason\":\"The tarball omits an executable install.sh and its devcontainer configuration. The listing alone does not establish that the script is used only for local development and cannot affect the release build or installation.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 723,
+    "output_tokens": 59,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

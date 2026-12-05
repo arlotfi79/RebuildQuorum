@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007452,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "0adb6feeeac497bc24d0d83e6d2f1ba3531ee67e441553a1c98d1aeb92e0631d",
+  "model": "claude-fable-5-2",
+  "prompt_key": "2b181e02116a81215a65595cba86ace483e6ec556b8b2555199f4d8342e6a9ed",
+  "provider": "anthropic",
+  "release": "jmespath-1.1.0-t094",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d16\", \"label\": \"harmless\", \"reason\": \"The scripts/ directory contains developer maintenance helpers omitted from the sdist; the only build-file match is setup.py's scripts=['bin/jp.py'], which refers to a different path, so nothing built, installed or run depends on it.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1343,
+    "output_tokens": 104,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

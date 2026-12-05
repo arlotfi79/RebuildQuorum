@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00219375,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "ed63a3117f8e716607ba257259be2a1eb003c1d4c1a3dd38c6b0bfd3d5b24f7f",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "64774ff6178c555d59c35f6d824c0d99b03c1de800805591823c23b2047f92d9",
+  "provider": "openai",
+  "release": "httpx-0.29.0-t082",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted GitHub workflows, templates, and repository settings are not used when building or installing HTTPX from the tarball.\"},\n    {\"id\": \"d2\", \"label\": \"suspicious\", \"reason\": \"The generated metadata declares the Python version requirement, dependencies, and extras, which can affect installation. The diff does not establish that those declarations match the release commit’s packaging configuration.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The omitted files are website documentation and assets. The build configuration’s image pattern matches documentation paths for rewriting, and the generated metadata uses remote image URLs rather than requiring the omitted files.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The visible configuration is for building the MkDocs website, not the Python package. Its omission is consistent with the exclusion of the documentation tree.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"This file sets up the development environment with an editable install and pinned tooling. Its omission does not remove the package’s declared installation dependencies.\"},\n    {\"id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"The omitted executable scripts include build, install, and version-sync entry points. Their removal changes which release operations can run from the tarball, and the listing does not establish that package builds are independent of them.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 3915,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4263,
+    "output_tokens": 330,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

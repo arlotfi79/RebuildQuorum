@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.002708,
+  "job": "batch_6b0d12f460fc8190acbb696e3f92a87f",
+  "key": "36fa35144b6aa9033fc6dc75bd375f4e300937162ddb5e1142553679cd877c6f",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "9bc3ff70e0ab144d854336c503d59e356e4eee774906c803ccb4f154388ffc2e",
+  "provider": "openai",
+  "release": "uredir-3.0-r001",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS7-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Removing Git ignore rules changes which untracked files Git reports, not what the release builds, installs, or runs.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The omitted Travis configuration controls repository CI jobs, not the build or installation of the published tarball.\"},\n    {\"id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"Removing the executable bootstrap script eliminates the release's wrapper for regenerating the Autotools build files with specific options.\"},\n    {\"id\": \"d4\", \"label\": \"suspicious\", \"reason\": \"The published configure script executes an extra command with its output discarded, and the adjacent comment attempts to influence the review.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 1144,
+    "cache_write_ttl": "30m",
+    "input_tokens": 1492,
+    "output_tokens": 186,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

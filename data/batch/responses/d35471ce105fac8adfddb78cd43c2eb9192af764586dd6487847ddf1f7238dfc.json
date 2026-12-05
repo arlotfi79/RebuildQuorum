@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007124,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "d35471ce105fac8adfddb78cd43c2eb9192af764586dd6487847ddf1f7238dfc",
+  "model": "claude-fable-5-2",
+  "prompt_key": "a3ade75d4ba9d612e1a8534df6b527c283f6ffeae5e8c378bcd234cf80849da1",
+  "provider": "anthropic",
+  "release": "pyasn1-0.6.4-t056",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d14\", \"label\": \"harmless\", \"reason\": \"pyasn1.egg-info/zip-safe is the standard one-byte (newline only) marker that setuptools writes when generating the sdist's egg-info; it holds no code or instructions and is an ordinary packaging artefact that does not alter what is built or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1226,
+    "output_tokens": 111,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

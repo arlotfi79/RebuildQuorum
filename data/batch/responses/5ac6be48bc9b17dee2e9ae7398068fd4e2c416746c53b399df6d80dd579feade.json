@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006608,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "5ac6be48bc9b17dee2e9ae7398068fd4e2c416746c53b399df6d80dd579feade",
+  "model": "claude-fable-5-2",
+  "prompt_key": "76c88a31f1631ef5d80eb5b0f2aef01c6c5c358c0fbc34b684be3154f11f2ae5",
+  "provider": "anthropic",
+  "release": "aiosignal-1.4.0-t003",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d19\", \"label\": \"suspicious\", \"reason\": \"An executable shell script named as a post-install hook was added to the published tarball with no origin in git or any ordinary packaging step; even though its current content only echoes, an unexplained added script is suspicious.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1202,
+    "output_tokens": 90,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

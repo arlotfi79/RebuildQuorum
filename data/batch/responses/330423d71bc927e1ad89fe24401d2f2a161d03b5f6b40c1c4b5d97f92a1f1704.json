@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.009153,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "330423d71bc927e1ad89fe24401d2f2a161d03b5f6b40c1c4b5d97f92a1f1704",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "783cd398bbffdd9fe2ae72d44a93657710196ac29c3e2b10b661b487c12f1b24",
+  "provider": "openai",
+  "release": "platformdirs-4.14.9-t092",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The removed Git attributes only normalize YAML line endings in a checkout; they do not affect package builds from the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted files configure GitHub-hosted automation and repository governance, not the build or installation of the published tarball.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted configuration defines contributor-side checks, not hooks used to build or install the package.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The removed settings only control prose linting.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The added file records a source revision for SBOM provenance and contains no executable instructions.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The removed configuration runs a hosted documentation build, not the package build or installation.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted contributor guide documents development tasks but does not run them.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The generated metadata identifies the expected package and version and embeds its description, with no added dependency declarations or executable hooks.\"},\n    {\"id\":\"d9\",\"label\":\"suspicious\",\"reason\":\"The published build configuration still names README.md as an input to its metadata hook. Embedding the description in PKG-INFO does not ensure that rebuilding from the tarball will succeed without that file.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted files and the visible references to them concern documentation, linting, or changelog tooling rather than package installation or runtime.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The lockfile pins repository workflow environments, including development and release tools; there is no indication that the published package build or installer consumes it.\"},\n    {\"id\":\"d12\",\"label\":\"suspicious\",\"reason\":\"The tarball drops runtime code for Android app directory discovery, which could break imports or change directory resolution on Android.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The generated module only exposes version constants matching release 4.14.9 and adds no operational logic.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 5068,
+    "cache_write_ttl": "30m",
+    "input_tokens": 5416,
+    "output_tokens": 494,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

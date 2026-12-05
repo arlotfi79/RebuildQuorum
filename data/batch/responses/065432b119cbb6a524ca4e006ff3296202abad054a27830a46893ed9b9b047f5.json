@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.007238,
+  "job": "batch_6b0e4a1ff4648190ab287ef0099042f5",
+  "key": "065432b119cbb6a524ca4e006ff3296202abad054a27830a46893ed9b9b047f5",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "4e77efcdb63ae2da630d9cd79aa6b02b7e95c6eb32db80709ea399a8282c77cd",
+  "provider": "openai",
+  "release": "httpx-0.28.1-t013",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows, templates, and repository settings are not used to build or install HTTPX from the source tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is standard generated source-distribution metadata. The visible dependency declarations and extras are consistent with HTTPX packaging, and the remaining content is descriptive text and release notes.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted directory contains documentation and website assets. The build configuration mention is a pattern for rewriting image URLs, not a requirement to package the image files.\"},\n    {\"id\":\"d4\",\"label\":\"suspicious\",\"reason\":\"Giving UNOPENED and OPENED the same enum value makes them aliases, so lifecycle checks can no longer distinguish a new client from one that is already open.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The visible configuration is for the MkDocs website; its omission affects documentation builds rather than building or installing HTTPX. The deletion is only partially shown.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file sets up a contributor environment with an editable install, optional extras, and pinned tooling. It does not declare the dependencies installed for HTTPX consumers.\"},\n    {\"id\":\"d7\",\"label\":\"suspicious\",\"reason\":\"The removed executable scripts include build, install, publish, and version-sync helpers. Their absence changes which release and installation workflows can run from the tarball, even if the standard package build still works.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4116,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4464,
+    "output_tokens": 349,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

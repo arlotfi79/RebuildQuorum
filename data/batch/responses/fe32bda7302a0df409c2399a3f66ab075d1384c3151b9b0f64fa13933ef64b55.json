@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.002124,
+  "job": "batch_6b0d6456c85c81909354b774250f94d1",
+  "key": "fe32bda7302a0df409c2399a3f66ab075d1384c3151b9b0f64fa13933ef64b55",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "43a49a084ee4cd766d5e0c00ad621b1b89f75049e4b31241740b2d8ec8129e7d",
+  "provider": "openai",
+  "release": "zlib-1.4-w006",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\n      \"id\": \"d1\",\n      \"label\": \"harmless\",\n      \"reason\": \"The omitted GitHub Actions workflows are repository CI configuration and are not used to build or install zlib from the release tarball.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"label\": \"harmless\",\n      \"reason\": \"Removing .gitignore changes which files Git treats as ignored, not what the release builds, installs, or runs.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"label\": \"suspicious\",\n      \"reason\": \"The tarball adds C source defining a global function absent from the release commit. A build that includes the file could add that function to the resulting binary.\"\n    }\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1269,
+    "output_tokens": 171,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

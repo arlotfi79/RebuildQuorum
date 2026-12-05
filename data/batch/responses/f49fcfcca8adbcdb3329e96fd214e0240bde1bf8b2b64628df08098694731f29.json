@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.00111155,
+  "job": "msgbatch_01F1cBa282n7AHoRjrqJoM1g",
+  "key": "f49fcfcca8adbcdb3329e96fd214e0240bde1bf8b2b64628df08098694731f29",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "9028df82d853a0e3c28ba07976f980a6462405cfc0cc2aa6c7411381ebcc351b",
+  "provider": "anthropic",
+  "release": "uredir-3.0-r003",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The .gitignore is a git-only file that does not affect the build. Leaving it out of the tarball changes nothing.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The .travis.yml is CI configuration. It is not part of the build or the installed output, so leaving it out is harmless.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"autogen.sh is a developer helper that only runs autoreconf. Release tarballs ship a generated configure, so leaving it out does not change what is built or installed.\"}]}",
+  "usage": {
+    "cache_read_tokens": 1551,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1555,
+    "output_tokens": 206,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

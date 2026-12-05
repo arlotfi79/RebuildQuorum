@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.0069525,
+  "job": "batches/cdw6yk8kg8uqfbni9p6d36ik06v1cg2vnkns",
+  "key": "55dfc6f0b559e30f9188165393e76a3a6db571c1749d0fb838a07c29b1adaf2c",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "1c768cf67392ea79e14e1a08af1a641131101622a20fcdab1328509717f64958",
+  "provider": "gemini",
+  "release": "sniffio-1.3.0-t060",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"GitHub Actions workflow directory excluded from the release tarball.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Git ignore file excluded from the release tarball.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Mypy configuration file excluded from the release tarball.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Read the Docs configuration file excluded from the release tarball.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Standard PKG-INFO metadata file generated during Python source packaging.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"CI helper script excluded from the release tarball.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"CI requirements directory excluded from the release tarball.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"Towncrier newsfragments directory excluded from the release tarball.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"Standard egg-info PKG-INFO file generated during Python source packaging.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"Standard egg-info SOURCES.txt file generated during Python source packaging.\"}, {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"Standard empty egg-info dependency_links.txt file generated during packaging.\"}, {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"Standard egg-info top_level.txt file generated during Python source packaging.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 5365,
+    "output_tokens": 781,
+    "reasoning_tokens": 415
+  },
+  "wave": 1
+}

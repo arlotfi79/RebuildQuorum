@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.005118,
+  "job": "batches/a1ievdsbhf8no5r7wzaczaelvkiw81b0mmv2",
+  "key": "38bf45f3951f55c60fe127f521566f65962dcdffe7a121112662d01d3fb0b368",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "de983e4616a86ce9f04a5618b8885b22eaa80e4a222c5789b5cb3606b100168e",
+  "provider": "gemini",
+  "release": "six-1.15.0-r010",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Standard .gitignore file excluded from the published source distribution.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Travis CI configuration file excluded from the published source distribution.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Contributors list file excluded from the published source distribution.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Standard PKG-INFO metadata file generated during Python source packaging.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Standard egg-info PKG-INFO metadata file generated during Python source packaging.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"Standard egg-info SOURCES.txt manifest generated during Python source packaging.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"Standard empty egg-info dependency_links.txt file generated during Python source packaging.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"Standard egg-info top_level.txt file generated during Python source packaging.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"Tox test configuration file excluded from the published source distribution.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 3799,
+    "output_tokens": 605,
+    "reasoning_tokens": 318
+  },
+  "wave": 1
+}

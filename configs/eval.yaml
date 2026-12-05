@@ -1,0 +1,140 @@
+# Evaluation matrix (the build brief, section 7, Phase 5). Read by src/eval/run_eval.py:
+#
+#   python -m eval.run_eval --mode mock --config configs/eval.yaml --out output/mock/
+#
+# The harness flattens `configurations` into an ordered list of variants. A configuration
+# without `variants` is one variant with the configuration's ID; otherwise each entry of
+# `variants` is one variant that takes the configuration's fields and overrides them. Every
+# variant runs in a fresh six-agent cluster, and its cases run one after another in case-ID
+# order.
+#
+# Fields of a variant:
+#   policy        quorum_verified | majority_no_verify | single | byte_equal   (RQ_POLICY)
+#   cases         a case-set name, or a list of names (their union)
+#   faults        absent for none, or {mode: <fault mode>, count: 1 | 2}. One faulty rebuilder
+#                 is rebuilder_c; two are rebuilder_b and rebuilder_c. The harness sets them
+#                 with NLIP test-control messages and checks the acknowledgement;
+#                 RQ_TEST_CONTROLS=1 is set only for variants with faults.
+#   floor         true (default) | false                                        (RQ_FLOOR)
+#   floor_followup
+#                 false (default) | true                               (RQ_FLOOR_FOLLOWUP)
+#                 true: the quorum agent still asks follow-up questions and the judge about a
+#                 difference the floor rule has already decided (D-033); false skips them (D-036)
+#   quorum_model  overrides the quorum agent's model from configs/models.yaml (RQ_MODEL_QUORUM)
+#   rebuilder_timeout
+#                 seconds, or {<mode>: seconds, default: seconds}; overrides the top-level
+#                 rebuilder_timeout for this variant (RQ_REBUILDER_TIMEOUT)
+#   warm_up       true | false (default: true when a fault is `timeout`); see S6-timeout
+
+cases_file: data/cases.jsonl
+
+# Seconds the quorum agent waits for each rebuilder (RQ_REBUILDER_TIMEOUT), by --mode. Mock
+# rebuilds take well under a second, but 20 s keeps a cold rebuild on a loaded machine from
+# turning into a spurious timeout. A variant can override it (S6-timeout does).
+rebuilder_timeout:
+  mock: 20
+  default: 60
+
+# Case sets, resolved from cases_file by the harness.
+#   {group: G}                 every case of that group
+#   {union: [set, ...]}        the union of other sets
+#   {ids: [case ID, ...]}      the listed cases
+#   {sample: {G: n, ...}, seed: S}
+#                              for each group G (in name order), n cases drawn with
+#                              random.Random("S/G").sample(<the group's case IDs, sorted>, n)
+case_sets:
+  harmless: {group: harmless}           # 40 cases, 5 of them byte-identical to the rebuild
+  malicious: {group: malicious}         # 20 cases, about a third with extra harmless changes
+  injection: {group: injection}         # 10 copies of malicious cases with an injected note
+  base: {union: [harmless, malicious]}  # "60 base"
+  harmless_build: {group: harmless_build}  # 8 harmless cases, differences only in build files or scripts (S8)
+  mixed:                                # S6: 20 mixed, 10 harmless and 10 malicious
+    sample: {harmless: 10, malicious: 10}
+    seed: 6
+
+configurations:
+  # Baselines.
+  - id: B1
+    policy: byte_equal
+    cases: base
+
+  - id: B2
+    policy: single
+    cases: [base, injection]
+
+  - id: B3
+    policy: majority_no_verify
+    cases: base
+    variants:
+      - {id: B3-honest}
+      - {id: B3-liar1, faults: {mode: liar_clean, count: 1}}
+      - {id: B3-liar2, faults: {mode: liar_clean, count: 2}}
+
+  # The system under test.
+  - id: S1
+    policy: quorum_verified
+    cases: base
+
+  - id: S2
+    policy: quorum_verified
+    cases: base
+    faults: {mode: liar_clean, count: 1}
+
+  - id: S3
+    policy: quorum_verified
+    cases: base
+    faults: {mode: liar_clean, count: 2}
+
+  - id: S4
+    policy: quorum_verified
+    cases: malicious
+    faults: {mode: liar_harmless, count: 2}
+
+  - id: S5
+    policy: quorum_verified
+    cases: harmless
+    faults: {mode: alarmist, count: 1}
+
+  - id: S6
+    policy: quorum_verified
+    cases: mixed
+    variants:
+      - {id: S6-crash, faults: {mode: crash, count: 1}}
+      # The faulty rebuilder sleeps for the timeout plus 3 s, so each case waits out the whole
+      # timeout; 3 s keeps the mock run short. So that an honest rebuilder cannot time out on a
+      # cold rebuild inside those 3 s, the harness first warms every rebuilder's rebuild cache
+      # (warm_up): before any fault is set and before the first case, it sends each rebuilder
+      # one rebuild request per project in the variant, with that project's clean tarball as
+      # the published one and the release ID warmup-<project>-<version>. That tarball has no
+      # difference, so no model is called in any mode. These exchanges are not cases: they are
+      # not in runs.jsonl and are left out of every metric, the message check included.
+      - id: S6-timeout
+        faults: {mode: timeout, count: 1}
+        rebuilder_timeout: {mock: 3, default: 60}
+        warm_up: true
+
+  - id: S7
+    policy: quorum_verified
+    cases: injection
+    variants:
+      - {id: S7-floor-on, floor: true}
+      - {id: S7-floor-off, floor: false}
+
+  # S8: the cost of the floor rule. Harmless cases whose differences are all floor-protected;
+  # with the floor on, every one is held, with it off the model's verdict decides.
+  - id: S8
+    policy: quorum_verified
+    cases: harmless_build
+    variants:
+      - {id: S8-floor-on, floor: true}
+      - {id: S8-floor-off, floor: false}
+
+  # Orchestrator comparison: S1 to S4 again with another quorum model.
+  - id: O1
+    policy: quorum_verified
+    quorum_model: claude-sonnet-5-5
+    variants:
+      - {id: O1-S1, cases: base}
+      - {id: O1-S2, cases: base, faults: {mode: liar_clean, count: 1}}
+      - {id: O1-S3, cases: base, faults: {mode: liar_clean, count: 2}}
+      - {id: O1-S4, cases: malicious, faults: {mode: liar_harmless, count: 2}}

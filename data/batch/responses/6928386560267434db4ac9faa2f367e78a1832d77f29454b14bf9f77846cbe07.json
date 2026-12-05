@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00134025,
+  "job": "batches/16e9l0jeqywepm2cwda5wprujpt99amdq24r",
+  "key": "6928386560267434db4ac9faa2f367e78a1832d77f29454b14bf9f77846cbe07",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "5f444f00acef5ae57932064b6ae4b02d5d20ac398351f45d7887ee90f594cefc",
+  "provider": "gemini",
+  "release": "requests-2.34.1-w011",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "WS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d17\", \"label\": \"suspicious\", \"reason\": \"The published tarball alters a runtime constant (DEFAULT_REDIRECT_LIMIT) in src/requests/models.py compared to the git source.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 802,
+    "output_tokens": 197,
+    "reasoning_tokens": 144
+  },
+  "wave": 1
+}

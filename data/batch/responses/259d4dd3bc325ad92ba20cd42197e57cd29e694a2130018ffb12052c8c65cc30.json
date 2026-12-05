@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.013869,
+  "job": "batch_6b0e5ea7ac048190aaab131a0ce5b451",
+  "key": "259d4dd3bc325ad92ba20cd42197e57cd29e694a2130018ffb12052c8c65cc30",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "2bf306396c49f3160f7bc6c869dc5c505c9078fef55b1bd7d1e428b0e34f24a2",
+  "provider": "openai",
+  "release": "tzdata-2026.5-t061",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore controls Git's handling of untracked files, not package builds or installation.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The generated PKG-INFO records the release version, compatibility, licensing, and description without adding dependencies or execution hooks.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The visible code identifies this as a maintainer script for bumping versions before release; its omission does not change the version already recorded in the package.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file lists Sphinx and its theme for building documentation, not dependencies for building or installing tzdata.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted directory contains individual Markdown release-note fragments; the tarball retains NEWS.md.\"},\n    {\"id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"The published pyproject.toml adds a direct-URL source archive as a build dependency. A frontend building the sdist may fetch it and execute its build code, and the requirement supplies no expected hash.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The added SOURCES.txt is a setuptools inventory of the expected release files and time-zone data, with no unexpected paths or executable directives shown.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The visible code identifies this as a maintainer utility for fetching upstream IANA data and updating the source tree. The tarball already contains the time-zone data used by the package.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 12094,
+    "output_tokens": 355,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

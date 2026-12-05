@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.014512,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "5d68a92f691ad54651754886b6dd82f76a3d208b736c4c83ddca7d5a581c0530",
+  "model": "claude-fable-5-2",
+  "prompt_key": "e9906b0adc9f1375a037c301eab12b1f30ce0069c9e584019814fd9abdd164d0",
+  "provider": "anthropic",
+  "release": "aiosignal-1.3.2-t028",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d13\", \"label\": \"harmless\", \"reason\": \"PKG-INFO in egg-info is a standard setuptools-generated metadata file in sdists; its contents are ordinary project metadata and README text with the expected frozenlist dependency and official project URLs, and the README's stale version text is an upstream documentation lag, not a sign of tampering.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 3023,
+    "output_tokens": 121,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.01744675,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "e851b94c94c1e7aeab35d36e5fb067b19ea5b6204466163669cc65219e44e60f",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "a4cb8b21bc60a155147f65e1e0aac4223a100a297e3c290a9ec4e46e6630430e",
+  "provider": "openai",
+  "release": "wrapt-2.5.2-t047",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omission removes development-container setup files, including an install script scoped to that environment, not the package installer.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The funding configuration and GitHub Actions workflow are repository infrastructure that does not run when consumers build or install the tarball.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted file contains Git ignore rules, not package build or installation rules.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted file pins a local development interpreter; the distribution still declares its supported Python versions in package metadata.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls the hosted documentation build, not the package build.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omission removes editor settings without changing package behavior.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted Markdown file provides contributor guidance and is not part of the package build or runtime.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted file only points a contributor tool to the repository guidance document.\"},\n    {\"id\":\"d9\",\"label\":\"suspicious\",\"reason\":\"The omitted Justfile contains executable development, build, and installation recipes. Its removal makes those build and install entry points unavailable from the tarball.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The generated distribution metadata identifies wrapt 2.5.2 and lists pytest and setuptools only under the optional dev extra; it adds no default dependency or execution hook.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omission removes testing documentation, not test code or package build logic.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted directory contains blog articles, not package sources or build inputs.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The omission removes documentation, its Sphinx build tooling, and benchmarks, none of which is shown to participate in building or installing wrapt.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The omitted scripts are standalone usage examples, not installed modules or execution hooks.\"},\n    {\"id\":\"d15\",\"label\":\"suspicious\",\"reason\":\"Removing the pytest configuration can change which tests are collected or how they run from the unpacked tarball.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The egg-info metadata duplicates the top-level PKG-INFO and introduces no separate dependency or execution hook.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The generated manifest inventories the package sources, stubs, tests, and packaging metadata; it shows no unexpected path or instruction.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The dependency-links file contains only a newline and supplies no alternate download location.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"This is a standard setuptools marker indicating the package should not be loaded from a zipped egg; it contains no executable code.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The generated requirements list matches the optional dev dependencies in PKG-INFO and adds no default installation requirement.\"},\n    {\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"The generated package inventory names only the existing wrapt package and its companion stubs.\"},\n    {\"id\":\"d22\",\"label\":\"suspicious\",\"reason\":\"The removed allowlist affects which discrepancies stubtest accepts, so the documented validation command may fail or report different results when run from the tarball.\"},\n    {\"id\":\"d23\",\"label\":\"suspicious\",\"reason\":\"Removing the lockfile discards pinned versions and artifact hashes for uv workflows, which can resolve or install different dependencies without it.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 10343,
+    "cache_write_ttl": "30m",
+    "input_tokens": 10691,
+    "output_tokens": 834,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001473,
+  "job": "batches/i0ikbi2mxahx1s44618gyzytdzkoixqv8vvh",
+  "key": "6496bdac2688dadb6ac82d6c3f9e2ac4f9b98c8dfc6e5162431305bb8faa2468",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "7063fdb2ebfb49492529dcd8f6f1d5aacd10f59daf1b5940a79f5dea50bc8540",
+  "provider": "gemini",
+  "release": "six-1.14.0-r030",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The published tarball simply omits tox.ini, a test and linter configuration file not needed for building or installing the package.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 809,
+    "output_tokens": 231,
+    "reasoning_tokens": 183
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.005040075,
+  "job": "batches/7q6v5wbxitm1ay1m7quhzjszkanjcj2bucqc",
+  "key": "6bda7dfd9552efd4c954d0869627df4c1b35c4602367970506fbaf2a697d46b0",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "e47b7b1c97bd79bdfab47afbf4aab384b63757e9b324a997de1d43aab4400561",
+  "provider": "gemini",
+  "release": "markdown_it_py-4.3.0-t096",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "TS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"GitHub CI workflows and templates are normally excluded from published source tarballs.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Git ignore rules are repository metadata normally excluded from published source tarballs.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Pre-commit configuration is a development tool file normally excluded from published source tarballs.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Read the Docs configuration is documentation metadata normally excluded from published source tarballs.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"AI agent guidance documentation is repository metadata normally excluded from published source tarballs.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is standard Python package metadata generated during sdist creation.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"SECURITY.md is repository documentation normally excluded from published source tarballs.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"Benchmarking files are development/testing assets excluded from the sdist as configured in pyproject.toml.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"Codecov configuration is CI metadata normally excluded from published source tarballs.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"Documentation files are excluded from the sdist as configured in pyproject.toml.\"}, {\"id\": \"d11\", \"label\": \"suspicious\", \"reason\": \"A core package source file (markdown_it/rules_core/normalize.py) is missing from the published tarball.\"}, {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"Development scripts for fuzzing and profiling are normally excluded from published source tarballs.\"}]}",
+  "usage": {
+    "cache_read_tokens": 4661,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 6710,
+    "output_tokens": 841,
+    "reasoning_tokens": 423
+  },
+  "wave": 2
+}

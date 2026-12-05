@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001062,
+  "job": "batch_6b0e590d6480819089cf5a62595bbb18",
+  "key": "935231e8f715ee31225a1dbe72cd4364a4e40823a5d9d78346e523fce279fd9c",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "ef36204e6bb56cf54db3d54623a44ed1b72e0dc73068050ab810eb6fc84929e6",
+  "provider": "openai",
+  "release": "zlib-1.4-w006",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "WE2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d3\",\"label\":\"suspicious\",\"reason\":\"The published tarball adds a C source file absent from the git commit. Although the comment says it is not built by default, compiling and linking it would add a compat_level() symbol that returns 3.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 752,
+    "output_tokens": 62,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

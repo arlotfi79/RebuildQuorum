@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006256,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "f06439ad20147013c1f01775f12dd060ab76d99b80d546d24740fb028e3b5ab3",
+  "model": "claude-fable-5-2",
+  "prompt_key": "a02e6d1e0f430b412e9140b60b0c2c87cc2e547a5e08ef883915834022b9523c",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.1-t015",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The .vscode/settings.json editor configuration tracked in git was simply left out of the published tarball; omitting editor workspace settings is ordinary packaging exclusion and cannot change what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1089,
+    "output_tokens": 95,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

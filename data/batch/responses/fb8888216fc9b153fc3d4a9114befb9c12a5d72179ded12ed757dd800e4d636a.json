@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.007461,
+  "job": "batch_6b0e5ea7ac048190aaab131a0ce5b451",
+  "key": "fb8888216fc9b153fc3d4a9114befb9c12a5d72179ded12ed757dd800e4d636a",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "95ae66397ad375d60a1d1e9b7206f248aefa905660bfb5d0ec15937bce2c1e98",
+  "provider": "openai",
+  "release": "annotated_doc-0.0.6-t022",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and configuration are used for repository automation, not to build or install the package from the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore controls which local files Git reports as untracked; it does not affect installation from the tarball.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted file configures repository pre-commit checks, not package build or install hooks.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted file selects a local development interpreter; the package still declares Python >=3.10 in its metadata.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted citation metadata does not affect the build or installed package.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The generated PKG-INFO records the release version, Python requirement, and README description without adding dependency requirements or executable code.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The sdist records the resolved version as 0.0.6 instead of reading it dynamically. The remaining edits reformat equivalent TOML without changing the build backend or dependencies.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted file is release documentation, and its only reported reference is a project URL rather than a build input.\"},\n    {\"id\":\"d9\",\"label\":\"suspicious\",\"reason\":\"The published build configuration still references the missing lockfile. Its absence could affect redistribution or cause development and test environments to resolve different dependency versions.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 5636,
+    "output_tokens": 365,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

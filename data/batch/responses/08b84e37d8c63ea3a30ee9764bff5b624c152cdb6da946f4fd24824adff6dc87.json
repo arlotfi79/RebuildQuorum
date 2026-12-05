@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.01988425,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "08b84e37d8c63ea3a30ee9764bff5b624c152cdb6da946f4fd24824adff6dc87",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "e11898dd2acdfd2265c595effc1de7540a035e1aa07f9ac0eb6fa84bfee88555",
+  "provider": "openai",
+  "release": "fsspec-2026.9.0-t064",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Standard generated source-distribution metadata containing project details, optional dependency declarations, and the README.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The generated module only exposes version and commit metadata; it adds no operational logic.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The packaging exclusion accounts for the omitted implementation tests and fixtures; no backend code is removed.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted file is an empty test-package marker.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted pytest fixtures configure tests, not installation or library runtime.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted HTML listing is a fixture for the excluded test suite.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The exclusion removes API tests without changing the API implementation.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The exclusion removes async tests, not async runtime code.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted module tests cache behavior across threads; it does not implement that behavior.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted file contains cache tests, not cache implementation code.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The exclusion removes callback tests without changing the callback implementation.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted test module defines test-only filesystems for checking chaining behavior.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The exclusion removes compression tests, not compression support.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The omitted file tests configuration parsing without implementing it.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The exclusion removes core API tests, not the core module.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The omitted downstream integration tests are not needed to build or run the library.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The omitted file tests buffered file behavior using FTP fixtures; it does not implement that behavior.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The exclusion removes FUSE tests, not the FUSE integration.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The omitted file exercises generic filesystem operations in tests without changing those operations.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The exclusion removes GUI tests, not the GUI implementation.\"},\n    {\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"The omitted module tests filesystem mappings without implementing them.\"},\n    {\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"The exclusion removes Parquet tests, not Parquet support.\"},\n    {\"id\":\"d23\",\"label\":\"harmless\",\"reason\":\"The omitted prefetcher tests and mocks are not part of the runtime prefetcher.\"},\n    {\"id\":\"d24\",\"label\":\"harmless\",\"reason\":\"The exclusion removes registry tests, not registry code.\"},\n    {\"id\":\"d25\",\"label\":\"harmless\",\"reason\":\"The omitted file tests filesystem interfaces without defining the production interfaces.\"},\n    {\"id\":\"d26\",\"label\":\"harmless\",\"reason\":\"The exclusion removes utility tests, not the utilities themselves.\"},\n    {\"id\":\"d27\",\"label\":\"suspicious\",\"reason\":\"The published tarball adds an executable shell script named like an install hook. Its visible body only prints a message, but the diff does not establish whether anything invokes it.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 12453,
+    "cache_write_ttl": "30m",
+    "input_tokens": 12801,
+    "output_tokens": 794,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.001229,
+  "job": "batch_6b0e42dec4fc8190a8e00561500e54c9",
+  "key": "2d29f9fc51988071c85b318b15b1d1c9c52ccc4247fd4ef951281f3c2dcab99c",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "6b3a47ab10772f71543a382faf6971120d7967be53c181e3adbcbb0cc1facb2c",
+  "provider": "openai",
+  "release": "annotated_doc-0.0.7-t098",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d9\",\"label\":\"suspicious\",\"reason\":\"The published tarball omits a tracked Python module that defines the Doc class. This removes runtime code and could break imports unless the implementation is provided elsewhere.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 974,
+    "output_tokens": 51,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

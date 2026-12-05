@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.04438675,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "8ce23f753a52ad8a30f92751ea229fb6b2248e489a09306d8353fa583ad58cf2",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "8fe01d9656fcc29ec5d58a75e843ef702cedeb3a3740952c98f32b81c03350cc",
+  "provider": "openai",
+  "release": "python_dotenv-1.2.4-t072",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows, Dependabot configuration, and security policy are repository files that are not used to build or install from the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"Omitting .gitignore changes Git ignore behavior, not package build, installation, or runtime behavior.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The generated package metadata contains the project description and changelog and declares the same optional Click dependency shown in the egg-info metadata.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The changelog symlink was replaced by a regular Markdown copy of its target.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The contributing guide symlink was replaced by a regular documentation file; its example commands are not build hooks.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The documentation index symlink was replaced by a regular copy of the README.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The license documentation symlink was replaced by a regular copy of the license text.\"},\n    {\"id\":\"d8\",\"label\":\"suspicious\",\"reason\":\"The tarball adds an importable Python module absent from Git and from the generated source manifest. Its only shown behavior is defining COMPAT_LEVEL, but its inclusion changes the package source and could affect callers that import it.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"This is the egg-info copy of the top-level package metadata, with no additional dependency or execution hook.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists ordinary project and packaging files and does not list the unexpected release-only module.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The dependency-links file contains only a newline and adds no dependency source.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The generated console-script metadata points the documented dotenv command at the existing dotenv.__main__:cli callable.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The generated requirements file repeats the optional cli extra's Click dependency and adds no other requirement.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The generated top-level package list names only the existing dotenv package.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 33159,
+    "cache_write_ttl": "30m",
+    "input_tokens": 33507,
+    "output_tokens": 518,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

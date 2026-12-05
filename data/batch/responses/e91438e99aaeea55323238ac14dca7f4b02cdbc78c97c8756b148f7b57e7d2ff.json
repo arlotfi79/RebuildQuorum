@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.0125,
+  "job": "batch_6b0e5ea7ac048190aaab131a0ce5b451",
+  "key": "e91438e99aaeea55323238ac14dca7f4b02cdbc78c97c8756b148f7b57e7d2ff",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "005edaed38b6dd530edfc501eab118aea82eb075f1afeb3664d6c45a194cd423",
+  "provider": "openai",
+  "release": "anyio-4.16.0-t023",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The top-level PKG-INFO records the release version, package description, and dependencies. Its dependency declarations agree with the generated requires.txt and contain no direct dependency URLs.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"This is the egg-info copy of the same PKG-INFO, with no divergent metadata.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The source manifest lists project files and generated egg-info entries. It does not include the added post-install script.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The file contains only a blank line and adds no dependency links.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The entry point registers AnyIO's existing, documented pytest plugin under the expected pytest11 group; it adds no new target.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The generated requirements repeat the dependencies, Python version markers, and Trio extra declared in PKG-INFO.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The SCM inventory lists project source, documentation, tests, and configuration without introducing an unexpected file into the source manifest.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The SCM stamp records the requested 4.16.0 tag at zero distance with a clean-tree flag, consistent with the package version.\"},\n    {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The generated metadata names only the expected top-level import package, anyio.\"},\n    {\"id\": \"d10\", \"label\": \"suspicious\", \"reason\": \"The tarball adds an executable shell script absent from both file inventories. The script only prints a message and no invocation is shown, but its presence as an unexplained post-install script warrants review.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 10225,
+    "output_tokens": 455,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

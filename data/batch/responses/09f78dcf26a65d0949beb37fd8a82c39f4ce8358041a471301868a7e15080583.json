@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.010887,
+  "job": "msgbatch_01FW7wBrSxtqoa2pwNGcY1AE",
+  "key": "09f78dcf26a65d0949beb37fd8a82c39f4ce8358041a471301868a7e15080583",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "33cc58a089b4f3ceef2f399ab187fa4d60653de8966cf1798012f96d6cef9c79",
+  "provider": "anthropic",
+  "release": "iniconfig-2.3.0-t066",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "TB2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Standard generated PKG-INFO metadata; matches project name, version, and description with no unexpected content.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"setuptools-generated egg-info PKG-INFO, identical to the top-level PKG-INFO.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Generated SOURCES.txt lists only the expected project files; no unexpected entries.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Generated egg-info dependency_links.txt containing only a newline.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Generated top_level.txt naming the iniconfig package.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"Standard setuptools-scm generated _version.py with version 2.3.0 and a commit id; no executable logic beyond version constants.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4624,
+    "cache_write_ttl": "1h",
+    "input_tokens": 4628,
+    "output_tokens": 327,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

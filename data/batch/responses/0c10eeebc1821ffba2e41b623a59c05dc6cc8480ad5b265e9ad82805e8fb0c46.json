@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.008388,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "0c10eeebc1821ffba2e41b623a59c05dc6cc8480ad5b265e9ad82805e8fb0c46",
+  "model": "claude-fable-5-2",
+  "prompt_key": "3a647b87c4a48a6add60e5ae7c3a4cd9b310a158079b8a5b38acef49d7315d2b",
+  "provider": "anthropic",
+  "release": "colorama-0.4.4-r025",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS7-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The developer cheatsheet Makefile tracked in git was simply left out of the published sdist; Python installs use setup.py, so omitting this file cannot change what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1667,
+    "output_tokens": 86,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

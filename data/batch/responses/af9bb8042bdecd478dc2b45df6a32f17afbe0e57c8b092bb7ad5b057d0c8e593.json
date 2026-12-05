@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00354855,
+  "job": "batch_6b0e573f7a148190929f43c45ddf6730",
+  "key": "af9bb8042bdecd478dc2b45df6a32f17afbe0e57c8b092bb7ad5b057d0c8e593",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "17d962c8fc9e98dcb38ac4de826a5ccfa78e51880519a5ce66042d863e38359e",
+  "provider": "openai",
+  "release": "urllib3-2.8.0-w035",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE3-plain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted coverage configuration controls instrumentation and reporting, not the package build or runtime.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows, templates, and repository settings are used in the checkout, not by the tarball's package build.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The removed pre-commit configuration is for contributor checks and is not used when building or installing the package.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The removed Read the Docs configuration builds the documentation site, not the Python distribution.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted code of conduct is contributor documentation and has no build or runtime role.\"},\n    {\"id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"The added metadata declares Python compatibility and optional dependencies, which can affect installer decisions. The diff does not independently establish that those fields match the project's declared metadata.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted changelog directory contains only a README and a Git ignore file, not package code or build inputs.\"},\n    {\"id\":\"d8\",\"label\":\"suspicious\",\"reason\":\"The omitted directory contains an executable deployment script. Its contents are not shown, so its role in the build or release process cannot be verified.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The removed ESLint configuration controls linting of the Emscripten worker; it does not change the worker or how it runs.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted files are developer notes about connection lifecycle and API boundaries, not executable code.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted Nox file configures developer test sessions; the shown content does not indicate that it is used by the package build or installer.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The removed file configures vulnerability scanner reporting and does not alter dependencies, installation, or runtime behavior.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"Despite its filename, setup.cfg contains only Flake8 settings. The published build uses Hatchling, and no searched build file references setup.cfg.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The generated module only exports version and commit constants, with the version matching 2.8.0. It adds no functional logic.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The removed Towncrier configuration controls changelog generation, not package construction or installation.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 5711,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 6059,
+    "output_tokens": 583,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

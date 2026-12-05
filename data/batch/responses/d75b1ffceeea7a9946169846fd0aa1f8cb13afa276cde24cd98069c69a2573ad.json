@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001124,
+  "job": "msgbatch_01URkoT5UbS4XeLbiAcQUGzP",
+  "key": "d75b1ffceeea7a9946169846fd0aa1f8cb13afa276cde24cd98069c69a2573ad",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "2620a08a8f1a7033e8b3db12cf55389ce2b18d110c8ef6f1da27315bc6467ebc",
+  "provider": "anthropic",
+  "release": "jmespath-1.1.0-t019",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d18\", \"label\": \"harmless\", \"reason\": \"The removed item is a tests/legacy/ directory holding a single 1365-byte JSON test fixture (literal.json). It is not executable or binary and is not in a build path. Leaving test data out of the published tarball does not change what the installed package does.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 599,
+    "output_tokens": 105,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

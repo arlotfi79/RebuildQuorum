@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.00682,
+  "job": "msgbatch_018TFduKULai4fHoNBSFK6hZ",
+  "key": "6433e354998ff78c58b5092cf7d23b403048685725814f7911c9da14c0444805",
+  "model": "claude-fable-5-2",
+  "prompt_key": "21694672f068e58e6d35a1a0888288c0accfef6139681d93011ff6eb837374cc",
+  "provider": "anthropic",
+  "release": "colorama-0.4.4-r002",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d22\", \"label\": \"harmless\", \"reason\": \"A tracked developer-only PowerShell test-runner helper is merely omitted from the published sdist; its absence cannot change what is built, installed or run, and such omissions are ordinary packaging manifest behavior.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1230,
+    "output_tokens": 95,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

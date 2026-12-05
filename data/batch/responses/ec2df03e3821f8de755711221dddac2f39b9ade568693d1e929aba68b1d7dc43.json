@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.010068,
+  "job": "msgbatch_01T5PgKcwGZQsewUjs7Ep5Ud",
+  "key": "ec2df03e3821f8de755711221dddac2f39b9ade568693d1e929aba68b1d7dc43",
+  "model": "claude-fable-5-2",
+  "prompt_key": "35825d248ecfffe27e5ee141c15b456a1e63fd5b7460b122b1b19f514d319841",
+  "provider": "anthropic",
+  "release": "colorama-0.4.5-r020",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The tracked Makefile is a developer cheatsheet left out of the published sdist; no build file in the tarball references it, so its absence cannot change what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 2107,
+    "output_tokens": 82,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

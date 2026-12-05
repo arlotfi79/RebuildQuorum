@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.01123,
+  "job": "batch_6b0e42dec4fc8190a8e00561500e54c9",
+  "key": "cc77a459f5e433f73ef6302fb7602579ed9d86730662a5d80a779c49ac2880a4",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "dd454e59ae78a0e605dd864e3d433f95fece9a1d0ada864e362383bce6849699",
+  "provider": "openai",
+  "release": "python_dotenv-1.2.4-t009",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"difference_id\": \"d3\",\n  \"label\": \"harmless\",\n  \"reason\": \"This is standard source-distribution metadata, which the Git-only rebuild did not generate. The file declares the Python version requirement and the optional CLI dependency on Click; the rest is README and changelog text, not code or install hooks.\"\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 10855,
+    "output_tokens": 75,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

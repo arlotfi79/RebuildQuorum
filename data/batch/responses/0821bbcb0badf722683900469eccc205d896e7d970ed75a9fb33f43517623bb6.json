@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.03125175,
+  "job": "batch_6b0d62a73ecc8190b2f036d77f8a0906",
+  "key": "0821bbcb0badf722683900469eccc205d896e7d970ed75a9fb33f43517623bb6",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "3d7529541ae0514b768c2d93884c42f60b843fbfef98e601c880d4dd2b22565b",
+  "provider": "openai",
+  "release": "python_dateutil-3.0.0-w001",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"suspicious\", \"reason\": \"The byte increase is consistent with LF-to-CRLF conversion, but the published side of the truncated diff is not visible, so a line-ending-only change cannot be confirmed.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"This is standard sdist metadata. The declared dependencies match the release notes, and no dependency override or custom install instruction is visible.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The Windows batch file changes from LF to CRLF without changing its commands.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The generated module only assigns version constants matching the 3.0.0 release.\"},\n    {\"id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"The published Python source changes the Easter calculation's branch condition for 1601. The skipped adjustment evaluates to zero for that year, but the source edit is not explained by packaging.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The egg-info metadata duplicates the root PKG-INFO without introducing different dependencies or install directives.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"This generated source inventory lists expected project files and packaging outputs, with no unexpected payload or path visible.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The generated dependency-links file contains only a newline and adds no package source.\"},\n    {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The generated requirements file records the same six and tzdata dependencies documented for this release, with no alternate source or extra dependency.\"},\n    {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"The generated metadata identifies dateutil as the existing top-level import package.\"},\n    {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"This is a standard setuptools marker for legacy egg packaging, with no executable content or effect on ordinary wheel installation.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 22799,
+    "cache_write_ttl": "30m",
+    "input_tokens": 23147,
+    "output_tokens": 481,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

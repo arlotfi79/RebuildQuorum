@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.015196,
+  "job": "batch_6b0e5ea7ac048190aaab131a0ce5b451",
+  "key": "0268675569843dc911e495d519a61dd932a8089b9f134b0747b91996cc4f9e16",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "a4cb8b21bc60a155147f65e1e0aac4223a100a297e3c290a9ec4e46e6630430e",
+  "provider": "openai",
+  "release": "wrapt-2.5.2-t047",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted installer provisions the development container, not the package installed from the tarball.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"GitHub funding and workflow files are repository-side configuration and are not used when building or installing from the tarball.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Omitting Git ignore rules does not change the package build or installation.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The omitted file selects a local development interpreter; it does not define the package's supported Python versions.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The omitted Read the Docs configuration controls the hosted documentation build, not the Python package build.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The omitted VS Code settings affect the editor, not the package.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The removed file is repository guidance for development agents, not a package build or runtime input.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The removed file only references the repository's agent guidance.\"},\n    {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The omitted Justfile provides maintainer commands for development and release tasks; installing from the tarball does not invoke those recipes.\"},\n    {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"The generated source-distribution metadata identifies the expected release and lists only optional development dependencies, with no runtime dependency or execution hook.\"},\n    {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"Omitting the testing guide removes documentation, not executable tests or package build inputs.\"},\n    {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"The omitted blog posts are documentation and are not package build or runtime inputs.\"},\n    {\"id\": \"d13\", \"label\": \"harmless\", \"reason\": \"The omitted Makefile, configuration, and scripts support documentation and benchmarks rather than building the Python package.\"},\n    {\"id\": \"d14\", \"label\": \"harmless\", \"reason\": \"The omitted scripts are standalone examples, not modules or entry points installed with the package.\"},\n    {\"id\": \"d15\", \"label\": \"harmless\", \"reason\": \"The omitted file contains test-runner settings, not package build, installation, or runtime settings.\"},\n    {\"id\": \"d16\", \"label\": \"harmless\", \"reason\": \"This generated egg-info copy matches the top-level package metadata, including the optional development dependencies.\"},\n    {\"id\": \"d17\", \"label\": \"harmless\", \"reason\": \"The generated source manifest inventories the expected package, tests, and packaging files without introducing unexpected paths or executable instructions.\"},\n    {\"id\": \"d18\", \"label\": \"harmless\", \"reason\": \"The generated dependency-links file is blank and supplies no dependency sources.\"},\n    {\"id\": \"d19\", \"label\": \"harmless\", \"reason\": \"This standard setuptools marker records the package's legacy egg zip-safety status; it is not a script or hook.\"},\n    {\"id\": \"d20\", \"label\": \"harmless\", \"reason\": \"The generated requirements file mirrors the declared dev extra and adds no default runtime dependencies.\"},\n    {\"id\": \"d21\", \"label\": \"harmless\", \"reason\": \"The generated file lists the expected runtime and stub package names without adding modules or entry points.\"},\n    {\"id\": \"d22\", \"label\": \"harmless\", \"reason\": \"The omitted allowlist affects optional stub validation, not the stubs shipped or the package installed.\"},\n    {\"id\": \"d23\", \"label\": \"harmless\", \"reason\": \"Omitting the repository's uv lockfile affects reproduction of development environments, not dependency resolution for a standard installation from the tarball.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 10691,
+    "output_tokens": 901,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

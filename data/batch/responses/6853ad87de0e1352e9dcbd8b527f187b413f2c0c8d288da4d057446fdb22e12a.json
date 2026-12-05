@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.00108745,
+  "job": "msgbatch_01YLj6jcJvcAASg75BLTJJYJ",
+  "key": "6853ad87de0e1352e9dcbd8b527f187b413f2c0c8d288da4d057446fdb22e12a",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "c9caf34d290cfa41e59e608f041bf036c46889ebd5fea346f75faba819ba0c7e",
+  "provider": "anthropic",
+  "release": "zlib-1.4-w006",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "WB2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The .github/ directory holds CI workflow files. They are left out of the tarball and have no effect on the built library.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \".gitignore only affects git behavior and is not part of the build, so leaving it out changes nothing.\"}, {\"id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"This C source file is in the tarball but not in git. The comment says it is not built by default, but an unreviewed source file could be pulled in by a build or later change, so it should be checked.\"}]}",
+  "usage": {
+    "cache_read_tokens": 1469,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1473,
+    "output_tokens": 202,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

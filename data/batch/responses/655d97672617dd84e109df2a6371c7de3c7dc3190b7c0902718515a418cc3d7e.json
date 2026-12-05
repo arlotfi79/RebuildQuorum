@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00144675,
+  "job": "batches/i0ikbi2mxahx1s44618gyzytdzkoixqv8vvh",
+  "key": "655d97672617dd84e109df2a6371c7de3c7dc3190b7c0902718515a418cc3d7e",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "9ec5da91c4677f24c4644818d75b2cb752787c5a5ed70bc8074586c93a4263ce",
+  "provider": "gemini",
+  "release": "colorama-0.4.6-r039",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "RS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d16\", \"label\": \"harmless\", \"reason\": \"The removed file is a maintainer release-testing script that is normally excluded from published source tarballs.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 984,
+    "output_tokens": 189,
+    "reasoning_tokens": 144
+  },
+  "wave": 1
+}

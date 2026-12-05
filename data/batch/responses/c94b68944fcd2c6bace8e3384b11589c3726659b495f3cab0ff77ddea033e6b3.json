@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.006795,
+  "job": "batches/7q6v5wbxitm1ay1m7quhzjszkanjcj2bucqc",
+  "key": "c94b68944fcd2c6bace8e3384b11589c3726659b495f3cab0ff77ddea033e6b3",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "1c768cf67392ea79e14e1a08af1a641131101622a20fcdab1328509717f64958",
+  "provider": "gemini",
+  "release": "sniffio-1.3.0-t060",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"GitHub Actions CI workflow directory omitted from the source distribution.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Git ignore file omitted from the source distribution.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Mypy configuration file omitted from the source distribution.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Read the Docs configuration file omitted from the source distribution.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Standard PKG-INFO metadata file generated during Python sdist packaging.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"CI script omitted from the source distribution.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"CI requirements directory omitted from the source distribution.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"Towncrier newsfragments directory omitted from the source distribution.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"Standard egg-info PKG-INFO file generated during Python sdist packaging.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"Standard egg-info SOURCES.txt file generated during Python sdist packaging.\"}, {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"Standard empty egg-info dependency_links.txt file generated during Python sdist packaging.\"}, {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"Standard egg-info top_level.txt file generated during Python sdist packaging.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 5365,
+    "output_tokens": 739,
+    "reasoning_tokens": 366
+  },
+  "wave": 2
+}

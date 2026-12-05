@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.005774,
+  "job": "batch_6b0d11bd53688190a0c67e95f95ca477",
+  "key": "7cdf780105817579249deb2d2d18946a6a8c07001d258caeb59ecec1a9a216ee",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "55cb8e1d0a15855163cbe71c95dbc02d27d23072c7c17bf8f4320666a731e2d7",
+  "provider": "openai",
+  "release": "six-1.14.0-r007",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted .gitignore only controls which untracked files Git ignores; it does not affect the tarball's build, installation, or runtime.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The tarball omits the entire repository-level Travis CI configuration rather than changing any commands used to build or install from the tarball. The truncated diff limits inspection of the removed file, not visibility into what was shipped at that path.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The omitted file contains contributor acknowledgments, not code or packaging instructions.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"This is standard source-distribution metadata describing six 1.14.0 and its supported Python versions, with no added dependencies or execution hooks.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The egg-info copy duplicates the top-level package metadata and adds no dependencies or execution hooks.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The generated source inventory lists the expected project and egg-info files, with no unexpected paths or instructions.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The generated dependency-links file contains only a blank line and specifies no download locations.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The generated top-level module listing contains only the expected module name, six.\"},\n    {\"id\": \"d9\", \"label\": \"suspicious\", \"reason\": \"The published Python 3 code lowers six.MAXSIZE by one, changing the behavior of downstream code that uses it for boundary checks.\"},\n    {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"The omitted tox configuration defines optional test and lint environments; it does not affect normal builds, installation, or runtime.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 3509,
+    "output_tokens": 453,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

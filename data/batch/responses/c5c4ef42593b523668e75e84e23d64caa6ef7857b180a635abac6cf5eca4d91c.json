@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.0027082,
+  "job": "msgbatch_01DqTSGQgU7Msxj4XFYAt1uo",
+  "key": "c5c4ef42593b523668e75e84e23d64caa6ef7857b180a635abac6cf5eca4d91c",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "b2240cd5f635bc69fdc309c1c45a132be92823e68651fa66ef89249c297532af",
+  "provider": "anthropic",
+  "release": "httpcore-1.0.9-t089",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "TS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"CI/GitHub config and templates left out of the tarball; not part of the installed package.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is generated metadata added by the build backend. It is consistent with version 1.0.9 (h11>=0.16) and contains no unexpected dependencies.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"Documentation files omitted from the sdist; no effect on the build or runtime.\"},{\"id\":\"d4\",\"label\":\"suspicious\",\"reason\":\"httpcore/_exceptions.py is a core source module that is missing from the published tarball. Without it, imports of httpcore would fail or a different file would have to supply it, so this changes runtime behavior and needs investigation.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"mkdocs.yml is docs site config, not needed in the package.\"},{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"requirements.txt is a dev requirements file; omitting it does not change the installed package.\"},{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"Developer helper scripts omitted from the tarball; they are not installed or run by consumers.\"}]}",
+  "usage": {
+    "cache_read_tokens": 13384,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 13388,
+    "output_tokens": 407,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

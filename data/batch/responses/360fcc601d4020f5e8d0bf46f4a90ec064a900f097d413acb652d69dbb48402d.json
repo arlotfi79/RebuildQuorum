@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.008144,
+  "job": "msgbatch_01URkoT5UbS4XeLbiAcQUGzP",
+  "key": "360fcc601d4020f5e8d0bf46f4a90ec064a900f097d413acb652d69dbb48402d",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "25f44793bdccfd4e1c30fe325e760c32800b593c17b34ab24cc4e45e07906344",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.1-t015",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d16\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is a metadata file that setuptools generates at build time, so it appears only in the published tarball. Its contents are ordinary wrapt project metadata and README text, with no URLs, dependencies or instructions that look out of place.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 3810,
+    "cache_write_ttl": "1h",
+    "input_tokens": 3814,
+    "output_tokens": 104,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

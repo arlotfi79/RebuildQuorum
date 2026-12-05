@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.0307,
+  "job": "msgbatch_014f4oZWFjzzd6AmWxteZNKs",
+  "key": "5e73d98548f0b7e60152a423b8db3f432225ee0d51183e36ffeed48d5fead5ad",
+  "model": "claude-fable-5-2",
+  "prompt_key": "70f6abeb3c24db22f3b255f4a9fe26a6b31d004485f5bf4a62e91612268ea6d9",
+  "provider": "anthropic",
+  "release": "python_dateutil-3.0.0-w008",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d3\", \"label\": \"harmless\", \"reason\": \"PKG-INFO under egg-info is metadata that setuptools generates when building an sdist, so its absence from the git tree is expected. Its content is only project metadata and README text, with ordinary dependencies (six, tzdata) and no code, scripts, hooks or unusual URLs.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4895,
+    "output_tokens": 556,
+    "reasoning_tokens": 437
+  },
+  "wave": 1
+}

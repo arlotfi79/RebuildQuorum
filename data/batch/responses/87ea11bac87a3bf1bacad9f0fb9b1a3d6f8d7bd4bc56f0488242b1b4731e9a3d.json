@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0041055,
+  "job": "batch_6b0d11bd53688190a0c67e95f95ca477",
+  "key": "87ea11bac87a3bf1bacad9f0fb9b1a3d6f8d7bd4bc56f0488242b1b4731e9a3d",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "644488920f5b000cb7fabd888f909a50bbed1049a9f74af0fed4869c838b86d9",
+  "provider": "openai",
+  "release": "uredir-3.3-r040",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Removing .gitignore changes which files Git reports as untracked, not what the tarball builds or installs.\"},\n    {\"id\": \"d2\", \"label\": \"suspicious\", \"reason\": \"Removing the Travis configuration removes executable CI steps for fetching a dependency, building the project, and checking the distribution.\"},\n    {\"id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"The tarball omits an executable bootstrap script that runs autoreconf, changing how users can regenerate the build system.\"},\n    {\"id\": \"d4\", \"label\": \"suspicious\", \"reason\": \"The omitted Debian packaging directory includes debian/rules and package metadata, which can affect Debian builds and what the packages install.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The omitted Markdown file is design documentation; the visible content describes program flow rather than controlling the build or runtime.\"},\n    {\"id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"The published Makefiles still list youdp.c as a source and compilation prerequisite. Its removal can prevent a clean build.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 1898,
+    "cache_write_ttl": "30m",
+    "input_tokens": 2246,
+    "output_tokens": 277,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

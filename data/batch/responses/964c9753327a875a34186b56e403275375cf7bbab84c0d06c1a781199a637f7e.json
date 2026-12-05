@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00107,
+  "job": "msgbatch_01MKBreumSehD3r6YJkhG92j",
+  "key": "964c9753327a875a34186b56e403275375cf7bbab84c0d06c1a781199a637f7e",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "ea3ebc1a99d9a4f2c1a3093eeb3580c1a402104a4a7eccd22f1f26ba5c1799c1",
+  "provider": "anthropic",
+  "release": "colorama-0.4.6-r039",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "RS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d11\", \"label\": \"harmless\", \"reason\": \"Only the file mode changed (0644 -> 0755) on a demo shell script, with no content change (size_delta 0). Marking a .sh demo script executable is a normal packaging or permission difference and adds no new behavior.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 580,
+    "output_tokens": 98,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

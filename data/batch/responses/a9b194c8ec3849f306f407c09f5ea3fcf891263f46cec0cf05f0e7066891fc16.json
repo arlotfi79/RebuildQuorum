@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.03293925,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "a9b194c8ec3849f306f407c09f5ea3fcf891263f46cec0cf05f0e7066891fc16",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "edb0161c78a2cf51b10d1b1de21a5e356cf491b71a12e44a89de6b394fab3e3c",
+  "provider": "openai",
+  "release": "charset_normalizer-3.5.3-t016",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Omitting the coverage reporting configuration does not change the package build or runtime.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"MANIFEST.in explicitly excludes .github; its workflows and templates are repository tooling, not part of the source distribution build.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted Git ignore rules govern checkout housekeeping, not the installed package.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted pre-commit configuration controls contributor checks rather than package installation or runtime.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted Read the Docs configuration controls hosted documentation builds, not package builds.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted code of conduct is contributor documentation with no build or runtime role.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted contribution guide is documentation, not an input to package installation or execution.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The visible PKG-INFO headers identify the expected release and declare no installation dependency; the visible body is README and changelog text.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted script compares detection results against Chardet for compatibility testing; it is not the installed CLI.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted script evaluates charset detection coverage against Chardet, rather than building or installing the package.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted helper merges already-built macOS wheels for release publishing; no source distribution build reference to it is shown.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted script benchmarks detection performance and is not part of the installed package.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The omitted hash-pinned requirements are for the CI toolchain, not package installation.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The omission removes an OSV scanner ignore override; it does not suppress scanning or alter package behavior.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The visible egg-info metadata matches the root PKG-INFO and adds no dependency or execution directive.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists expected project files and metadata without an unexpected path or hook.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The dependency-links file is blank and supplies no alternate dependency source.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The generated console entry point maps the documented normalizer command to the package's existing CLI function.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The generated requirements file contains only an empty optional-extra section and requests no dependency installation.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The generated metadata names only the expected top-level import package.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 23389,
+    "cache_write_ttl": "30m",
+    "input_tokens": 23737,
+    "output_tokens": 671,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

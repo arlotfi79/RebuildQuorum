@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0031955,
+  "job": "batch_6b0d12f460fc8190acbb696e3f92a87f",
+  "key": "2e3d286da66c4a76081198a718909b20324039a60ddad78818bdb076854956fe",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "b6c2dd41ba223a5b2a48e553a3682cd2087f895069caf579d6b6054368288a48",
+  "provider": "openai",
+  "release": "uredir-3.3-r022",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore controls which untracked files Git reports, not what the release builds, installs, or runs.\"},\n    {\"id\":\"d2\",\"label\":\"suspicious\",\"reason\":\"The omitted Travis configuration contains executable instructions for fetching a dependency and building, installing, and testing the project in CI. Its removal changes what CI can run from this tree.\"},\n    {\"id\":\"d3\",\"label\":\"suspicious\",\"reason\":\"The omitted executable script invokes autoreconf with specific options. Its removal changes how users can regenerate the build system from the release.\"},\n    {\"id\":\"d4\",\"label\":\"suspicious\",\"reason\":\"The omitted Debian packaging directory includes debian/rules, which controls how Debian packages are built. Its removal affects the Debian package build even if the ordinary upstream build is unchanged.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The visible portion of the omitted Markdown file documents the program's design and shows no build, installation, or runtime role.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 1338,
+    "cache_write_ttl": "30m",
+    "input_tokens": 1686,
+    "output_tokens": 235,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

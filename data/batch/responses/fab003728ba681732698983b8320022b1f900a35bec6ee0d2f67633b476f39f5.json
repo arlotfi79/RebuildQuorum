@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.001572,
+  "job": "batch_6b0d175c13488190afa82e6484b0343f",
+  "key": "fab003728ba681732698983b8320022b1f900a35bec6ee0d2f67633b476f39f5",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "e1c4b9020492bc98da995adb3ef56158b46df6d311e555786dacbd7eacb2be7c",
+  "provider": "openai",
+  "release": "uredir-3.3-r040",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "RS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"difference_id\": \"d6\",\n  \"label\": \"suspicious\",\n  \"reason\": \"The published tarball omits youdp.c even though its Makefile still lists it as a source for uredir and contains rules to compile it. The omission can cause a clean build from the tarball to fail.\"\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1207,
+    "output_tokens": 73,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

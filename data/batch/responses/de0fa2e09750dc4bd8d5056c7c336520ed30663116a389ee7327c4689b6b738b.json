@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00286775,
+  "job": "batch_6b0e573f7a148190929f43c45ddf6730",
+  "key": "de0fa2e09750dc4bd8d5056c7c336520ed30663116a389ee7327c4689b6b738b",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "af3052099057a1d70d877ca7dbff78a3f1b758e9c1a6b7414a19503b3a45db3b",
+  "provider": "openai",
+  "release": "markupsafe-3.0.4-w022",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted configuration and startup script are for the development container, not the package build or installation.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted EditorConfig file only defines editor formatting preferences.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub templates and workflows are repository infrastructure and are not used when building or installing the tarball.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted Git ignore rules affect repository housekeeping, not package behavior.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted configuration defines developer pre-commit hooks, not build or installation hooks.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted Read the Docs configuration controls hosted documentation builds, not the Python package build.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The added distribution metadata contains project information and a README description, with no dependency declarations or execution hooks.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The visible code identifies bench.py as a standalone developer benchmark; omitting it does not change package code or build inputs.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The egg-info copy duplicates the top-level package metadata and adds no execution hooks or dependencies.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The generated manifest lists ordinary project sources, tests, documentation, and metadata, with no unexpected build inputs.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The dependency-links file contains only a newline and cannot redirect dependency resolution.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The generated metadata names the existing markupsafe import package without adding an entry point.\"},\n    {\"id\":\"d13\",\"label\":\"suspicious\",\"reason\":\"The tarball adds an importable Python module absent from the release commit and the generated source manifest. Even though it only defines a constant, it changes the source available to packaging or downstream imports.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 4195,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4543,
+    "output_tokens": 462,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

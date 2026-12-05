@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001058,
+  "job": "batch_6b0e42dec4fc8190a8e00561500e54c9",
+  "key": "12e395b0b4b8a92149516a073bd2e9c70d0a363a32e2005aba1b845e59cc8a60",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "8f8ce6e83da73c796b83cbed40bf826fdc461e56687cdf04f833461cab8da6e0",
+  "provider": "openai",
+  "release": "httpcore-1.0.8-t020",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d7\",\"label\":\"suspicious\",\"reason\":\"The tarball omits executable build and install helpers and the unasync.py script. The listing does not establish that these are development-only, so their removal could affect how the release is built or installed.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 753,
+    "output_tokens": 61,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.03158775,
+  "job": "batches/7q6v5wbxitm1ay1m7quhzjszkanjcj2bucqc",
+  "key": "ccc954ca031998bd6b7ee6153b259e8387607cfe074d732f28eef1a0023ec209",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "135bd6c4982d7ee8ef0f01e9adb04315b5484d24adc0619d60f8fce80443b902",
+  "provider": "gemini",
+  "release": "python_dotenv-1.2.3-t059",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"GitHub configuration and workflow files are standardly excluded from the published source distribution.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The .gitignore file is a repository-only file standardly excluded from the published tarball.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is standard package metadata generated during Python source distribution packaging.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The symlink to CHANGELOG.md was dereferenced into a regular file containing the changelog text during packaging.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The symlink to CONTRIBUTING.md was dereferenced into a regular file containing the contributing guide during packaging.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The symlink to README.md was dereferenced into a regular file containing the README text during packaging.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The symlink to LICENSE was dereferenced into a regular file containing the license text during packaging.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"egg-info/PKG-INFO is standard package metadata generated during Python source distribution packaging.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"egg-info/SOURCES.txt is a standard manifest of packaged files generated during Python sdist creation.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"egg-info/dependency_links.txt is a standard empty metadata file generated during Python sdist packaging.\"}, {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"egg-info/entry_points.txt is standard generated metadata defining the dotenv console script.\"}, {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"egg-info/requires.txt is standard generated metadata listing the optional cli dependency.\"}, {\"id\": \"d13\", \"label\": \"harmless\", \"reason\": \"egg-info/top_level.txt is standard generated metadata naming the top-level dotenv package.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 36407,
+    "output_tokens": 1142,
+    "reasoning_tokens": 650
+  },
+  "wave": 2
+}

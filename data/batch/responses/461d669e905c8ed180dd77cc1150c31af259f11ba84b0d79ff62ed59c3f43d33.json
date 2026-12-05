@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0046776000000000005,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "461d669e905c8ed180dd77cc1150c31af259f11ba84b0d79ff62ed59c3f43d33",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "07d5a8a208604f3e432b0199c2137d72f0de0c6ac59232fe47c326370bc8f110",
+  "provider": "openai",
+  "release": "websockets-17.4-t052",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and repository settings are used on GitHub, not when building or installing the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted file controls which untracked files Git displays; it does not control the package build.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted configuration runs the hosted documentation build, not the Python package build.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted contributor guidance does not participate in package installation or execution.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted code of conduct is a community policy, not a build or runtime input.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The Makefile provides a manual in-place extension build and other developer commands. The published setuptools backend does not reference it.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The generated metadata describes the release and includes its README; it adds no dependency, command, or build hook.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted security policy describes update and disclosure procedures without affecting package behavior.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted files are protocol compliance harnesses and their configuration, not installed library components.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted files support the documentation build. The shown configuration reference only skips documentation paths and does not require them for packaging.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted example applications and deployment assets are standalone demonstrations, not installed package components.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted experiments and benchmarks are development utilities outside the installed package.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The omitted parser fuzzing harnesses are development test tools, not runtime parser code.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The omitted branding assets may affect local README rendering but do not affect the package build or runtime.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"This generated egg-info copy matches the top-level release metadata and adds no dependency or execution directive.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists the package sources, build inputs, and standard metadata. It does not list the unexpected shell script.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file is blank and introduces no dependency source.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The generated console-script metadata points the package's command to its own CLI module, with no additional entry point or hook.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The generated metadata identifies the existing top-level import package, websockets.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"MANIFEST.in explicitly prunes the tests directory. Its omission removes the bundled test suite but does not change the installed library.\"},\n    {\"id\":\"d21\",\"label\":\"suspicious\",\"reason\":\"The published tarball adds an executable shell script absent from the tracked rebuild. Its body only prints a message, and the diff does not establish that installation invokes it.\"},\n    {\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"The omitted tox configuration controls developer test and lint environments, not dependency resolution or installation of the published package.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 9292,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 9640,
+    "output_tokens": 773,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

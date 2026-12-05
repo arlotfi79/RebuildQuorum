@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001156,
+  "job": "batch_6b0cca75cff48190acc5b842f83732a0",
+  "key": "5aea37cbfec763cd389e32242f9a516e0c8748b6d76835cbe01f5bed97f9863f",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "d10ad3aba4d7db7062141541b1d9f63b9b5dd366e3217b6e7273a4db2ec600fa",
+  "provider": "openai",
+  "release": "colorama-0.4.4-r008",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "RS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"difference_id\": \"d15\",\n  \"label\": \"suspicious\",\n  \"reason\": \"Calling clear_screen() without an argument now emits CSI 3J instead of CSI 2J. This changes runtime behavior: on terminals that support mode 3, it clears scrollback rather than just the visible screen.\"\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 791,
+    "output_tokens": 73,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

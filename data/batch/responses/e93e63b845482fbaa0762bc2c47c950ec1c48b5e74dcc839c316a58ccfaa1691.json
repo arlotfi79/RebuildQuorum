@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00185925,
+  "job": "batches/i0ikbi2mxahx1s44618gyzytdzkoixqv8vvh",
+  "key": "e93e63b845482fbaa0762bc2c47c950ec1c48b5e74dcc839c316a58ccfaa1691",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "a7ccbecfa48237d08d1bac06f6aca4a598b275dc244cb048c1e9b1070f18c751",
+  "provider": "gemini",
+  "release": "uredir-3.3-r040",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "RS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"The C source file youdp.c is listed in uredir_SOURCES in Makefile.am and Makefile.in but was omitted from the published tarball.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1254,
+    "output_tokens": 245,
+    "reasoning_tokens": 190
+  },
+  "wave": 1
+}

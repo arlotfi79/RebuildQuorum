@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007436,
+  "job": "msgbatch_018TFduKULai4fHoNBSFK6hZ",
+  "key": "296c6e197b03502b10895ccfd7a8547a20c5f87acdcd3a37a9173bb4873dd113",
+  "model": "claude-fable-5-2",
+  "prompt_key": "2b4defc2d0ee708bd970b54273aaeee608faf4e4692322ace07c0faa069b671c",
+  "provider": "anthropic",
+  "release": "colorama-0.4.4-r002",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d8\", \"label\": \"harmless\", \"reason\": \"bootstrap.ps1 is a developer-only virtualenv setup script tracked in git and simply left out of the sdist (ordinary MANIFEST exclusion); its absence cannot change what is built, installed or run from the published package.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1349,
+    "output_tokens": 102,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

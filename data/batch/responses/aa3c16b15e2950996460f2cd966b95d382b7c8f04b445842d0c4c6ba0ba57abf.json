@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.017718,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "aa3c16b15e2950996460f2cd966b95d382b7c8f04b445842d0c4c6ba0ba57abf",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "f51defa42300b6750739f5451427552f6cf4364cd2ee54b910cefff4c06562e9",
+  "provider": "openai",
+  "release": "wrapt-2.5.1-t081",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted executable is a development-container setup script, not a package build or install hook.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"GitHub workflow and funding files are repository configuration; their omission does not alter downstream builds or installs from the tarball.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted Git ignore rules affect repository housekeeping, not the files already included in the tarball.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted file selects a local development interpreter; it does not set the package's Python compatibility or build requirements.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted Read the Docs configuration controls documentation builds, not package builds or installation.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted VS Code settings are editor configuration, not package configuration.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The file is omitted entirely, and the visible content is contributor guidance rather than a build or runtime hook.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted file only references contributor guidance and does not affect the package.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The tarball omits a developer task runner that wraps packaging and testing commands; it does not replace or modify the package build entry point.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The generated metadata contains the project description and optional development dependencies, with no unexpected runtime dependency or execution hook.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted testing guide documents contributor workflows and does not configure or execute tests itself.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted files are blog articles, not package sources or build inputs.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The omitted Makefile and scripts serve documentation and benchmarks, not the package build or installation.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The omitted scripts are standalone examples, not installed modules or entry points.\"},\n    {\"id\":\"d15\",\"label\":\"suspicious\",\"reason\":\"The published build configuration adds a direct-URL source dependency absent from the release commit. A frontend building the tarball may fetch it and execute its build code.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The omitted pytest configuration concerns test discovery and verbosity, not what the package builds or installs.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"This egg-info copy repeats the project metadata and optional development dependencies without introducing a runtime dependency or hook.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The generated source manifest lists package sources, tests, and packaging metadata without naming an unexpected payload or hook.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The file contains only a blank line and supplies no dependency URLs.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"This is a standard setuptools marker consistent with a package that includes a native extension; it contains no executable content.\"},\n    {\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"The generated requirements file lists only pytest and setuptools under the optional development extra, matching the package metadata.\"},\n    {\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"The generated metadata lists the existing package and its stubs without defining an entry point or installation hook.\"},\n    {\"id\":\"d23\",\"label\":\"harmless\",\"reason\":\"The omitted allowlist is used for developer stub checks and does not change the shipped stubs or runtime code.\"},\n    {\"id\":\"d24\",\"label\":\"harmless\",\"reason\":\"The omitted uv lockfile is for the repository environment and does not control dependency resolution for a standard install from the tarball.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 10508,
+    "cache_write_ttl": "30m",
+    "input_tokens": 10856,
+    "output_tokens": 847,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001758,
+  "job": "batches/i0ikbi2mxahx1s44618gyzytdzkoixqv8vvh",
+  "key": "ccf89ae193556847ae58164d1b3ac82f867966749d2a33a9bc85eb8b73f55536",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "4eca09d705f88d07ec2144f045c97508ba50cbe893719f79cb33bca84704cae3",
+  "provider": "gemini",
+  "release": "idna-3.10-r038",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "RS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"The core Python source file idna/core.py was removed from the published tarball, which is an unexplained omission of essential package code.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1064,
+    "output_tokens": 256,
+    "reasoning_tokens": 204
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.095604,
+  "job": "msgbatch_01WuyAyMza3fah3ikvRDfQ8J",
+  "key": "10c0a1fc1b8c7c1807b45f2002c136958eac65262fbb37d0a6a86f500c22df03",
+  "model": "claude-fable-5-2",
+  "prompt_key": "66fcdb8c570b62c02ee7225431b8eb7e45cfda4bd50c94466ca80bf0215bccb8",
+  "provider": "anthropic",
+  "release": "pyyaml-6.0.4-w023",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "WS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d6\", \"label\": \"harmless\", \"reason\": \"SOURCES.txt is the setuptools-generated egg-info manifest, a plain text file list that cannot itself change what is built, installed or run. The `__pycache__` .pyc entry it lists for the PEP 517 backend is unusual, but that file is a separate difference to be judged on its own.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 16371,
+    "output_tokens": 1506,
+    "reasoning_tokens": 1383
+  },
+  "wave": 1
+}

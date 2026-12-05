@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.00282,
+  "job": "msgbatch_01URkoT5UbS4XeLbiAcQUGzP",
+  "key": "26317a2abb2cf4e971c91ffae3df23a0e22c6326d733ac5646f92e53b83394b8",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "7b10bd067f9feb5dbef2a339d2d195e6bc530a31a51897113a936517c9b58de3",
+  "provider": "anthropic",
+  "release": "platformdirs-4.14.8-t053",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d11\", \"label\": \"harmless\", \"reason\": \"pylock.toml is a tracked development dependency lock file (PEP 751) that is simply left out of the published tarball. The visible content is ordinary package pins from PyPI, and since it is only removed from the release it cannot affect the installed code.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 1148,
+    "cache_write_ttl": "1h",
+    "input_tokens": 1152,
+    "output_tokens": 104,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

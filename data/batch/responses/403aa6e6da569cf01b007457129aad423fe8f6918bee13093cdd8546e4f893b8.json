@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001377,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "403aa6e6da569cf01b007457129aad423fe8f6918bee13093cdd8546e4f893b8",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "796bf9df9722b36312dec748a20f5704266a9537404d8d77d08e90f79089636a",
+  "provider": "gemini",
+  "release": "python_dotenv-1.2.3-t078",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d4\", \"label\": \"suspicious\", \"reason\": \"The published file contains an unexplained functional code change in parse_variables that alters the initial cursor value from 0 to 1.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 786,
+    "output_tokens": 210,
+    "reasoning_tokens": 164
+  },
+  "wave": 1
+}

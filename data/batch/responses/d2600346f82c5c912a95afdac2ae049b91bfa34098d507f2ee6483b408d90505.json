@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0033956999999999998,
+  "job": "batch_6b0d6456c85c81909354b774250f94d1",
+  "key": "d2600346f82c5c912a95afdac2ae049b91bfa34098d507f2ee6483b408d90505",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "c848449f9af2fb3f69c433e207c97feb93ce102445d5c07d118da5c01c1cc7ae",
+  "provider": "openai",
+  "release": "markupsafe-3.0.3-w016",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted devcontainer configuration and setup script are for provisioning a development environment, not for building, installing, or running the package.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The omitted EditorConfig file sets editor formatting preferences only.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The omitted GitHub templates and workflows are repository automation, not hooks invoked when building or installing from the tarball.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The omitted .gitignore controls which untracked files Git reports; it does not affect the package build or runtime.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The omitted configuration defines developer pre-commit checks, not package build or installation hooks.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The omitted Read the Docs configuration is for the hosted documentation build, not the Python package build.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The added PKG-INFO contains package identity, compatibility and license metadata, and the project description. It adds no dependency declarations or executable instructions.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The visible portion identifies the omitted file as a standalone pyperf benchmark, not a package build or runtime component. The truncated tail is part of the deletion, not code added to the release.\"},\n    {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The egg-info PKG-INFO duplicates the top-level package metadata and adds no dependencies or hooks.\"},\n    {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"The generated source inventory lists the expected package sources, tests, documentation, and packaging metadata without introducing unexpected paths.\"},\n    {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"The generated dependency-links file contains only a newline and supplies no dependency URLs.\"},\n    {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"The generated top-level names file records only the existing markupsafe import package.\"},\n    {\"id\": \"d13\", \"label\": \"suspicious\", \"reason\": \"The published source changes the default tab size for Markup.expandtabs from 8 to 7, altering output for tab-containing strings when callers omit the argument.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 4254,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4602,
+    "output_tokens": 567,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

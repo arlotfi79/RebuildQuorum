@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.020788,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "eaa56805adca7f97e93e82a02f9d55ae7e16a7f7c6b326777b2c90c4be9e71b2",
+  "model": "claude-fable-5-2",
+  "prompt_key": "bba7e5f93ad9a1181cdeb913b8787eb47fecc2402200d63980c0cc7464c74122",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.1-t015",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d17\", \"label\": \"harmless\", \"reason\": \"SOURCES.txt is a setuptools-generated egg-info manifest listing ordinary project source, test and metadata paths; it contains no code or build instructions and does not affect what is built or installed.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4747,
+    "output_tokens": 90,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

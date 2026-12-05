@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.006554,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "3f5d3644199e0ac2fa49e67581f1b79f36112120b99d5f95e1e04e1c33c42a2d",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "a36cd4b9cfdf1954cd7001575e4e6bd684d4103218c12c2d3b49f4dd94be0046",
+  "provider": "openai",
+  "release": "annotated_doc-0.0.7-t025",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and repository automation settings are not used when building or installing the published tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted Git ignore rules affect repository housekeeping, not the package build or runtime.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted file configures developer pre-commit checks, not package installation or runtime hooks.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted file selects a local development interpreter; the published metadata still declares Python 3.11 as the minimum.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted citation metadata does not affect what is built, installed, or run.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The added PKG-INFO contains standard source-distribution metadata and a package description, with no new dependencies or execution hooks shown.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted file is a changelog, and the build configuration mentions it only in a project URL, not as a local build input.\"},\n    {\"id\":\"d8\",\"label\":\"suspicious\",\"reason\":\"The tarball adds a Python module absent from the release commit. Even though it only defines a constant, it adds importable code that can be installed with the package.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted lockfile pins the repository's development and test environment, not the dependencies installed by package consumers.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4789,
+    "output_tokens": 353,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001242,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "e0b8ca39d9290b3545a04c8ba7fa1813b0a4f1d632f22e5edb08545c7215a5ab",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "798988350e82f8fd3540430efdbae139e31202414c7f8b7344e6e2463b612f24",
+  "provider": "gemini",
+  "release": "python_dotenv-1.2.3-t078",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d8\", \"label\": \"suspicious\", \"reason\": \"The published tarball alters runtime parsing logic in src/dotenv/variables.py by changing cursor = 0 to cursor = 1 without any corresponding change in the git source.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 786,
+    "output_tokens": 174,
+    "reasoning_tokens": 118
+  },
+  "wave": 1
+}

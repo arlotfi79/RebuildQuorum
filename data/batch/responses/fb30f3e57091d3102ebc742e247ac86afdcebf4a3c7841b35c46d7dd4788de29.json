@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.017297,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "fb30f3e57091d3102ebc742e247ac86afdcebf4a3c7841b35c46d7dd4788de29",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "6f3f93f41d984a4cfd49feb0bef9fc1d6f4ab9d80eed38d5970fc6f28399019f",
+  "provider": "openai",
+  "release": "charset_normalizer-3.5.2-t014",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls coverage collection and reporting, not package build or runtime behavior.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The manifest explicitly excludes the GitHub workflows and repository configuration from the source distribution.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"Omitting Git ignore rules does not change what the source distribution builds or installs.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted configuration defines developer pre-commit hooks, not package build or installation hooks.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted Read the Docs configuration controls hosted documentation builds, not package installation.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted code of conduct is contributor documentation.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted contribution guide is developer documentation, not build or runtime code.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"This is standard source distribution metadata with no runtime dependency declarations, and the tools verified the description against tracked files.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted scripts are development helpers; the only build-file match for bin is the unrelated /usr/bin/env shebang.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted dependency lockfile is for CI, not for building or installing the package.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"Omitting this scanner configuration removes an ignore override but does not change the package build or runtime.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"This is the standard egg-info copy of package metadata. Its visible headers match the root PKG-INFO, and the visible body is project documentation.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists the packaged project files and egg-info records without introducing an unexpected source or build input.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file is blank and adds no dependency source.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The generated console-script declaration records the documented normalizer command and points to the package's existing CLI.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The generated requirements file declares an empty optional extra and adds no dependency to install.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The generated metadata identifies the existing top-level package without changing what is imported.\"},\n    {\"id\":\"d18\",\"label\":\"suspicious\",\"reason\":\"The published runtime source changes steps from 1 to 2, enabling the following multi-step condition and potentially changing chunk sizing and detection results.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 14222,
+    "output_tokens": 615,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

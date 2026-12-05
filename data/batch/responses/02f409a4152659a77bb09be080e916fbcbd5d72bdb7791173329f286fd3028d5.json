@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001088,
+  "job": "batch_6b0e4ef49884819092de13c3d14718ad",
+  "key": "02f409a4152659a77bb09be080e916fbcbd5d72bdb7791173329f286fd3028d5",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "76c976f420182cba7eb8c590efde550edfb71eb0f8d691def41ee18fe90bfdbd",
+  "provider": "openai",
+  "release": "websockets-17.3-t004",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d17\",\"label\":\"suspicious\",\"reason\":\"The added metadata declares a `websockets` console script that packaging tools can install to call `websockets.cli:main`. This can affect what is installed and what runs, so it is not inert generated metadata.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 763,
+    "output_tokens": 65,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

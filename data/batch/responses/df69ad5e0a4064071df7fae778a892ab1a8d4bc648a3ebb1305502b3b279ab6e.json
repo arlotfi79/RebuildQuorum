@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0310955,
+  "job": "batch_6b0d6456c85c81909354b774250f94d1",
+  "key": "df69ad5e0a4064071df7fae778a892ab1a8d4bc648a3ebb1305502b3b279ab6e",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "761aa7ca15c4356f373e6e1ea78c10537b6d1a878b74d2711c0ebf75e0ecd28e",
+  "provider": "openai",
+  "release": "python_dateutil-3.0.0-w008",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"suspicious\", \"reason\": \"The line count and size increase are consistent with CRLF conversion, but the diff is truncated before the published lines, so a line-ending-only change cannot be verified.\"},\n    {\"id\": \"d2\", \"label\": \"suspicious\", \"reason\": \"The generated metadata declares Python compatibility and dependencies on six and tzdata, which installers can use for package selection and dependency resolution.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The Windows documentation build script changes from LF to CRLF without changing its commands.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The generated module only assigns version constants matching release 3.0.0.\"},\n    {\"id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"The egg-info metadata declares Python compatibility and dependencies, so it can affect installation even though it matches the top-level PKG-INFO.\"},\n    {\"id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"Setuptools can reuse SOURCES.txt as a cached manifest, so its entries can affect which files are included in a subsequent source distribution.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The dependency-links file contains only a blank line and adds no dependency source.\"},\n    {\"id\": \"d8\", \"label\": \"suspicious\", \"reason\": \"The requirements file declares six>=1.6 and tzdata, which packaging tools can use to determine what dependencies to install.\"},\n    {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The file only records the existing top-level import name, dateutil; it does not add a package or hook.\"},\n    {\"id\": \"d10\", \"label\": \"suspicious\", \"reason\": \"The marker's presence can tell legacy setuptools tooling that the package may be installed and run as a zipped egg, even though the file itself is blank.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 22630,
+    "cache_write_ttl": "30m",
+    "input_tokens": 22978,
+    "output_tokens": 492,
+    "reasoning_tokens": 32
+  },
+  "wave": 2
+}

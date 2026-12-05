@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001101,
+  "job": "batch_6b0e42dec4fc8190a8e00561500e54c9",
+  "key": "c7b8eea5493fde3f69c8844b50f1c9b4c3438cf938b5a10121c5fe3002c8f116",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "11ceb37d20e09a22d39cf27e408f28a46e4d1ebbce8c73eb639a9151a8c60799",
+  "provider": "openai",
+  "release": "anyio-4.15.1-t080",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"difference_id\": \"d5\",\n  \"label\": \"suspicious\",\n  \"reason\": \"The added pytest11 entry point can cause pytest to automatically import and run anyio.pytest_plugin if the entry point is installed. That makes it a runtime hook, not merely generated metadata noise.\"\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 761,
+    "output_tokens": 68,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

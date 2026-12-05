@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00209025,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "dc67ea022da1ac328696f09eb84caced1d83227bf5bfb481ccf76be1b1fec1e2",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "d8b88de2ff4b98f04dc03ece90f7785c33dc82d3c2f3bf211ea95bf5db738580",
+  "provider": "gemini",
+  "release": "iniconfig-2.3.1-t086",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d5\", \"label\": \"harmless\", \"reason\": \"This is a standard setuptools-scm metadata file generated during packaging that only lists the tracked files in the repository.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 942,
+    "output_tokens": 369,
+    "reasoning_tokens": 326
+  },
+  "wave": 1
+}

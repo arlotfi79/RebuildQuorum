@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007584,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "4ceea31b9cbae3d05b86e40f2713355807d8eb11bff7a93331895202d81a80c4",
+  "model": "claude-fable-5-2",
+  "prompt_key": "aeae161f9a0cd62c7bf259bf083b1dc42d8ad524d4455d3eb4bdd81f9eb166a7",
+  "provider": "anthropic",
+  "release": "jmespath-1.0.1-t071",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d21\", \"label\": \"harmless\", \"reason\": \"A tracked unit-test file is simply omitted from the published tarball, which is an ordinary packaging exclusion; its absence adds no code and cannot change what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1471,
+    "output_tokens": 85,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

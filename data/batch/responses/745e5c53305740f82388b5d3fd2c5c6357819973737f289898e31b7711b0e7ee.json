@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.012736,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "745e5c53305740f82388b5d3fd2c5c6357819973737f289898e31b7711b0e7ee",
+  "model": "claude-fable-5-2",
+  "prompt_key": "18ac092da831e950592be3dfddc1c734f9454b00b87cf1c1d89da2541e02e2a6",
+  "provider": "anthropic",
+  "release": "platformdirs-4.14.8-t053",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d9\", \"label\": \"suspicious\", \"reason\": \"README.md is missing from the published tarball although the published pyproject.toml still names it as an input fragment for the readme metadata hook, so its absence can break or alter builds from the tarball. An ordinary packaging step would keep this file, so the omission is unexplained.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1744,
+    "output_tokens": 288,
+    "reasoning_tokens": 177
+  },
+  "wave": 1
+}

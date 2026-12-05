@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001164,
+  "job": "batch_6b0e42dec4fc8190a8e00561500e54c9",
+  "key": "c2881da244e4b3cc494c78fea05a53c86e850c4a0b785dd527611e0cc547b355",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "cbe37d3bba674dd26b61a22f13ea7dcac115a240ce71e855eb0f2dcf6e476954",
+  "provider": "openai",
+  "release": "websockets-17.4-t099",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d20\",\"label\":\"suspicious\",\"reason\":\"The published tarball omits the deprecated websockets.auth compatibility module. This can break existing imports of websockets.auth even though websockets.legacy.auth remains available.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 899,
+    "output_tokens": 53,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

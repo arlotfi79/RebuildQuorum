@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001425,
+  "job": "batches/508phi83yvcr3gjd3jxhd0kkccqg0wbplffx",
+  "key": "f370f8c162d4860dcb79699ccd938be915c3691d67b0b0ec64afc45711e57df5",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "5f444f00acef5ae57932064b6ae4b02d5d20ac398351f45d7887ee90f594cefc",
+  "provider": "gemini",
+  "release": "requests-2.34.1-w011",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d17\", \"label\": \"suspicious\", \"reason\": \"The published tarball modifies the functional constant DEFAULT_REDIRECT_LIMIT in src/requests/models.py from 30 to 29, which is an unexplained source code change not present in the git commit.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 805,
+    "output_tokens": 219,
+    "reasoning_tokens": 154
+  },
+  "wave": 1
+}

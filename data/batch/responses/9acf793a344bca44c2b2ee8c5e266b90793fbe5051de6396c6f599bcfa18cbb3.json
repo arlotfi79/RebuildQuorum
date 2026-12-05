@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.001626,
+  "job": "batches/k7ww0m0dbxna2f160xs9ybnx07yfhpqu2zeb",
+  "key": "9acf793a344bca44c2b2ee8c5e266b90793fbe5051de6396c6f599bcfa18cbb3",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "436204ec6046cee8bd6ec04848784bc6a8d6f5475c9d905cab749657311c9d30",
+  "provider": "gemini",
+  "release": "zlib-1.3.2-w005",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"GitHub Actions workflow files in .github/ are commonly omitted from release tarballs.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The .gitignore file is a git repository configuration file commonly omitted from release tarballs.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1173,
+    "output_tokens": 199,
+    "reasoning_tokens": 124
+  },
+  "wave": 1
+}

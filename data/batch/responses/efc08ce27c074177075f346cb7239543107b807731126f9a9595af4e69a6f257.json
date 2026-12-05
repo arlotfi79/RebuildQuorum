@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.00734325,
+  "job": "batches/k8rywrzh4vs9jvb06y7kut4t0lhgnyzl7lio",
+  "key": "efc08ce27c074177075f346cb7239543107b807731126f9a9595af4e69a6f257",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "264328f066f46078df946c47f374c717ac2228ec8e0dd412f18051656dc494e1",
+  "provider": "gemini",
+  "release": "pluggy-1.7.0-w017",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "WS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Standard PKG-INFO metadata file generated during Python packaging.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Standard egg-info PKG-INFO metadata file generated during Python packaging.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Standard egg-info SOURCES.txt file list generated during Python packaging.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Standard empty egg-info dependency_links.txt file generated during Python packaging.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Standard setuptools-scm generated file list in egg-info.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"Standard setuptools-scm generated version metadata in egg-info.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"Standard egg-info top_level.txt file generated during Python packaging.\"}, {\"id\": \"d8\", \"label\": \"suspicious\", \"reason\": \"An added executable shell script (tools/post-install.sh) not present in the git source.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 6961,
+    "output_tokens": 566,
+    "reasoning_tokens": 299
+  },
+  "wave": 2
+}

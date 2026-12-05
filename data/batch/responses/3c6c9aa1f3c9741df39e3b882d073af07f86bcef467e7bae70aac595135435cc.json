@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.0014625,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "3c6c9aa1f3c9741df39e3b882d073af07f86bcef467e7bae70aac595135435cc",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "9bb99eabe845930adb0fe972a7e8a1a602425adf3495615afb7f73ad28640f10",
+  "provider": "gemini",
+  "release": "platformdirs-4.14.9-t092",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d12\", \"label\": \"suspicious\", \"reason\": \"A tracked Python source module (src/platformdirs/_android.py) is missing from the published tarball without explanation.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1005,
+    "output_tokens": 189,
+    "reasoning_tokens": 143
+  },
+  "wave": 1
+}

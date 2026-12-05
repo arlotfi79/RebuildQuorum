@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.0006542000000000001,
+  "job": "batch_6b0e5a7ea9e48190bac1fc51fb532d4b",
+  "key": "ad3676f2d26d4370237fbf1a4f2b6cb1c04dca05645ad55b4974aeddd853c901",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "11c5d51cd555af13f59da80b2a48a4b60f5fe6fa17df398c978c410a7aa07441",
+  "provider": "openai",
+  "release": "python_dateutil-3.0.0-w001",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "WE2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d5\",\"label\":\"harmless\",\"reason\":\"This is a standard setuptools source-distribution manifest listing package files, tests, documentation, and metadata. Its addition is expected in the published tarball and shows no unexpected entries or executable instructions.\"}",
+  "usage": {
+    "cache_read_tokens": 1284,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1589,
+    "output_tokens": 57,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

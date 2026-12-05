@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0010312000000000001,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "deb719ab00c0fc5a576101052d9a64f59fd006ec7e53f6499c6f319fa4b808ef",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "e899868d8ad209b58387c655bf42d5eeb5a54411016cd4be6b25948616d05f64",
+  "provider": "openai",
+  "release": "typing_inspection-0.4.5-t087",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\n      \"id\": \"d1\",\n      \"label\": \"harmless\",\n      \"reason\": \"The added PKG-INFO contains standard source distribution metadata and the package description, with no visible build hooks or executable code.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"label\": \"suspicious\",\n      \"reason\": \"The published tarball omits a tracked Python module that provides runtime typing utilities. Unless the build recreates it, imports that rely on it may fail.\"\n    }\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 1464,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1812,
+    "output_tokens": 122,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

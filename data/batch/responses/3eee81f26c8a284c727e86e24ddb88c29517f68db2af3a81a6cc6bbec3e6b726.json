@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.008292,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "3eee81f26c8a284c727e86e24ddb88c29517f68db2af3a81a6cc6bbec3e6b726",
+  "model": "claude-fable-5-2",
+  "prompt_key": "a17304a83de19053d4b2089cd0266db2d24aa36dd0d26133f2e17e3cf4f5ddf7",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.2-t103",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d22\", \"label\": \"suspicious\", \"reason\": \"A tracked runtime source module that selects between the C and Python wrapper implementations is missing from the published tarball; this changes what is installed and run and no ordinary packaging step explains omitting it.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1628,
+    "output_tokens": 89,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

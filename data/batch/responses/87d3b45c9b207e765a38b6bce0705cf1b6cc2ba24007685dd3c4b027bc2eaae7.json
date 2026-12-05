@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.008583,
+  "job": "batch_6b0e4a1ff4648190ab287ef0099042f5",
+  "key": "87d3b45c9b207e765a38b6bce0705cf1b6cc2ba24007685dd3c4b027bc2eaae7",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "b023ce967d881c18e6ba7240101891c932a9874da94d5fead7866fa5d42f0f6f",
+  "provider": "openai",
+  "release": "pyjwt-2.15.0-t032",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted GitHub workflows and repository administration files are not used when building or installing the source tarball.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Removing Git ignore rules does not affect how the tarball is built or installed.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The generated distribution metadata records the package description and the same conditional dependencies and extras listed in requires.txt.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"This egg-info file duplicates the top-level PKG-INFO without introducing different metadata or dependencies.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The generated source inventory lists the expected package modules, documentation, tests, and packaging files without introducing a new build input.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The dependency-links file is blank and provides no alternate package locations.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"This is a standard setuptools marker for legacy egg handling and does not change the build or installation of this source tarball via wheels.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The generated requirements repeat the conditional typing_extensions dependency and optional cryptography dependency recorded in PKG-INFO.\"},\n    {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The generated metadata names the existing jwt import package without adding any module or entry point.\"},\n    {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"MANIFEST.in explicitly excludes this coverage-reporting configuration, which is not needed to build or install the package.\"},\n    {\"id\": \"d11\", \"label\": \"suspicious\", \"reason\": \"The published build configuration adds an unexplained external archive URL labeled as a build helper. TOML ignores the comment, so standard build tooling will not fetch it, but someone following the implied guidance could introduce an unverified build input.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4664,
+    "cache_write_ttl": "30m",
+    "input_tokens": 5012,
+    "output_tokens": 481,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

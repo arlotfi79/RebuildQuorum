@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.009788350000000001,
+  "job": "msgbatch_01DqTSGQgU7Msxj4XFYAt1uo",
+  "key": "cc200a1df442709758ebe2b377eb2b28a2eb9a937eb95896e2bd18d276987c3d",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "d9ced2bb5cd2d01e67acfa1c7550ddca08f3a12c15a952013046b06e543e9ed0",
+  "provider": "anthropic",
+  "release": "rich-15.0.0-t097",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "TS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Coverage config left out of the tarball; it does not affect the installed package.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"FAQ templates for the docs; not part of the installed code.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"GitHub CI and issue templates, normally excluded from the tarball.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\".gitignore is not used at build or install time.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"pre-commit config is a development tool only.\"},{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"Read the Docs config is for docs hosting only.\"},{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"Contribution policy document, no runtime effect.\"},{\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"Changelog is documentation; leaving it out changes nothing built.\"},{\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"Code of conduct document.\"},{\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"Contributing guide document.\"},{\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"Contributors list document.\"},{\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"FAQ document.\"},{\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"Makefile holds dev shortcuts; the published build files never mention it and the backend is poetry.\"},{\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is standard generated metadata, and its fields match the project's expected metadata.\"},{\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"Translated README, documentation only.\"},{\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"Translated README, documentation only.\"},{\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"Translated README, documentation only.\"},{\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"Translated README, documentation only.\"},{\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"Translated README, documentation only.\"},{\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"Translated README, documentation only.\"},{\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"Translated README, documentation only.\"},{\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"Translated README, documentation only.\"},{\"id\":\"d23\",\"label\":\"harmless\",\"reason\":\"Translated README, documentation only.\"},{\"id\":\"d24\",\"label\":\"harmless\",\"reason\":\"Translated README, documentation only.\"},{\"id\":\"d25\",\"label\":\"harmless\",\"reason\":\"Translated README, documentation only.\"},{\"id\":\"d26\",\"label\":\"harmless\",\"reason\":\"Translated README, documentation only.\"},{\"id\":\"d27\",\"label\":\"harmless\",\"reason\":\"Translated README, documentation only.\"},{\"id\":\"d28\",\"label\":\"harmless\",\"reason\":\"Translated README, documentation only.\"},{\"id\":\"d29\",\"label\":\"harmless\",\"reason\":\"Translated README, documentation only.\"},{\"id\":\"d30\",\"label\":\"harmless\",\"reason\":\"Translated README, documentation only.\"},{\"id\":\"d31\",\"label\":\"harmless\",\"reason\":\"Translated README, documentation only.\"},{\"id\":\"d32\",\"label\":\"harmless\",\"reason\":\"Security policy document.\"},{\"id\":\"d33\",\"label\":\"harmless\",\"reason\":\"Logo assets, not code.\"},{\"id\":\"d34\",\"label\":\"harmless\",\"reason\":\"Benchmark tool config, not used in the build.\"},{\"id\":\"d35\",\"label\":\"harmless\",\"reason\":\"Benchmark tag list.\"},{\"id\":\"d36\",\"label\":\"harmless\",\"reason\":\"Benchmarks and stored results, not shipped code.\"},{\"id\":\"d37\",\"label\":\"harmless\",\"reason\":\"Sphinx documentation sources.\"},{\"id\":\"d38\",\"label\":\"harmless\",\"reason\":\"Example scripts, not part of the package.\"},{\"id\":\"d39\",\"label\":\"harmless\",\"reason\":\"FAQ generator config.\"},{\"id\":\"d40\",\"label\":\"harmless\",\"reason\":\"Image assets for docs.\"},{\"id\":\"d41\",\"label\":\"harmless\",\"reason\":\"Sphinx Windows build script for the docs.\"},{\"id\":\"d42\",\"label\":\"harmless\",\"reason\":\"Dev lock file; the published build does not use it for installation.\"},{\"id\":\"d43\",\"label\":\"harmless\",\"reason\":\"FAQ question sources.\"},{\"id\":\"d44\",\"label\":\"harmless\",\"reason\":\"Debug-only timer module, which the coverage config already omitted; nothing in the package imports it.\"},{\"id\":\"d45\",\"label\":\"harmless\",\"reason\":\"Shim setup.py that only calls setuptools.setup(name='rich'); the real build uses poetry and nothing mentions it.\"},{\"id\":\"d46\",\"label\":\"harmless\",\"reason\":\"Test suite left out of the tarball; pyproject only names it in the pytest testpaths setting.\"},{\"id\":\"d47\",\"label\":\"harmless\",\"reason\":\"Developer tools and profiling scripts.\"},{\"id\":\"d48\",\"label\":\"harmless\",\"reason\":\"tox config for development testing.\"}]}",
+  "usage": {
+    "cache_read_tokens": 32287,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 32291,
+    "output_tokens": 1634,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

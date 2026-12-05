@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007008,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "71e107efae10133a9ac109e678bf41b83aeb9a762aeb826e613a148fd05b61e7",
+  "model": "claude-fable-5-2",
+  "prompt_key": "086de303d18bc60c3a4066be3156f063fc48836c995e2a8945e40f9e50e4ffc5",
+  "provider": "anthropic",
+  "release": "httpcore-1.0.9-t017",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The scripts/ directory holds developer and CI helper scripts (test, lint, publish, unasync) that are tracked in git but ordinarily excluded from the Python sdist; its omission adds nothing and does not alter what the package builds, installs or runs.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1207,
+    "output_tokens": 109,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

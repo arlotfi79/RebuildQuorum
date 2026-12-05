@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00165375,
+  "job": "batches/16e9l0jeqywepm2cwda5wprujpt99amdq24r",
+  "key": "a8c68d944814e55e51b4b2f70d619634d08b1f14a052720c2a0d199c2c24de4c",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "38c0ef66127c1999cea2f4e0ca087564f08ec4938d2f01fab6fd04512ea80b56",
+  "provider": "gemini",
+  "release": "pyyaml-6.0.4-w023",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "WS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d9\", \"label\": \"suspicious\", \"reason\": \"An added binary .pyc bytecode file in the tarball cannot be verified from the source diff and should not be shipped in a source release.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 710,
+    "output_tokens": 299,
+    "reasoning_tokens": 248
+  },
+  "wave": 1
+}

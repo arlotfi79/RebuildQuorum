@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.0059838,
+  "job": "msgbatch_01DqTSGQgU7Msxj4XFYAt1uo",
+  "key": "707c291c91603f33066d049c9f596b5b725e0f3d27b5f0b9e8e4e71ce4f72579",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "36cce18bf698d2391f83d411adec945dc2ef53192ef370ca598f65e4f8e418fb",
+  "provider": "anthropic",
+  "release": "charset_normalizer-3.5.3-t073",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Coverage config left out of sdist; dev-only.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\".github CI/meta files excluded via MANIFEST.in recursive-exclude; not part of the build.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\".gitignore not needed in sdist.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"pre-commit config is dev tooling.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"ReadTheDocs config is not used in the build.\"},{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"Code of conduct document omitted.\"},{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"Contributing doc omitted.\"},{\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is generated metadata and matches the project's README, changelog and version.\"},{\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"Dev benchmark script omitted from sdist.\"},{\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"Dev coverage script omitted.\"},{\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"CI wheel merge helper omitted.\"},{\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"Performance benchmark script omitted.\"},{\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"CI requirements lock file omitted; not used at install.\"},{\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"Vulnerability scanner config omitted.\"},{\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"Generated egg-info PKG-INFO, same metadata as top-level PKG-INFO.\"},{\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"Generated SOURCES.txt listing; lists no unexpected files besides the new _release_compat, which it does not list.\"},{\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"Standard generated egg-info file.\"},{\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"Generated entry points matches the normalizer CLI.\"},{\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"Generated requires.txt with only the extra header.\"},{\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"Generated top_level.txt.\"},{\"id\":\"d21\",\"label\":\"suspicious\",\"reason\":\"New Python module inside the package that is not in git and is shipped only in the tarball; it is imported-code, so it could change runtime behavior and needs verification.\"}]}",
+  "usage": {
+    "cache_read_tokens": 37196,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 37200,
+    "output_tokens": 824,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

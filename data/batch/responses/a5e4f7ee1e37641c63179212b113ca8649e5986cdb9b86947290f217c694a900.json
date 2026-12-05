@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.00746,
+  "job": "batch_6b0e4a1ff4648190ab287ef0099042f5",
+  "key": "a5e4f7ee1e37641c63179212b113ca8649e5986cdb9b86947290f217c694a900",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "4642dc77cdac1cde03e3616ef6077713cdd348859c15fcafcbdad4cb2d151f2e",
+  "provider": "openai",
+  "release": "annotated_doc-0.0.7-t077",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub configuration and workflows run in the repository, not when consumers build or install the source distribution.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore controls Git tracking of local artifacts, not package build or runtime behavior.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted configuration defines contributor pre-commit checks, not package build or installation hooks.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted .python-version is a local interpreter hint; the package still declares Python >=3.11.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted citation file contains attribution metadata, not executable content or build inputs.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"PKG-INFO records the expected release version, Python requirement, and project description without introducing any dependency declarations.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The source distribution records the resolved version as 0.0.7 while preserving the backend and dependency declarations. The remaining edits reformat equivalent TOML values or remove comments.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted release notes are documentation, and the remaining changelog reference is a remote URL rather than a local build input.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The build configuration excludes uv.lock from the distribution. Its omission removes the locked contributor environment without changing the package's build-system requirements or runtime dependencies.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 5690,
+    "output_tokens": 354,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

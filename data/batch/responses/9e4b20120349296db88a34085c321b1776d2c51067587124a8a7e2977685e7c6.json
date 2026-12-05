@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001824,
+  "job": "batch_6b0e4ef49884819092de13c3d14718ad",
+  "key": "9e4b20120349296db88a34085c321b1776d2c51067587124a8a7e2977685e7c6",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "0dea7d47f1b760f1a251b5e42217ff7889a04c6641f99cf9472d669708170a69",
+  "provider": "openai",
+  "release": "pyjwt-2.15.0-t079",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"difference_id\": \"d5\",\n  \"label\": \"harmless\",\n  \"reason\": \"This is a standard setuptools source manifest listing package files, documentation, test fixtures, and generated metadata. It contains no unexpected paths, build instructions, or executable content.\"\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1519,
+    "output_tokens": 61,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

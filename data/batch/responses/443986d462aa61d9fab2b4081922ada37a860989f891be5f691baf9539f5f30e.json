@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00201875,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "443986d462aa61d9fab2b4081922ada37a860989f891be5f691baf9539f5f30e",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "64774ff6178c555d59c35f6d824c0d99b03c1de800805591823c23b2047f92d9",
+  "provider": "openai",
+  "release": "httpx-0.29.0-t082",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub templates, settings, and workflows are repository automation files, not files used by the source distribution to build or install HTTPX.\"},\n    {\"id\":\"d2\",\"label\":\"suspicious\",\"reason\":\"The added metadata declares dependency constraints, extras, and a Python version floor that package tooling can use for installation. The Python floor also differs from the one stated in the included description.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted files are documentation and website assets. The build configuration reference is an image URL rewrite pattern, not a requirement to read or package those images.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The visible settings configure the MkDocs website, which is also omitted from the tarball. The removal is truncated, but nothing shown connects this configuration to building or installing HTTPX.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"This file bootstraps a development environment with an editable install and pinned tooling. Its omission does not change the package's declared installation requirements.\"},\n    {\"id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"The omitted directory contains executable build, install, and version-sync helpers. The listing does not establish whether the source distribution's build depends on them.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 3915,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4263,
+    "output_tokens": 295,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.015528,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "51bdea8c2dc71ad464a53ea96138e1be0f35eb9c03052a22fc4f13c37eda57fd",
+  "model": "claude-fable-5-2",
+  "prompt_key": "3cda36760e28d7b4ef2cc4f746b2b3a4bf7cb4d790f5a60d856c7503bb7662da",
+  "provider": "anthropic",
+  "release": "sniffio-1.3.1-t057",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Only the permission bits changed on a Windows Sphinx batch file under docs/, with identical content and no build file referencing it. The Unix mode on a .bat file that nothing invokes cannot change what is built, installed or run, and is typical of packing on a filesystem without Unix permissions.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1192,
+    "output_tokens": 538,
+    "reasoning_tokens": 418
+  },
+  "wave": 1
+}

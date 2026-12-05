@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.01079175,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "9ab7ddbb7afe87dd3d577b4219d96176bde0a23495ca3b54957c1efdbba3f7d6",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "21c79abc06427f2d394b6a83060d0a47c14ec6e5135e8c9946abf2e9ffce56f1",
+  "provider": "openai",
+  "release": "anyio-4.15.1-t044",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The root PKG-INFO contains standard release metadata and README text; its dependency declarations match the generated requirements file.\"},\n    {\"id\":\"d2\",\"label\":\"suspicious\",\"reason\":\"The published build configuration introduces an unexplained external tarball URL labeled as a build helper. TOML ignores the comment, so the URL is not fetched by the declared backend, but the reference warrants investigation.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"This egg-info copy duplicates the root PKG-INFO without adding distinct metadata or behavior.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The generated source manifest inventories project files and packaging metadata without introducing a new payload or hook.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The dependency-links file is blank and supplies no alternate download locations.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The generated entry-point metadata registers AnyIO's existing pytest plugin without redirecting it to a new module.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The generated requirements file mirrors the release metadata's dependencies, version markers, and Trio extra without introducing a direct URL or additional requirement.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The SCM inventory lists ordinary project paths and introduces no unexpected build input.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The SCM record stores the matching release tag and revision metadata without adding executable instructions.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The top-level package index names only the existing anyio package.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 6879,
+    "cache_write_ttl": "30m",
+    "input_tokens": 7227,
+    "output_tokens": 369,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

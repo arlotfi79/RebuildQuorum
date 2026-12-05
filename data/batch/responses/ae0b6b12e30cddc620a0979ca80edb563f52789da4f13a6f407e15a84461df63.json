@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.008432,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "ae0b6b12e30cddc620a0979ca80edb563f52789da4f13a6f407e15a84461df63",
+  "model": "claude-fable-5-2",
+  "prompt_key": "e817dab691309bb5cb0a3e19eb7b10f159b6b81291dec71614ff4ada4baab798",
+  "provider": "anthropic",
+  "release": "aiosignal-1.4.0-t101",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d16\", \"label\": \"suspicious\", \"reason\": \"The core package module aiosignal/__init__.py, which defines Signal and __version__, is tracked in git but absent from the published tarball; removing source code changes what is built and installed and no ordinary packaging step explains it.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1623,
+    "output_tokens": 97,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

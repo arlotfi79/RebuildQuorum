@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.00057535,
+  "job": "msgbatch_01FneFiekAehwZSstK7y4QsF",
+  "key": "e55eb22422783929fee04983f425c98d065a9adb4b82bf403efbad9d5d1de0a3",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "c87b0825329a9a41b29069cdcbbb13b2b9a186c206b61288ca4116d46db97b9c",
+  "provider": "anthropic",
+  "release": "charset_normalizer-3.5.3-t084",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d21\", \"label\": \"suspicious\", \"reason\": \"legacy.py holds the public detect() chardet-compat function that charset_normalizer's __init__ imports, so a tarball missing it would likely break imports and has no benign packaging explanation. The file's absence from the published release needs investigation.\"}",
+  "usage": {
+    "cache_read_tokens": 1027,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1031,
+    "output_tokens": 104,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

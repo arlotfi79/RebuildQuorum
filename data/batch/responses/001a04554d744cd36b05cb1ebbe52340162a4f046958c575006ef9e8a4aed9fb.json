@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "001a04554d744cd36b05cb1ebbe52340162a4f046958c575006ef9e8a4aed9fb",
+  "model": "claude-fable-5-2",
+  "prompt_key": "8e9d6de1a3e2a1efa22280df6e32527a43b30bae1a6590be489400bf1b388d04",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.1-t015",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d19\", \"label\": \"harmless\", \"reason\": \"src/wrapt.egg-info/not-zip-safe is the standard one-byte newline-only marker setuptools generates in egg-info when building an sdist; it contains no code or instructions and is an expected packaging artefact absent from a raw git checkout.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1205,
+    "output_tokens": 109,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

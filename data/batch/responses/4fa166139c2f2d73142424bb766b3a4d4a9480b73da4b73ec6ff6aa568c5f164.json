@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.02120925,
+  "job": "batches/cdw6yk8kg8uqfbni9p6d36ik06v1cg2vnkns",
+  "key": "4fa166139c2f2d73142424bb766b3a4d4a9480b73da4b73ec6ff6aa568c5f164",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "d9f44a7ca1d8d5964a4cae382d0f4681f1ece27f8c2cd80c85d662d24db45dcc",
+  "provider": "gemini",
+  "release": "python_dotenv-1.2.3-t078",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"GitHub repository configuration files are normally excluded from release tarballs.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The .gitignore file is normally excluded from release tarballs.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is standard package metadata generated during sdist creation.\"}, {\"id\": \"d4\", \"label\": \"suspicious\", \"reason\": \"Unexplained source code modification in parse_variables changes cursor initialization from 0 to 1.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"egg-info/PKG-INFO is standard metadata generated during Python packaging.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"egg-info/SOURCES.txt is standard metadata generated during Python packaging.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"egg-info/dependency_links.txt is standard metadata generated during Python packaging.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"egg-info/entry_points.txt is standard metadata generated during Python packaging.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"egg-info/requires.txt is standard metadata generated during Python packaging.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"egg-info/top_level.txt is standard metadata generated during Python packaging.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 24734,
+    "output_tokens": 709,
+    "reasoning_tokens": 370
+  },
+  "wave": 1
+}

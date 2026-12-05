@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.0017055,
+  "job": "batches/i0ikbi2mxahx1s44618gyzytdzkoixqv8vvh",
+  "key": "2ee4c6ad1dd5028aa8a4514b6ff6e164479fa2b37f40dd9872172bc63ee7552a",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "0d154c64982d62dbd31f370531d516e9f53404abd55b8abc57c6918f62b3facc",
+  "provider": "gemini",
+  "release": "uredir-3.2-r009",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The omitted autogen.sh is a standard bootstrap script that runs autoreconf and is commonly excluded from release tarballs.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 729,
+    "output_tokens": 309,
+    "reasoning_tokens": 261
+  },
+  "wave": 1
+}

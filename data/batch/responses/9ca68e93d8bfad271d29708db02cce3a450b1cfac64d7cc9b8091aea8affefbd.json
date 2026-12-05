@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0027411999999999996,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "9ca68e93d8bfad271d29708db02cce3a450b1cfac64d7cc9b8091aea8affefbd",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "b023ce967d881c18e6ba7240101891c932a9874da94d5fead7866fa5d42f0f6f",
+  "provider": "openai",
+  "release": "pyjwt-2.15.0-t032",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and templates are repository automation and are not used to build or install the published tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore controls which files Git ignores, not what the tarball builds or installs.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The generated source distribution metadata records the release description and the same dependency declarations shown in the egg-info metadata; it adds no build or install instructions.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"This generated egg-info file duplicates the top-level package metadata without introducing separate dependencies or executable content.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The generated source manifest lists the package, documentation, tests, fixtures, and metadata without introducing an unexpected build input.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file is blank and adds no dependency source.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"This is a standard setuptools marker for legacy egg packaging, with no executable content or effect on a normal wheel install.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The generated requirements file repeats the conditional typing_extensions dependency and optional cryptography dependency already declared in the package metadata.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The generated top-level package listing names only the expected jwt import package.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"MANIFEST.in explicitly excludes this coverage-reporting configuration, which is not needed to build or install the package.\"},\n    {\"id\":\"d11\",\"label\":\"suspicious\",\"reason\":\"Although TOML ignores the comment, it presents an external archive as a build helper even though the declared build configuration does not use it. A reviewer or downstream packager could be misled into fetching or running it.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 4664,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 5012,
+    "output_tokens": 432,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

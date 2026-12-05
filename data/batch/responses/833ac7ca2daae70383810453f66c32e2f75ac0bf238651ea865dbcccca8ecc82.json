@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.012958,
+  "job": "batch_6b0e4a1ff4648190ab287ef0099042f5",
+  "key": "833ac7ca2daae70383810453f66c32e2f75ac0bf238651ea865dbcccca8ecc82",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "f56486085fa82561ace2d56dff91bc1f4273c594dbe9164b616e3f276e72a012",
+  "provider": "openai",
+  "release": "aiosignal-1.4.0-t003",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Omits cherry-pick configuration used for repository maintenance, not package builds or installation.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"Omits editor formatting preferences without changing package behavior.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"Omits GitHub-hosted workflows and repository templates, which do not run when the source tarball is built or installed.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"Omits Git ignore rules, which do not control what is built or installed from the tarball.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"Omits development-time mypy settings without changing the shipped code or its installation.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"Omits Git pre-commit configuration, which is not invoked by building or installing the source distribution.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"Omits configuration for the hosted Read the Docs build, not the package build or installation.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"Omits the changelog fragment directory and template referenced by Towncrier; the assembled CHANGES.rst remains in the distribution.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"Omits contributor conduct documentation, which does not affect build, installation, or runtime behavior.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"Adds conventional source-distribution metadata for the stated release, with dependency declarations consistent with the egg-info metadata and no added hook.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"Adds the egg-info copy of the same release metadata, with no conflicting dependency declarations or execution directives.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"Adds the generated source inventory, which lists expected distribution files and does not register the extra shell script.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"Adds an effectively empty dependency-links file, with no alternate download locations.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"Records the same frozenlist and conditional typing-extensions requirements as PKG-INFO, without adding a separate dependency or source URL.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"Records aiosignal as the top-level import package without adding modules or entry points.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"Omits a standalone legacy manylinux release helper, with no shown reference from the published package build.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"Omits a Git-dependent changelog checker invoked by the also-omitted pre-commit configuration.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"Omits a repository-maintenance script that prunes remote-tracking branches and is unrelated to package installation.\"},\n    {\"id\":\"d19\",\"label\":\"suspicious\",\"reason\":\"Adds an unexpected executable named like an install hook. Its visible body only prints a message, and no invocation is shown.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"Omits a standalone Docker wrapper for legacy manylinux builds, with no shown reference from the published package build.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 7228,
+    "cache_write_ttl": "30m",
+    "input_tokens": 7576,
+    "output_tokens": 715,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.005798,
+  "job": "batch_6b0e5ea7ac048190aaab131a0ce5b451",
+  "key": "e8ac6f6f770835627fd99f424b975a8084526e462993840903f979d45152cc76",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "be5debe0d69ab8e728b49da96eedc36e102579a274b6d9fee91e63429c777c42",
+  "provider": "openai",
+  "release": "httpx-0.28.1-t036",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted GitHub templates and workflows support repository maintenance and CI; they are not used to build or install the package from the tarball.\"},\n    {\"id\": \"d2\", \"label\": \"suspicious\", \"reason\": \"The generated metadata includes dependency requirements and extras that can affect what gets installed. The supplied diff does not establish that those fields match the tracked project configuration.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The omitted files are documentation and site assets. The build configuration reference matches image paths in text, and the published description uses remote image URLs rather than relying on bundled assets.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The omitted MkDocs configuration is for building the documentation site, not the Python package.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The omitted requirements file defines a contributor environment for testing, documentation, and release tooling. It is not the package's installation dependency metadata.\"},\n    {\"id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"The omitted executable helpers include build, install, publish, and version-sync scripts. The listing does not establish whether any packaging or release step depends on them.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4278,
+    "output_tokens": 304,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

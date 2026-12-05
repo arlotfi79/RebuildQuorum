@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006728,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "4bfd35ca45b7482deaf7afa85c66274e1a3a49217aac45165df44977f38617cd",
+  "model": "claude-fable-5-2",
+  "prompt_key": "1a488711b99e0546daf950ad90a564724a076ecf14347276900f8e66f5cf2a59",
+  "provider": "anthropic",
+  "release": "python_dotenv-1.2.4-t072",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d8\", \"label\": \"suspicious\", \"reason\": \"A Python module absent from git was added inside the installed package source tree; it is not an ordinary packaging artefact, and added code files in the package (even a constant that other code could import) are unexplained by the git source.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1227,
+    "output_tokens": 91,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

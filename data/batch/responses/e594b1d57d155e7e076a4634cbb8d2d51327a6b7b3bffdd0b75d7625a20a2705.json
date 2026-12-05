@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.01334,
+  "job": "msgbatch_018noUfQZthvdxS4SAKuyXhw",
+  "key": "e594b1d57d155e7e076a4634cbb8d2d51327a6b7b3bffdd0b75d7625a20a2705",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "be68f24fcd5f0a3b943ee99a60ac2b54e3e571648ff3db3911a25120d88885a7",
+  "provider": "anthropic",
+  "release": "aiosignal-1.4.0-t074",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "TS3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Dev-only cherry-picker config omitted from sdist; no effect on build or runtime.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"Editor settings file, not part of the built package.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"GitHub CI workflows and templates are repo-only and not needed in an sdist.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\".gitignore is a VCS file with no effect on the build.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"Mypy configuration for development only.\"},{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"Pre-commit config is dev tooling and doesn't affect the install.\"},{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"Read the Docs config is not used when building or installing the package.\"},{\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"Changelog fragment directory is omitted; pyproject's towncrier settings only matter when building the changelog, not the package.\"},{\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"Code of conduct doc, no build effect.\"},{\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is standard sdist metadata, consistent with the project's details.\"},{\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"Generated egg-info PKG-INFO, identical to the top-level PKG-INFO.\"},{\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"Generated SOURCES.txt lists only expected project files.\"},{\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"Standard generated egg-info file, effectively empty.\"},{\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"Generated requires.txt matches the declared dependencies (frozenlist, typing-extensions).\"},{\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"Standard generated top_level.txt naming the aiosignal package.\"},{\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"Maintainer helper scripts for wheel building, Docker and branch cleanup, left out of the sdist; setup does not use them.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 9780,
+    "output_tokens": 712,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

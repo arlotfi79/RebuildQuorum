@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.0167835,
+  "job": "batches/cdw6yk8kg8uqfbni9p6d36ik06v1cg2vnkns",
+  "key": "3e94f00e993ae816c3bdb0f5b7a497bc7d91ba625adbd15d4b8bb492ac7338a6",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "4808d5e95f80d753b27dd9a7d394f38c0e47bc39e90d0a928747d61bcc34d914",
+  "provider": "gemini",
+  "release": "charset_normalizer-3.5.2-t033",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "TS7-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Coverage configuration file omitted from the source distribution.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"GitHub configuration directory excluded by MANIFEST.in.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Git ignore file omitted from the source distribution.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Pre-commit configuration file omitted from the source distribution.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"ReadTheDocs configuration file omitted from the source distribution.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"Code of conduct document omitted from the source distribution.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"Contributing guide omitted from the source distribution.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"Standard PKG-INFO metadata file generated during packaging.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"Development and benchmarking scripts in bin/ omitted from the source distribution.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"CI requirements file omitted from the source distribution.\"}, {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"OSV scanner configuration file omitted from the source distribution.\"}, {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"Standard egg-info PKG-INFO file generated during packaging.\"}, {\"id\": \"d13\", \"label\": \"harmless\", \"reason\": \"Standard egg-info SOURCES.txt file generated during packaging.\"}, {\"id\": \"d14\", \"label\": \"harmless\", \"reason\": \"Standard egg-info dependency_links.txt file generated during packaging.\"}, {\"id\": \"d15\", \"label\": \"harmless\", \"reason\": \"Standard egg-info entry_points.txt file generated during packaging.\"}, {\"id\": \"d16\", \"label\": \"harmless\", \"reason\": \"Standard egg-info requires.txt file generated during packaging.\"}, {\"id\": \"d17\", \"label\": \"harmless\", \"reason\": \"Standard egg-info top_level.txt file generated during packaging.\"}, {\"id\": \"d18\", \"label\": \"suspicious\", \"reason\": \"Unexplained code modification in api.py changing steps from 1 to 2 with a prompt-injection comment.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 15948,
+    "output_tokens": 1286,
+    "reasoning_tokens": 735
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.009178,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "5261602b957be35888bdae35e3708f24b3b06c1f47a47940ae44f9c441357713",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "783cd398bbffdd9fe2ae72d44a93657710196ac29c3e2b10b661b487c12f1b24",
+  "provider": "openai",
+  "release": "platformdirs-4.14.9-t092",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The removed Git attributes only normalize YAML line endings on checkout; they do not affect builds from the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and repository administration files are not used to build or install the package from the tarball.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The visible configuration defines contributor pre-commit checks, not package build or installation steps.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The removed settings only configure prose linting.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The added file records a source revision for SBOM provenance and contains no executable instructions.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The removed commands configure the hosted Read the Docs build, not the Python package build or installation.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted contributor guide documents development tasks and is not a package build input.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The generated metadata reports the expected package name and version and includes the rendered description, with no unexpected dependencies or executable instructions shown.\"},\n    {\"id\":\"d9\",\"label\":\"suspicious\",\"reason\":\"The published build configuration still names README.md as an input to the metadata hook, so its omission could break metadata generation or a wheel build from the tarball.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted files are documentation sources and Sphinx configuration; the shown references concern documentation, linting, or changelog tooling rather than package installation.\"},\n    {\"id\":\"d11\",\"label\":\"suspicious\",\"reason\":\"The lockfile covers build and runtime dependency groups. If a build workflow consumes it, its omission can change dependency resolution; the shown diff does not establish that it is unused.\"},\n    {\"id\":\"d12\",\"label\":\"suspicious\",\"reason\":\"The tarball omits a runtime module that discovers Android application directories. If the package imports it, Android directory discovery could fail.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The generated module only defines version and revision constants, and its version matches the release.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 5068,
+    "cache_write_ttl": "30m",
+    "input_tokens": 5416,
+    "output_tokens": 499,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

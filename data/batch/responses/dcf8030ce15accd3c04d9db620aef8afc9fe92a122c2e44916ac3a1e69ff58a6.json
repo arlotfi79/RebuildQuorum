@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.069032,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "dcf8030ce15accd3c04d9db620aef8afc9fe92a122c2e44916ac3a1e69ff58a6",
+  "model": "claude-fable-5-2",
+  "prompt_key": "fd8da2062bb992229dfaf78d43e12126f09487b2422f6a7c5f174a6f7f0ce2a6",
+  "provider": "anthropic",
+  "release": "tzdata-2026.5-t024",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d6\", \"label\": \"harmless\", \"reason\": \"SOURCES.txt is the setuptools-generated egg-info manifest produced by sdist; it only lists the project's expected files (zone data, docs, tests, config) and contains no code or instructions that affect what is built or installed.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 16758,
+    "output_tokens": 100,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

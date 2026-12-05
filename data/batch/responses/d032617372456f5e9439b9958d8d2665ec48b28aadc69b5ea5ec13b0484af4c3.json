@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.02032425,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "d032617372456f5e9439b9958d8d2665ec48b28aadc69b5ea5ec13b0484af4c3",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "e11898dd2acdfd2265c595effc1de7540a035e1aa07f9ac0eb6fa84bfee88555",
+  "provider": "openai",
+  "release": "fsspec-2026.9.0-t064",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Standard generated sdist metadata containing the release version, optional dependency declarations, and README text; no build or install hook is present.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The generated module only defines version and commit metadata, and its version matches the release.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted directory contains backend tests and fixtures, including binary test data, and is covered by the existing test exclusion.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The removed file is an empty initializer for the excluded test package.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The removed pytest configuration supplies test fixtures and is covered by the existing test exclusion.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted HTML listing is a test fixture read by the excluded pytest configuration.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The API test module is omitted under the existing test exclusion; the API implementation is unchanged.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The async test module is omitted under the existing test exclusion; the async implementation is unchanged.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted test module uses dummy filesystems to check cache behavior across threads.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The cache tests are excluded from the archive without changing the cache implementation.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The excluded module tests callbacks without implementing them.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted module tests filesystem chaining with test-only classes.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The excluded module tests compression inference and registration; the compression implementation is unchanged.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The omitted module tests configuration handling and is not itself runtime configuration.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The excluded file contains core API tests and fixtures, not the core implementation.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The omitted file contains downstream integration tests for optional libraries, not runtime integration code.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The excluded module tests buffered file behavior using FTP fixtures; it is not the FTP backend.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The omitted file contains FUSE integration tests, not the code that provides FUSE support.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The omitted file tests generic filesystem operations using pytest fixtures and is covered by the existing test exclusion.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The excluded file contains GUI smoke tests, not GUI implementation code.\"},\n    {\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"The omitted module tests filesystem mappings; the mapping implementation is unchanged.\"},\n    {\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"The excluded file tests Parquet behavior with optional engines and does not implement that behavior.\"},\n    {\"id\":\"d23\",\"label\":\"harmless\",\"reason\":\"The omitted test module uses mock fetchers to exercise the prefetcher; the prefetcher itself is unchanged.\"},\n    {\"id\":\"d24\",\"label\":\"harmless\",\"reason\":\"The excluded module tests registry behavior without changing the runtime registry implementation.\"},\n    {\"id\":\"d25\",\"label\":\"harmless\",\"reason\":\"The omitted file is a filesystem specification test suite covered by the existing test exclusion.\"},\n    {\"id\":\"d26\",\"label\":\"harmless\",\"reason\":\"The excluded file tests utility functions; it does not provide the runtime utilities.\"},\n    {\"id\":\"d27\",\"label\":\"suspicious\",\"reason\":\"The tarball adds an executable shell script named as a post-install hook. Its visible body only prints a message, and no invocation is shown, but it is unexplained executable content in a build-related path.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 12453,
+    "cache_write_ttl": "30m",
+    "input_tokens": 12801,
+    "output_tokens": 882,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

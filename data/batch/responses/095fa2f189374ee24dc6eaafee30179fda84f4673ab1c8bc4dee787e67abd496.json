@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.01769675,
+  "job": "batch_6b0e4a1ff4648190ab287ef0099042f5",
+  "key": "095fa2f189374ee24dc6eaafee30179fda84f4673ab1c8bc4dee787e67abd496",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "dbff9c7dc554e05a914c27cdabf9cdbd440c247977bad97d462dfbdec2e9cc1a",
+  "provider": "openai",
+  "release": "wrapt-2.5.2-t030",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The tarball omits the development-container configuration and its provisioning script, not a package installation script.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted funding configuration and GitHub Actions workflow are repository-side files; their absence does not change how the tarball builds or installs.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The removed .gitignore controls Git's handling of untracked files, not package contents or execution.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted .python-version pins a local development interpreter; it is not the package's Python compatibility declaration.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The removed Read the Docs configuration controls the hosted documentation build, not the package build.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted VS Code settings are editor configuration, not build or runtime inputs.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The shown content is contributor guidance, and the entire document is absent from the tarball.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The removed file only references the contributor guidance in AGENTS.md.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The tarball omits the developer task runner, which provides convenience recipes for local builds and tests rather than serving as the package build backend.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The generated PKG-INFO contains package metadata and descriptive text; pytest and setuptools are declared only for the optional dev extra.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted file documents test organization and procedures rather than configuring or executing them.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted directory contains blog articles, not package source or build inputs.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The removed Makefile, configuration, and benchmark scripts belong to the documentation tree, not the package build or installation.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The omitted Python files are standalone examples, not installed modules.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The omitted pytest configuration only concerns test discovery and output, not the installed package.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The egg-info copy matches the displayed top-level PKG-INFO and adds no separate dependency or execution instructions.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The generated source manifest lists package sources, packaging files, metadata, and tests; it does not list the added shell script.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The file contains only a newline and supplies no dependency links.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"This is the standard setuptools not-zip-safe marker, with no executable content or custom hook.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The generated requirements file lists pytest and setuptools only under the dev extra, matching PKG-INFO.\"},\n    {\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"The generated metadata lists only wrapt and wrapt-stubs and does not register entry points.\"},\n    {\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"The omitted allowlist affects which discrepancies mypy's stubtest reports, not the shipped type stubs or runtime code.\"},\n    {\"id\":\"d23\",\"label\":\"suspicious\",\"reason\":\"The published tarball adds an executable shell script absent from the source commit and the generated source manifest. Its shown body only prints a message, and nothing shown establishes that installation invokes it.\"},\n    {\"id\":\"d24\",\"label\":\"harmless\",\"reason\":\"The omitted uv lockfile records repository environment resolution; it is not the dependency metadata used to install the distribution.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 10439,
+    "cache_write_ttl": "30m",
+    "input_tokens": 10787,
+    "output_tokens": 860,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

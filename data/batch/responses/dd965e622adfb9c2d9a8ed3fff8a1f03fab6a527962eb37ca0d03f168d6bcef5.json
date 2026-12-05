@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.012835,
+  "job": "batch_6b0e5ea7ac048190aaab131a0ce5b451",
+  "key": "dd965e622adfb9c2d9a8ed3fff8a1f03fab6a527962eb37ca0d03f168d6bcef5",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "9dc2ccc1e23c1107e626e99d057d516847b10031ea7f3e6b39a473e2d0ed6968",
+  "provider": "openai",
+  "release": "pyasn1-0.6.4-t056",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted Bandit configuration controls developer lint warnings, not the package build or runtime.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and funding configuration are repository automation files, not inputs to building or installing the tarball.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore controls which untracked files Git reports and has no effect on building or running the package from the tarball.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted Read the Docs configuration controls hosted documentation builds, not the Python package build or installation.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The added PKG-INFO contains release metadata and README text, with no dependency directives, entry points, or install hooks.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted file lists contributor acknowledgments and does not affect package behavior.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file lists only Sphinx dependencies for documentation development, not package installation dependencies.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted CSS file affects documentation styling only.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The binary difference is the omission of a documentation favicon, not a change to a packaged executable or runtime resource.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"This generated copy of PKG-INFO contains release metadata and README text, not executable code or install hooks.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The generated manifest lists ordinary package sources, tests, documentation, and metadata, with no unexpected paths or build directives.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The dependency links file contains only a newline and supplies no dependency URLs.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The generated top-level metadata names only the expected pyasn1 package.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"This is the standard legacy setuptools zip-safe marker and contains no code or install instructions.\"},\n    {\"id\":\"d15\",\"label\":\"suspicious\",\"reason\":\"The published decoder raises the per-arc OID continuation limit from 20 to 21, changing which inputs the runtime decoder accepts.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The omitted requirements.txt is empty and declares no dependencies.\"},\n    {\"id\":\"d17\",\"label\":\"suspicious\",\"reason\":\"The omitted tox configuration defines commands for building and checking release artifacts, so its removal changes what can be run through tox from the tarball. The diff is truncated, so the full set of removed commands is not visible.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 9745,
+    "output_tokens": 618,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

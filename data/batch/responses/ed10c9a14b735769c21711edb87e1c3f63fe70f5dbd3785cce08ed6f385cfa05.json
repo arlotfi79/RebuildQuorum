@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.0014642000000000001,
+  "job": "msgbatch_01Hv4y3WDCcL8mZGN9p7XRwY",
+  "key": "ed10c9a14b735769c21711edb87e1c3f63fe70f5dbd3785cce08ed6f385cfa05",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "80eaab5913cb7553eda9d4a59c86f7f7d07e2a80322f595e053a9520a75dcc40",
+  "provider": "anthropic",
+  "release": "pyyaml-6.0.4-w045",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "WS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d6\", \"label\": \"harmless\", \"reason\": \"SOURCES.txt is a setuptools-generated manifest listing the project's own source, test and data files, so it is expected to appear only in the published tarball. It contains no code, only paths; the one unusual entry, a .pyc under packaging/__pycache__, is a stray build artifact path and not a behavioral change.\"}",
+  "usage": {
+    "cache_read_tokens": 16404,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 16408,
+    "output_tokens": 128,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

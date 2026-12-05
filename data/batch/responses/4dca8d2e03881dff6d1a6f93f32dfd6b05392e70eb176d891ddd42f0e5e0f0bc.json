@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0017592999999999999,
+  "job": "batch_6b0d12f460fc8190acbb696e3f92a87f",
+  "key": "4dca8d2e03881dff6d1a6f93f32dfd6b05392e70eb176d891ddd42f0e5e0f0bc",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "a8d87d18ed417e1cfaa5d938785a0c2df1137e477127e00770f3f5d1e8006bb0",
+  "provider": "openai",
+  "release": "idna-3.10-r014",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The packaging configuration explicitly excludes .github/, whose workflows are not needed to build or install the package.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The packaging configuration explicitly excludes .gitignore, which controls Git's handling of untracked files, not package behavior.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"This is standard generated source-distribution metadata with the project description and dependencies scoped to the optional all extra. It adds no executable code or build hooks.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The omission removes vulnerability-reporting guidance from the tarball but does not change what is built, installed, or run.\"},\n    {\"id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"The published build configuration adds a required dependency from a direct external URL. Building the release can fetch that archive and execute its build code.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 4226,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4574,
+    "output_tokens": 240,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

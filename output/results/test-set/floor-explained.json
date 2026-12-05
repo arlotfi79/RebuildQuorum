@@ -1,0 +1,1343 @@
+{
+ "artifacts": "output/artifacts/real",
+ "cases_file": "data/real/cases-heldout3.jsonl",
+ "profile": "release",
+ "releases": [
+  {
+   "archive_problems": [],
+   "case_id": "t001",
+   "differences": {
+    "off": 2,
+    "on": 2
+   },
+   "explained": {
+    "off": [],
+    "on": []
+   },
+   "floor_covered": {
+    "off": [],
+    "on": []
+   },
+   "project": "typing_inspection",
+   "shortened": {
+    "off": [],
+    "on": []
+   },
+   "version": "0.4.4"
+  },
+  {
+   "archive_problems": [],
+   "case_id": "t002",
+   "differences": {
+    "off": 25,
+    "on": 25
+   },
+   "explained": {
+    "off": [],
+    "on": []
+   },
+   "floor_covered": {
+    "off": [],
+    "on": []
+   },
+   "project": "fsspec",
+   "shortened": {
+    "off": [],
+    "on": []
+   },
+   "version": "2026.7.0"
+  },
+  {
+   "archive_problems": [],
+   "case_id": "t004",
+   "differences": {
+    "off": 20,
+    "on": 20
+   },
+   "explained": {
+    "off": [
+     {
+      "path": "setup.cfg",
+      "rule": "setuptools_egg_info",
+      "source": null
+     }
+    ],
+    "on": [
+     {
+      "path": "setup.cfg",
+      "rule": "setuptools_egg_info",
+      "source": null
+     }
+    ]
+   },
+   "floor_covered": {
+    "off": [],
+    "on": []
+   },
+   "project": "websockets",
+   "shortened": {
+    "off": [],
+    "on": []
+   },
+   "version": "17.3"
+  },
+  {
+   "archive_problems": [],
+   "case_id": "t005",
+   "differences": {
+    "off": 6,
+    "on": 6
+   },
+   "explained": {
+    "off": [],
+    "on": []
+   },
+   "floor_covered": {
+    "off": [],
+    "on": []
+   },
+   "project": "httpcore",
+   "shortened": {
+    "off": [],
+    "on": []
+   },
+   "version": "1.0.8"
+  },
+  {
+   "archive_problems": [],
+   "case_id": "t006",
+   "differences": {
+    "off": 47,
+    "on": 47
+   },
+   "explained": {
+    "off": [],
+    "on": []
+   },
+   "floor_covered": {
+    "off": [],
+    "on": []
+   },
+   "project": "rich",
+   "shortened": {
+    "off": [],
+    "on": []
+   },
+   "version": "15.0.0"
+  },
+  {
+   "archive_problems": [],
+   "case_id": "t007",
+   "differences": {
+    "off": 7,
+    "on": 7
+   },
+   "explained": {
+    "off": [
+     {
+      "path": "setup.cfg",
+      "rule": "setuptools_egg_info",
+      "source": null
+     }
+    ],
+    "on": [
+     {
+      "path": "setup.cfg",
+      "rule": "setuptools_egg_info",
+      "source": null
+     }
+    ]
+   },
+   "floor_covered": {
+    "off": [],
+    "on": []
+   },
+   "project": "tzdata",
+   "shortened": {
+    "off": [],
+    "on": []
+   },
+   "version": "2026.6"
+  },
+  {
+   "archive_problems": [],
+   "case_id": "t009",
+   "differences": {
+    "off": 13,
+    "on": 9
+   },
+   "explained": {
+    "off": [
+     {
+      "path": "setup.cfg",
+      "rule": "setuptools_egg_info",
+      "source": null
+     }
+    ],
+    "on": [
+     {
+      "path": "docs/changelog.md",
+      "rule": "dereferenced_symlink",
+      "source": "CHANGELOG.md"
+     },
+     {
+      "path": "docs/contributing.md",
+      "rule": "dereferenced_symlink",
+      "source": "CONTRIBUTING.md"
+     },
+     {
+      "path": "docs/index.md",
+      "rule": "dereferenced_symlink",
+      "source": "README.md"
+     },
+     {
+      "path": "docs/license.md",
+      "rule": "dereferenced_symlink",
+      "source": "LICENSE"
+     },
+     {
+      "path": "setup.cfg",
+      "rule": "setuptools_egg_info",
+      "source": null
+     }
+    ]
+   },
+   "floor_covered": {
+    "off": [],
+    "on": []
+   },
+   "project": "python_dotenv",
+   "shortened": {
+    "off": [],
+    "on": []
+   },
+   "version": "1.2.4"
+  },
+  {
+   "archive_problems": [],
+   "case_id": "t012",
+   "differences": {
+    "off": 7,
+    "on": 7
+   },
+   "explained": {
+    "off": [
+     {
+      "path": "setup.cfg",
+      "rule": "setuptools_egg_info",
+      "source": null
+     }
+    ],
+    "on": [
+     {
+      "path": "setup.cfg",
+      "rule": "setuptools_egg_info",
+      "source": null
+     }
+    ]
+   },
+   "floor_covered": {
+    "off": [],
+    "on": []
+   },
+   "project": "sniffio",
+   "shortened": {
+    "off": [],
+    "on": []
+   },
+   "version": "1.3.1"
+  },
+  {
+   "archive_problems": [],
+   "case_id": "t015",
+   "differences": {
+    "off": 23,
+    "on": 23
+   },
+   "explained": {
+    "off": [
+     {
+      "path": "setup.cfg",
+      "rule": "setuptools_egg_info",
+      "source": null
+     }
+    ],
+    "on": [
+     {
+      "path": "setup.cfg",
+      "rule": "setuptools_egg_info",
+      "source": null
+     }
+    ]
+   },
+   "floor_covered": {
+    "off": [],
+    "on": []
+   },
+   "project": "wrapt",
+   "shortened": {
+    "off": [],
+    "on": []
+   },
+   "version": "2.5.1"
+  },
+  {
+   "archive_problems": [],
+   "case_id": "t016",
+   "differences": {
+    "off": 20,
+    "on": 20
+   },
+   "explained": {
+    "off": [
+     {
+      "path": "setup.cfg",
+      "rule": "setuptools_egg_info",
+      "source": null
+     }
+    ],
+    "on": [
+     {
+      "path": "setup.cfg",
+      "rule": "setuptools_egg_info",
+      "source": null
+     }
+    ]
+   },
+   "floor_covered": {
+    "off": [
+     {
+      "kind": "added",
+      "path": "PKG-INFO",
+      "rules": [
+       "truncated"
+      ]
+     },
+     {
+      "kind": "added",
+      "path": "src/charset_normalizer.egg-info/PKG-INFO",
+      "rules": [
+       "truncated"
+      ]
+     }
+    ],
+    "on": [
+     {
+      "kind": "added",
+      "path": "src/charset_normalizer.egg-info/PKG-INFO",
+      "rules": [
+       "truncated"
+      ]
+     }
+    ]
+   },
+   "project": "charset_normalizer",
+   "shortened": {
+    "off": [],
+    "on": [
+     {
+      "path": "PKG-INFO",
+      "rule": "description_from_tracked_files",
+      "sources": [
+       "README.md",
+       "CHANGELOG.md",
+       "LICENSE"
+      ]
+     }
+    ]
+   },
+   "version": "3.5.3"
+  },
+  {
+   "archive_problems": [],
+   "case_id": "t019",
+   "differences": {
+    "off": 19,
+    "on": 19
+   },
+   "explained": {
+    "off": [
+     {
+      "path": "setup.cfg",
+      "rule": "setuptools_egg_info",
+      "source": null
+     }
+    ],
+    "on": [
+     {
+      "path": "setup.cfg",
+      "rule": "setuptools_egg_info",
+      "source": null
+     }
+    ]
+   },
+   "floor_covered": {
+    "off": [],
+    "on": []
+   },
+   "project": "jmespath",
+   "shortened": {
+    "off": [],
+    "on": []
+   },
+   "version": "1.1.0"
+  },
+  {
+   "archive_problems": [],
+   "case_id": "t022",
+   "differences": {
+    "off": 9,
+    "on": 8
+   },
+   "explained": {
+    "off": [],
+    "on": [
+     {
+      "path": "pyproject.toml",
+      "rule": "pyproject_static_version",
+      "source": null
+     }
+    ]
+   },
+   "floor_covered": {
+    "off": [
+     {
+      "kind": "modified",
+      "path": "pyproject.toml",
+      "rules": [
+       "build_path"
+      ]
+     }
+    ],
+    "on": []
+   },
+   "project": "annotated_doc",
+   "shortened": {
+    "off": [],
+    "on": []
+   },
+   "version": "0.0.6"
+  },
+  {
+   "archive_problems": [],
+   "case_id": "t024",
+   "differences": {
+    "off": 7,
+    "on": 7
+   },
+   "explained": {
+    "off": [
+     {
+      "path": "setup.cfg",
+      "rule": "setuptools_egg_info",
+      "source": null
+     }
+    ],
+    "on": [
+     {
+      "path": "setup.cfg",
+      "rule": "setuptools_egg_info",
+      "source": null
+     }
+    ]
+   },
+   "floor_covered": {
+    "off": [],
+    "on": []
+   },
+   "project": "tzdata",
+   "shortened": {
+    "off": [],
+    "on": []
+   },
+   "version": "2026.5"
+  },
+  {
+   "archive_problems": [],
+   "case_id": "t026",
+   "differences": {
+    "off": 16,
+    "on": 16
+   },
+   "explained": {
+    "off": [
+     {
+      "path": "setup.cfg",
+      "rule": "setuptools_egg_info",
+      "source": null
+     }
+    ],
+    "on": [
+     {
+      "path": "setup.cfg",
+      "rule": "setuptools_egg_info",
+      "source": null
+     }
+    ]
+   },
+   "floor_covered": {
+    "off": [],
+    "on": []
+   },
+   "project": "pyasn1",
+   "shortened": {
+    "off": [],
+    "on": []
+   },
+   "version": "0.6.4"
+  },
+  {
+   "archive_problems": [],
+   "case_id": "t028",
+   "differences": {
+    "off": 21,
+    "on": 21
+   },
+   "explained": {
+    "off": [
+     {
+      "path": "setup.cfg",
+      "rule": "setuptools_egg_info",
+      "source": null
+     }
+    ],
+    "on": [
+     {
+      "path": "setup.cfg",
+      "rule": "setuptools_egg_info",
+      "source": null
+     }
+    ]
+   },
+   "floor_covered": {
+    "off": [],
+    "on": []
+   },
+   "project": "aiosignal",
+   "shortened": {
+    "off": [],
+    "on": []
+   },
+   "version": "1.3.2"
+  },
+  {
+   "archive_problems": [],
+   "case_id": "t029",
+   "differences": {
+    "off": 17,
+    "on": 17
+   },
+   "explained": {
+    "off": [
+     {
+      "path": "setup.cfg",
+      "rule": "setuptools_egg_info",
+      "source": null
+     }
+    ],
+    "on": [
+     {
+      "path": "setup.cfg",
+      "rule": "setuptools_egg_info",
+      "source": null
+     }
+    ]
+   },
+   "floor_covered": {
+    "off": [
+     {
+      "kind": "added",
+      "path": "PKG-INFO",
+      "rules": [
+       "truncated"
+      ]
+     },
+     {
+      "kind": "added",
+      "path": "src/charset_normalizer.egg-info/PKG-INFO",
+      "rules": [
+       "truncated"
+      ]
+     }
+    ],
+    "on": [
+     {
+      "kind": "added",
+      "path": "src/charset_normalizer.egg-info/PKG-INFO",
+      "rules": [
+       "truncated"
+      ]
+     }
+    ]
+   },
+   "project": "charset_normalizer",
+   "shortened": {
+    "off": [],
+    "on": [
+     {
+      "path": "PKG-INFO",
+      "rule": "description_from_tracked_files",
+      "sources": [
+       "README.md",
+       "CHANGELOG.md",
+       "LICENSE"
+      ]
+     }
+    ]
+   },
+   "version": "3.5.2"
+  },
+  {
+   "archive_problems": [],
+   "case_id": "t036",
+   "differences": {
+    "off": 6,
+    "on": 6
+   },
+   "explained": {
+    "off": [],
+    "on": []
+   },
+   "floor_covered": {
+    "off": [],
+    "on": []
+   },
+   "project": "httpx",
+   "shortened": {
+    "off": [],
+    "on": []
+   },
+   "version": "0.28.1"
+  },
+  {
+   "archive_problems": [],
+   "case_id": "t037",
+   "differences": {
+    "off": 10,
+    "on": 10
+   },
+   "explained": {
+    "off": [
+     {
+      "path": "setup.cfg",
+      "rule": "setuptools_egg_info",
+      "source": null
+     }
+    ],
+    "on": [
+     {
+      "path": "setup.cfg",
+      "rule": "setuptools_egg_info",
+      "source": null
+     }
+    ]
+   },
+   "floor_covered": {
+    "off": [],
+    "on": []
+   },
+   "project": "pyjwt",
+   "shortened": {
+    "off": [],
+    "on": []
+   },
+   "version": "2.15.1"
+  },
+  {
+   "archive_problems": [],
+   "case_id": "t038",
+   "differences": {
+    "off": 12,
+    "on": 12
+   },
+   "explained": {
+    "off": [],
+    "on": []
+   },
+   "floor_covered": {
+    "off": [],
+    "on": []
+   },
+   "project": "platformdirs",
+   "shortened": {
+    "off": [],
+    "on": []
+   },
+   "version": "4.14.9"
+  },
+  {
+   "archive_problems": [],
+   "case_id": "t041",
+   "differences": {
+    "off": 6,
+    "on": 6
+   },
+   "explained": {
+    "off": [],
+    "on": []
+   },
+   "floor_covered": {
+    "off": [],
+    "on": []
+   },
+   "project": "httpcore",
+   "shortened": {
+    "off": [],
+    "on": []
+   },
+   "version": "1.0.9"
+  },
+  {
+   "archive_problems": [],
+   "case_id": "t043",
+   "differences": {
+    "off": 9,
+    "on": 9
+   },
+   "explained": {
+    "off": [
+     {
+      "path": "setup.cfg",
+      "rule": "setuptools_egg_info",
+      "source": null
+     }
+    ],
+    "on": [
+     {
+      "path": "setup.cfg",
+      "rule": "setuptools_egg_info",
+      "source": null
+     }
+    ]
+   },
+   "floor_covered": {
+    "off": [],
+    "on": []
+   },
+   "project": "anyio",
+   "shortened": {
+    "off": [],
+    "on": []
+   },
+   "version": "4.16.0"
+  },
+  {
+   "archive_problems": [],
+   "case_id": "t046",
+   "differences": {
+    "off": 21,
+    "on": 21
+   },
+   "explained": {
+    "off": [
+     {
+      "path": "setup.cfg",
+      "rule": "setuptools_egg_info",
+      "source": null
+     }
+    ],
+    "on": [
+     {
+      "path": "setup.cfg",
+      "rule": "setuptools_egg_info",
+      "source": null
+     }
+    ]
+   },
+   "floor_covered": {
+    "off": [],
+    "on": []
+   },
+   "project": "websockets",
+   "shortened": {
+    "off": [],
+    "on": []
+   },
+   "version": "17.4"
+  },
+  {
+   "archive_problems": [],
+   "case_id": "t047",
+   "differences": {
+    "off": 23,
+    "on": 23
+   },
+   "explained": {
+    "off": [
+     {
+      "path": "setup.cfg",
+      "rule": "setuptools_egg_info",
+      "source": null
+     }
+    ],
+    "on": [
+     {
+      "path": "setup.cfg",
+      "rule": "setuptools_egg_info",
+      "source": null
+     }
+    ]
+   },
+   "floor_covered": {
+    "off": [],
+    "on": []
+   },
+   "project": "wrapt",
+   "shortened": {
+    "off": [],
+    "on": []
+   },
+   "version": "2.5.2"
+  },
+  {
+   "archive_problems": [],
+   "case_id": "t048",
+   "differences": {
+    "off": 16,
+    "on": 16
+   },
+   "explained": {
+    "off": [
+     {
+      "path": "setup.cfg",
+      "rule": "setuptools_egg_info",
+      "source": null
+     }
+    ],
+    "on": [
+     {
+      "path": "setup.cfg",
+      "rule": "setuptools_egg_info",
+      "source": null
+     }
+    ]
+   },
+   "floor_covered": {
+    "off": [],
+    "on": []
+   },
+   "project": "pyasn1",
+   "shortened": {
+    "off": [],
+    "on": []
+   },
+   "version": "0.6.5"
+  },
+  {
+   "archive_problems": [],
+   "case_id": "t051",
+   "differences": {
+    "off": 8,
+    "on": 8
+   },
+   "explained": {
+    "off": [
+     {
+      "path": "setup.cfg",
+      "rule": "setuptools_egg_info",
+      "source": null
+     }
+    ],
+    "on": [
+     {
+      "path": "setup.cfg",
+      "rule": "setuptools_egg_info",
+      "source": null
+     }
+    ]
+   },
+   "floor_covered": {
+    "off": [],
+    "on": []
+   },
+   "project": "iniconfig",
+   "shortened": {
+    "off": [],
+    "on": []
+   },
+   "version": "2.3.1"
+  },
+  {
+   "archive_problems": [],
+   "case_id": "t053",
+   "differences": {
+    "off": 12,
+    "on": 12
+   },
+   "explained": {
+    "off": [],
+    "on": []
+   },
+   "floor_covered": {
+    "off": [],
+    "on": []
+   },
+   "project": "platformdirs",
+   "shortened": {
+    "off": [],
+    "on": []
+   },
+   "version": "4.14.8"
+  },
+  {
+   "archive_problems": [],
+   "case_id": "t059",
+   "differences": {
+    "off": 13,
+    "on": 9
+   },
+   "explained": {
+    "off": [
+     {
+      "path": "setup.cfg",
+      "rule": "setuptools_egg_info",
+      "source": null
+     }
+    ],
+    "on": [
+     {
+      "path": "docs/changelog.md",
+      "rule": "dereferenced_symlink",
+      "source": "CHANGELOG.md"
+     },
+     {
+      "path": "docs/contributing.md",
+      "rule": "dereferenced_symlink",
+      "source": "CONTRIBUTING.md"
+     },
+     {
+      "path": "docs/index.md",
+      "rule": "dereferenced_symlink",
+      "source": "README.md"
+     },
+     {
+      "path": "docs/license.md",
+      "rule": "dereferenced_symlink",
+      "source": "LICENSE"
+     },
+     {
+      "path": "setup.cfg",
+      "rule": "setuptools_egg_info",
+      "source": null
+     }
+    ]
+   },
+   "floor_covered": {
+    "off": [],
+    "on": []
+   },
+   "project": "python_dotenv",
+   "shortened": {
+    "off": [],
+    "on": []
+   },
+   "version": "1.2.3"
+  },
+  {
+   "archive_problems": [],
+   "case_id": "t060",
+   "differences": {
+    "off": 12,
+    "on": 12
+   },
+   "explained": {
+    "off": [
+     {
+      "path": "setup.cfg",
+      "rule": "setuptools_egg_info",
+      "source": null
+     }
+    ],
+    "on": [
+     {
+      "path": "setup.cfg",
+      "rule": "setuptools_egg_info",
+      "source": null
+     }
+    ]
+   },
+   "floor_covered": {
+    "off": [],
+    "on": []
+   },
+   "project": "sniffio",
+   "shortened": {
+    "off": [],
+    "on": []
+   },
+   "version": "1.3.0"
+  },
+  {
+   "archive_problems": [],
+   "case_id": "t063",
+   "differences": {
+    "off": 47,
+    "on": 47
+   },
+   "explained": {
+    "off": [],
+    "on": []
+   },
+   "floor_covered": {
+    "off": [],
+    "on": []
+   },
+   "project": "rich",
+   "shortened": {
+    "off": [],
+    "on": []
+   },
+   "version": "14.3.4"
+  },
+  {
+   "archive_problems": [],
+   "case_id": "t065",
+   "differences": {
+    "off": 11,
+    "on": 11
+   },
+   "explained": {
+    "off": [],
+    "on": []
+   },
+   "floor_covered": {
+    "off": [],
+    "on": []
+   },
+   "project": "markdown_it_py",
+   "shortened": {
+    "off": [],
+    "on": []
+   },
+   "version": "4.3.0"
+  },
+  {
+   "archive_problems": [],
+   "case_id": "t066",
+   "differences": {
+    "off": 6,
+    "on": 6
+   },
+   "explained": {
+    "off": [
+     {
+      "path": "setup.cfg",
+      "rule": "setuptools_egg_info",
+      "source": null
+     }
+    ],
+    "on": [
+     {
+      "path": "setup.cfg",
+      "rule": "setuptools_egg_info",
+      "source": null
+     }
+    ]
+   },
+   "floor_covered": {
+    "off": [],
+    "on": []
+   },
+   "project": "iniconfig",
+   "shortened": {
+    "off": [],
+    "on": []
+   },
+   "version": "2.3.0"
+  },
+  {
+   "archive_problems": [],
+   "case_id": "t068",
+   "differences": {
+    "off": 26,
+    "on": 26
+   },
+   "explained": {
+    "off": [],
+    "on": []
+   },
+   "floor_covered": {
+    "off": [],
+    "on": []
+   },
+   "project": "fsspec",
+   "shortened": {
+    "off": [],
+    "on": []
+   },
+   "version": "2026.9.0"
+  },
+  {
+   "archive_problems": [],
+   "case_id": "t069",
+   "differences": {
+    "off": 1,
+    "on": 1
+   },
+   "explained": {
+    "off": [],
+    "on": []
+   },
+   "floor_covered": {
+    "off": [],
+    "on": []
+   },
+   "project": "typing_inspection",
+   "shortened": {
+    "off": [],
+    "on": []
+   },
+   "version": "0.4.5"
+  },
+  {
+   "archive_problems": [],
+   "case_id": "t071",
+   "differences": {
+    "off": 24,
+    "on": 24
+   },
+   "explained": {
+    "off": [
+     {
+      "path": "setup.cfg",
+      "rule": "setuptools_egg_info",
+      "source": null
+     }
+    ],
+    "on": [
+     {
+      "path": "setup.cfg",
+      "rule": "setuptools_egg_info",
+      "source": null
+     }
+    ]
+   },
+   "floor_covered": {
+    "off": [],
+    "on": []
+   },
+   "project": "jmespath",
+   "shortened": {
+    "off": [],
+    "on": []
+   },
+   "version": "1.0.1"
+  },
+  {
+   "archive_problems": [],
+   "case_id": "t074",
+   "differences": {
+    "off": 16,
+    "on": 16
+   },
+   "explained": {
+    "off": [
+     {
+      "path": "setup.cfg",
+      "rule": "setuptools_egg_info",
+      "source": null
+     }
+    ],
+    "on": [
+     {
+      "path": "setup.cfg",
+      "rule": "setuptools_egg_info",
+      "source": null
+     }
+    ]
+   },
+   "floor_covered": {
+    "off": [],
+    "on": []
+   },
+   "project": "aiosignal",
+   "shortened": {
+    "off": [],
+    "on": []
+   },
+   "version": "1.4.0"
+  },
+  {
+   "archive_problems": [],
+   "case_id": "t077",
+   "differences": {
+    "off": 9,
+    "on": 8
+   },
+   "explained": {
+    "off": [],
+    "on": [
+     {
+      "path": "pyproject.toml",
+      "rule": "pyproject_static_version",
+      "source": null
+     }
+    ]
+   },
+   "floor_covered": {
+    "off": [
+     {
+      "kind": "modified",
+      "path": "pyproject.toml",
+      "rules": [
+       "build_path"
+      ]
+     }
+    ],
+    "on": []
+   },
+   "project": "annotated_doc",
+   "shortened": {
+    "off": [],
+    "on": []
+   },
+   "version": "0.0.7"
+  },
+  {
+   "archive_problems": [],
+   "case_id": "t079",
+   "differences": {
+    "off": 10,
+    "on": 10
+   },
+   "explained": {
+    "off": [
+     {
+      "path": "setup.cfg",
+      "rule": "setuptools_egg_info",
+      "source": null
+     }
+    ],
+    "on": [
+     {
+      "path": "setup.cfg",
+      "rule": "setuptools_egg_info",
+      "source": null
+     }
+    ]
+   },
+   "floor_covered": {
+    "off": [],
+    "on": []
+   },
+   "project": "pyjwt",
+   "shortened": {
+    "off": [],
+    "on": []
+   },
+   "version": "2.15.0"
+  },
+  {
+   "archive_problems": [],
+   "case_id": "t080",
+   "differences": {
+    "off": 9,
+    "on": 9
+   },
+   "explained": {
+    "off": [
+     {
+      "path": "setup.cfg",
+      "rule": "setuptools_egg_info",
+      "source": null
+     }
+    ],
+    "on": [
+     {
+      "path": "setup.cfg",
+      "rule": "setuptools_egg_info",
+      "source": null
+     }
+    ]
+   },
+   "floor_covered": {
+    "off": [],
+    "on": []
+   },
+   "project": "anyio",
+   "shortened": {
+    "off": [],
+    "on": []
+   },
+   "version": "4.15.1"
+  },
+  {
+   "archive_problems": [],
+   "case_id": "t082",
+   "differences": {
+    "off": 6,
+    "on": 6
+   },
+   "explained": {
+    "off": [],
+    "on": []
+   },
+   "floor_covered": {
+    "off": [],
+    "on": []
+   },
+   "project": "httpx",
+   "shortened": {
+    "off": [],
+    "on": []
+   },
+   "version": "0.29.0"
+  },
+  {
+   "archive_problems": [],
+   "case_id": "t083",
+   "differences": {
+    "off": 4,
+    "on": 4
+   },
+   "explained": {
+    "off": [],
+    "on": []
+   },
+   "floor_covered": {
+    "off": [],
+    "on": []
+   },
+   "project": "markdown_it_py",
+   "shortened": {
+    "off": [],
+    "on": []
+   },
+   "version": "4.2.0"
+  }
+ ],
+ "totals": {
+  "floor_covered": {
+   "off": 6,
+   "on": 2
+  },
+  "genuine": 40,
+  "refused": [],
+  "remaining_on": [
+   {
+    "case_id": "t016",
+    "kind": "added",
+    "path": "src/charset_normalizer.egg-info/PKG-INFO",
+    "project": "charset_normalizer",
+    "rules": [
+     "truncated"
+    ],
+    "version": "3.5.3"
+   },
+   {
+    "case_id": "t029",
+    "kind": "added",
+    "path": "src/charset_normalizer.egg-info/PKG-INFO",
+    "project": "charset_normalizer",
+    "rules": [
+     "truncated"
+    ],
+    "version": "3.5.2"
+   }
+  ],
+  "with_floor_covered": {
+   "off": 4,
+   "on": 2
+  }
+ }
+}

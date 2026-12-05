@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.015204,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "d2d48e3944cdaa56115663211fc2f52d38b4c7215bb7095ba706d64ac30bc3f8",
+  "model": "claude-fable-5-2",
+  "prompt_key": "ec5ccb27f6d91786dbd0040357d219b6e76650ee519160a087dda8134350da5d",
+  "provider": "anthropic",
+  "release": "anyio-4.15.1-t080",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The added file is a generated egg-info SCM file inventory (setuptools-scm) that only lists repository-relative paths of ordinary project files; it contains no code, URLs, hooks or install directives and cannot change what is built or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 3296,
+    "output_tokens": 101,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00150375,
+  "job": "batches/i0ikbi2mxahx1s44618gyzytdzkoixqv8vvh",
+  "key": "c4c08f9b2c62f37e80047a49fce4e518ba61485ea6a1b876e854d628c8867568",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "8bbe4e453a012125504beb3b6fdd74ad19703906b16c53de82da00c61461d35e",
+  "provider": "gemini",
+  "release": "colorama-0.4.4-r002",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d10\", \"label\": \"harmless\", \"reason\": \"A developer cleanup PowerShell script tracked in git was simply omitted from the published release tarball.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 800,
+    "output_tokens": 241,
+    "reasoning_tokens": 198
+  },
+  "wave": 1
+}

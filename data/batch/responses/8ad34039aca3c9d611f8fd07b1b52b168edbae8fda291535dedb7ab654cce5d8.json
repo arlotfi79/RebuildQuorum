@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0020217,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "8ad34039aca3c9d611f8fd07b1b52b168edbae8fda291535dedb7ab654cce5d8",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "ee20e64a162cc05c2b33d992eb99467927264b87d7ed6d2998be40a7aedd436d",
+  "provider": "openai",
+  "release": "iniconfig-2.3.0-t039",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The generated package metadata identifies iniconfig 2.3.0 and includes its description, with no dependency additions or build instructions.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The egg-info copy duplicates the top-level package metadata without introducing new settings or instructions.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The generated manifest lists the project files and packaging metadata, with no unexpected payloads or packaging directives.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The dependency-links file contains only a newline and adds no dependency source.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The generated metadata names the existing top-level package, iniconfig.\"},\n    {\"id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"The published parser source contains an unexplained comment pointing to an external URL. The comment does not change parser behavior, but it is an unexpected source edit.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The generated module exposes the release version and commit identifier without adding build hooks or runtime side effects beyond defining those values and their aliases.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 2974,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 3322,
+    "output_tokens": 305,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

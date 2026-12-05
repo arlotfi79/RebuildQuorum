@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.018675,
+  "job": "batches/cdw6yk8kg8uqfbni9p6d36ik06v1cg2vnkns",
+  "key": "e81b589ce7ff691f1d25a593339a7c680d9835b15741455a27d22a717c23994f",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "aa29ef96d4585fd01b7afef8f7b64a85c05908467fe382b1e7ed01e4fa7d6c9f",
+  "provider": "gemini",
+  "release": "charset_normalizer-3.5.3-t084",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Coverage configuration file excluded from the published tarball.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"GitHub configuration directory excluded as specified in MANIFEST.in.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Git ignore file excluded from the published tarball.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Pre-commit configuration file excluded from the published tarball.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Read the Docs configuration file excluded from the published tarball.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"Code of conduct documentation excluded from the published tarball.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"Contributing guidelines documentation excluded from the published tarball.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"Standard generated PKG-INFO metadata file matching tracked files.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"Development benchmarking script excluded from the published tarball.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"Development coverage script excluded from the published tarball.\"}, {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"CI wheel merging script excluded from the published tarball.\"}, {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"Development performance script excluded from the published tarball.\"}, {\"id\": \"d13\", \"label\": \"harmless\", \"reason\": \"CI requirements file excluded from the published tarball.\"}, {\"id\": \"d14\", \"label\": \"harmless\", \"reason\": \"OSV scanner configuration file excluded from the published tarball.\"}, {\"id\": \"d15\", \"label\": \"harmless\", \"reason\": \"Standard generated egg-info PKG-INFO metadata file.\"}, {\"id\": \"d16\", \"label\": \"harmless\", \"reason\": \"Standard generated egg-info SOURCES.txt file.\"}, {\"id\": \"d17\", \"label\": \"harmless\", \"reason\": \"Standard generated egg-info dependency_links.txt file.\"}, {\"id\": \"d18\", \"label\": \"harmless\", \"reason\": \"Standard generated egg-info entry_points.txt file.\"}, {\"id\": \"d19\", \"label\": \"harmless\", \"reason\": \"Standard generated egg-info requires.txt file.\"}, {\"id\": \"d20\", \"label\": \"harmless\", \"reason\": \"Standard generated egg-info top_level.txt file.\"}, {\"id\": \"d21\", \"label\": \"suspicious\", \"reason\": \"Core package source file src/charset_normalizer/legacy.py is unexpectedly missing from the published tarball.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 18195,
+    "output_tokens": 1341,
+    "reasoning_tokens": 717
+  },
+  "wave": 1
+}

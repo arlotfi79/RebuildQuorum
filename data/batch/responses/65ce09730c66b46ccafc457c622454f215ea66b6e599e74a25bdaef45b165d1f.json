@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007984,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "65ce09730c66b46ccafc457c622454f215ea66b6e599e74a25bdaef45b165d1f",
+  "model": "claude-fable-5-2",
+  "prompt_key": "face7087488907f1bb2979ec752ae0c9d9df52ec106d51cb661f2c659932c6ad",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.1-t015",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The Justfile is a developer task-runner file tracked in git but omitted from the sdist; its absence adds nothing and cannot alter what is built, installed or run from the published tarball, which is a normal packaging exclusion.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1506,
+    "output_tokens": 98,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

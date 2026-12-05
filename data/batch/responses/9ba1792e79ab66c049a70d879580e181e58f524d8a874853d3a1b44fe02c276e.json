@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0036795,
+  "job": "batch_6b0e573f7a148190929f43c45ddf6730",
+  "key": "9ba1792e79ab66c049a70d879580e181e58f524d8a874853d3a1b44fe02c276e",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "5b77bddc53cec77822812b59f16816d34e56d37d2cdb53a4a054fe75087a3d6d",
+  "provider": "openai",
+  "release": "requests-2.34.2-w012",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted configuration only controls what coverage reporting excludes; it does not affect the package build or runtime.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted revision list only affects Git blame attribution.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted files support GitHub repository administration and automation; they are not run when building or installing the source distribution.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted ignore rules control which working-tree files Git reports, not what the published package builds or installs.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted pre-commit configuration controls contributor checks and formatting, not package installation or execution.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted configuration is for Read the Docs and does not alter the Python package build.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The visible portion identifies this as a contributor credits document, whose omission does not affect package behavior.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted Makefile provides manual developer and publishing targets; the declared setuptools backend does not reference it.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"This is standard source-distribution metadata with the expected project name, version, dependencies, and README text; no unexpected install directive is visible.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted tree contains Sphinx documentation, its build tooling, and assets rather than installed Requests code.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted files are branding assets and their license, not binaries used by the installed package.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The egg-info metadata mirrors the top-level PKG-INFO and adds no distinct requirements or executable content.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The generated inventory lists ordinary package sources, metadata, and test fixtures, with no unexpected paths visible.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The blank dependency-links file supplies no alternate download locations.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The generated requirements list matches the dependencies and extras in PKG-INFO and introduces no direct URLs or additional packages.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The generated top-level package list names only the expected requests package.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The omitted tox configuration defines developer test environments and is not used by the package build or install process.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 7430,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 7778,
+    "output_tokens": 592,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

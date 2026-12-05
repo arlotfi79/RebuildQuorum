@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00159375,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "e35e1e5e64ce346338b07a39d6eea80b13dc2314dccde61d531c8f9e598bba35",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "f2fac2cc388f0aac85994597ef96b3072203d66ccfb15e9a98c4d382c9ae00cc",
+  "provider": "gemini",
+  "release": "tzdata-2026.6-t095",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d7\", \"label\": \"suspicious\", \"reason\": \"The published tarball unexpectedly removes src/tzdata/__init__.py, which defines the package version metadata and structure.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 815,
+    "output_tokens": 262,
+    "reasoning_tokens": 218
+  },
+  "wave": 1
+}

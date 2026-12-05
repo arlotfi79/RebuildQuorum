@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.001325,
+  "job": "batch_6b0e50632a988190b6d398010a7d5428",
+  "key": "eddf306b9f6151929422abfd7f738949315ab8d63a4466ea005d39fe0f5fefd1",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "c59a0ce5eaca411b4dfe601213009601507207bc75cecfcc0820d5f871cec444",
+  "provider": "openai",
+  "release": "jmespath-1.1.0-t055",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"difference_id\": \"d7\",\n  \"label\": \"suspicious\",\n  \"reason\": \"The published tarball omits the tracked executable compliance test runner, so users cannot run the compliance suite through that script as shipped. Even if the omission was intentional, it changes which executables the release provides.\"\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 970,
+    "output_tokens": 71,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

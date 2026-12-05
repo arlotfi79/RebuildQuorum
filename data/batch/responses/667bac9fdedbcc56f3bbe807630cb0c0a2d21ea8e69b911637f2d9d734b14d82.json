@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0168905,
+  "job": "batch_6b0d6456c85c81909354b774250f94d1",
+  "key": "667bac9fdedbcc56f3bbe807630cb0c0a2d21ea8e69b911637f2d9d734b14d82",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "69842105c341cd336b8d12da214be7d4293692eb2afdc90a3ed19ad0cdac73d7",
+  "provider": "openai",
+  "release": "pyyaml-6.0.4-w010",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Omitting GitHub workflows, action helpers, and security documentation does not change the package build or installed code.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore controls Git's handling of untracked files, not the package build or installation.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"This is standard source-distribution metadata for PyYAML 6.0.4, with no added dependency or execution directives.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The visible portion identifies the omitted file as an old release announcement, not a build input.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The egg-info PKG-INFO duplicates the top-level release metadata without adding dependencies or hooks.\"},\n    {\"id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"The generated source manifest includes the build backend's bytecode cache, recording an unexpected executable-code artifact as part of the source distribution.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The dependency-links file contains only a blank line and adds no dependency source.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The generated metadata lists the existing _yaml and yaml import names; it does not add or redirect either module.\"},\n    {\"id\":\"d9\",\"label\":\"suspicious\",\"reason\":\"The added bytecode cache belongs to the PEP 517 build backend and could be loaded during a compatible Python build. The diff does not show whether its code matches the tracked source.\"},\n    {\"id\":\"d10\",\"label\":\"suspicious\",\"reason\":\"The tarball adds an executable shell script absent from the tracked source. Its visible body only prints a message, and the diff does not establish that any install hook invokes it.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"Omitting tox.ini removes a developer test configuration, not instructions used by the package build or installation.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 11458,
+    "cache_write_ttl": "30m",
+    "input_tokens": 11806,
+    "output_tokens": 444,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

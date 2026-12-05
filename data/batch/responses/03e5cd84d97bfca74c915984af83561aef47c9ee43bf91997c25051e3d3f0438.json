@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007916,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "03e5cd84d97bfca74c915984af83561aef47c9ee43bf91997c25051e3d3f0438",
+  "model": "claude-fable-5-2",
+  "prompt_key": "b160e5e45f306675ece012474e40d9484a2fe0b18f5987902640620d3ac87cf9",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.1-t015",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d22\", \"label\": \"harmless\", \"reason\": \"The file is a test-only mypy stubtest allowlist of comments and regex patterns that was simply left out of the published tarball; its absence cannot change what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1564,
+    "output_tokens": 83,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

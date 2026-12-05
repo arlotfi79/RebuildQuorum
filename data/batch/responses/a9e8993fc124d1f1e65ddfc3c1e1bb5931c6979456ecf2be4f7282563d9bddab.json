@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.0008241,
+  "job": "msgbatch_01FneFiekAehwZSstK7y4QsF",
+  "key": "a9e8993fc124d1f1e65ddfc3c1e1bb5931c6979456ecf2be4f7282563d9bddab",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "9cb5354b948453f89a9cb19ddfa9815662e153387702bb667ebe81b177734ce3",
+  "provider": "anthropic",
+  "release": "markdown_it_py-4.2.0-t083",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d1\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is the metadata file that the packaging backend (flit) generates, so it is absent from a raw git checkout. Its contents are the usual name, version, classifiers, dependencies and README text, with only the expected project and docs URLs and no unexpected dependencies or commands.\"}",
+  "usage": {
+    "cache_read_tokens": 4502,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4506,
+    "output_tokens": 119,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

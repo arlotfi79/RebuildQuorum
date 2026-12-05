@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006888,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "fbc3479c587700bf9d2cc829955b50917b6981005a89d48079890ddcf9ea5013",
+  "model": "claude-fable-5-2",
+  "prompt_key": "88d6e245fe8bd70c8c2cebf1ee0bab2c4dc6352688b11bc5fb45a16b4211b9aa",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.1-t015",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d20\", \"label\": \"harmless\", \"reason\": \"requires.txt is a standard setuptools-generated egg-info file, and it only lists an optional dev extra with pytest and setuptools, with no URLs, pins to odd sources or mandatory runtime dependencies, so it does not alter what is built or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1177,
+    "output_tokens": 109,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

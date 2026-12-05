@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.009263,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "20e35824553c309ea41977836b49fa6535382a31c90b4bdb9fd4e5182c866cc4",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "d82e6cbf63edb93b4005b94b2e36a8260277d906afe547bf755e3e83cded9109",
+  "provider": "openai",
+  "release": "annotated_doc-0.0.7-t025",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and repository automation settings are not used to build or install the package from the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore controls Git's handling of untracked files, not package builds or runtime behavior.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted configuration defines developer pre-commit checks, not hooks that run during package build or installation.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted file pins the local development interpreter; the package's declared Python requirement remains >=3.11.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted citation file contains attribution metadata and does not affect package execution.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The generated PKG-INFO records the release version, project metadata, and README text without adding dependencies or execution hooks.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The build backend and dependencies are unchanged. The release version is recorded explicitly as 0.0.7 rather than resolved dynamically, and the remaining edits preserve the TOML settings.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted changelog is referenced by a project URL, not as a local build input.\"},\n    {\"id\":\"d9\",\"label\":\"suspicious\",\"reason\":\"The release adds an importable Python module absent from the tracked source. It only defines a constant, but that still changes the installed package and can affect code that reads it.\"},\n    {\"id\":\"d10\",\"label\":\"suspicious\",\"reason\":\"The lockfile is omitted despite being listed in the published build configuration's source-includes. Without it, developers or test runners using the tarball may resolve different dependency versions.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 5476,
+    "cache_write_ttl": "30m",
+    "input_tokens": 5824,
+    "output_tokens": 414,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

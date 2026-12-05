@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006796,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "bc00fb465dcbea5f54fc72eb5c5005cc2ed52827d4a54cc829c9bb6bc4557f81",
+  "model": "claude-fable-5-2",
+  "prompt_key": "e8f3b66a62555e2933d8625c56b6e010e7569d532ebd7aaab109e2ab87a34631",
+  "provider": "anthropic",
+  "release": "uredir-3.1-r023",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d3\", \"label\": \"harmless\", \"reason\": \"autogen.sh is a tracked three-line bootstrap helper that only invokes autoreconf; its omission from the published tarball is ordinary dist behaviour and removes nothing that the release build, install or runtime uses.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1209,
+    "output_tokens": 98,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

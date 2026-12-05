@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.008646,
+  "job": "msgbatch_01AnWsCeJPAuaeVTdobhbe8A",
+  "key": "18458a63249ea8eca97c20648c86562c743ab179a340f85424cd8e29b3726dea",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "f3af03c7472eaa37924500a4470031b8cfaebebe3620d7ca2ce953296a1abe1b",
+  "provider": "anthropic",
+  "release": "python_dateutil-4.0.0-w027",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "WE2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d6\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is the metadata file that packaging tools generate, so it appears as added when rebuilding from git without a build step. Its content is ordinary project metadata and the README text, with no scripts, unexpected URLs, or suspicious dependencies (only tzdata).\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4031,
+    "cache_write_ttl": "1h",
+    "input_tokens": 4035,
+    "output_tokens": 116,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

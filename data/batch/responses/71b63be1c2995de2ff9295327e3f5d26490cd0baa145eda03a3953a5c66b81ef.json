@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006792,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "71b63be1c2995de2ff9295327e3f5d26490cd0baa145eda03a3953a5c66b81ef",
+  "model": "claude-fable-5-2",
+  "prompt_key": "0cc36f95acfb29dad9b32508df58ed61b8d9d0549b81b27bba08d33d579c9217",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.1-t081",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d15\", \"label\": \"suspicious\", \"reason\": \"The published pyproject.toml adds a build-system requirement fetched from an external URL that is not in the git source, which would download and execute third-party code during any build from the tarball.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1293,
+    "output_tokens": 81,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

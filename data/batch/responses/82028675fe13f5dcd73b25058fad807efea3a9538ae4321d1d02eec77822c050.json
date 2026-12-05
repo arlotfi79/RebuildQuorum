@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.01268,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "82028675fe13f5dcd73b25058fad807efea3a9538ae4321d1d02eec77822c050",
+  "model": "claude-fable-5-2",
+  "prompt_key": "6d197a71d5e7e6868e568c49043ebf17e0cfee8fd14727e6f75e52951affa4ad",
+  "provider": "anthropic",
+  "release": "jmespath-1.1.0-t055",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The file is a developer-only compliance test runner that the published tarball leaves out, which is ordinary sdist behaviour for a script that is not part of the installed package. Its absence adds no code and should not change what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1485,
+    "output_tokens": 337,
+    "reasoning_tokens": 238
+  },
+  "wave": 1
+}

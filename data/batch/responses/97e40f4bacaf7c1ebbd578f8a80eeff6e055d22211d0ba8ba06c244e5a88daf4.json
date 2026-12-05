@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00168,
+  "job": "batches/i0ikbi2mxahx1s44618gyzytdzkoixqv8vvh",
+  "key": "97e40f4bacaf7c1ebbd578f8a80eeff6e055d22211d0ba8ba06c244e5a88daf4",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "78f606029f9ff9af14875a4974b3cbc8b09c3fef88becf7fc4810d7e3bde08be",
+  "provider": "gemini",
+  "release": "colorama-0.4.5-r020",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d8\", \"label\": \"harmless\", \"reason\": \"bootstrap.ps1 is a developer environment setup script that is normally excluded from the published release tarball.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 805,
+    "output_tokens": 287,
+    "reasoning_tokens": 243
+  },
+  "wave": 1
+}

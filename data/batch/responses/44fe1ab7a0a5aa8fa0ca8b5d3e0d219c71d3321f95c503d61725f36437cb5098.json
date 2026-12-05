@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00109725,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "44fe1ab7a0a5aa8fa0ca8b5d3e0d219c71d3321f95c503d61725f36437cb5098",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "cd7d66a42fd8007500a8ac67fdb7ba52cd39b8227624c24d4339a318720a9e64",
+  "provider": "gemini",
+  "release": "wrapt-2.5.1-t015",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The .python-version file is a local pyenv configuration file that is commonly excluded from release tarballs and does not affect the built package.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 708,
+    "output_tokens": 151,
+    "reasoning_tokens": 101
+  },
+  "wave": 1
+}

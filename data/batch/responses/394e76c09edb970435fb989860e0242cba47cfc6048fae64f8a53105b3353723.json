@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001662,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "394e76c09edb970435fb989860e0242cba47cfc6048fae64f8a53105b3353723",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "8ad666bdd53d7901ae037f6bf9ff0cf6e52f2927b18024a2475aa9b06049585d",
+  "provider": "gemini",
+  "release": "aiosignal-1.4.0-t003",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d19\", \"label\": \"suspicious\", \"reason\": \"An executable shell script (tools/post-install.sh) was added to the published tarball that is not present in the git source.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 736,
+    "output_tokens": 296,
+    "reasoning_tokens": 245
+  },
+  "wave": 1
+}

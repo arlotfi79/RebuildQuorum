@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001381,
+  "job": "msgbatch_01URkoT5UbS4XeLbiAcQUGzP",
+  "key": "db5ce27b6ee1f8e98b1d133aad322fe9839d0042e457186b439de244f48d0270",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "88b23ccdd30c7b81b52f1f7b725cbdebda89a6ae9ab0f21a74b8a014d84f6d37",
+  "provider": "anthropic",
+  "release": "jmespath-1.1.0-t019",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d15\", \"label\": \"harmless\", \"reason\": \"The scripts/ directory holds developer maintenance helpers (version bumping, release, test sync, stress and AST tools) that are left out of the tarball. The only mention in the build files is setup.py's scripts=['bin/jp.py'], which refers to bin/jp.py and not to this directory, so the omission changes nothing at install time.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 706,
+    "output_tokens": 135,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

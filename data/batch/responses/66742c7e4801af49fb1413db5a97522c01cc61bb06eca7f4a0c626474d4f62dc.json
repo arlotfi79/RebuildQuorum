@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00250675,
+  "job": "batch_6b0e4a1ff4648190ab287ef0099042f5",
+  "key": "66742c7e4801af49fb1413db5a97522c01cc61bb06eca7f4a0c626474d4f62dc",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "8294ddd1f9dcf0df0647eeb3906d1810793c890de8e5d9224d30f9f24a9b5d03",
+  "provider": "openai",
+  "release": "typing_inspection-0.4.4-t001",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\n      \"id\": \"d1\",\n      \"label\": \"harmless\",\n      \"reason\": \"PKG-INFO is standard generated source-distribution metadata containing the release version, dependency declaration, and README text, with no executable code or build hooks.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"label\": \"harmless\",\n      \"reason\": \"The lockfile only updates the local editable project's version to 0.4.4; its source and dependencies are unchanged.\"\n    }\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 1243,
+    "cache_write_ttl": "30m",
+    "input_tokens": 1591,
+    "output_tokens": 121,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

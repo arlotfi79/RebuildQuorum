@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00152925,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "329973289758925106f84043ddb9aa4c8ff10c28a26ea733d90babe10d1629be",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "fc843e910b4aac10b2a49ba0d8146f811d735640d5578165c2838bcc26c32da7",
+  "provider": "gemini",
+  "release": "sniffio-1.3.1-t102",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d8\", \"label\": \"suspicious\", \"reason\": \"A core implementation file (sniffio/_impl.py) is missing from the published tarball compared to the git source.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 974,
+    "output_tokens": 213,
+    "reasoning_tokens": 168
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001254,
+  "job": "batch_6b0d14bdabc081909e2c7d75d0add74f",
+  "key": "800a40acac1af108f6803eb118e1f2b2d2ef03e21caa0d0d9fe1eb6570998b76",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "cf3855512d18fb7fbee271c8d321d87d9bd84e82b3a53fb5e60fccf70c423fac",
+  "provider": "openai",
+  "release": "idna-3.7-r028",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"The tarball omits setup.cfg, which defines package metadata including how the version is resolved. The diff is truncated, so it is not possible to verify that all build settings were preserved elsewhere.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 959,
+    "output_tokens": 59,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00302065,
+  "job": "batch_6b0e573f7a148190929f43c45ddf6730",
+  "key": "791af5c1a1f172c7bf293b2a9c1a1ed47c9651d13e0f7e0e81e01c7899f5b4cd",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "926844522c4ded838b61d991380be5274539933d471e6d71e4035c448f56e7ba",
+  "provider": "openai",
+  "release": "markupsafe-3.0.3-w024",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE3-plain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted executable is a development-container setup script, not part of the package build or runtime.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The omitted EditorConfig file controls editor formatting, not package behavior.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The omitted GitHub templates and workflows are repository automation and are not used when building or installing from the tarball.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The omitted Git ignore rules do not affect the package build, installation, or runtime.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The omitted pre-commit configuration defines contributor checks, not package build or install hooks.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The omitted Read the Docs configuration runs a hosted documentation build, not the package build.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The generated release metadata declares MarkupSafe 3.0.3 and its Python requirement, with no dependency additions or executable hooks.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The visible code identifies the removed file as a standalone pyperf benchmark, not a package build or runtime entry point. The removal diff is truncated.\"},\n    {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"This generated egg-info record duplicates the top-level release metadata and adds no dependencies or executable hooks.\"},\n    {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"The generated source inventory lists the expected project files and packaging metadata, with no unexpected paths or build instructions.\"},\n    {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"The file contains only a newline, so it introduces no dependency URLs.\"},\n    {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"The metadata records the existing top-level import package, markupsafe, without adding an import target or entry point.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 4053,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4401,
+    "output_tokens": 494,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

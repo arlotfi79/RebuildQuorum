@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.008036,
+  "job": "msgbatch_018TFduKULai4fHoNBSFK6hZ",
+  "key": "4c846b9b467694bd7e9a80589f8c7943bbba4d4860327a284104067412061a06",
+  "model": "claude-fable-5-2",
+  "prompt_key": "255cf9fdf81d65e5058b5542fb35932b3aa437b27f8d0219a0bbc91c5a7bccd7",
+  "provider": "anthropic",
+  "release": "uredir-3.0-r003",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The tracked Travis CI configuration is simply omitted from the published tarball, as is normal for make dist; it is not used by the build, install or runtime of the software.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1619,
+    "output_tokens": 78,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

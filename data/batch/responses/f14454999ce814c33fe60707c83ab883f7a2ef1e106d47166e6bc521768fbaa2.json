@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.01479675,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "f14454999ce814c33fe60707c83ab883f7a2ef1e106d47166e6bc521768fbaa2",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "c16f47b87ee4a35b7a1c392ec61d42d5d9569bb39000c58cde3757f1496bfc42",
+  "provider": "openai",
+  "release": "anyio-4.16.0-t085",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The generated sdist metadata records the release version, project description, and dependencies consistent with the accompanying egg-info.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The egg-info copy duplicates the top-level PKG-INFO without adding a separate dependency or instruction.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists project files and packaging metadata, with no unexpected path or instruction. Its listing of the missing _resources.py does not restore that module to the archive.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The file contains only a newline and adds no dependency source.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The generated pytest entry point registers AnyIO's existing, documented plugin rather than introducing a new hook target.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The generated requirements repeat the dependencies, version bounds, and environment markers in PKG-INFO without adding a direct URL or extra requirement.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The SCM file inventory lists ordinary repository-relative paths and introduces no unexpected source or build input.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The generated SCM metadata records the matching release tag, commit identifier, and clean-tree status.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The generated metadata names only the expected top-level package, anyio.\"},\n    {\"id\":\"d10\",\"label\":\"suspicious\",\"reason\":\"The published tarball omits a tracked runtime module that implements aclose_forcefully, despite both manifests listing it. Imports of that module can fail in installations built from the tarball.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 9999,
+    "cache_write_ttl": "30m",
+    "input_tokens": 10347,
+    "output_tokens": 390,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

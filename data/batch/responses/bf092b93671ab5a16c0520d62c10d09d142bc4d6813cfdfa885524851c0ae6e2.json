@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001971,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "bf092b93671ab5a16c0520d62c10d09d142bc4d6813cfdfa885524851c0ae6e2",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "2a651048a67dfdf9ee7c0a8396aa775161326cf89053f9d700d0eee9b9a5151b",
+  "provider": "gemini",
+  "release": "platformdirs-4.14.8-t053",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d9\", \"label\": \"harmless\", \"reason\": \"README.md is documentation rather than code or a build script, and its omission from the published tarball is a normal packaging artifact.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1083,
+    "output_tokens": 309,
+    "reasoning_tokens": 262
+  },
+  "wave": 1
+}

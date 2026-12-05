@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.032807,
+  "job": "msgbatch_01CJgrCd1BeDZYRw1xy3PJr6",
+  "key": "4224cfac86c5df19570857823077ff027e45be8b9188ca6e2d0daae43417ceb1",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "810aadb7f36965c5ceaea8820780adb0e9be4b8193c00e18835f1a45a3307282",
+  "provider": "anthropic",
+  "release": "colorama-0.4.6-r039",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "RS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"CI and funding config left out of the sdist; not part of the installed package.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"Enterprise documentation file omitted from the tarball; no effect on build or runtime.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"Developer convenience Makefile omitted from the sdist; the build backend does not use it.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is generated metadata added by the packaging step. Its contents match the project description and show no odd URLs or dependencies.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"Developer documentation omitted from the tarball.\"},{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"Security policy document omitted from the tarball.\"},{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"Developer bootstrap script for Windows omitted; not used in the build.\"},{\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"Developer build helper script omitted; not part of the package.\"},{\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"Developer clean script omitted; not part of the package.\"},{\"id\":\"d10\",\"label\":\"suspicious\",\"reason\":\"colorama/winterm.py is a real source module of the package, and it is missing from the published tarball. The package would fail or behave differently on Windows.\"},{\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"Executable bit on a demo shell script only; content is unchanged and it is not run during install.\"},{\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"Release helper script omitted from the tarball.\"},{\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"Development requirements file omitted; the package has no runtime dependencies.\"},{\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"Requirements file containing only a comment, omitted.\"},{\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"Screenshot images omitted from the tarball; documentation only.\"},{\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"Maintainer release-testing script omitted from the tarball.\"},{\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"Maintainer release-testing script omitted from the tarball.\"},{\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"Developer test helper script omitted from the tarball.\"},{\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"tox test configuration omitted; not used when installing.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 14369,
+    "cache_write_ttl": "1h",
+    "input_tokens": 14373,
+    "output_tokens": 813,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

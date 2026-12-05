@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001264,
+  "job": "msgbatch_01AnWsCeJPAuaeVTdobhbe8A",
+  "key": "6ab902bc2b8d7ea8fa3e6c4f8240bc749aee7f55d681a60c692913944d356f8a",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "8987ff8637d170418aad14c826b5e401859b1f5d22388847d5fbe4b1cc09321e",
+  "provider": "anthropic",
+  "release": "requests-2.34.1-w011",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d17\", \"label\": \"suspicious\", \"reason\": \"The published tarball changes DEFAULT_REDIRECT_LIMIT from 30 to 29 relative to the git commit. No packaging step would produce this, so the shipped source differs from the tagged source and alters redirect behavior.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 744,
+    "output_tokens": 104,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

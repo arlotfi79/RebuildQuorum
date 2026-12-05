@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.008664,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "7d2e7709191336757899d1b1a2cdde167c41f4337f358120360647c05b9f72ca",
+  "model": "claude-fable-5-2",
+  "prompt_key": "25acf83908b8b51d47f6a92497ba5e0eb6b93d569eacc2dbb7d8f4a3c379d99e",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.1-t015",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d23\", \"label\": \"harmless\", \"reason\": \"uv.lock is a tracked developer lockfile simply omitted from the published sdist, a normal packaging exclusion; its absence adds no code or instructions and does not alter what the sdist builds or installs.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1701,
+    "output_tokens": 93,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

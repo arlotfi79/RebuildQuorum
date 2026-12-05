@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001127,
+  "job": "msgbatch_01URkoT5UbS4XeLbiAcQUGzP",
+  "key": "acdc3eb49dc3d4f27c31069f4b0e0edcbdeb3e9eef149bab59b1bb511ceb9e78",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "06a6474cea08f3ac7fce98880287d7f873ec2debf0c3354d756fc4638e44ffe0",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.1-t015",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The .github/ directory holds only repository CI configuration (FUNDING.yml and a build/test/release workflow). It is normally left out of sdists and is not part of the installed package, so its absence from the tarball has no runtime or build effect.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 612,
+    "output_tokens": 103,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

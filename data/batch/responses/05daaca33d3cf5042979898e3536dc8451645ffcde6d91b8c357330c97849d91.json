@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00253,
+  "job": "batch_6b0e590d6480819089cf5a62595bbb18",
+  "key": "05daaca33d3cf5042979898e3536dc8451645ffcde6d91b8c357330c97849d91",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "dce55303c0e8fb9b2aae40db273c3b866dfd000c6fa55f0c220a456430cba656",
+  "provider": "openai",
+  "release": "pluggy-1.6.0-w018",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "WE2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d2\",\"label\":\"harmless\",\"reason\":\"This is standard generated egg-info metadata containing the package description, Python compatibility, and optional development and testing dependencies, with no unconditional dependencies. The Python snippet is a README example, not code that runs during build or installation.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 2215,
+    "output_tokens": 63,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

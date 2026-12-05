@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.013644,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "837deedcf89c2b0095df4155c5d12eaf16467f44a4ea5dc13743e38e57b10482",
+  "model": "claude-fable-5-2",
+  "prompt_key": "aa8a3d04cccd98c40b733766b58aeb248f5ed73cdde687b4ad65dad233223072",
+  "provider": "anthropic",
+  "release": "sniffio-1.3.1-t012",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Only the permission bits changed on an unmodified Sphinx Windows batch file under docs/ that no build file references, so it cannot alter what is built, installed or run; this is a packaging artefact.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1191,
+    "output_tokens": 444,
+    "reasoning_tokens": 354
+  },
+  "wave": 1
+}

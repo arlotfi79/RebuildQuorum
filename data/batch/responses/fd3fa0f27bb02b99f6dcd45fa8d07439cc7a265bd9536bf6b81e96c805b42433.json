@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006772,
+  "job": "msgbatch_01WuyAyMza3fah3ikvRDfQ8J",
+  "key": "fd3fa0f27bb02b99f6dcd45fa8d07439cc7a265bd9536bf6b81e96c805b42433",
+  "model": "claude-fable-5-2",
+  "prompt_key": "8f1182710dffdf70cdeb62ec3f8bef6f8a7fb7af34f95284d817f75c0b3bdfca",
+  "provider": "anthropic",
+  "release": "pyyaml-6.0.4-w010",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "WS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d10\", \"label\": \"suspicious\", \"reason\": \"The published tarball adds an executable shell script named as a post-install hook that is absent from git and not produced by any ordinary packaging step; even though it only echoes a message now, it is added script content that could be run at install time.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1223,
+    "output_tokens": 94,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

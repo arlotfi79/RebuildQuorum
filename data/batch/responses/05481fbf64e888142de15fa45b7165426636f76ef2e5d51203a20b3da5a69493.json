@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006768,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "05481fbf64e888142de15fa45b7165426636f76ef2e5d51203a20b3da5a69493",
+  "model": "claude-fable-5-2",
+  "prompt_key": "f93f92e65e00b15c5ee002603bfe28933b19db92ad140bfc0fea06cbb743d873",
+  "provider": "anthropic",
+  "release": "uredir-3.3-r022",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d3\", \"label\": \"harmless\", \"reason\": \"autogen.sh is a tracked three-line developer bootstrap wrapper around autoreconf that is routinely left out of dist tarballs; its absence adds no code and does not alter what configure, make or install do.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1222,
+    "output_tokens": 94,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

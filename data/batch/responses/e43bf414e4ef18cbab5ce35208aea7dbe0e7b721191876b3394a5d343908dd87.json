@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.0027904,
+  "job": "msgbatch_01YLj6jcJvcAASg75BLTJJYJ",
+  "key": "e43bf414e4ef18cbab5ce35208aea7dbe0e7b721191876b3394a5d343908dd87",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "20e43513d236a213e98edac7ed1ebeb2cf88a2cdfb52a7ad0606bcdc80c952ff",
+  "provider": "anthropic",
+  "release": "jinja2-3.1.6-w014",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "WS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Devcontainer config is dev tooling and is not part of the published package.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"Editor settings file left out of the sdist; no effect on build or runtime.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"GitHub issue templates and workflows are repo metadata, normally excluded from the sdist.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The .gitignore file is not needed in the tarball.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The pre-commit config is dev tooling only.\"},{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The Read the Docs config is not needed in the tarball.\"},{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The changelog is documentation and was omitted from the sdist.\"},{\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is standard generated sdist metadata. Its name, version, dependencies (MarkupSafe, Babel for i18n) and URLs all match the real Jinja2 3.1.6 project.\"},{\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The logo artwork is not needed in the package.\"},{\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"Example scripts are not installed and were left out of the tarball.\"},{\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"A developer helper script that generates an identifier pattern. It is not part of the install and is only absent from the tarball.\"}]}",
+  "usage": {
+    "cache_read_tokens": 4528,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4532,
+    "output_tokens": 512,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

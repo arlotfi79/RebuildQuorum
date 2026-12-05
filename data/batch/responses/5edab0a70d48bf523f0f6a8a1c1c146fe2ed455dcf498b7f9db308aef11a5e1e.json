@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.006278,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "5edab0a70d48bf523f0f6a8a1c1c146fe2ed455dcf498b7f9db308aef11a5e1e",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "ea5ef05c83d0085420cc73b8dd9b5fe2e26aafcb7c976c61c3dd2e0453c101b8",
+  "provider": "openai",
+  "release": "markdown_it_py-4.2.0-t083",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\n      \"id\": \"d1\",\n      \"label\": \"suspicious\",\n      \"reason\": \"PKG-INFO declares runtime and optional dependencies and a Python version requirement, all of which can affect installation. The diff does not establish that these fields match the tracked packaging configuration.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"label\": \"harmless\",\n      \"reason\": \"The omitted files are benchmark scripts and sample inputs, and pyproject.toml explicitly lists the directory. The omission prevents running those benchmarks from the tarball but does not affect the package build or runtime.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"label\": \"harmless\",\n      \"reason\": \"The omitted Makefile and Sphinx configuration build the documentation, not the Python package. Their omission affects documentation builds from the tarball, not package installation or runtime.\"\n    },\n    {\n      \"id\": \"d4\",\n      \"label\": \"harmless\",\n      \"reason\": \"The listing is truncated, but the visible files are tests, fuzzing scripts, and fixtures, and pyproject.toml explicitly lists tests/. The omission removes release-side test coverage without showing a change to installed code.\"\n    }\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 3672,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4020,
+    "output_tokens": 268,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

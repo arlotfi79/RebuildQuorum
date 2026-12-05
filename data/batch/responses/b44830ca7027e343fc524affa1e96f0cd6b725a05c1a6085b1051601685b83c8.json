@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0210555,
+  "job": "batch_6b0d12f460fc8190acbb696e3f92a87f",
+  "key": "b44830ca7027e343fc524affa1e96f0cd6b725a05c1a6085b1051601685b83c8",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "b6c19dffa973fa58afd92f3bead8e99f0aadb4704d482e9463e5d9dd32d5e2b9",
+  "provider": "openai",
+  "release": "colorama-0.4.5-r020",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Repository CI workflows and funding configuration are omitted; they are not used to build or install from the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"Omitting Git ignore rules does not affect the packaged files or their execution.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted enterprise support document does not participate in building, installing, or running the package.\"},\n    {\"id\":\"d4\",\"label\":\"suspicious\",\"reason\":\"Removing the Makefile removes its build and cleanup entry points from the published tarball.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The generated metadata identifies the expected release and includes its documentation without declaring any new dependencies.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted contributor guide documents development procedures but does not execute them.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"Omitting the vulnerability reporting policy removes documentation, not a runtime security control.\"},\n    {\"id\":\"d8\",\"label\":\"suspicious\",\"reason\":\"Removing the bootstrap script eliminates an executable path for creating the build environment and installing its dependencies.\"},\n    {\"id\":\"d9\",\"label\":\"suspicious\",\"reason\":\"Removing the build script eliminates the PowerShell entry point that upgrades build tools and produces distribution artifacts.\"},\n    {\"id\":\"d10\",\"label\":\"suspicious\",\"reason\":\"Removing the cleanup script eliminates the scripted removal of stale build artifacts and Python caches.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"This generated copy of the release metadata adds no dependency declarations or executable hooks.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists the ordinary package, metadata, and demo files and does not list the unexplained release-only module.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file is empty and adds no package retrieval locations.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The generated metadata names the existing colorama package without adding an import hook or entry point.\"},\n    {\"id\":\"d15\",\"label\":\"suspicious\",\"reason\":\"The tarball adds an importable Python module absent from both Git and the generated source inventory. It currently only defines a constant, but its presence adds a release-only import path.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The omission removes the repository test suite from the archive without changing the library used by consumers.\"},\n    {\"id\":\"d17\",\"label\":\"suspicious\",\"reason\":\"The new mode makes the shell demo directly executable and grants group write permission.\"},\n    {\"id\":\"d18\",\"label\":\"suspicious\",\"reason\":\"Removing the release script eliminates the executable workflow that uploads distribution artifacts to PyPI.\"},\n    {\"id\":\"d19\",\"label\":\"suspicious\",\"reason\":\"Removing this requirements file eliminates instructions for installing development tools and the package in editable mode.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file is comment-only and declares no dependencies.\"},\n    {\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"The omitted PNGs are documentation screenshots, not runtime assets.\"},\n    {\"id\":\"d22\",\"label\":\"suspicious\",\"reason\":\"Removing the shell release-test script eliminates a workflow that uploads artifacts, installs the release, and checks that it runs.\"},\n    {\"id\":\"d23\",\"label\":\"suspicious\",\"reason\":\"Removing the PowerShell release-test script eliminates the workflow that installs the published candidate in a fresh environment and smoke-tests it.\"},\n    {\"id\":\"d24\",\"label\":\"harmless\",\"reason\":\"The omitted PowerShell helper only invokes repository unit tests; normal installation and runtime do not use it.\"},\n    {\"id\":\"d25\",\"label\":\"harmless\",\"reason\":\"The omitted tox configuration is for repository testing and does not set consumer build requirements or runtime dependencies.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 13150,
+    "cache_write_ttl": "30m",
+    "input_tokens": 13498,
+    "output_tokens": 854,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

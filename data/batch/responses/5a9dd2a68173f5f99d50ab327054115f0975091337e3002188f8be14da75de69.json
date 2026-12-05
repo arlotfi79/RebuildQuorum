@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.012398,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "5a9dd2a68173f5f99d50ab327054115f0975091337e3002188f8be14da75de69",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "52d5062881008106276ee6edc5b5f37ed7d3ccaca7a8d6854d0219ddb9d1b106",
+  "provider": "openai",
+  "release": "httpcore-1.0.9-t017",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted GitHub templates and workflows support repository maintenance and CI; they are not used to build or install the package from the tarball.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The added PKG-INFO contains standard distribution metadata and project documentation. Its h11>=0.16 requirement matches the dependency update described in the 1.0.9 changelog.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The omitted files are documentation pages, not package source or installation inputs.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The removed MkDocs configuration affects the documentation site build, not the Python package build or installation.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The removed requirements file sets up a development environment with docs, test, lint, packaging, and benchmarking tools; it does not define the published package's dependencies.\"},\n    {\"id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"The tarball omits executable build and install helpers as well as unasync.py. The listing does not establish whether a build from the tarball depends on any of them.\"},\n    {\"id\": \"d7\", \"label\": \"suspicious\", \"reason\": \"The tarball adds an executable shell script absent from the release commit. It only prints a message, but the diff does not show whether anything invokes it during installation.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 8216,
+    "cache_write_ttl": "30m",
+    "input_tokens": 8564,
+    "output_tokens": 356,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

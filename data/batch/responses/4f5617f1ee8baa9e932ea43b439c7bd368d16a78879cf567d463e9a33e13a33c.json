@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001259,
+  "job": "msgbatch_01MKBreumSehD3r6YJkhG92j",
+  "key": "4f5617f1ee8baa9e932ea43b439c7bd368d16a78879cf567d463e9a33e13a33c",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "a3a6e47892cfb35ede387366eed879304fd82735a0567cf9b1d0ca4d6f32bfce",
+  "provider": "anthropic",
+  "release": "colorama-0.4.6-r015",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d7\", \"label\": \"harmless\", \"reason\": \"bootstrap.ps1 is a tracked developer setup script that creates a virtualenv and installs pip requirements. The published tarball simply omits it, and nothing in it is malicious or touches the installed package.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 789,
+    "output_tokens": 94,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

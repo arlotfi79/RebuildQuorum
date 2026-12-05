@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006544,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "60d96528dd2f622e1459e9682eac83b4e6bbb2ac62a194e546fd909833871c4b",
+  "model": "claude-fable-5-2",
+  "prompt_key": "b8813b17885a68cc8320d71c1c88c288c20d5bd8ced474e1189cf90a6ab9c727",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.1-t015",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The .devcontainer directory is editor/dev-environment configuration that is tracked in git but ordinarily left out of a published sdist; its absence adds no code and cannot alter what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1176,
+    "output_tokens": 92,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00150225,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "b8eb657963015c67e311c21b52ed67b3a3f96b810dfc3de6046985bcd8883209",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "6455287d4e40b697e403150e19ee11548d824c894524658f221d7b8b672b886c",
+  "provider": "gemini",
+  "release": "platformdirs-4.14.8-t053",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d11\", \"label\": \"harmless\", \"reason\": \"pylock.toml is a development dependency lockfile that is commonly excluded when packaging a source distribution tarball.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1068,
+    "output_tokens": 187,
+    "reasoning_tokens": 144
+  },
+  "wave": 1
+}

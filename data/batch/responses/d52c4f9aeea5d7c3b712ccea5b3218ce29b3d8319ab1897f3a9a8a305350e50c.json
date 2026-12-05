@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.0081,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "d52c4f9aeea5d7c3b712ccea5b3218ce29b3d8319ab1897f3a9a8a305350e50c",
+  "model": "claude-fable-5-2",
+  "prompt_key": "30d181b3886e8b15f49b9d35d3a9368a8f749e59320d66a9324b90506f192c07",
+  "provider": "anthropic",
+  "release": "python_dotenv-1.2.4-t090",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d4\", \"label\": \"suspicious\", \"reason\": \"A tracked Python source module under src/dotenv is missing from the published tarball, which changes what gets installed (the IPython extension disappears) and is not explained by any ordinary packaging step.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1585,
+    "output_tokens": 88,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.0063795,
+  "job": "batches/k8rywrzh4vs9jvb06y7kut4t0lhgnyzl7lio",
+  "key": "3f087437d8d71e7d4a71d37214f3ca8497fb39ab3a2f3872cce8cd05ee3efaf3",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "0fe633134edaa7452af9d014fa9a2ae14137d41ae7cb02a3a757356bef05f09f",
+  "provider": "gemini",
+  "release": "pluggy-1.7.0-w025",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "WS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Standard PKG-INFO metadata file generated during Python sdist packaging.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Standard egg-info PKG-INFO metadata file generated during Python sdist packaging.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Standard egg-info SOURCES.txt manifest generated during Python sdist packaging.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Empty egg-info dependency_links.txt file generated during Python sdist packaging.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Standard setuptools-scm file list metadata generated during Python sdist packaging.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"Standard setuptools-scm version metadata generated during Python sdist packaging.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"Standard egg-info top_level.txt metadata file generated during Python sdist packaging.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 6826,
+    "output_tokens": 336,
+    "reasoning_tokens": 96
+  },
+  "wave": 2
+}

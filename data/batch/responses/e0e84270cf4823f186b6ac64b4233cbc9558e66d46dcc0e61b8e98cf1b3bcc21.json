@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00225975,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "e0e84270cf4823f186b6ac64b4233cbc9558e66d46dcc0e61b8e98cf1b3bcc21",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "8f677d3f12b0784c36c67ff03428bc5af991b6686b57f5ee2390d44210d22323",
+  "provider": "gemini",
+  "release": "anyio-4.16.0-t043",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d2\", \"label\": \"harmless\", \"reason\": \"This is standard Python package metadata (PKG-INFO) generated during the sdist build process.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 2228,
+    "output_tokens": 157,
+    "reasoning_tokens": 117
+  },
+  "wave": 1
+}

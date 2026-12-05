@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001896,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "f1625fd751df9d0ed1e44dfb55c124672a1bb84776f534dfeae9083ca9773f8e",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "ca3759bf4e662e60788487afee48262473c62b9e1a151e979e040fe5c5170332",
+  "provider": "gemini",
+  "release": "jmespath-1.1.0-t019",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d16\", \"label\": \"harmless\", \"reason\": \"Omitting a test helper file (tests/__init__.py) from the published release tarball is standard packaging behavior and introduces no risk.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1003,
+    "output_tokens": 305,
+    "reasoning_tokens": 256
+  },
+  "wave": 1
+}

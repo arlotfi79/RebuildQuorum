@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.002652,
+  "job": "msgbatch_01URkoT5UbS4XeLbiAcQUGzP",
+  "key": "4c5682e49fa200d96ce9633c51ea92f789b3dc5e88a06c1bb8a3c2fedded3147",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "1de93a04659f22fd8e8859b2199d18fdeae7aff8aaa656ea66834e757447cc45",
+  "provider": "anthropic",
+  "release": "aiosignal-1.3.2-t027",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d22\", \"label\": \"harmless\", \"reason\": \"tox.ini is a standard developer test-configuration file (envlist, pytest deps, flake8, coverage) with no install-time or network-affecting behavior. Its omission from the published tarball is a normal packaging exclusion.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 1074,
+    "cache_write_ttl": "1h",
+    "input_tokens": 1078,
+    "output_tokens": 100,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.007028,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "a9d9c6cb8b880a56c8be401727ff300bdc8203f4dc1552ea6fe1f9ceb34b2714",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "4e77efcdb63ae2da630d9cd79aa6b02b7e95c6eb32db80709ea399a8282c77cd",
+  "provider": "openai",
+  "release": "httpx-0.28.1-t013",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and repository administration files are not used to build, install, or run HTTPX from the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"This is standard generated source-distribution metadata containing HTTPX's identity, dependency declarations, and rendered project description, with no apparent unexpected entries.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted files are documentation and site assets; the build-file reference is a pattern for rewriting image URLs, not a requirement to include the local images.\"},\n    {\"id\":\"d4\",\"label\":\"suspicious\",\"reason\":\"Giving UNOPENED and OPENED the same enum value makes them aliases, so lifecycle checks can mistake a fresh client for one that has already opened.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The visible configuration is for the MkDocs website, whose omission does not affect the Python package build or runtime.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file bootstraps a developer environment; ordinary package installs use the distribution's declared dependencies instead.\"},\n    {\"id\":\"d7\",\"label\":\"suspicious\",\"reason\":\"The omitted directory contains executable build, install, and release helpers. The listing does not establish whether the package build is independent of them.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4116,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4464,
+    "output_tokens": 307,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

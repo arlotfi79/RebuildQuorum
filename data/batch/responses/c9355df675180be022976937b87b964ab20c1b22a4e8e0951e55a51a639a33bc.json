@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0291305,
+  "job": "batch_6b0d6456c85c81909354b774250f94d1",
+  "key": "c9355df675180be022976937b87b964ab20c1b22a4e8e0951e55a51a639a33bc",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "06985517176bd277ef06da376f8132fd6d786fdb354c3e94894fc2fbb9690d5d",
+  "provider": "openai",
+  "release": "python_dateutil-4.0.0-w046",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted file controls Git checkout and repository display behavior, not package installation or runtime behavior.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The omitted GitHub workflows and templates support repository automation and are not needed to build or install from the tarball.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The omitted pre-commit configuration runs repository checks, not package build or install hooks.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The omitted configuration is specific to the Read the Docs service and does not control the package build or installation.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The omitted file is repository contributor guidance, not a package build or runtime input.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The 1,151-byte increase over 1,151 lines matches LF-to-CRLF conversion, which the tracked Git attributes prescribe for NEWS. The truncated diff prevents a complete text comparison.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The generated metadata records the expected release version, Python requirement, and tzdata dependency, with no unexpected install instructions.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The omitted release checklist is maintainer documentation, not a script or configuration consumed by the package build.\"},\n    {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The omitted file is an empty Git ignore file and has no effect on building or installing the package.\"},\n    {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"The omitted Codecov configuration controls repository coverage reporting, not the package build or runtime.\"},\n    {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"The batch script changes only from LF to CRLF, as prescribed by the tracked Git attributes. Its commands are unchanged.\"},\n    {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"The generated module only defines version information matching release 4.0.0.\"},\n    {\"id\": \"d13\", \"label\": \"suspicious\", \"reason\": \"The tarball omits the public dateutil.easter module, so an installation built from it would lack the documented Easter calculation API.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 20798,
+    "cache_write_ttl": "30m",
+    "input_tokens": 21146,
+    "output_tokens": 557,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

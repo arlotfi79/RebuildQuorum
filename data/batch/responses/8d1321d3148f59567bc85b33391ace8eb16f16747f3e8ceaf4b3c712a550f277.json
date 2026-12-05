@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.0070038999999999995,
+  "job": "msgbatch_01YLj6jcJvcAASg75BLTJJYJ",
+  "key": "8d1321d3148f59567bc85b33391ace8eb16f16747f3e8ceaf4b3c712a550f277",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "2adc822b5b001719ecf8d742b5d7d5c92f6fd943d262a8972497190d57d4c75c",
+  "provider": "anthropic",
+  "release": "requests-2.34.1-w011",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "WS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Coverage config left out of the sdist; dev-only.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"git blame config; no effect on the build.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"GitHub workflows and community files; not part of the package.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\".gitignore is a VCS file, not shipped.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"pre-commit config; dev tooling.\"},{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"ReadTheDocs config; docs tooling.\"},{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"AUTHORS file omitted; no effect on code.\"},{\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"Dev Makefile; not referenced by the build (empty mentions) and the backend is setuptools.\"},{\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"Standard generated PKG-INFO metadata, consistent with the project.\"},{\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"Docs excluded by pyproject exclude setting.\"},{\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"Images and logo assets excluded per pyproject exclude setting.\"},{\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"Generated egg-info PKG-INFO, matches the metadata.\"},{\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"Generated SOURCES.txt listing.\"},{\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"Generated egg-info file.\"},{\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"Generated requires.txt matches the declared dependencies.\"},{\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"Generated top_level.txt.\"},{\"id\":\"d17\",\"label\":\"suspicious\",\"reason\":\"Source code changed: DEFAULT_REDIRECT_LIMIT is 29 in the published file versus 30 in git. This is an unexplained behavior change in shipped code.\"},{\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"Symlink in git was materialized as a directory in the tarball; a packaging artifact, with the same content as the symlink target.\"},{\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"Copy of the symlinked expired/ca test Makefile, resolved by packaging.\"},{\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"Test CA key copy from the symlink target; a public test fixture.\"},{\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"Test cert config copied from the symlink target.\"},{\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"Test CA cert copied from the symlink target.\"},{\"id\":\"d23\",\"label\":\"harmless\",\"reason\":\"Test serial file copied from the symlink target.\"},{\"id\":\"d24\",\"label\":\"harmless\",\"reason\":\"Symlink replaced by a real directory in the tarball.\"},{\"id\":\"d25\",\"label\":\"harmless\",\"reason\":\"Symlink target contents copied; test fixture.\"},{\"id\":\"d26\",\"label\":\"harmless\",\"reason\":\"Same test key as the expired/ca fixture, copied via the symlink.\"},{\"id\":\"d27\",\"label\":\"harmless\",\"reason\":\"Test config copied from the symlink target.\"},{\"id\":\"d28\",\"label\":\"harmless\",\"reason\":\"Test cert copied from the symlink target.\"},{\"id\":\"d29\",\"label\":\"harmless\",\"reason\":\"Test serial copied from the symlink target.\"},{\"id\":\"d30\",\"label\":\"harmless\",\"reason\":\"tox.ini is dev test config, not used in the build.\"}]}",
+  "usage": {
+    "cache_read_tokens": 21298,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 21302,
+    "output_tokens": 1187,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00166425,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "4e114e431c8ac39c93ecb218f34c783918f4acff37f001a666baa1dd6d0498e3",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "64e2abf5e068ab16fef71228a769b0e563bdb6e84900249fd77f2eb2fa98a773",
+  "provider": "gemini",
+  "release": "typing_inspection-0.4.5-t087",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d2\", \"label\": \"suspicious\", \"reason\": \"A core Python source file (src/typing_inspection/typing_objects.py) present in the git repository was completely omitted from the published tarball without explanation.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1034,
+    "output_tokens": 237,
+    "reasoning_tokens": 183
+  },
+  "wave": 1
+}

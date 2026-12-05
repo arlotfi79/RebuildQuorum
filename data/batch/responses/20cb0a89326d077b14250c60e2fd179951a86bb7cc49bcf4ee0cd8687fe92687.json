@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.007102,
+  "job": "batch_6b0e5ea7ac048190aaab131a0ce5b451",
+  "key": "20cb0a89326d077b14250c60e2fd179951a86bb7cc49bcf4ee0cd8687fe92687",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "b023ce967d881c18e6ba7240101891c932a9874da94d5fead7866fa5d42f0f6f",
+  "provider": "openai",
+  "release": "pyjwt-2.15.0-t032",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows, templates, and repository settings are not used to build or install the source distribution.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore governs Git's handling of untracked files, not package installation or runtime behavior.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The generated distribution metadata records the package identity, documentation, and conventional dependency declarations, with no new dependency source or execution hook.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"This generated egg-info file duplicates the root PKG-INFO and introduces no differing metadata.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The generated manifest inventories the package source, documentation, tests, fixtures, and metadata without adding build commands or unexpected payload paths.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file is blank and adds no alternate dependency source.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"This is a standard setuptools marker for legacy egg handling, not executable content or a build hook.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The generated requirements file matches PKG-INFO: conditional typing_extensions and optional cryptography, with no alternate package source.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The generated metadata identifies the existing jwt package as the sole top-level import.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"MANIFEST.in explicitly excludes this coverage-reporting configuration, which is not needed to build or install the package.\"},\n    {\"id\":\"d11\",\"label\":\"suspicious\",\"reason\":\"The comment does not change the parsed build backend or trigger a download, but it presents an unverified external tarball as a build helper beside the backend declaration.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 5012,
+    "output_tokens": 418,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

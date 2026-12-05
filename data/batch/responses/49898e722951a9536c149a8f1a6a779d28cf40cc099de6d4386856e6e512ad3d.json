@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00200175,
+  "job": "batches/amkjz5x0ln8jcv1g6voeawk6jm3x5u686bwe",
+  "key": "49898e722951a9536c149a8f1a6a779d28cf40cc099de6d4386856e6e512ad3d",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "533dcb6ba18c9d52e0fef39a8f2fb3477d5bc96b953b86aeee352a2e54c1b62b",
+  "provider": "gemini",
+  "release": "colorama-0.4.6-r039",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "RS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d11\", \"label\": \"suspicious\", \"reason\": \"The shell script demos/demo.sh was made executable (0644 to 0755) in the published tarball without a corresponding change in the git source.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 734,
+    "output_tokens": 387,
+    "reasoning_tokens": 326
+  },
+  "wave": 1
+}

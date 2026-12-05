@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.004224,
+  "job": "batches/k7ww0m0dbxna2f160xs9ybnx07yfhpqu2zeb",
+  "key": "46c1e7584d93d70d324576cc2a404c2853a466ec1162ffebbc8672c4c26fc1a3",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "85f38d180e67cadf3e31c984da34a95ab49f9eabb5b7be40ec435c287a61a420",
+  "provider": "gemini",
+  "release": "flask-3.1.2-w007",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Development container configuration directory excluded from the published source distribution.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Editor configuration file excluded from the published source distribution.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"GitHub templates and workflow files excluded from the published source distribution.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Git ignore file excluded from the published source distribution.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Pre-commit configuration file excluded from the published source distribution.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"Read the Docs configuration file excluded from the published source distribution.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"Standard Python package metadata file generated during source distribution packaging.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 3007,
+    "output_tokens": 525,
+    "reasoning_tokens": 315
+  },
+  "wave": 1
+}

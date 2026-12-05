@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0301055,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "cd66929435c7cfe0fe308a1dbb7ac3b5f5d7f4463ac121042cb6e03eb2314bfb",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "7eb2fb8e64935164c6ab9c24549d81b1a750abd5c366f39a525fb33b5233e373",
+  "provider": "openai",
+  "release": "python_dotenv-1.2.4-t072",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and repository administration files are not used to build or install the published tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"Omitting .gitignore removes Git working-tree rules, not package build or runtime instructions.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The root PKG-INFO contains standard distribution metadata and documentation, with only the optional Click requirement for the CLI.\"},\n    {\"id\":\"d4\",\"label\":\"suspicious\",\"reason\":\"The tarball adds an importable Python module absent from the release commit. It only defines a constant, but it can be installed and used to select release-specific behavior.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The egg-info PKG-INFO repeats the root distribution metadata and documentation without introducing a different dependency or execution hook.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists the ordinary project files and packaging metadata; it does not list the tarball-only compatibility module.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The dependency-links file contains only a blank line and adds no package source.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The generated entry-point metadata records the package's normal dotenv command, targeting dotenv.__main__:cli.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The generated requirements file repeats the optional Click dependency for the CLI and adds no unconditional dependency.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The generated top-level metadata identifies the existing dotenv import namespace without adding code or a hook.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 22286,
+    "cache_write_ttl": "30m",
+    "input_tokens": 22634,
+    "output_tokens": 380,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

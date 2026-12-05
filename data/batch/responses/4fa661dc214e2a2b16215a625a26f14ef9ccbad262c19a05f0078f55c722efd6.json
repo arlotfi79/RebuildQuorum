@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006716,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "4fa661dc214e2a2b16215a625a26f14ef9ccbad262c19a05f0078f55c722efd6",
+  "model": "claude-fable-5-2",
+  "prompt_key": "7bb6c9279c3c2756ea7cb81e03b279a12aa51ab4797cad546bd8226e2d8a5720",
+  "provider": "anthropic",
+  "release": "annotated_doc-0.0.6-t018",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The only change is a trailing Python comment containing a URL on an otherwise identical line; comments are not executed or fetched, so nothing built, installed or run changes.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1289,
+    "output_tokens": 78,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

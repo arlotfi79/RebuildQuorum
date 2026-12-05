@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00238525,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "44db0a84b43750c1e016e1999916078aad464e6511e39e180edfda708ee5528f",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "13126a9fdfa7e45d8e5a28ee51f8139bff8ae2cb5899e1fed892205fe01befa0",
+  "provider": "openai",
+  "release": "httpcore-1.0.8-t020",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted GitHub templates and workflows support repository automation and are not used to build or install the tarball.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"This is standard generated source-distribution metadata with the expected dependencies, extras, and descriptive text; it shows no unexpected dependency or execution directive.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Omitting the Markdown documentation does not affect the package build, installation, or runtime.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The omitted MkDocs configuration controls the documentation site, not the package build or installation.\"},\n    {\"id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"The published tarball adds a direct-URL build dependency absent from the release commit. A source build would fetch and install that archive, potentially executing code from it during the build.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The omitted requirements file sets up a development environment and is not the dependency declaration used when installing the tarball.\"},\n    {\"id\": \"d7\", \"label\": \"suspicious\", \"reason\": \"The removed directory includes executable build tooling and a source-generation script. The listing does not establish whether the package build relies on them.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 8245,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 8593,
+    "output_tokens": 325,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

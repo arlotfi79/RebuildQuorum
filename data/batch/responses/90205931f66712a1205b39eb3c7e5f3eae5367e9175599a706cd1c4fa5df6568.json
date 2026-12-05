@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00174975,
+  "job": "batches/i0ikbi2mxahx1s44618gyzytdzkoixqv8vvh",
+  "key": "90205931f66712a1205b39eb3c7e5f3eae5367e9175599a706cd1c4fa5df6568",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "8875bbc46ce5cbdaa98c568c8a376660595926085d6879ff5b79249ea97ece7e",
+  "provider": "gemini",
+  "release": "colorama-0.4.4-r008",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The developer convenience Makefile tracked in git is normally excluded from published Python source tarballs.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1023,
+    "output_tokens": 262,
+    "reasoning_tokens": 221
+  },
+  "wave": 1
+}

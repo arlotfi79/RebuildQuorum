@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.024878,
+  "job": "batch_6b0e4a1ff4648190ab287ef0099042f5",
+  "key": "26ad02770d6dcf14f30af13ca4da95a7c54f4a4d979a6d80abf2a4d6a9767831",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "03ef1612a8a8bfa5e950082fbf50a9f3865ee3157ef26206ec790aa25094820a",
+  "provider": "openai",
+  "release": "charset_normalizer-3.5.2-t029",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted coverage configuration affects development reports, not the package build, installation, or runtime.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"MANIFEST.in explicitly excludes .github, so the repository workflows and templates are omitted from the sdist without changing how the sdist builds.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted Git ignore rules affect working-tree file discovery, not package behavior.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted pre-commit configuration controls contributor checks, not hooks run when building or installing the package.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted Read the Docs configuration controls hosted documentation builds, not the Python package build.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted code of conduct is community documentation with no package build or runtime role.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted contribution guide does not control package builds, installation, or execution.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The visible PKG-INFO contains standard release metadata followed by README and changelog text, with no unexpected dependency or executable directive shown.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted scripts are development utilities, and the only reported build-file mention is /usr/bin/env in a shebang, not a reference to the project’s bin directory.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The removed file pins CI tooling; no package build or installation use is shown.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"Removing the OSV Scanner override can affect scan findings, but does not alter package build, installation, or runtime behavior.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The visible egg-info PKG-INFO repeats the top-level release metadata and long description, with no unexpected dependency or executable directive shown.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists ordinary project files and setuptools metadata, with no unexpected source or external path shown.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The dependency-links file contains only a blank line and adds no dependency source.\"},\n    {\"id\":\"d15\",\"label\":\"suspicious\",\"reason\":\"This metadata directs installation of a normalizer console wrapper that executes charset_normalizer.cli:cli_detect. Its agreement with the tracked entry-point declaration is not established by the diff.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The optional-extra section contains no requirement entries, so it adds no dependency to install.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The metadata records the existing top-level package name and does not create a new import target.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 21708,
+    "output_tokens": 634,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

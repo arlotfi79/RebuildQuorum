@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001101,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "220cac64c20c852cd842252bf160ea09bb99b09fa1f1bc7318aec96c267e2188",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "3ee0d214efaeaebd69dfee9bcea885227ff7ee77ce022d40dd7d5bd5fb5344c5",
+  "provider": "gemini",
+  "release": "pyasn1-0.6.4-t026",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Omitting the .github directory containing CI workflows and funding configuration from a release tarball is standard packaging practice and does not affect the distributed code.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 723,
+    "output_tokens": 149,
+    "reasoning_tokens": 99
+  },
+  "wave": 1
+}

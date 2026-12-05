@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.010908,
+  "job": "batch_6b0d62a73ecc8190b2f036d77f8a0906",
+  "key": "87d6f47043a71fa16ede015494dc04c93f8d16b6799c970607f3bf1d2d4fc036",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "14533c7e0c96a3fb2d6a8928ad35b2a617c5ca0eae37c1c0d237362de184dae7",
+  "provider": "openai",
+  "release": "urllib3-2.8.0-w041",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The removed configuration controls coverage measurement and reporting, not package builds or runtime behavior.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and repository administration files are not used to build or install from the published tarball.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The visible configuration registers repository pre-commit hooks for development tasks, not hooks that run during package installation.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The removed configuration is specific to Read the Docs and does not control how urllib3 is built or installed.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The removed code of conduct is a contributor policy document, not a build or runtime input.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"This is standard source-distribution metadata for urllib3 2.8.0, with a project description and dependency declarations limited to the listed extras.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted directory contains only changelog-fragment instructions and a Git ignore file.\"},\n    {\"id\":\"d8\",\"label\":\"suspicious\",\"reason\":\"The tarball omits an executable deployment script whose contents are not shown, so its role in the build or release process cannot be ruled out.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"This removes lint configuration for the Emscripten worker, not the worker itself or instructions for building it.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted Markdown files are developer notes about connection lifecycle and APIs, not package inputs.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The removed Nox file configures developer test sessions rather than the package build backend or installed library.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The removed override affects vulnerability scanner reporting, not dependency resolution or package execution.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"Despite its filename, setup.cfg contains only Flake8 settings; the declared package build backend is Hatchling.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The generated module only defines version metadata matching 2.8.0 and contains no build hooks or other operational logic.\"},\n    {\"id\":\"d15\",\"label\":\"suspicious\",\"reason\":\"The tarball omits a runtime source module used for multipart form encoding, which can break imports and multipart uploads.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The removed Towncrier settings control changelog generation and formatting, not the package build or runtime.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 6076,
+    "cache_write_ttl": "30m",
+    "input_tokens": 6424,
+    "output_tokens": 593,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

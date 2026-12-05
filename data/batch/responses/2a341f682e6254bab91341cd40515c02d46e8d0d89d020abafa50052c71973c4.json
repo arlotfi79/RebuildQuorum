@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.0066,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "2a341f682e6254bab91341cd40515c02d46e8d0d89d020abafa50052c71973c4",
+  "model": "claude-fable-5-2",
+  "prompt_key": "af53c52bb87bf51a95d17b50681f65c3766e428e17b42d631179e101980be4f5",
+  "provider": "anthropic",
+  "release": "jmespath-1.1.0-t019",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The published tarball merely omits extra/test_hypothesis.py, an auxiliary property-test file tracked in git; leaving it out of the sdist is ordinary packaging and does not change what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1170,
+    "output_tokens": 96,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

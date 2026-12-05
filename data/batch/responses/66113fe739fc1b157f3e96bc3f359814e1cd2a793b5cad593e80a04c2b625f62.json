@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.019413,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "66113fe739fc1b157f3e96bc3f359814e1cd2a793b5cad593e80a04c2b625f62",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "29e9070ec1c7a21cd98b2bb78180390d7a6a82203bd9f2e44beb6d789f6ce917",
+  "provider": "openai",
+  "release": "fsspec-2026.7.0-t002",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Standard sdist metadata records the release version, Python requirement, optional extras, and README. No unconditional dependency or build hook is visible.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The generated module only defines version constants for 2026.7.0 and sets the commit ID to None; it adds no operational logic.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The removed implementation tests and fixtures, including binary test data, are covered by the published test exclusion rule. No runtime backend is removed.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The empty initializer belongs to the excluded test package and contains no initialization code.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The removed conftest supplies pytest fixtures for the excluded suite, not build or runtime configuration.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The removed HTML listing is data used by the excluded test fixtures, not a runtime asset.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The exclusion removes API tests, not the filesystem API they exercise.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The exclusion removes async tests, not the async filesystem implementation.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The dummy filesystem classes and cache setup belong to the excluded threading tests, not production registration code.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The exclusion removes cache tests without modifying cache implementations.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The exclusion removes callback tests without changing the callback API.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The removed module defines test-only filesystem classes and fixtures for checking protocol chaining.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The exclusion removes compression tests, not compression handlers or their runtime registration.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The exclusion removes configuration tests without changing environment or file configuration handling.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The removed module tests core file-opening helpers and creates test fixtures; the helpers themselves are unchanged.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The exclusion removes downstream integration tests, not runtime integrations or dependency declarations.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The exclusion removes buffered-file tests that use an FTP fixture, not the buffered-file or FTP implementation.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The subprocess and mount logic shown is part of a FUSE test; the FUSE runtime module is not removed.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The exclusion removes generic filesystem tests and their fixture usage, not the generic filesystem implementation.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The removed module contains GUI smoke tests; the GUI code itself remains unchanged.\"},\n    {\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"The exclusion removes mapping tests without changing the mapper implementation.\"},\n    {\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"The exclusion removes Parquet tests and their engine fixtures, not the Parquet reader.\"},\n    {\"id\":\"d23\",\"label\":\"harmless\",\"reason\":\"The exclusion removes registry tests and their state-reset fixtures, not production registry code.\"},\n    {\"id\":\"d24\",\"label\":\"harmless\",\"reason\":\"The exclusion removes filesystem specification tests, not the abstract filesystem or buffered-file implementations.\"},\n    {\"id\":\"d25\",\"label\":\"harmless\",\"reason\":\"The exclusion removes utility tests without changing the utility functions they exercise.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 12000,
+    "cache_write_ttl": "30m",
+    "input_tokens": 12348,
+    "output_tokens": 813,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

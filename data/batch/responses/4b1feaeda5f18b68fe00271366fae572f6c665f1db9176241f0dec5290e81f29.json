@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0120805,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "4b1feaeda5f18b68fe00271366fae572f6c665f1db9176241f0dec5290e81f29",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "c1380c4b40260df7e79da44890e6d8d0ac369446e95783ab0d369320855243b1",
+  "provider": "openai",
+  "release": "aiosignal-1.3.2-t028",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls maintainer cherry-picking, not package builds or installation.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted CLA bot configuration only lists contributor exemptions.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted EditorConfig sets source-editing conventions, not build or runtime behavior.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and templates are repository automation, not hooks run when building or installing the tarball.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted ignore rules affect Git working-tree hygiene, not the contents or behavior of the published package.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted setting only configures an LGTM static-analysis query.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The visible configuration is for Git pre-commit checks, which an sdist build does not invoke; the removed diff is truncated.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted settings control the schedule and labeling of dependency-update pull requests, not dependency resolution during installation.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted Read the Docs configuration controls hosted documentation builds, not package installation.\"},\n    {\"id\":\"d10\",\"label\":\"suspicious\",\"reason\":\"The retained pyproject.toml points to the omitted changelog directory and template, so changelog generation from the tarball can fail.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted file is a contributor conduct policy, not a build or runtime input.\"},\n    {\"id\":\"d12\",\"label\":\"suspicious\",\"reason\":\"The added metadata declares Python >=3.9 and frozenlist>=1.1.0, which can affect installation and disagree with the requirements stated in its description.\"},\n    {\"id\":\"d13\",\"label\":\"suspicious\",\"reason\":\"The added egg-info metadata records installer-facing Python and dependency requirements that disagree with its description.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The manifest inventories the visible release files and shows no unexpected source path or executable hook.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The dependency-links file is blank and introduces no URLs or alternate dependency sources.\"},\n    {\"id\":\"d16\",\"label\":\"suspicious\",\"reason\":\"The added file declares frozenlist>=1.1.0, a dependency constraint that can affect which version is installed.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The file only records the existing top-level package name, aiosignal.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls coverage reporting, not package builds or installation.\"},\n    {\"id\":\"d19\",\"label\":\"suspicious\",\"reason\":\"The retained Makefile invokes pip with the omitted requirements/dev.txt, so those targets can no longer install their declared dependencies.\"},\n    {\"id\":\"d20\",\"label\":\"suspicious\",\"reason\":\"The omitted executable tools include a wheel-build script, removing a build workflow from the tarball.\"},\n    {\"id\":\"d21\",\"label\":\"suspicious\",\"reason\":\"The omitted tox configuration defines executable test and release-check workflows, including package builds and artifact validation.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 6446,
+    "cache_write_ttl": "30m",
+    "input_tokens": 6794,
+    "output_tokens": 735,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

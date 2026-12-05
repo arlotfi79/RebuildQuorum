@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.0077985,
+  "job": "batches/k7ww0m0dbxna2f160xs9ybnx07yfhpqu2zeb",
+  "key": "d6cc406fc66b85127f7f36172d2986c4a2f2e4a45a39fd3c01875bab5eb5a2f4",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "6086746bc2e654556d82177c0319b2d7cd122c1fbdc3d4f5b095ef92a53f14a9",
+  "provider": "gemini",
+  "release": "markupsafe-3.0.4-w044",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "WE9",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Development container configuration is routinely excluded from release tarballs.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Editor configuration is routinely excluded from release tarballs.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"GitHub workflows and templates are routinely excluded from release tarballs.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Git ignore rules are routinely excluded from release tarballs.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Pre-commit configuration is routinely excluded from release tarballs.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"ReadTheDocs configuration is routinely excluded from release tarballs.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is standard package metadata generated during sdist creation.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The benchmark script is a development tool routinely excluded from release tarballs.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"Egg-info PKG-INFO is standard metadata generated during packaging.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"Egg-info SOURCES.txt is a standard file manifest generated during packaging.\"}, {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"Egg-info dependency_links.txt is a standard empty metadata file generated during packaging.\"}, {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"Egg-info top_level.txt is a standard metadata file generated during packaging.\"}, {\"id\": \"d13\", \"label\": \"suspicious\", \"reason\": \"The C extension source file src/markupsafe/_speedups.c referenced by setup.py was removed from the published tarball.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 5778,
+    "output_tokens": 924,
+    "reasoning_tokens": 495
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.00704475,
+  "job": "batches/s8qc14t1t5lu3sy32s80sctvss4jo45emnef",
+  "key": "5bfc887f1420e12e867321a122ae8efd7a0205bc362e46b6accdc617d37222d2",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "c52c1760b2f75b2d19758dcac761677fb8f31cc21836ecaeaa12064bae28a16b",
+  "provider": "gemini",
+  "release": "markupsafe-3.0.4-w019",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "WS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Development container configuration files are normally excluded from release tarballs.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Editor configuration files are normally excluded from release tarballs.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"GitHub templates and CI workflow files are normally excluded from release tarballs.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Git ignore files are normally excluded from release tarballs.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Pre-commit configuration is a development file normally excluded from release tarballs.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"Read the Docs configuration is normally excluded from release tarballs.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is a standard Python source distribution metadata file generated during packaging.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"A standalone benchmarking script is a development file normally excluded from release tarballs.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"egg-info PKG-INFO is a standard Python metadata file generated during packaging.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"SOURCES.txt is a standard Python egg-info manifest file generated during packaging.\"}, {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"dependency_links.txt is a standard empty egg-info file generated during packaging.\"}, {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"top_level.txt is a standard egg-info file listing the package name generated during packaging.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4978,
+    "output_tokens": 883,
+    "reasoning_tokens": 481
+  },
+  "wave": 1
+}

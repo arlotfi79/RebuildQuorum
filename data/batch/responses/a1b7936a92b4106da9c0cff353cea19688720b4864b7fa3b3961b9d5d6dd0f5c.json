@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.00501375,
+  "job": "batches/cdw6yk8kg8uqfbni9p6d36ik06v1cg2vnkns",
+  "key": "a1b7936a92b4106da9c0cff353cea19688720b4864b7fa3b3961b9d5d6dd0f5c",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "4fe6aea52565b34835925528aef3634339a58297cbb54852c716284df27640aa",
+  "provider": "gemini",
+  "release": "markdown_it_py-4.2.0-t083",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is a standard metadata file generated during Python sdist packaging.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The benchmarking directory is excluded from the published sdist tarball as configured in pyproject.toml.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The docs directory is excluded from the published sdist tarball as configured in pyproject.toml.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The tests directory is excluded from the published sdist tarball as configured in pyproject.toml.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4490,
+    "output_tokens": 439,
+    "reasoning_tokens": 293
+  },
+  "wave": 1
+}

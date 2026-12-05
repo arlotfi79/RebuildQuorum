@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0046303,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "a4c9e51dad2a78a07cfd9a5eeb143c061808df5dd072a8192de6d47b44e703cc",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "c1380c4b40260df7e79da44890e6d8d0ac369446e95783ab0d369320855243b1",
+  "provider": "openai",
+  "release": "aiosignal-1.3.2-t028",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The removed configuration controls maintainer cherry-picking, not package builds or installation.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The removed contributor allowlist is for a repository CLA bot and does not affect the package.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The removed EditorConfig file contains only editor formatting preferences.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"GitHub templates and hosted workflows are repository automation; their omission does not change local package builds or runtime.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The removed Git ignore rules control which untracked files Git reports, not what the package installs.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The removed LGTM setting only excludes a static-analysis query.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The removed configuration defines Git pre-commit checks, which are not invoked by building or installing the tarball.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The removed PyUp configuration only schedules and labels dependency-update pull requests.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The removed Read the Docs configuration controls hosted documentation builds, not distribution builds or installation.\"},\n    {\"id\":\"d10\",\"label\":\"suspicious\",\"reason\":\"The retained pyproject.toml references the omitted changelog directory and template. The existing CHANGES.rst does not eliminate the risk of breaking changelog generation from the tarball.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted code of conduct is contributor documentation and does not affect the package build or runtime.\"},\n    {\"id\":\"d12\",\"label\":\"suspicious\",\"reason\":\"The generated metadata declares Python >=3.9 and frozenlist>=1.1.0, while its embedded documentation gives lower minimums. The metadata fields can affect installer compatibility checks and dependency resolution.\"},\n    {\"id\":\"d13\",\"label\":\"suspicious\",\"reason\":\"This egg-info copy contains the same installer-relevant Python and dependency constraints that conflict with the embedded documentation.\"},\n    {\"id\":\"d14\",\"label\":\"suspicious\",\"reason\":\"SOURCES.txt is a packaging manifest, not just descriptive metadata. If reused for a subsequent source distribution build, it can affect which files are included.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file is blank and supplies no dependency URLs.\"},\n    {\"id\":\"d16\",\"label\":\"suspicious\",\"reason\":\"The generated requirement sets a frozenlist minimum of 1.1.0, which can affect dependency resolution and differs from the documented minimum of 1.0.0.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The generated file records the existing aiosignal top-level package without adding code or install instructions.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The removed Codecov configuration controls coverage reporting, not package behavior.\"},\n    {\"id\":\"d19\",\"label\":\"suspicious\",\"reason\":\"The retained Makefile still tries to install dependencies from the missing requirements/dev.txt, so those targets can fail when run from the tarball.\"},\n    {\"id\":\"d20\",\"label\":\"suspicious\",\"reason\":\"The omitted directory contains executable tooling, including a wheel-build script. Its removal makes those workflows unavailable from the tarball.\"},\n    {\"id\":\"d21\",\"label\":\"suspicious\",\"reason\":\"Omitting tox.ini removes the configured test environments and the commands that build and validate distributions, changing what tox runs from the tarball.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 6446,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 6794,
+    "output_tokens": 792,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00672175,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "24d758689391e82a50a8cb05bf4dc239f987c19cb72a7166b8dadab768c3c8cd",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "524e3cc76dd82436d03d506ec2fe7a75177bdbf5ba39324c70557a6910dc10e0",
+  "provider": "openai",
+  "release": "sniffio-1.3.1-t012",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Standard source-distribution metadata and README text, with no added dependency, entry point, or build hook.\"},\n    {\"id\": \"d2\", \"label\": \"suspicious\", \"reason\": \"The mode change removes execute permission, so direct invocation of the CI script can fail. It also makes the script writable by group and other users if the archive mode is preserved.\"},\n    {\"id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"The documentation batch script gains execute permission and becomes writable by group and other users if the archive mode is preserved.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"This egg-info copy repeats the top-level package metadata without adding dependencies, entry points, or build hooks.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The generated source manifest lists the project files and expected egg-info outputs, with no unexpected paths or payloads.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The file contains only a newline, so it adds no dependency links.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The generated metadata names only the existing top-level package, sniffio.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 3875,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4223,
+    "output_tokens": 306,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

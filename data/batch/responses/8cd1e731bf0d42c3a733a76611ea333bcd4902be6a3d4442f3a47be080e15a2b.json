@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00189845,
+  "job": "batch_6b0d6456c85c81909354b774250f94d1",
+  "key": "8cd1e731bf0d42c3a733a76611ea333bcd4902be6a3d4442f3a47be080e15a2b",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "bf6f78e2354e8dec732cbbf0ae925f48e8e9cf00d9d3f7d4bc34b99097e38809",
+  "provider": "openai",
+  "release": "pluggy-1.6.0-w018",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The generated package metadata contains the release description and optional development and testing requirements, with no default runtime dependencies or build hooks.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The egg-info copy repeats the root package metadata without introducing different requirements or executable instructions.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists project files and expected packaging outputs using relative paths, with no unexpected payloads or path redirections.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The file contains only a newline and supplies no dependency links.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The generated requirements file mirrors the development and testing extras in PKG-INFO and adds no default dependencies or direct URLs.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The generated top-level package listing names only the existing pluggy package.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The generated Python module exposes the expected 1.6.0 version constants and contains no active imports, function calls, or hooks.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 4709,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 5057,
+    "output_tokens": 263,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

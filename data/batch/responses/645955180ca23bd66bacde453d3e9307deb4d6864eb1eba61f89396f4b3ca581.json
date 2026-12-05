@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.000999,
+  "job": "batch_6b0e42dec4fc8190a8e00561500e54c9",
+  "key": "645955180ca23bd66bacde453d3e9307deb4d6864eb1eba61f89396f4b3ca581",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "76f27bf3b14849a76990bcd379a3d7ca4bd70eb24ea1d28ee4c3507777cfb6ab",
+  "provider": "openai",
+  "release": "aiosignal-1.4.0-t074",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d16\",\"label\":\"suspicious\",\"reason\":\"The published tarball omits executable tooling, including build-wheels.sh. The directory listing does not establish that the release build can run unchanged without those scripts.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 739,
+    "output_tokens": 52,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

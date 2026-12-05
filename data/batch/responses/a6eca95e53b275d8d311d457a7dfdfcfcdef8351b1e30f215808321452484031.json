@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00844425,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "a6eca95e53b275d8d311d457a7dfdfcfcdef8351b1e30f215808321452484031",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "a7869d509b1e983147071673434d6babd2edf1e4c06aa0fe7532e6842e71487c",
+  "provider": "openai",
+  "release": "sniffio-1.3.0-t076",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub Actions workflow is repository CI configuration, not part of the tarball's build or installation.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"Removing Git ignore rules does not change how the tarball is built, installed, or run.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted mypy configuration affects developer type checking, not package behavior.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted configuration is for Read the Docs and does not control installation of sniffio from the tarball.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The root PKG-INFO contains standard release metadata and README text, with no apparent dependency injection or executable directives.\"},\n    {\"id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"The omitted executable script installs tooling and runs CI checks. Its diff is truncated, so its full role cannot be verified.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file belongs to the Read the Docs workflow, not the package installation.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The pyproject.toml reference is to the changelog fragment directory, which contains only a README and a placeholder, not build inputs.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The egg-info PKG-INFO duplicates the root release metadata and adds no separate dependency or execution instructions.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The generated source manifest lists the expected package sources, tests, documentation, and metadata without introducing an unexpected build input.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The dependency links file contains only a newline, so it supplies no alternative dependency location.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The top-level package metadata names only the expected sniffio import.\"},\n    {\"id\":\"d13\",\"label\":\"suspicious\",\"reason\":\"The published source adds an unexplained external URL to a comment. Python does not execute the comment, but the URL is a release-only addition to a tracked source file.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4529,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4877,
+    "output_tokens": 487,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

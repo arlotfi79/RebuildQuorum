@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.012676,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "d065d4cd44e3ce544607ea41cfedfb6b1fd6e81583a2dd38fce5aa221fc2f13d",
+  "model": "claude-fable-5-2",
+  "prompt_key": "690cfaab8985aaf24b9648233fa1506515041cf4934847d268ff48125e33db8a",
+  "provider": "anthropic",
+  "release": "platformdirs-4.14.9-t038",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d9\", \"label\": \"suspicious\", \"reason\": \"README.md is a build input: pyproject.toml line 135 feeds it to the fancy-pypi-readme metadata hook, so removing it can break or change a build from the published tarball. An ordinary sdist step would keep the readme, so packaging does not explain its absence.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1679,
+    "output_tokens": 298,
+    "reasoning_tokens": 184
+  },
+  "wave": 1
+}

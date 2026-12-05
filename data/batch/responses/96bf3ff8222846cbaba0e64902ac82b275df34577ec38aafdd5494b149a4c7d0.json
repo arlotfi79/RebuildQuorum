@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.013273,
+  "job": "msgbatch_01Wm75z6Ujk9KxL3bRdwJ7WZ",
+  "key": "96bf3ff8222846cbaba0e64902ac82b275df34577ec38aafdd5494b149a4c7d0",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "339f4c1b2b75010c49c38e6ababa00158fbc69ef584f62d5118a73e1f1fdf0e1",
+  "provider": "anthropic",
+  "release": "jinja2-3.1.5-w021",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "WE3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Dev container config left out of the sdist; not used at build or runtime.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\".editorconfig is editor style config, not shipped in the tarball.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"GitHub templates and workflows are CI/repo metadata, not part of the package.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\".gitignore omitted from the tarball; no effect on build or runtime.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"pre-commit config is development tooling only.\"},{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"Read the Docs config is documentation hosting metadata.\"},{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"Changelog omitted from the tarball; documentation only.\"},{\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"Contributing guide is documentation only.\"},{\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is standard generated metadata, and its content matches the project (name, version, dependencies).\"},{\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"Logo artwork is not needed to build or run.\"},{\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"Example scripts left out of the tarball; not installed.\"},{\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"Developer helper script for generating a pattern; not part of the installed package.\"},{\"id\":\"d13\",\"label\":\"suspicious\",\"reason\":\"Source change: bc_version is 6 in the tarball but 5 in git. Code differs from the release commit, so it should be checked even though the effect looks small (it only invalidates the bytecode cache).\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 5192,
+    "cache_write_ttl": "1h",
+    "input_tokens": 5196,
+    "output_tokens": 577,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

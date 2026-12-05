@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.015612,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "f28f1545fb8c29d6b8990d6c1d48da0a67afd7ee19001ade5b6e315e38721493",
+  "model": "claude-fable-5-2",
+  "prompt_key": "6d8995b2f92dd4b0025dba5f4f6a8a3d2c0c7148191f929db015f27087f63760",
+  "provider": "anthropic",
+  "release": "anyio-4.15.1-t080",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d2\", \"label\": \"harmless\", \"reason\": \"PKG-INFO in egg-info is the standard setuptools-generated metadata file; its contents are ordinary anyio metadata and README text with the expected dependencies (exceptiongroup, idna, typing_extensions, trio extra) and upstream URLs, with no code or unexpected requirements.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 3283,
+    "output_tokens": 124,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

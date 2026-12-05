@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.019309,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "d88da916f2f48625c0eb06d4a13cbe5044add9aa1c7545d21c68bc54700f7b9f",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "ebde2a5f994b9cd2614c67c382303fe199b62e6405f47c841f140158d7b40d5c",
+  "provider": "openai",
+  "release": "charset_normalizer-3.5.3-t016",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"This removes coverage measurement and reporting settings, not package build or runtime configuration.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"MANIFEST.in explicitly excludes the repository's GitHub workflows and administrative files from the source distribution.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore controls Git's handling of untracked files, not what setuptools builds or installs.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted pre-commit configuration governs developer checks, not package installation or runtime behavior.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted configuration is for the hosted documentation build, not the Python package build.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The code of conduct is community documentation with no build or runtime role.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted contribution guide does not affect how the package is built, installed, or run.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The visible headers describe the distribution without adding a dependency, and the description was verified against tracked files.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted script is a standalone compatibility checker, with no shown role in building or installing the package.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted script evaluates detection results and is not shown to participate in the package build or runtime.\"},\n    {\"id\":\"d11\",\"label\":\"suspicious\",\"reason\":\"The removed script merges native wheels into a macOS distribution artifact. Its omission is safe only if that assembly step is not expected to run from the source tarball.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted script benchmarks detector performance rather than building or installing the package.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The omitted lockfile pins CI tooling, with no shown use in resolving package build or runtime dependencies.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The removal drops a vulnerability-scanner ignore override rather than changing package code or dependencies.\"},\n    {\"id\":\"d15\",\"label\":\"suspicious\",\"reason\":\"The visible metadata matches the root copy, but this file's diff is truncated. The verified description match for the root copy does not establish that this copy has the same unseen content.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists expected project files and standard metadata, with no apparent unexpected path or hook.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file is blank and introduces no retrieval location.\"},\n    {\"id\":\"d18\",\"label\":\"suspicious\",\"reason\":\"The entry-point record specifies the command wrapper installed for normalizer and the callable it executes. The diff does not verify that mapping against the tracked configuration.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The generated file declares an empty extra and adds no dependency to resolve or install.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The generated record names the existing top-level package without adding code or an execution hook.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 15744,
+    "output_tokens": 713,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

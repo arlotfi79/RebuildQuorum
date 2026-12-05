@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.008008,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "63b472732e51f6110f1b667b96ba19a832b4e557757b7ef35409f2dda28833be",
+  "model": "claude-fable-5-2",
+  "prompt_key": "7add770017444dc081a29c406b3b4f13ab305bf622cd24cc42ba82363c13a2da",
+  "provider": "anthropic",
+  "release": "httpx-0.29.0-t088",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d4\", \"label\": \"suspicious\", \"reason\": \"A tracked Python source module inside the installed package (httpx/_transports/mock.py) is missing from the published tarball; no ordinary packaging step drops package source, and its absence changes what is installed and can break imports.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1522,
+    "output_tokens": 96,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

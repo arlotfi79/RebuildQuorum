@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.0069651,
+  "job": "msgbatch_01DqTSGQgU7Msxj4XFYAt1uo",
+  "key": "fe9bec3d1b2df853da9501d565a8f6a29dabed80447986c80c2f421dd21c446d",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "dff8a1eb156e93d3c02be75f2d54149aadb9e2ba1a5c703a5546cf97d5e31635",
+  "provider": "anthropic",
+  "release": "websockets-17.4-t099",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "TS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[\n{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"CI and GitHub metadata, not part of the package.\"},\n{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\".gitignore is dev-only.\"},\n{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"Read the Docs config is dev-only.\"},\n{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"AGENTS.md is a contributor guidance doc and does not affect the build.\"},\n{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"Code of conduct doc left out of the sdist.\"},\n{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"Makefile is a dev helper; the setuptools backend does not use it and no build file mentions it.\"},\n{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is generated sdist metadata and matches the project description.\"},\n{\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"SECURITY.md is documentation.\"},\n{\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"Compliance test scripts are not part of the package.\"},\n{\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"Docs are normally left out of the tarball; the only mention is a codespell config line.\"},\n{\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"Example files are not part of the package.\"},\n{\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"Experiment scripts are not part of the package.\"},\n{\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"Fuzzing scripts are dev-only.\"},\n{\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"Logo assets are not needed for the build.\"},\n{\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"Generated egg-info metadata, same content as PKG-INFO.\"},\n{\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"Generated SOURCES.txt listing the package files.\"},\n{\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"Generated egg-info file.\"},\n{\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"Generated entry point, the expected websockets.cli:main console script.\"},\n{\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"Generated top_level.txt.\"},\n{\"id\":\"d20\",\"label\":\"suspicious\",\"reason\":\"The tracked source module src/websockets/auth.py is missing from the published package, so the installed code differs from git. It is a deprecated alias for legacy.auth, and its absence changes behavior (import websockets.auth would fail).\"},\n{\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"The test suite is deliberately pruned by MANIFEST.in.\"},\n{\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"tox.ini is dev test config.\"}\n]}",
+  "usage": {
+    "cache_read_tokens": 15222,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 15226,
+    "output_tokens": 1240,
+    "reasoning_tokens": 340
+  },
+  "wave": 2
+}

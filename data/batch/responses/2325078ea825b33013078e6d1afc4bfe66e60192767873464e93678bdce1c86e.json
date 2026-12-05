@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.019415,
+  "job": "batch_6b0e55ce69bc8190b5826e4e01bf3cc5",
+  "key": "2325078ea825b33013078e6d1afc4bfe66e60192767873464e93678bdce1c86e",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "815ec303649f672549b7ee3dbf6c3c0667dccd4a19d3612b890f459ff82f75df",
+  "provider": "openai",
+  "release": "requests-2.34.1-w011",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE3-plain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls developer coverage reporting, not the package build or runtime.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The file only tells Git blame which revision to ignore.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and repository administration files are not run when building or installing the source distribution.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"Removing Git ignore rules does not change how the published archive is built or installed.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted pre-commit configuration controls local repository checks, not source distribution builds.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted Read the Docs configuration is for hosted documentation builds, not the package build.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted file is a contributor credits document, not a build or runtime input.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted Makefile is a developer convenience wrapper, including for publishing; the declared setuptools backend does not invoke it, and the build-file search found no reference to it.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"This is standard source distribution metadata, with the same dependency declarations as the accompanying egg-info and no unexpected install directives.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted Sphinx sources and assets are documentation build inputs, not package build inputs.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted logos and artwork are repository assets, not installed package files or runtime resources.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"This generated egg-info metadata duplicates the top-level PKG-INFO without introducing different requirements or directives.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"This generated inventory lists the package sources, metadata, and test fixtures present in the archive; it does not introduce a build hook or an unexpected module.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file is blank and supplies no alternate dependency location.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The generated requirements list matches the dependencies and extras declared in PKG-INFO, with no additional package or direct URL.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The generated top-level package list names only requests.\"},\n    {\"id\":\"d17\",\"label\":\"suspicious\",\"reason\":\"The published runtime source lowers the default redirect limit from 30 to 29, so requests using the default can hit the redirect limit one hop earlier.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The link to the shared test CA is materialized as a directory of fixtures under the mTLS tests, not redirected to a different trust location.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The Makefile appears in the materialized test CA directory and contains fixture-maintenance recipes, not package build steps.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The private key appears as a test CA fixture under the materialized link, with no indication that it is installed or used for production trust.\"},\n    {\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"This OpenSSL configuration is part of the copied test CA fixture and does not configure runtime TLS.\"},\n    {\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"The certificate is a self-signed test CA fixture under the materialized link, not an addition to the runtime trust store.\"},\n    {\"id\":\"d23\",\"label\":\"harmless\",\"reason\":\"The added serial-number file is data for the materialized test CA fixture and contains no executable instructions.\"},\n    {\"id\":\"d24\",\"label\":\"harmless\",\"reason\":\"The link to the shared test CA is materialized as a directory of fixtures under the valid-certificate tests.\"},\n    {\"id\":\"d25\",\"label\":\"harmless\",\"reason\":\"This is the same fixture-maintenance Makefile copied into the second materialized test CA directory; it is not a package build entry point.\"},\n    {\"id\":\"d26\",\"label\":\"harmless\",\"reason\":\"This repeats the same test-only CA key in the second materialized fixture directory, with no indication that it affects installed trust.\"},\n    {\"id\":\"d27\",\"label\":\"harmless\",\"reason\":\"This repeats the test CA generation configuration in the second materialized fixture directory, not in the installed package.\"},\n    {\"id\":\"d28\",\"label\":\"harmless\",\"reason\":\"This repeats the same self-signed test CA certificate in the second materialized fixture directory, not in the runtime trust store.\"},\n    {\"id\":\"d29\",\"label\":\"harmless\",\"reason\":\"This repeats the test CA serial-number data in the second materialized fixture directory.\"},\n    {\"id\":\"d30\",\"label\":\"harmless\",\"reason\":\"The omitted tox configuration defines developer test environments and does not control the source distribution build or installation.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 13935,
+    "output_tokens": 1096,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

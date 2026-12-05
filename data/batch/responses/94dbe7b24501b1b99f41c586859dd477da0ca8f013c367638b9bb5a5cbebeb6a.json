@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.00190725,
+  "job": "batches/s8qc14t1t5lu3sy32s80sctvss4jo45emnef",
+  "key": "94dbe7b24501b1b99f41c586859dd477da0ca8f013c367638b9bb5a5cbebeb6a",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "99ea8c67c89c20dd51ae8508ed6f084d7512105d95217e4c0221cacb39a47a83",
+  "provider": "gemini",
+  "release": "zlib-1.4-w028",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "WS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The .github CI workflow directory is commonly excluded from release tarballs and does not affect building or running the software.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The .gitignore file is commonly excluded from release tarballs and has no effect on the build or distributed code.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1168,
+    "output_tokens": 275,
+    "reasoning_tokens": 186
+  },
+  "wave": 1
+}

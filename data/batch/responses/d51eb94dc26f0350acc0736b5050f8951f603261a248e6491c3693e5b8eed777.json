@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0030612,
+  "job": "batch_6b0e573f7a148190929f43c45ddf6730",
+  "key": "d51eb94dc26f0350acc0736b5050f8951f603261a248e6491c3693e5b8eed777",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "7fb5ea100e2db0a4450a90f4cdf77701346d6e4b70de765d6f331a38fe648aa0",
+  "provider": "openai",
+  "release": "pyyaml-6.0.4-w023",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE3-plain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows, action files, and security policy are repository assets, not inputs to a normal build or installation from the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore controls which untracked files Git reports; it does not control how the tarball is built or installed.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The added PKG-INFO records release metadata, including the Python requirement, with no evidence of an override or an added dependency or hook.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The visible portion identifies the omitted file as an old release announcement, not a build input. The removal diff is truncated.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"This generated egg-info file duplicates the root release metadata and adds no separate dependency declaration or execution hook.\"},\n    {\"id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"The source manifest lists the build backend's compiled bytecode cache, so tooling that reuses the manifest could carry that executable bytecode into another source distribution.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file contains only a newline and supplies no dependency URLs.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The generated file lists the existing top-level packages, _yaml and yaml, without adding modules or changing package discovery.\"},\n    {\"id\":\"d9\",\"label\":\"suspicious\",\"reason\":\"The added binary is a Python bytecode cache for the build backend. A compatible interpreter could execute it if it accepts the cache as valid, and the diff does not show whether it matches the tracked source.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted tox.ini configures developer test environments; it is not used in a normal build or installation from the tarball.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 11364,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 11712,
+    "output_tokens": 429,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

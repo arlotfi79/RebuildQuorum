@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00524175,
+  "job": "batch_6b0d11bd53688190a0c67e95f95ca477",
+  "key": "2ac13b12999961dabebf36a7238d943d7acbcc2b83271ee1c19086b421893334",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "7688db2682a49421afb94c52712934f48b0643271acc3b16bf11b9090a88edc9",
+  "provider": "openai",
+  "release": "six-1.17.0-r018",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows configure repository CI and publishing, not the build or installation of the source tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore controls which local files Git ignores; it does not affect building or installing the tarball.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted file contains contributor acknowledgments, not build or runtime instructions.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The added PKG-INFO contains standard release metadata and the project description, with no new dependencies or installation hooks.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"This egg-info copy matches the top-level release metadata and introduces no separate dependency or execution directives.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists the expected distribution files, including six.py and the packaging files, with no unexpected entries.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The dependency-links file is blank, so it adds no dependency source.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The file declares the expected top-level module, six, without adding code or changing its install location.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted tox configuration affects developer test and lint orchestration, not the package build, installation, or runtime.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 2595,
+    "cache_write_ttl": "30m",
+    "input_tokens": 2943,
+    "output_tokens": 330,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

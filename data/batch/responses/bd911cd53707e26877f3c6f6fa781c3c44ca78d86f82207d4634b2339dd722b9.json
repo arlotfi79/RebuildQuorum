@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.01449175,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "bd911cd53707e26877f3c6f6fa781c3c44ca78d86f82207d4634b2339dd722b9",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "65a40117f8b642bb6225e1b7aebf3ae35c91e026252f40e2bf13bc9b4c659588",
+  "provider": "openai",
+  "release": "anyio-4.16.0-t043",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"suspicious\", \"reason\": \"The added distribution metadata declares dependencies, extras, and a Python version requirement that can affect installation.\"},\n    {\"id\": \"d2\", \"label\": \"suspicious\", \"reason\": \"The egg-info copy also contains dependency and Python compatibility metadata that packaging tools can consume.\"},\n    {\"id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"Setuptools can use this source manifest to select files for a source distribution, so it can affect what is packaged.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The file contains only a newline and supplies no dependency links.\"},\n    {\"id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"The entry point registers anyio.pytest_plugin for automatic loading by pytest, affecting what code can run.\"},\n    {\"id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"The file declares dependency constraints, Python version markers, and an optional Trio extra that can affect dependency resolution.\"},\n    {\"id\": \"d7\", \"label\": \"suspicious\", \"reason\": \"The SCM file list can be used to select files for packaging, potentially changing the contents of a rebuilt distribution.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"This is an SCM version stamp recording the matching 4.16.0 tag at zero distance and a clean checkout.\"},\n    {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The file records the existing top-level package name for discovery; it does not add a module or register a hook.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 9783,
+    "cache_write_ttl": "30m",
+    "input_tokens": 10131,
+    "output_tokens": 383,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

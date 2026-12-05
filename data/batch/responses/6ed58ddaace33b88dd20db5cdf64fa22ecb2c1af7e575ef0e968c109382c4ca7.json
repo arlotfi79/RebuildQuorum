@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.006403,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "6ed58ddaace33b88dd20db5cdf64fa22ecb2c1af7e575ef0e968c109382c4ca7",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "b78eaf7ff03ff5d1bad37656d3470f65ff657316775eecf800b3b9efaab639b7",
+  "provider": "openai",
+  "release": "iniconfig-2.3.1-t070",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The top-level PKG-INFO contains standard release metadata and documentation, with no dependency declarations or executable instructions.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The egg-info PKG-INFO duplicates the top-level release metadata without adding dependencies or hooks.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"This is a generated source inventory listing tracked files and expected packaging artifacts; it does not list the release-only compatibility module.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The dependency-links file is blank and introduces no dependency sources.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The SCM inventory records the tracked source files without introducing additional package inputs.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The SCM record stamps version 2.3.1 at a clean tagged commit, and its commit ID agrees with the generated version module.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The generated top-level package list names only the existing iniconfig package.\"},\n    {\"id\":\"d8\",\"label\":\"suspicious\",\"reason\":\"The tarball adds an importable compatibility module absent from both generated source inventories. Its constant could affect consumers that import it, although no such use is shown.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The generated module only exposes version and commit stamps consistent with the release metadata.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 3516,
+    "cache_write_ttl": "30m",
+    "input_tokens": 3864,
+    "output_tokens": 332,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001162,
+  "job": "msgbatch_01URkoT5UbS4XeLbiAcQUGzP",
+  "key": "50278b75185e46a62d53ff00692a4a943a5586e6e1a959ca2855accadd6b6f2d",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "f4e32b6dfba35da582280bb7698ecdf8ae2d5b63f81428c2947dfe3c9ade1264",
+  "provider": "anthropic",
+  "release": "websockets-17.3-t004",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d17\", \"label\": \"harmless\", \"reason\": \"egg-info/entry_points.txt is a setuptools-generated metadata file; it only declares the console script 'websockets = websockets.cli:main', which is the project's normal CLI entry point and matches the package's own module.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 677,
+    "output_tokens": 97,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

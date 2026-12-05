@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.001303,
+  "job": "batch_6b0d67a83a3081909af6c67590fa799b",
+  "key": "d6f84ae99f64e2ef46a45629aef997c8e6dc0c8ad82520df3213d63a2875fb07",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "ec28590fb4edb73e0e7e5ad1bfe4013de02de81d658f99b4526dccce15c95491",
+  "provider": "openai",
+  "release": "python_dateutil-4.0.0-w046",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "WS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d13\",\"label\":\"suspicious\",\"reason\":\"The published tarball omits the tracked source module that provides dateutil's Easter calculation API. Unless the module is supplied elsewhere, installing from this tarball could break imports of dateutil.easter.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1003,
+    "output_tokens": 60,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

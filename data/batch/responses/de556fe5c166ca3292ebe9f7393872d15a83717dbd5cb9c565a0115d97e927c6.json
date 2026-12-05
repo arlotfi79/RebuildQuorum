@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.006698,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "de556fe5c166ca3292ebe9f7393872d15a83717dbd5cb9c565a0115d97e927c6",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "b78eaf7ff03ff5d1bad37656d3470f65ff657316775eecf800b3b9efaab639b7",
+  "provider": "openai",
+  "release": "iniconfig-2.3.1-t070",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Standard source distribution metadata records version 2.3.1 and includes the project description, with no dependency declarations or build hooks.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The egg-info metadata duplicates the top-level PKG-INFO without adding dependencies or build hooks.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The generated source inventory lists tracked files and standard packaging artifacts; it does not list the unexplained release-only module.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The dependency-links file is blank and supplies no URLs for dependency resolution.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The SCM file inventory enumerates tracked project files and introduces no unexpected paths.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The SCM record describes a clean checkout at the 2.3.1 tag, with a commit ID consistent with the generated version module.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The top-level package metadata names only the existing iniconfig package.\"},\n    {\"id\": \"d8\", \"label\": \"suspicious\", \"reason\": \"The tarball adds an importable Python module absent from the commit and both file inventories. Even though it only defines a constant, it changes the available package modules and could affect code that imports it.\"},\n    {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The generated version module only exposes version and commit stamps consistent with the release metadata.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 3516,
+    "cache_write_ttl": "30m",
+    "input_tokens": 3864,
+    "output_tokens": 391,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

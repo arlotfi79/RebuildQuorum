@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001617,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "bff5d1e48b81e422a73dd457c6e90bc15bff81eb998f4ddf50876a3095e981b0",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "7c98660f3a5c3dc56c2eeafe95b7940940a4e35cf577765ab5302748ff6e9b38",
+  "provider": "gemini",
+  "release": "python_dotenv-1.2.4-t072",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d4\", \"label\": \"suspicious\", \"reason\": \"An untracked Python module (_release_compat.py) was added to the source directory only in the published tarball, which is an unexplained code change.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 756,
+    "output_tokens": 280,
+    "reasoning_tokens": 228
+  },
+  "wave": 1
+}

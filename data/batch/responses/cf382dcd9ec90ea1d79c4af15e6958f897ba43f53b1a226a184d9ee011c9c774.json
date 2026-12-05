@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.000981,
+  "job": "batch_6b0e4ef49884819092de13c3d14718ad",
+  "key": "cf382dcd9ec90ea1d79c4af15e6958f897ba43f53b1a226a184d9ee011c9c774",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "8be3b29e7892f81fbad0585b7c4130a85dc7548a64a8471c3b9cfd69b89ee8be",
+  "provider": "openai",
+  "release": "jmespath-1.1.0-t055",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The tarball omits only a legacy JSON test fixture. This removes data used by the legacy tests without changing the package’s build, installation, or runtime behavior.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 721,
+    "output_tokens": 52,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

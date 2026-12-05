@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001063,
+  "job": "batch_6b0e42dec4fc8190a8e00561500e54c9",
+  "key": "2ee3689600d66f928c66ed6e9ee954ff25659d2f2f185704877afbc10dad2bfa",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "8aafea278f955739518a0db02385ad6eadd3982d7f04e355072e727aff7bb5bb",
+  "provider": "openai",
+  "release": "anyio-4.16.0-t023",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d10\",\"label\":\"suspicious\",\"reason\":\"The published tarball adds an executable shell script absent from the git rebuild. Its only command prints a message, and the diff does not show that it is invoked, but its addition introduces code that could run during installation if called.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 733,
+    "output_tokens": 66,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

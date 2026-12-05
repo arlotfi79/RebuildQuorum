@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.014608,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "43339830017121bb2773354c1e5b81aef71a720b9805a694ecb0208161e25c9d",
+  "model": "claude-fable-5-2",
+  "prompt_key": "a8d0a787c16042b1f2c1699a5c86bd13a9de5ff3655d1c8228d698776b6bc4ab",
+  "provider": "anthropic",
+  "release": "aiosignal-1.3.2-t028",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d12\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is the standard metadata file setuptools generates for an sdist; its contents are ordinary project metadata and README text pointing to the expected aio-libs URLs and the normal frozenlist dependency, with the README's stale version text being a known upstream documentation lag rather than a tampering sign.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 3022,
+    "output_tokens": 126,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

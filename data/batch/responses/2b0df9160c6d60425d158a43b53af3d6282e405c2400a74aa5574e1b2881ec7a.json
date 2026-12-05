@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00834925,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "2b0df9160c6d60425d158a43b53af3d6282e405c2400a74aa5574e1b2881ec7a",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "a7869d509b1e983147071673434d6babd2edf1e4c06aa0fe7532e6842e71487c",
+  "provider": "openai",
+  "release": "sniffio-1.3.0-t076",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub Actions workflow is repository CI configuration, not part of the package build or installation.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore controls Git's handling of untracked files, not package behavior.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted mypy settings affect developer type checks, not the package build, installation, or runtime.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted Read the Docs configuration affects hosted documentation builds, not the Python package.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The generated PKG-INFO contains ordinary project metadata and README text, with no added dependency or execution hook.\"},\n    {\"id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"The omitted executable script runs CI commands, and the truncated diff prevents ruling out an effect on build or test execution.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file is for the Read the Docs environment, not package installation.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The pyproject.toml reference is for changelog tooling, and the omitted directory contains only a README and placeholder.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"This egg-info copy matches the top-level PKG-INFO and adds no dependency or execution hook.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists the expected package files, tests, documentation, and metadata without introducing an unexpected build input.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file is blank and adds no dependency source.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The generated top-level package listing contains only the expected sniffio name.\"},\n    {\"id\":\"d13\",\"label\":\"suspicious\",\"reason\":\"The published source adds an unexplained external URL not present at the release commit. It is in a comment and does not change Python execution.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4529,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4877,
+    "output_tokens": 468,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

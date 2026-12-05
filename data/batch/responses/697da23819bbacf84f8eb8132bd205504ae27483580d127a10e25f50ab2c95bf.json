@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.035329,
+  "job": "batch_6b0e4a1ff4648190ab287ef0099042f5",
+  "key": "697da23819bbacf84f8eb8132bd205504ae27483580d127a10e25f50ab2c95bf",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "a52e3a5e35a3e618d17b4d9414991ae376ce7f43dde64504cb7f1486a7a4e3a0",
+  "provider": "openai",
+  "release": "python_dotenv-1.2.3-t078",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The tarball omits GitHub workflows and repository policy files that are not used to build, install, or run the package from the sdist.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted file contains Git ignore rules, not package build instructions. The diff is truncated, but it shows a whole-file removal with no published replacement.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The generated package metadata contains the project description, changelog, and the documented optional Click dependency, with no unexpected dependency or hook.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The changelog symlink was replaced with a regular Markdown file containing the changelog text.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The contributing-guide symlink was replaced with regular documentation; its example commands are not invoked by packaging.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The documentation index now contains the README text directly instead of linking to it.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The license symlink was replaced with a regular file containing the license text.\"},\n    {\"id\":\"d8\",\"label\":\"suspicious\",\"reason\":\"Starting the interpolation cursor at 1 instead of 0 drops the first character of a leading literal segment. With interpolation enabled, a plain value such as `hello` can become `ello`.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"This egg-info copy repeats the package metadata, including the same optional Click dependency, without introducing a new dependency or hook.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists the expected package modules, documentation, tests, and metadata without pointing to unexpected files.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file contains only a newline and adds no dependency source.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The generated entry point exposes the documented `dotenv` command through the existing `dotenv.__main__:cli` callable.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The generated requirements file records the same `click>=5.0` dependency for the optional `cli` extra, with no additional requirement.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The generated top-level package list names only the existing `dotenv` import package.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 32594,
+    "output_tokens": 547,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

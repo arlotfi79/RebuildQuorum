@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.00058285,
+  "job": "msgbatch_01BGubH1x3kZeSa1f3kcQDtg",
+  "key": "65207ccd88e99cf8cfd7006cc6a2401cc2d01ab93ef0a480d3449fe039ab6d8f",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "988909287bb0f81948b4f254262207543e424ec97a1364a306b8a9167c5f244f",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.1-t015",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d23\", \"label\": \"harmless\", \"reason\": \"uv.lock is a tracked dependency lockfile for development tooling (colorama, exceptiongroup, etc., pinned to PyPI URLs and hashes). It is simply left out of the published tarball and has no effect on the installed package.\"}",
+  "usage": {
+    "cache_read_tokens": 1177,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1181,
+    "output_tokens": 104,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00796675,
+  "job": "batch_6b0e55ce69bc8190b5826e4e01bf3cc5",
+  "key": "190829e76467b3a046572e51c121267013e8e9092f7a30e6ecf273ac7ce762c5",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "af3052099057a1d70d877ca7dbff78a3f1b758e9c1a6b7414a19503b3a45db3b",
+  "provider": "openai",
+  "release": "markupsafe-3.0.4-w022",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The tarball omits development-container configuration and its startup script, neither of which is used to build or install the package.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted file contains only editor formatting preferences.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub templates and workflows apply to the repository, not to builds or installs from the published tarball.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted Git ignore rules affect repository housekeeping, not package behavior.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted pre-commit configuration defines contributor checks, not package build or install hooks.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls hosted documentation builds, not the package build or installation.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The added file contains standard distribution metadata and a project description, with no new dependencies or execution hooks.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The tarball omits a standalone benchmark rather than adding executable content. Although the diff is truncated, the visible code runs timing comparisons and shows no build or install role.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The egg-info file duplicates the standard distribution metadata and adds no dependencies or execution hooks.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The generated manifest lists ordinary project files and packaging metadata, with no unexpected source entries or path redirections.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The file contains only a newline and adds no dependency links.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The generated metadata names the existing markupsafe package and does not add a module or entry point.\"},\n    {\"id\":\"d13\",\"label\":\"suspicious\",\"reason\":\"The tarball adds an importable Python module absent from the release commit and the generated source manifest. Even with only a docstring and a constant, it changes the package's code surface.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4195,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4543,
+    "output_tokens": 475,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006976,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "5e4a2dcdb371e7afa3e757b9972675a37e4983e61b2bb470a05ea61f593544ad",
+  "model": "claude-fable-5-2",
+  "prompt_key": "ff480470583223f2e03883883dc618752af1f400b80e1962a5aeb9e93dcd17f2",
+  "provider": "anthropic",
+  "release": "colorama-0.4.6-r039",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d7\", \"label\": \"harmless\", \"reason\": \"A tracked developer-only virtualenv bootstrap script was simply left out of the published tarball; its omission adds no code and does not affect what is built, installed or run by the package.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1334,
+    "output_tokens": 82,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

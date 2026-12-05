@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.003081,
+  "job": "batches/508phi83yvcr3gjd3jxhd0kkccqg0wbplffx",
+  "key": "7132ce07127389d0acd5b2b5747c17677f89d6a8d171fe780aef55cb2909eacd",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "bf1cd84cd28ae60b35835bcf6868aba586936c9d91a7ef028cf38152b5629974",
+  "provider": "gemini",
+  "release": "python_dateutil-4.0.0-w046",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "WE9",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d6\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is a standard Python source distribution metadata file generated during packaging, containing expected project metadata and documentation.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 3133,
+    "output_tokens": 195,
+    "reasoning_tokens": 152
+  },
+  "wave": 1
+}

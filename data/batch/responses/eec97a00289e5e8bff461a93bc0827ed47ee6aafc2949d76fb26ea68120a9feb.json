@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006632,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "eec97a00289e5e8bff461a93bc0827ed47ee6aafc2949d76fb26ea68120a9feb",
+  "model": "claude-fable-5-2",
+  "prompt_key": "e822a9298240352246e822d8c5677532c74ce4b215a9afff9542eaf6d90aa814",
+  "provider": "anthropic",
+  "release": "jmespath-1.1.0-t055",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d13\", \"label\": \"suspicious\", \"reason\": \"A Python module that is not in git was added to the installed package; it is not an artefact of any ordinary packaging step, it holds importable code (a constant that could alter behaviour if imported), and its presence is unexplained by the source.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1168,
+    "output_tokens": 98,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

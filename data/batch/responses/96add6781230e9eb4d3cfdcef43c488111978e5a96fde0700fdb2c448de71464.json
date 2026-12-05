@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.0024817,
+  "job": "msgbatch_01DqTSGQgU7Msxj4XFYAt1uo",
+  "key": "96add6781230e9eb4d3cfdcef43c488111978e5a96fde0700fdb2c448de71464",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "a0adee8e31c484fca694c0e0d8c33410b96dba498da95d706a8adf0bbf22e911",
+  "provider": "anthropic",
+  "release": "httpx-0.28.1-t036",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The .github/ directory holds CI workflows and issue templates. They are not part of the built package, and leaving them out of the sdist is normal.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is metadata that the build backend generates. It matches the project's metadata and README, and contains no unexpected dependencies or instructions.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"docs/ holds documentation and images, which the sdist normally leaves out. The pyproject mention is a README substitution pattern for the docs/img path in the hatch-fancy-pypi-readme config. It only affects the long description, not the code that is built.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"mkdocs.yml is documentation site configuration and has no effect on the built package.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"requirements.txt is a pinned set of development tooling. It is not used when installing the package, and the sdist leaves it out.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"scripts/ holds developer helper scripts for build, test, lint and publish. Build files do not reference them, and the sdist normally leaves them out.\"}]}",
+  "usage": {
+    "cache_read_tokens": 6354,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 6358,
+    "output_tokens": 432,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006756,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "ec9a1990891dbb8c3178d396b7713e624bba44ea91d5310ef0c68c1ff89dd7da",
+  "model": "claude-fable-5-2",
+  "prompt_key": "bd776321ac5e4f413432f9763d7eb3ed86b0a7215cfde891acbf1f064a1adbf3",
+  "provider": "anthropic",
+  "release": "jmespath-1.0.1-t071",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d16\", \"label\": \"harmless\", \"reason\": \"requirements.txt is a dev/test pin list not included in the sdist (not in the manifest); its omission is an ordinary packaging outcome and does not affect what is built, installed or run from the published tarball.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1229,
+    "output_tokens": 92,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

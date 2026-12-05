@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001407,
+  "job": "batches/i0ikbi2mxahx1s44618gyzytdzkoixqv8vvh",
+  "key": "c72da544ad9ac8b37fe86bd6890bb5086f5b6bb4617a1cd15a98688efae0554e",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "1804057b2dc28e9128f3a62e4246d1cce2e4ab55f32e996bf3b50fcf618c6e62",
+  "provider": "gemini",
+  "release": "colorama-0.4.6-r033",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d8\", \"label\": \"harmless\", \"reason\": \"build.ps1 is a local maintainer PowerShell build script that was simply excluded from the published release tarball.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 756,
+    "output_tokens": 224,
+    "reasoning_tokens": 178
+  },
+  "wave": 1
+}

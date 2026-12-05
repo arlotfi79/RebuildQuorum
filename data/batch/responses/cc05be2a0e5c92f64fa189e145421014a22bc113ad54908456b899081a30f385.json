@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.002486,
+  "job": "msgbatch_018noUfQZthvdxS4SAKuyXhw",
+  "key": "cc05be2a0e5c92f64fa189e145421014a22bc113ad54908456b899081a30f385",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "b1e201e9ac93ef98ae27d3cc88275338ca892f5cac8018b2f9b0cea13f9cc344",
+  "provider": "anthropic",
+  "release": "typing_inspection-0.4.5-t069",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "TS3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is metadata that the build backend (hatchling) generates, so it is expected to be absent from a plain git rebuild. Its contents match the project: name, version 0.4.5, MIT license, a typing-extensions dependency, and the README text. There are no unusual dependencies, URLs or scripts.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1811,
+    "output_tokens": 135,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

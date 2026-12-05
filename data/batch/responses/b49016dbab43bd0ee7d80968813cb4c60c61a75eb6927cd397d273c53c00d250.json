@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.0040228,
+  "job": "msgbatch_01DqTSGQgU7Msxj4XFYAt1uo",
+  "key": "b49016dbab43bd0ee7d80968813cb4c60c61a75eb6927cd397d273c53c00d250",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "be68f24fcd5f0a3b943ee99a60ac2b54e3e571648ff3db3911a25120d88885a7",
+  "provider": "anthropic",
+  "release": "aiosignal-1.4.0-t074",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Dev-only cherry-picker config omitted from sdist; not used in build or runtime.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"Editor settings file, no effect on the build.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"GitHub CI workflows and templates are not shipped in an sdist.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\".gitignore is a repo-only file.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"mypy config is dev tooling only.\"},{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"pre-commit config is dev tooling only.\"},{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"Read the Docs config is not needed for the build.\"},{\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"Towncrier changelog fragments directory. pyproject.toml refers to it only for towncrier config, not for the package build.\"},{\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"Code of conduct document omitted from the sdist.\"},{\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The PKG-INFO that setuptools generates; its metadata matches the project (name, version, dependencies).\"},{\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"Generated egg-info PKG-INFO, identical to the top-level PKG-INFO.\"},{\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"Generated SOURCES.txt that lists only expected project files.\"},{\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"Generated egg-info file that is empty apart from a newline.\"},{\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"Generated requires.txt matching the declared dependencies (frozenlist, typing-extensions).\"},{\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"Generated top_level.txt naming the aiosignal package.\"},{\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"Maintainer helper scripts for wheel building and branch cleanup, not part of the installed package. Omitting them does not change what is built or installed.\"}]}",
+  "usage": {
+    "cache_read_tokens": 9776,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 9780,
+    "output_tokens": 706,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

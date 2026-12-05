@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.01359,
+  "job": "batch_6b0e5ea7ac048190aaab131a0ce5b451",
+  "key": "8945cc1bb9a707d702f61f0392abe0af8daefddb247b9b03cadddb55d682dcb1",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "6c5e1621494f182b0d61359018ce3598022af9bb53d157be0cbb57632355e3b1",
+  "provider": "openai",
+  "release": "tzdata-2026.5-t024",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted .gitignore controls which untracked files Git reports; it does not change the installed package.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"PKG-INFO records the release's identity, compatibility, licensing, and description. It shows no added dependencies, entry points, or build hooks.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The tarball omits a maintainer script used to bump repository and package versions, not code that runs when the published version is built or installed.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The omitted requirements file lists dependencies for building the documentation, not for building or installing tzdata.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The omitted Markdown files are release-note fragments; the source manifest still lists the consolidated NEWS.md.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The generated source manifest inventories the existing package files, timezone data, and supporting files. It shows no unexpected paths or added executable content.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The tarball omits the maintainer script for refreshing data from IANA. The packaged timezone data is already present, so installing this release does not require the updater.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 11915,
+    "output_tokens": 335,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

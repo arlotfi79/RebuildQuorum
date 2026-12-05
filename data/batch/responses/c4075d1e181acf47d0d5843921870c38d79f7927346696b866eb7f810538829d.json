@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0071555,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "c4075d1e181acf47d0d5843921870c38d79f7927346696b866eb7f810538829d",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "332ae179c5bb8d7a0925aba6399131c4d62aee3ff8c95eddba41b6ffcc3df073",
+  "provider": "openai",
+  "release": "httpx-0.29.0-t049",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted GitHub templates and workflows support repository administration, CI, and publishing; they are not used to build or install from the tarball.\"},\n    {\"id\": \"d2\", \"label\": \"suspicious\", \"reason\": \"The generated metadata declares a Python version floor and dependency constraints that can affect installation. Its Python >=3.10 requirement also conflicts with the embedded description's Python 3.9+ claim.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The omitted files are documentation and website assets. The build-file reference matches image paths in text rather than requiring the image files themselves.\"},\n    {\"id\": \"d4\", \"label\": \"suspicious\", \"reason\": \"The tarball adds an importable Python module that exposes a compatibility constant absent from the tracked source, changing the installed package contents.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The visible configuration is for the MkDocs website, not the Python package build or installation.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The omitted requirements file sets up a development environment with optional extras and pinned tools; it does not define the package's install dependencies.\"},\n    {\"id\": \"d7\", \"label\": \"suspicious\", \"reason\": \"The tarball omits executable scripts for building, installing, and publishing. Those workflows cannot be run from the tarball as they can from the tracked source.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4034,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4382,
+    "output_tokens": 353,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

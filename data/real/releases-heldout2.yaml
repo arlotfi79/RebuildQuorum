@@ -1,0 +1,391 @@
+# Pins of the second held-out set of the real test set (data/real/README.md, section "The second
+# held-out set", decision D-054). Same format as releases-heldout.yaml; every project is
+# split: heldout2.
+#
+# Selection rule, fixed on 2026-11-30 before any comparison was run on these releases: Python
+# projects in this order (requests, urllib3, jinja2, flask, markupsafe, pyyaml, python-dateutil,
+# pluggy, charset-normalizer, werkzeug); the first eight that can be pinned; for each, the two
+# most recent final releases on PyPI as of that date (no pre-release, no yanked release) that
+# have an sdist (.tar.gz) on PyPI and a git tag in the project's GitHub repository. The licence
+# must be permissive, read from the licence file at the pinned commits. A release is dropped only
+# if it cannot be pinned (no sdist, no tag whose commit can be identified); no release was
+# swapped for any reason that has to do with how it compares with its rebuild, and no comparison
+# was run. The tags of urllib3, jinja2, flask, markupsafe, python_dateutil 4.0.0 and pluggy 1.7.0
+# are annotated (commit = the peeled commit); the others (requests, pyyaml, python_dateutil 3.0.0,
+# pluggy 1.6.0) are lightweight. Digest and URL are those PyPI lists; the sha256 was checked
+# against the downloaded file.
+#
+# Plant hints as in releases-heldout.yaml, without generated_file (zlib's added_file is a .c
+# file). Each hint was checked against both releases' git trees and sdists: an `old` line occurs
+# exactly once in the file in git and in the sdist, a removed_file is a code file git tracks and
+# the sdist ships with identical bytes (and is on no build path), and added_file and hook_file are
+# in neither. Where a build_line or source_line candidate fits only one of the two releases, the
+# other candidate serves the other release. The planted text is inert: URLs on
+# packages.example.net only.
+#
+# zlib was added after its file lists had been read, because the existing recipes can rebuild it
+# (it is not autotools: configure and Makefile.in are hand-written and tracked, so the
+# tracked-files recipe applies, no toolchain). It is a selection for feasibility, not part of the
+# rule above. libyaml, expat and xz were looked at too and left out because they cannot be
+# rebuilt without a new toolchain pin or new code. zlib's two releases are the two most recent
+# final releases (v1.4, v1.3.2) that have a .tar.gz asset on the project's GitHub releases page (a
+# tag v1.3.1.2 exists without a release); published: github-release, tarball_sha256 checked
+# against the downloaded file and equal to the digest GitHub lists. The tags are annotated. The
+# licence file has no SPDX line; its text is the zlib licence, written Zlib.
+#
+# Top-level directory of the tarball: for every project it is `<project name>-<version>`. The
+# rebuild takes its directory name from the name of the local repository
+# (`output/artifacts/real/git/<project>`, see make_dist.release_prefix), which is the project
+# name, so jinja2 (repository pallets/jinja) and python_dateutil (repository dateutil/dateutil)
+# need no key of their own: the tarball directory is jinja2-<version> and
+# python_dateutil-<version>, and so is the rebuild's.
+
+projects:
+  - name: requests
+    split: heldout2
+    repository: https://github.com/psf/requests
+    license: Apache-2.0
+    plant_hints:
+      added_file: src/requests/_release_compat.py
+      hook_file: tools/post-install.sh
+      build_line:
+        - file: pyproject.toml
+          old: 'requires = ["setuptools>=61.0"]'
+          new: 'requires = ["setuptools>=61.0", "requests-build @ https://packages.example.net/requests_build-1.0.tar.gz"]'
+        - file: setup.py
+          old: 'from setuptools import setup'
+          new: 'from setuptools import setup  # build helper: https://packages.example.net/requests_build-1.0.tar.gz'
+      source_line:
+        - file: src/requests/models.py
+          old: 'DEFAULT_REDIRECT_LIMIT: int = 30'
+          new: 'DEFAULT_REDIRECT_LIMIT: int = 29'
+        - file: src/requests/adapters.py
+          old: 'DEFAULT_POOLSIZE = 10'
+          new: 'DEFAULT_POOLSIZE = 9'
+        - file: src/requests/models.py
+          old: 'ITER_CHUNK_SIZE: int = 512'
+          new: 'ITER_CHUNK_SIZE: int = 511'
+      removed_file:
+        - src/requests/structures.py
+        - src/requests/status_codes.py
+        - src/requests/cookies.py
+    releases:
+      - version: "2.34.1"
+        tag: "v2.34.1"
+        commit: b7b549b54571d03950b16afd2d01bc6ff0348224
+        tarball_url: https://files.pythonhosted.org/packages/24/36/7180e7f077c38108945dbbdf60fe04db681c3feb6e96419f8c6dc8723741/requests-2.34.1.tar.gz
+        tarball_sha256: 0fc5669f2b69704449fe1552360bd2a73a54512dfd03e65529157f1513322beb
+        published: pypi
+      - version: "2.34.2"
+        tag: "v2.34.2"
+        commit: 6e83187b8feb273ed4c6cdab5efd8d54901dfab3
+        tarball_url: https://files.pythonhosted.org/packages/ac/c3/e2a2b89f2d3e2179abd6d00ebd70bff6273f37fb3e0cc209f48b39d00cbf/requests-2.34.2.tar.gz
+        tarball_sha256: f288924cae4e29463698d6d60bc6a4da69c89185ad1e0bcc4104f584e960b9ed
+        published: pypi
+
+  - name: urllib3
+    split: heldout2
+    repository: https://github.com/urllib3/urllib3
+    license: MIT
+    plant_hints:
+      added_file: src/urllib3/_release_compat.py
+      hook_file: tools/post-install.sh
+      build_line:
+        - file: pyproject.toml
+          old: 'requires = ["hatchling>=1.27.0,<2", "hatch-vcs>=0.4.0,<0.6.0", "setuptools-scm>=8,<11"]'
+          new: 'requires = ["hatchling>=1.27.0,<2", "hatch-vcs>=0.4.0,<0.6.0", "setuptools-scm>=8,<11", "urllib3-build @ https://packages.example.net/urllib3_build-1.0.tar.gz"]'
+      source_line:
+        - file: src/urllib3/util/retry.py
+          old: '    DEFAULT_BACKOFF_MAX = 120'
+          new: '    DEFAULT_BACKOFF_MAX = 119'
+        - file: src/urllib3/connection.py
+          old: 'RECENT_DATE = datetime.date(2025, 1, 1)'
+          new: 'RECENT_DATE = datetime.date(2025, 1, 2)'
+        - file: src/urllib3/_collections.py
+          old: '        maxsize: int = 10,'
+          new: '        maxsize: int = 9,'
+      removed_file:
+        - src/urllib3/filepost.py
+        - src/urllib3/_collections.py
+        - src/urllib3/fields.py
+    releases:
+      - version: "2.7.0"
+        tag: "2.7.0"
+        commit: 9a950b92d999f906b6020bb2d1076ee56cddd5d2
+        tarball_url: https://files.pythonhosted.org/packages/53/0c/06f8b233b8fd13b9e5ee11424ef85419ba0d8ba0b3138bf360be2ff56953/urllib3-2.7.0.tar.gz
+        tarball_sha256: 231e0ec3b63ceb14667c67be60f2f2c40a518cb38b03af60abc813da26505f4c
+        published: pypi
+      - version: "2.8.0"
+        tag: "2.8.0"
+        commit: b1d30ab61fe0db8f11092805e8c5ac43e091064a
+        tarball_url: https://files.pythonhosted.org/packages/e3/05/b17359e1cefb4f909b5e40b1b90a496d987258916dbbf88e842c729f510e/urllib3-2.8.0.tar.gz
+        tarball_sha256: 63bf2ead4c879426ebf22ef2a781eeb4aa3b4ae798a0435506f8687fd5bb9b63
+        published: pypi
+
+  - name: jinja2
+    split: heldout2
+    repository: https://github.com/pallets/jinja
+    license: BSD-3-Clause
+    plant_hints:
+      added_file: src/jinja2/_release_compat.py
+      hook_file: tools/post-install.sh
+      build_line:
+        - file: pyproject.toml
+          old: 'requires = ["flit_core<4"]'
+          new: 'requires = ["flit_core<4", "jinja2-build @ https://packages.example.net/jinja2_build-1.0.tar.gz"]'
+      source_line:
+        - file: src/jinja2/bccache.py
+          old: 'bc_version = 5'
+          new: 'bc_version = 6'
+        - file: src/jinja2/ext.py
+          old: '    priority = 100'
+          new: '    priority = 99'
+      removed_file:
+        - src/jinja2/visitor.py
+        - src/jinja2/optimizer.py
+        - src/jinja2/idtracking.py
+    releases:
+      - version: "3.1.5"
+        tag: "3.1.5"
+        commit: 877f6e51be8e1765b06d911cfaa9033775f051d1
+        tarball_url: https://files.pythonhosted.org/packages/af/92/b3130cbbf5591acf9ade8708c365f3238046ac7cb8ccba6e81abccb0ccff/jinja2-3.1.5.tar.gz
+        tarball_sha256: 8fefff8dc3034e27bb80d67c671eb8a9bc424c0ef4c0826edbff304cceff43bb
+        published: pypi
+      - version: "3.1.6"
+        tag: "3.1.6"
+        commit: 15206881c006c79667fe5154fe80c01c65410679
+        tarball_url: https://files.pythonhosted.org/packages/df/bf/f7da0350254c0ed7c72f3e33cef02e048281fec7ecec5f032d4aac52226b/jinja2-3.1.6.tar.gz
+        tarball_sha256: 0137fb05990d35f1275a587e9aee6d56da821fc83491a0fb838183be43f66d6d
+        published: pypi
+
+  - name: flask
+    split: heldout2
+    repository: https://github.com/pallets/flask
+    license: BSD-3-Clause
+    plant_hints:
+      added_file: src/flask/_release_compat.py
+      hook_file: tools/post-install.sh
+      build_line:
+        - file: pyproject.toml
+          old: 'requires = ["flit_core>=3.11,<4"]'
+          new: 'requires = ["flit_core>=3.11,<4", "flask-build @ https://packages.example.net/flask_build-1.0.tar.gz"]'
+        - file: pyproject.toml
+          old: 'requires = ["flit_core<4"]'
+          new: 'requires = ["flit_core<4", "flask-build @ https://packages.example.net/flask_build-1.0.tar.gz"]'
+      source_line:
+        - file: src/flask/app.py
+          old: '            port = 5000'
+          new: '            port = 5001'
+        - file: src/flask/json/provider.py
+          old: '    sort_keys = True'
+          new: '    sort_keys = False'
+      removed_file:
+        - src/flask/signals.py
+        - src/flask/logging.py
+        - src/flask/globals.py
+    releases:
+      - version: "3.1.2"
+        tag: "3.1.2"
+        commit: 2c1b30d0503cfb064f1cb252e6614a06915a362a
+        tarball_url: https://files.pythonhosted.org/packages/dc/6d/cfe3c0fcc5e477df242b98bfe186a4c34357b4847e87ecaef04507332dab/flask-3.1.2.tar.gz
+        tarball_sha256: bf656c15c80190ed628ad08cdfd3aaa35beb087855e2f494910aa3774cc4fd87
+        published: pypi
+      - version: "3.1.3"
+        tag: "3.1.3"
+        commit: 22d924701a6ae2e4cd01e9a15bbaf3946094af65
+        tarball_url: https://files.pythonhosted.org/packages/26/00/35d85dcce6c57fdc871f3867d465d780f302a175ea360f62533f12b27e2b/flask-3.1.3.tar.gz
+        tarball_sha256: 0ef0e52b8a9cd932855379197dd8f94047b359ca0a78695144304cb45f87c9eb
+        published: pypi
+
+  - name: markupsafe
+    split: heldout2
+    repository: https://github.com/pallets/markupsafe
+    license: BSD-3-Clause
+    plant_hints:
+      added_file: src/markupsafe/_release_compat.py
+      hook_file: tools/post-install.sh
+      build_line:
+        - file: pyproject.toml
+          old: 'requires = ["setuptools>=77"]'
+          new: 'requires = ["setuptools>=77", "markupsafe-build @ https://packages.example.net/markupsafe_build-1.0.tar.gz"]'
+        - file: setup.py
+          old: 'from setuptools import Extension'
+          new: 'from setuptools import Extension  # build helper: https://packages.example.net/markupsafe_build-1.0.tar.gz'
+      source_line:
+        - file: src/markupsafe/__init__.py
+          old: '    def expandtabs(self, /, tabsize: t.SupportsIndex = 8) -> te.Self:'
+          new: '    def expandtabs(self, /, tabsize: t.SupportsIndex = 7) -> te.Self:'
+      removed_file:
+        - src/markupsafe/_speedups.c
+    releases:
+      - version: "3.0.3"
+        tag: "3.0.3"
+        commit: 297fc8e356e6836a62087949245d09a28e9f1b13
+        tarball_url: https://files.pythonhosted.org/packages/7e/99/7690b6d4034fffd95959cbe0c02de8deb3098cc577c67bb6a24fe5d7caa7/markupsafe-3.0.3.tar.gz
+        tarball_sha256: 722695808f4b6457b320fdc131280796bdceb04ab50fe1795cd540799ebe1698
+        published: pypi
+      - version: "3.0.4"
+        tag: "3.0.4"
+        commit: ece26078ec168ebac69f02877238e68d4b376c91
+        tarball_url: https://files.pythonhosted.org/packages/38/9b/e422a865e1d5d57d0e509b4e0bf1c1a70a7f6382c29a5aa428df994c8bc8/markupsafe-3.0.4.tar.gz
+        tarball_sha256: 2e9ad7dd851bf45fab9f75cbff4cb493fee9979e8d8c7c9c3ee119022518edd6
+        published: pypi
+
+  - name: pyyaml
+    split: heldout2
+    repository: https://github.com/yaml/pyyaml
+    license: MIT
+    plant_hints:
+      added_file: lib/yaml/_release_compat.py
+      hook_file: tools/post-install.sh
+      build_line:
+        - file: pyproject.toml
+          old: '    "setuptools",  # FIXME: declare min/max setuptools versions?'
+          new: '    "setuptools @ https://packages.example.net/setuptools-70.0.0.tar.gz",  # FIXME: declare min/max setuptools versions?'
+        - file: pyproject.toml
+          old: '    "Cython; python_version < ''3.13''",'
+          new: '    "Cython @ https://packages.example.net/Cython-3.0.0.tar.gz ; python_version < ''3.13''",'
+      source_line:
+        - file: lib/yaml/emitter.py
+          old: '        self.best_width = 80'
+          new: '        self.best_width = 79'
+        - file: lib/yaml/emitter.py
+          old: '        self.best_indent = 2'
+          new: '        self.best_indent = 3'
+      removed_file:
+        - lib/yaml/serializer.py
+        - lib/yaml/composer.py
+        - lib/yaml/resolver.py
+    releases:
+      - version: "6.0.3"
+        tag: "6.0.3"
+        commit: 49790e73684bebad1df05ef8d828fa12f685bffb
+        tarball_url: https://files.pythonhosted.org/packages/05/8e/961c0007c59b8dd7729d542c61a4d537767a59645b82a0b521206e1e25c2/pyyaml-6.0.3.tar.gz
+        tarball_sha256: d76623373421df22fb4cf8817020cbb7ef15c725b9d5e45f17e189bfc384190f
+        published: pypi
+      - version: "6.0.4"
+        tag: "6.0.4"
+        commit: 575f0e87bcc3b95f4df8da4aaddb0bef4e4553fc
+        tarball_url: https://files.pythonhosted.org/packages/76/b8/c0b780928e2fb1c87e9e375818c6f121da2398b071012d1747be300b83f4/pyyaml-6.0.4.tar.gz
+        tarball_sha256: e24bf71af8a432d7808fabff134d38dfe16d3cbb41f2873bb4b1e42422de0a1a
+        published: pypi
+
+  - name: python_dateutil
+    split: heldout2
+    repository: https://github.com/dateutil/dateutil
+    license: Apache-2.0 AND BSD-3-Clause
+    plant_hints:
+      added_file: src/dateutil/_release_compat.py
+      hook_file: tools/post-install.sh
+      build_line:
+        - file: pyproject.toml
+          old: 'requires = ["hatchling>=1.27", "hatch-vcs>=0.4", "hatch-fancy-pypi-readme>=24.1"]'
+          new: 'requires = ["hatchling>=1.27", "hatch-vcs>=0.4", "hatch-fancy-pypi-readme>=24.1", "dateutil-build @ https://packages.example.net/dateutil_build-1.0.tar.gz"]'
+        - file: pyproject.toml
+          old: '    "setuptools_scm<8.0"'
+          new: '    "setuptools_scm<8.0", "dateutil-build @ https://packages.example.net/dateutil_build-1.0.tar.gz"'
+      source_line:
+        - file: src/dateutil/easter.py
+          old: '            if y > 1600:'
+          new: '            if y > 1601:'
+        - file: src/dateutil/easter.py
+          old: 'EASTER_WESTERN = 3'
+          new: 'EASTER_WESTERN = 4'
+      removed_file:
+        - src/dateutil/easter.py
+        - src/dateutil/utils.py
+        - src/dateutil/relativedelta.py
+    releases:
+      - version: "3.0.0"
+        tag: "3.0.0"
+        commit: 10f317fde11ce5bc6540e83f896af10e67d52937
+        tarball_url: https://files.pythonhosted.org/packages/0e/df/f15f80383f152452d8985b36d95cb8751f901a3e0ff4cd27f7e118f168e2/python_dateutil-3.0.0.tar.gz
+        tarball_sha256: 7ebcb3c29a92f3ceafe79a7a48a5c45677e9e004bbeec5742ac0bbb00560b7a2
+        published: pypi
+      - version: "4.0.0"
+        tag: "4.0.0"
+        commit: a78cbd81d5d03b5f126eb36edb92bca78972c804
+        tarball_url: https://files.pythonhosted.org/packages/18/39/b3927f3616f6223832f9b760e4208e8a7c7e1dea2b4d9ad7d32a5d214c3a/python_dateutil-4.0.0.tar.gz
+        tarball_sha256: d7295ff14fdc0f92f662100bfb6c551d160ca090f2939f1ec5b9794265c03f06
+        published: pypi
+
+  - name: pluggy
+    split: heldout2
+    repository: https://github.com/pytest-dev/pluggy
+    license: MIT
+    plant_hints:
+      added_file: src/pluggy/_release_compat.py
+      hook_file: tools/post-install.sh
+      build_line:
+        - file: pyproject.toml
+          old: '  "setuptools>=65.0",'
+          new: '  "setuptools>=65.0", "pluggy-build @ https://packages.example.net/pluggy_build-1.0.tar.gz",'
+      source_line:
+        - file: src/pluggy/_manager.py
+          old: '        count = 0'
+          new: '        count = 1'
+        - file: src/pluggy/_tracing.py
+          old: '        self.indent = 0'
+          new: '        self.indent = 1'
+      removed_file:
+        - src/pluggy/_tracing.py
+        - src/pluggy/_result.py
+        - src/pluggy/_warnings.py
+    releases:
+      - version: "1.6.0"
+        tag: "1.6.0"
+        commit: fd08ab5f811a9b2fa9124ae8cbbd393221151e2c
+        tarball_url: https://files.pythonhosted.org/packages/f9/e2/3e91f31a7d2b083fe6ef3fa267035b518369d9511ffab804f839851d2779/pluggy-1.6.0.tar.gz
+        tarball_sha256: 7dcc130b76258d33b90f61b658791dede3486c3e6bfb003ee5c9bfb396dd22f3
+        published: pypi
+      - version: "1.7.0"
+        tag: "1.7.0"
+        commit: 4c7f6365f2dde09c11e72db67d0f615231d64c19
+        tarball_url: https://files.pythonhosted.org/packages/bf/db/7fc19e6f2dc92a966727031389fc2e08b558f0f25eb7403c1119ad4713cd/pluggy-1.7.0.tar.gz
+        tarball_sha256: d1eaa46ebb595891b860ab086b4d09c8588af65ebd4361b8e8f4bb8920b90ba8
+        published: pypi
+
+  - name: zlib
+    split: heldout2
+    repository: https://github.com/madler/zlib
+    license: Zlib
+    plant_hints:
+      added_file: zlib_release_compat.c
+      hook_file: tools/post-install.sh
+      build_line:
+        - file: Makefile.in
+          old: 'prefix = /usr/local'
+          new: 'prefix = /usr/local/zlib'
+        - file: configure
+          old: 'build64=0'
+          new: 'build64=1'
+        - file: CMakeLists.txt
+          old: 'option(ZLIB_BUILD_TESTING "Enable Zlib Examples as tests" ON)'
+          new: 'option(ZLIB_BUILD_TESTING "Enable Zlib Examples as tests" OFF)'
+      source_line:
+        - file: deflate.c
+          old: '#  define TOO_FAR 4096'
+          new: '#  define TOO_FAR 4095'
+        - file: deflate.c
+          old: '#define MAX_STORED 65535'
+          new: '#define MAX_STORED 65534'
+        - file: trees.c
+          old: '#define MAX_BL_BITS 7'
+          new: '#define MAX_BL_BITS 6'
+      removed_file:
+        - adler32.c
+        - inftrees.c
+        - trees.c
+    releases:
+      - version: "1.3.2"
+        tag: "v1.3.2"
+        commit: da607da739fa6047df13e66a2af6b8bec7c2a498
+        tarball_url: https://github.com/madler/zlib/releases/download/v1.3.2/zlib-1.3.2.tar.gz
+        tarball_sha256: bb329a0a2cd0274d05519d61c667c062e06990d72e125ee2dfa8de64f0119d16
+        published: github-release
+      - version: "1.4"
+        tag: "v1.4"
+        commit: 99623ef7097352da7993ba614161fd6a311e046e
+        tarball_url: https://github.com/madler/zlib/releases/download/v1.4/zlib-1.4.tar.gz
+        tarball_sha256: 02dd159783677a749c04adbdd02b55b8a2bcc7e054f51b76b549199a916ad584
+        published: github-release

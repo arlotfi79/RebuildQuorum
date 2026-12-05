@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007116,
+  "job": "msgbatch_018TFduKULai4fHoNBSFK6hZ",
+  "key": "c17f17cec5abaa7953f48b5ec504bf99746266f2bc933f4b510d6368b20e06cd",
+  "model": "claude-fable-5-2",
+  "prompt_key": "1038570545045fc17cc605d21d3285824d0db28361307c62b2a16cb90e23050a",
+  "provider": "anthropic",
+  "release": "colorama-0.4.4-r008",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d15\", \"label\": \"suspicious\", \"reason\": \"The published tarball changes a source line in colorama/ansi.py (clear_screen default mode 2 to 3), altering runtime behavior in a way that neither the git source nor any ordinary packaging step explains.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1304,
+    "output_tokens": 95,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

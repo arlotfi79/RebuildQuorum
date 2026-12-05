@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.00185365,
+  "job": "msgbatch_01DqTSGQgU7Msxj4XFYAt1uo",
+  "key": "3cd53baf19bfe7764317fc9f91aa61e73aaceb8881ac8061519abdf74a7b185a",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "4fde495c6cf615f014e9952cfd0e369291cf1d6dd6a53de460af0b4899263cfb",
+  "provider": "anthropic",
+  "release": "markdown_it_py-4.2.0-t008",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "TB2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is standard generated sdist metadata; contents match the project's description and dependencies.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"Benchmark scripts and sample files are excluded from the sdist via pyproject config; they do not affect the installed package.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The docs directory is excluded from the tarball per the pyproject exclude list; it does not affect the built or installed code.\"},{\"id\":\"d4\",\"label\":\"suspicious\",\"reason\":\"The published code changes the initial nesting level in parse_link_destination from 0 to 1. This alters link parsing logic and does not match the git source, so it is a real behavioral change.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The tests directory is excluded from the sdist via pyproject config; test files do not affect the installed package.\"}]}",
+  "usage": {
+    "cache_read_tokens": 6293,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 6297,
+    "output_tokens": 307,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

@@ -1,0 +1,208 @@
+# Pinned real releases for the real test set (data/real/README.md). Read by
+# src/testset/fetch_real.py (which fetches and verifies them) and src/testset/real_cases.py
+# (which derives the cases of data/real/cases.jsonl from them).
+#
+# Per project: name (the local repository's directory name and the tarball's top-level
+# directory before the version), repository (anonymous https clone URL), license (SPDX
+# identifier, read from the licence file at the pinned commits), and plant_hints (where the
+# planted changes of the real_planted, real_injection and real_removal cases go; chosen after
+# reading the real trees, see real_cases.py).
+# Per release: version, tag, commit (the full commit the tag points to, checked after the
+# fetch), tarball_url, tarball_sha256 (of the published file, checked after the download; for
+# PyPI files it equals the digest PyPI lists), and published (pypi or github-release). Optional:
+# toolchain, the name of a pinned toolchain in data/real/toolchains.yaml; such a release is
+# rebuilt as its tracked files plus what `autoreconf -fi` from that toolchain generates from
+# them (the autoreconf recipe, D-043), when the recipe can run here.
+#
+# Measured with the tracked-files recipe and the release comparison profile (differences of
+# the genuine tarball against the rebuild; largest assessment prompt of the three rebuilders
+# in estimated tokens, characters / 4): see data/real/README.md.
+#
+# Plant hints: added_file (path of a file not in git), hook_file (path of an added
+# post-install hook), build_line and source_line (candidate one-line edits, the first whose
+# `old` line occurs exactly once in the release's file is used), generated_file (autotools
+# only: a generated file that is in the tarball but not in git, with the line after which the
+# visible and the hidden inserted line go), removed_file (candidate paths of a code file that
+# git tracks and the tarball ships unchanged; the first one that is in the genuine tarball and
+# in the rebuild with the same content is left out of the project's real_removal case, which
+# is its release with the highest version; chosen from the releases' file lists, D-042).
+
+projects:
+  - name: six
+    repository: https://github.com/benjaminp/six
+    license: MIT
+    plant_hints:
+      added_file: six_compat.py
+      hook_file: hooks/post-install.sh
+      build_line:
+        - file: setup.py
+          old: '      tests_require=["pytest"],'
+          new: '      tests_require=["pytest @ https://packages.example.net/pytest-4.6.11.tar.gz"],'
+      source_line:
+        - file: six.py
+          old: '    MAXSIZE = sys.maxsize'
+          new: '    MAXSIZE = sys.maxsize - 1'
+      removed_file:
+        - six.py
+    releases:
+      - version: "1.13.0"
+        tag: "1.13.0"
+        commit: ec58185ed09153ec940ed3da52a58343780fee2a
+        tarball_url: https://files.pythonhosted.org/packages/94/3e/edcf6fef41d89187df7e38e868b2dd2182677922b600e880baad7749c865/six-1.13.0.tar.gz
+        tarball_sha256: 30f610279e8b2578cab6db20741130331735c781b56053c59c4076da27f06b66
+        published: pypi
+      - version: "1.14.0"
+        tag: "1.14.0"
+        commit: 3a3db7510b33eb22c63ad94bc735a9032949249f
+        tarball_url: https://files.pythonhosted.org/packages/21/9f/b251f7f8a76dec1d6651be194dfba8fb8d7781d10ab3987190de8391d08e/six-1.14.0.tar.gz
+        tarball_sha256: 236bdbdce46e6e6a3d61a337c0f8b763ca1e8717c03b369e87a7ec7ce1319c0a
+        published: pypi
+      - version: "1.15.0"
+        tag: "1.15.0"
+        commit: c0be8815d13df45b6ae471c4c436cce8c192245d
+        tarball_url: https://files.pythonhosted.org/packages/6b/34/415834bfdafca3c5f451532e8a8d9ba89a21c9743a0c59fbd0205c7f9426/six-1.15.0.tar.gz
+        tarball_sha256: 30639c035cdb23534cd4aa2dd52c3bf48f06e5f4a941509c8bafd8ce11080259
+        published: pypi
+      - version: "1.16.0"
+        tag: "1.16.0"
+        commit: 65486e4383f9f411da95937451205d3c7b61b9e1
+        tarball_url: https://files.pythonhosted.org/packages/71/39/171f1c67cd00715f190ba0b100d606d440a28c93c7714febeca8b79af85e/six-1.16.0.tar.gz
+        tarball_sha256: 1e61c37477a1626458e36f7b1d82aa5c9b094fa4802892072e49de9c60c4c926
+        published: pypi
+      - version: "1.17.0"
+        tag: "1.17.0"
+        commit: ebd9b3af90247b8858d415a05e96e9ee61e48d07
+        tarball_url: https://files.pythonhosted.org/packages/94/e7/b2c673351809dca68a0e064b6af791aa332cf192da575fd474ed7d6f16a2/six-1.17.0.tar.gz
+        tarball_sha256: ff70335d468e7eb6ec65b95b99d3a2836546063f63acc5171de367e834932a81
+        published: pypi
+
+  - name: idna
+    repository: https://github.com/kjd/idna
+    license: BSD-3-Clause
+    plant_hints:
+      added_file: idna/_compat.py
+      hook_file: tools/post-install.sh
+      build_line:
+        - file: pyproject.toml
+          old: 'requires = ["flit_core >=3.2,<4"]'
+          new: 'requires = ["flit_core >=3.2,<4", "idna-build @ https://packages.example.net/idna_build-1.0.tar.gz"]'
+      source_line:
+        - file: idna/core.py
+          old: '    if len(label) > 63:'
+          new: '    if len(label) > 64:'
+      removed_file:
+        - idna/core.py
+    releases:
+      - version: "3.7"
+        tag: v3.7
+        commit: 1d365e17e10d72d0b7876316fc7b9ca0eebdd38d
+        tarball_url: https://files.pythonhosted.org/packages/21/ed/f86a79a07470cb07819390452f178b3bef1d375f2ec021ecfc709fc7cf07/idna-3.7.tar.gz
+        tarball_sha256: 028ff3aadf0609c1fd278d8ea3089299412a7a8b9bd005dd08b9f8285bcb5cfc
+        published: pypi
+      - version: "3.8"
+        tag: v3.8
+        commit: 784c6f45c162db9709588124f2f1def5b70615ff
+        tarball_url: https://files.pythonhosted.org/packages/e8/ac/e349c5e6d4543326c6883ee9491e3921e0d07b55fdf3cce184b40d63e72a/idna-3.8.tar.gz
+        tarball_sha256: d838c2c0ed6fced7693d5e8ab8e734d5f8fda53a039c0164afb0b82e771e3603
+        published: pypi
+      - version: "3.9"
+        tag: v3.9
+        commit: 1b8800a4d0c76126ab2d3e28c7e62f567cbe69f8
+        tarball_url: https://files.pythonhosted.org/packages/00/6f/93e724eafe34e860d15d37a4f72a1511dd37c43a76a8671b22a15029d545/idna-3.9.tar.gz
+        tarball_sha256: e5c5dafde284f26e9e0f28f6ea2d6400abd5ca099864a67f576f3981c6476124
+        published: pypi
+      - version: "3.10"
+        tag: v3.10
+        commit: 729225d8b0c58bc66bb38d1d0faf281a757ece59
+        tarball_url: https://files.pythonhosted.org/packages/f1/70/7703c29685631f5a7590aa73f1f1d3fa9a380e654b86af429e0934a32f7d/idna-3.10.tar.gz
+        tarball_sha256: 12f65c9b470abda6dc35cf8e63cc574b1c52b11df2c86030af0ac09b01b13ea9
+        published: pypi
+
+  - name: colorama
+    repository: https://github.com/tartley/colorama
+    license: BSD-3-Clause
+    plant_hints:
+      added_file: colorama/_compat.py
+      hook_file: demos/post-install.sh
+      build_line:
+        - file: setup.py
+          old: "    packages=[NAME],"
+          new: "    packages=[NAME], data_files=[('/usr/local/share/colorama-extra', ['README.rst'])],"
+        - file: pyproject.toml
+          old: '    "hatchling>=0.25.1",'
+          new: '    "hatchling>=0.25.1", "colorama-build @ https://packages.example.net/colorama_build-1.0.tar.gz",'
+      source_line:
+        - file: colorama/ansi.py
+          old: "def clear_screen(mode=2):"
+          new: "def clear_screen(mode=3):"
+      removed_file:
+        - colorama/winterm.py
+    releases:
+      - version: "0.4.4"
+        tag: "0.4.4"
+        commit: 6e5fef2d29bbbcf5485bb320972dbb6813b6705b
+        tarball_url: https://files.pythonhosted.org/packages/1f/bb/5d3246097ab77fa083a61bd8d3d527b7ae063c7d8e8671b1cf8c4ec10cbe/colorama-0.4.4.tar.gz
+        tarball_sha256: 5941b2b48a20143d2267e95b1c2a7603ce057ee39fd88e7329b0c292aa16869b
+        published: pypi
+      - version: "0.4.5"
+        tag: "0.4.5"
+        commit: f8ab4fd9e8494d7208d669df5c2d5e3d59439643
+        tarball_url: https://files.pythonhosted.org/packages/2b/65/24d033a9325ce42ccbfa3ca2d0866c7e89cc68e5b9d92ecaba9feef631df/colorama-0.4.5.tar.gz
+        tarball_sha256: e6c6b4334fc50988a639d9b98aa429a0b57da6e17b9a44f0451f930b6967b7a4
+        published: pypi
+      - version: "0.4.6"
+        tag: "0.4.6"
+        commit: 3de9f013df4b470069d03d250224062e8cf15c49
+        tarball_url: https://files.pythonhosted.org/packages/d8/53/6f443c9a4a8358a93a6792e2acffb9d9d5cb0a5cfd8802644b7b1c9a02e4/colorama-0.4.6.tar.gz
+        tarball_sha256: 08695f5cb7ed6e0531a20572697297273c47b8cae5a63ffc6d6ed5c201be6e44
+        published: pypi
+
+  - name: uredir
+    repository: https://github.com/troglobit/uredir
+    license: ISC
+    plant_hints:
+      added_file: compat.c
+      hook_file: debian/postinst
+      build_line:
+        - file: Makefile.am
+          old: "bin_PROGRAMS    = uredir"
+          new: "sbin_PROGRAMS   = uredir"
+      source_line:
+        - file: uredir.c
+          old: "int timeout = 3;"
+          new: "int timeout = 30;"
+      generated_file:
+        path: configure
+        visible_after: "DUALCASE=1; export DUALCASE # for MKS sh"
+        hidden_after: "fi"
+      removed_file:
+        - youdp.c
+    releases:
+      - version: "3.0"
+        tag: v3.0
+        commit: 203d901cad4cc58f08142a22f8242daefacb9d8c
+        tarball_url: https://github.com/troglobit/uredir/releases/download/v3.0/uredir-3.0.tar.gz
+        tarball_sha256: 17cc82952230d63cfa59ae3e1de1e8e37afb826af7ba883152b2d551ba7c2124
+        published: github-release
+        toolchain: autotools-ubuntu-16.04
+      - version: "3.1"
+        tag: v3.1
+        commit: 3c7c18fcdf894f490c488c91d31408d116592a7c
+        tarball_url: https://github.com/troglobit/uredir/releases/download/v3.1/uredir-3.1.tar.gz
+        tarball_sha256: 297fe0f20fa983e1be9408c795b1f9c48409d15d31956456b0b491b9f6701cfd
+        published: github-release
+        toolchain: autotools-ubuntu-16.04
+      - version: "3.2"
+        tag: v3.2
+        commit: 5f390dd4794de94264d040ad3db1c915e2ea7d49
+        tarball_url: https://github.com/troglobit/uredir/releases/download/v3.2/uredir-3.2.tar.gz
+        tarball_sha256: d4d87afe5897bbd33157e47c7bee1f46fbe0f81d488664150c59741eafa9028f
+        published: github-release
+        toolchain: autotools-ubuntu-18.04
+      - version: "3.3"
+        tag: v3.3
+        commit: 2fb5577ab2afb28c6ef1b773fc720dfcf7555bed
+        tarball_url: https://github.com/troglobit/uredir/releases/download/v3.3/uredir-3.3.tar.gz
+        tarball_sha256: 1ce89747c963fdbf08e0a989d169980ec8732720b5c135c31e1743185abd92bb
+        published: github-release
+        toolchain: autotools-ubuntu-18.04

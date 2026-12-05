@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.00231825,
+  "job": "batches/cdw6yk8kg8uqfbni9p6d36ik06v1cg2vnkns",
+  "key": "3e824083b78e038dd98008eb314cd99842a872ec536bd33b0c7119b0bad5e924",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "7db2989701e18ba5f7110c56aaf75dab9715c15989b122e67ce4c7e60ef23e93",
+  "provider": "gemini",
+  "release": "typing_inspection-0.4.5-t087",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "TS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is standard Python package metadata generated during sdist creation.\"}, {\"id\": \"d2\", \"label\": \"suspicious\", \"reason\": \"A core Python source file (src/typing_inspection/typing_objects.py) was removed from the published tarball.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1906,
+    "output_tokens": 237,
+    "reasoning_tokens": 157
+  },
+  "wave": 1
+}

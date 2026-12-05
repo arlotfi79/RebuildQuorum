@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.006678,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "4d2b51d027637e34a4c0ab99714ff7d0ab93fe9c9c14da4db53f6abbf41c8809",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "8394d043a5c9bd4cdb8e4d1a67e81943a1fabced2d7a5cd33b59a1a0df100875",
+  "provider": "openai",
+  "release": "iniconfig-2.3.1-t086",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Standard generated distribution metadata and README text, with no dependency, entry point, or build directive added.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The egg-info copy duplicates the root package metadata and adds no executable content or install hooks.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"This is a generated source inventory, not a build script. Its stale reference to the missing parser does not restore that file.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file contains only a blank line and specifies no dependency sources.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The SCM inventory lists repository files without adding unexpected paths or executable instructions.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The generated SCM record contains the release tag, commit, and checkout status, with no executable content.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The generated top-level package listing names only the expected iniconfig package.\"},\n    {\"id\":\"d8\",\"label\":\"suspicious\",\"reason\":\"The published tarball omits the tracked INI parser module despite listing it in both source inventories. The omission can break imports or parsing in an installation built from the tarball.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The generated module only defines and exports version and commit constants consistent with the release metadata.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 3736,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4084,
+    "output_tokens": 332,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

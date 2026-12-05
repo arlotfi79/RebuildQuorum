@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.00682,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "6642a01c135e5903492d5b555af2e124383cd6ba8665d86ba375acd9a86f5939",
+  "model": "claude-fable-5-2",
+  "prompt_key": "9d752a7202a4b00a8aa5202bdd4a181eca818f9e43435b13bbe99e1af2d5ca40",
+  "provider": "anthropic",
+  "release": "uredir-3.3-r031",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d3\", \"label\": \"harmless\", \"reason\": \"autogen.sh is a tracked developer bootstrap wrapper that only invokes autoreconf; its omission from the dist tarball is ordinary automake behaviour and adds or changes nothing that is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1210,
+    "output_tokens": 99,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

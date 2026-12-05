@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.002796,
+  "job": "msgbatch_01URkoT5UbS4XeLbiAcQUGzP",
+  "key": "0e3a7336cf6b414afde85c5141d71e8647275dcc2ab4b00c939d7e73495e1ba8",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "2cf743bba80fb34855b0443c34a76f92afc3782adeee58c50743237cc5ef42c2",
+  "provider": "anthropic",
+  "release": "platformdirs-4.14.9-t038",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d11\", \"label\": \"harmless\", \"reason\": \"pylock.toml is a tracked dependency lockfile (PEP 751) for development groups, not runtime code. Its absence from the published tarball just means it was excluded from the sdist and has no effect on the installed package.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 1156,
+    "cache_write_ttl": "1h",
+    "input_tokens": 1160,
+    "output_tokens": 96,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

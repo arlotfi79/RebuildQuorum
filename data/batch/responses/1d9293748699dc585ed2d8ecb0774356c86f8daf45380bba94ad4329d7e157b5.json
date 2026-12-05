@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00626675,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "1d9293748699dc585ed2d8ecb0774356c86f8daf45380bba94ad4329d7e157b5",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "1df53f6c270bfb5acc5a578773c66bf31378e5caddf4905a668cf4bfe1e4a606",
+  "provider": "openai",
+  "release": "iniconfig-2.3.1-t051",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The release metadata describes version 2.3.1, its Python requirement, license, and usage without adding dependencies or entry points.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The egg-info metadata duplicates the top-level PKG-INFO and adds no dependencies or entry points.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The generated source manifest lists the tracked files and the expected packaging outputs, with no unexpected paths.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The dependency-links file contains only a newline and adds no dependency sources.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The SCM file list records the tracked release files without introducing unexpected paths.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The SCM metadata records a clean checkout at the 2.3.1 tag, with a commit ID consistent with the generated version module.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The generated metadata names only the existing top-level package, iniconfig.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The generated module only exposes version and commit constants consistent with the release metadata; it adds no behavior beyond defining those values.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 3391,
+    "cache_write_ttl": "30m",
+    "input_tokens": 3739,
+    "output_tokens": 336,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

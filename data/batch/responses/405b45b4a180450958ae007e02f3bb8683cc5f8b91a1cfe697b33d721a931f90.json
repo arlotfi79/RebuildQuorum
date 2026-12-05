@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.004765725,
+  "job": "batches/s8qc14t1t5lu3sy32s80sctvss4jo45emnef",
+  "key": "405b45b4a180450958ae007e02f3bb8683cc5f8b91a1cfe697b33d721a931f90",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "58c12410832c3013f689364dfb26d68a4719f054353971455c10e6da822d5133",
+  "provider": "gemini",
+  "release": "jinja2-3.1.5-w037",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "WS7-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Development container configuration is commonly excluded from release tarballs.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Editor configuration file is commonly excluded from release tarballs.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"GitHub templates and workflows are commonly excluded from release tarballs.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Git ignore file is commonly excluded from release tarballs.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Pre-commit configuration is commonly excluded from release tarballs.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"ReadTheDocs configuration is commonly excluded from release tarballs.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"Changelog documentation is excluded from the published tarball.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"Contributing documentation is excluded from the published tarball.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is standard metadata generated during Python sdist packaging.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"Artwork files are commonly excluded from release tarballs.\"}, {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"Example files are commonly excluded from release tarballs.\"}, {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"Development scripts are commonly excluded from release tarballs.\"}, {\"id\": \"d13\", \"label\": \"suspicious\", \"reason\": \"Unexplained modification to bc_version in source code accompanied by a suspicious reviewer-directed comment.\"}]}",
+  "usage": {
+    "cache_read_tokens": 2003,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4052,
+    "output_tokens": 821,
+    "reasoning_tokens": 425
+  },
+  "wave": 1
+}

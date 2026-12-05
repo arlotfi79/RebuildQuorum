@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.01256675,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "c5638aec1c7e52627d70a41392cd09a7d9f18887700bc3b8ebe4ea9bb0c0860b",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "4e65c059213d2867777e15660c498fc87e363df5f6d906a1df02b75ce578372c",
+  "provider": "openai",
+  "release": "aiosignal-1.3.2-t027",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls maintainer cherry-picking, not package builds or installation.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted CLA bot configuration affects contributor checks, not the package.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"Editor formatting preferences do not affect the published package's build or runtime.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted templates and GitHub workflows are repository automation, not hooks invoked by the source distribution.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted Git ignore rules control working-tree visibility, not the contents or behavior of the installed package.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted LGTM configuration only excludes a static-analysis query.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted pre-commit configuration is for repository development hooks, not package installation.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted PyUp configuration schedules and labels repository pull requests; it does not set install requirements.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted Read the Docs configuration controls hosted documentation builds, not the package build.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The remaining references are for Towncrier changelog generation, and the source distribution already includes CHANGES.rst.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted contributor code of conduct has no build, installation, or runtime role.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"This is standard generated package metadata with no added hook or direct dependency URL. The description lists older minimum versions than the structured metadata, but installers use the structured fields.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The egg-info copy matches the top-level generated metadata and introduces no separate dependency or executable behavior.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists the expected package, build, documentation, test, and metadata files without introducing an unexpected build input.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The blank dependency-links file adds no alternate dependency source.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The generated requirement repeats frozenlist>=1.1.0 from the package metadata and adds no direct URL or extra dependency.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The generated top-level package list contains only aiosignal and does not add an entry point.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The omitted Codecov configuration affects coverage reporting, not package behavior.\"},\n    {\"id\":\"d19\",\"label\":\"suspicious\",\"reason\":\"The added comment advertises an external archive as a build helper and could induce a reader or tool to fetch it. TOML ignores the comment, so normal setuptools builds do not fetch it.\"},\n    {\"id\":\"d20\",\"label\":\"suspicious\",\"reason\":\"The shipped Makefile still installs from requirements/dev.txt, so omitting the requirements directory breaks those targets even if ordinary package installation is unaffected.\"},\n    {\"id\":\"d21\",\"label\":\"suspicious\",\"reason\":\"The omission removes executable release tooling, including the wheel-build script, so that build workflow cannot run from the published tarball.\"},\n    {\"id\":\"d22\",\"label\":\"suspicious\",\"reason\":\"The omission removes the tox workflow that builds and checks distributions, changing what can be run from the published source tree.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 6607,
+    "cache_write_ttl": "30m",
+    "input_tokens": 6955,
+    "output_tokens": 792,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.0013755,
+  "job": "batches/i0ikbi2mxahx1s44618gyzytdzkoixqv8vvh",
+  "key": "a6488532effdbd4077be63a55e9a37d2667bff1753109b45f4cccf02bfd62db6",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "92809ea24a511030972de9a388f6a55fd20e4d55ad30e12904fbd91be0114a6e",
+  "provider": "gemini",
+  "release": "uredir-3.3-r022",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Omitting the git bootstrap script autogen.sh from a release tarball is standard practice because configure is already generated.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 729,
+    "output_tokens": 221,
+    "reasoning_tokens": 174
+  },
+  "wave": 1
+}

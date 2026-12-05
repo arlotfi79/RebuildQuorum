@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.008016,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "44117985a8f930044e4690f9c9d3f6c375fb6479d71a9b2301da63c22ef0caff",
+  "model": "claude-fable-5-2",
+  "prompt_key": "087f3e2747b87f8001a4d8249cbdebb8bd0628bbe0c6b13da70cdaa48fffee63",
+  "provider": "anthropic",
+  "release": "aiosignal-1.3.2-t027",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d22\", \"label\": \"harmless\", \"reason\": \"tox.ini is a developer test-runner configuration that was simply left out of the published sdist; its absence adds no code and cannot change what is built, installed or run from the tarball.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1594,
+    "output_tokens": 82,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

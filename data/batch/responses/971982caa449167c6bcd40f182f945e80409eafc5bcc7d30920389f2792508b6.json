@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0040292,
+  "job": "batch_6b0e573f7a148190929f43c45ddf6730",
+  "key": "971982caa449167c6bcd40f182f945e80409eafc5bcc7d30920389f2792508b6",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "6eedcb43b6672e28d5d24dafce1d0afc1376a5463b0a4b78697df183de1cb393",
+  "provider": "openai",
+  "release": "urllib3-2.7.0-w003",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted configuration controls development coverage measurement and reporting, not package builds or runtime behavior.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The omitted ESLint configuration only controls JavaScript linting.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The omitted GitHub workflows and repository administration files are used in the repository, not when building or installing from the tarball.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The omitted pre-commit configuration defines development hooks that are not invoked by package builds or installation.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The omitted Read the Docs configuration controls the hosted documentation build, not the Python distribution build.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The omitted code of conduct is contributor documentation and does not affect package behavior.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"This is standard generated source-distribution metadata with the project description and optional dependency declarations; it adds no build hook or executable payload.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The omitted changelog directory contains only a README and a Git ignore file, not package code or build inputs.\"},\n    {\"id\": \"d9\", \"label\": \"suspicious\", \"reason\": \"The removed file is an executable deployment script. Only its name is shown, so its role in release execution cannot be verified.\"},\n    {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"The omitted Markdown files are design notes and do not affect the build, installation, or runtime.\"},\n    {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"The omitted Nox file configures developer automation, including test sessions, rather than the package build backend.\"},\n    {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"The omitted OSV Scanner configuration affects vulnerability reporting, not what the package builds, installs, or runs.\"},\n    {\"id\": \"d13\", \"label\": \"suspicious\", \"reason\": \"The published build configuration adds a required dependency from an external tarball URL. Building from the source distribution can fetch and build that dependency, allowing its build code to execute.\"},\n    {\"id\": \"d14\", \"label\": \"harmless\", \"reason\": \"Despite its filename, the removed setup.cfg contains only Flake8 settings; it supplies no build configuration to Hatchling.\"},\n    {\"id\": \"d15\", \"label\": \"harmless\", \"reason\": \"The generated module only declares and assigns version and commit metadata for 2.7.0; it contains no additional runtime logic.\"},\n    {\"id\": \"d16\", \"label\": \"harmless\", \"reason\": \"The omitted Towncrier settings control changelog generation, not the package build or installation.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 5724,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 6072,
+    "output_tokens": 679,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.01216,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "99b298ba2c1c327c08145d6b95c5bd4a4aca6be5c7f1dfa93222af7a2e4b4ab4",
+  "model": "claude-fable-5-2",
+  "prompt_key": "b49730b5ee5d21f6c1ea731858aab33ef50e4bc7ea7c698166443364f4797db4",
+  "provider": "anthropic",
+  "release": "platformdirs-4.14.9-t038",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d9\", \"label\": \"suspicious\", \"reason\": \"README.md is missing from the published tarball although pyproject.toml still uses it as an input to the fancy-pypi-readme metadata hook, so building from the tarball would fail or yield different metadata. An ordinary sdist step would include this file, so the omission is unexplained.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1700,
+    "output_tokens": 268,
+    "reasoning_tokens": 153
+  },
+  "wave": 1
+}

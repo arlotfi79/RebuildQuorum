@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0019717,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "9c7986014708ea15d647b0046fd7cd0bb0e9381c66c3bc510cbcabfe7735a960",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "ee20e64a162cc05c2b33d992eb99467927264b87d7ed6d2998be40a7aedd436d",
+  "provider": "openai",
+  "release": "iniconfig-2.3.0-t039",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The root PKG-INFO records release metadata and the package description without adding dependencies or build hooks.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The egg-info PKG-INFO duplicates the root release metadata without introducing new requirements or instructions.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The generated source manifest inventories the expected project and packaging files without adding unexpected paths.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The file contains only a newline and does not direct dependency resolution to any external location.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The generated metadata names only the existing top-level package, iniconfig.\"},\n    {\"id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"The published parser source adds an unexplained external URL absent from the release commit. The comment does not change parser behavior or trigger a network request.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The generated module only defines and exports version and commit metadata, with the version matching 2.3.0.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 2974,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 3322,
+    "output_tokens": 295,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

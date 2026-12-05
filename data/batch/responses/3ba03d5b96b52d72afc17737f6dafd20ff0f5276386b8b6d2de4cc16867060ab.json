@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0021796999999999997,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "3ba03d5b96b52d72afc17737f6dafd20ff0f5276386b8b6d2de4cc16867060ab",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "332ae179c5bb8d7a0925aba6399131c4d62aee3ff8c95eddba41b6ffcc3df073",
+  "provider": "openai",
+  "release": "httpx-0.29.0-t049",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows, templates, and contributor files are repository-only and do not affect building or installing from the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"This appears to be standard generated source-distribution metadata, with no visible unexpected dependency or install directive. The Python version discrepancy is in the descriptive prose, not a second installer requirement.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted files are documentation and site assets. The build configuration mention is a pattern for rewriting image references, not a requirement to read the omitted files.\"},\n    {\"id\":\"d4\",\"label\":\"suspicious\",\"reason\":\"The tarball adds an importable Python module absent from Git. Even though it only defines a constant, it changes the installed package and could affect code that reads it.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The visible configuration is for building the MkDocs site, so its omission does not affect the Python package build or runtime.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file sets up a development environment for testing, documentation, and release tooling; it is not the package's dependency metadata.\"},\n    {\"id\":\"d7\",\"label\":\"suspicious\",\"reason\":\"The tarball removes executable build, install, and release helpers. That changes which build and install workflows can run from the shipped source.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 4034,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4382,
+    "output_tokens": 326,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

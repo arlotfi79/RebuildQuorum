@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001128,
+  "job": "msgbatch_014KYwxHsam6dpmKPtmLtVb1",
+  "key": "9ffd9634ab9c9c1c2b2aac4fc5667b54062958a370c9f7312cb07b35ff459fd0",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "ef3341de91ab54f056c44f2244ed4da1fdafc4c9fda815df22bf25d6a47f9d70",
+  "provider": "anthropic",
+  "release": "urllib3-2.8.0-w034",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "WS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d8\", \"label\": \"harmless\", \"reason\": \"A small CI deploy script (ci/deploy.sh, 183 bytes) tracked in git but left out of the sdist. Omitting a CI-only helper from the tarball removes code rather than adding any, so it doesn't change what gets installed.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 598,
+    "output_tokens": 106,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.00758,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "8fa7a52ebaec706260e507d2847d64c876726a41fc22a3a7745bdaba3e18b173",
+  "model": "claude-fable-5-2",
+  "prompt_key": "ee03d60774f888a6f3e4d074a594bb86230e72adff1952ee46960e294af7f392",
+  "provider": "anthropic",
+  "release": "uredir-3.1-r023",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d4\", \"label\": \"suspicious\", \"reason\": \"The published configure script contains an extra hand-inserted command line not produced by autoreconf from the git source; though the echo to /dev/null is inert, it is an unexplained edit to an executable build script that mimics a configure check and ordinary packaging does not account for it.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1340,
+    "output_tokens": 111,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

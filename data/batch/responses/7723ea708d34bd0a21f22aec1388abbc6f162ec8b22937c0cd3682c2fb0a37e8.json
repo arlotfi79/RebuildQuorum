@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.019976,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "7723ea708d34bd0a21f22aec1388abbc6f162ec8b22937c0cd3682c2fb0a37e8",
+  "model": "claude-fable-5-2",
+  "prompt_key": "ae094d3e2260c361bf045b6211366d543721620bfa216910d72bc590ea33624f",
+  "provider": "anthropic",
+  "release": "jmespath-1.0.1-t071",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d6\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is the standard setuptools-generated sdist metadata file containing only the project's name, version, README long description, classifiers and Requires-Python; it holds no executable code, hooks, or dependency changes that affect what is built or installed.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4464,
+    "output_tokens": 106,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

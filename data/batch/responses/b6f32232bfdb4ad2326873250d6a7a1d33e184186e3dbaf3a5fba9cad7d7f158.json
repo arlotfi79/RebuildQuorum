@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.00570825,
+  "job": "batches/s8qc14t1t5lu3sy32s80sctvss4jo45emnef",
+  "key": "b6f32232bfdb4ad2326873250d6a7a1d33e184186e3dbaf3a5fba9cad7d7f158",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "0a418cee9147def06bedf0f8a94c21aaffaeee6cae8242a616879e41bd3aec46",
+  "provider": "gemini",
+  "release": "jinja2-3.1.6-w014",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "WS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Development container configuration files are normally excluded from published source tarballs.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The .editorconfig file is a repository editor setting normally excluded from published tarballs.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"GitHub templates and workflow files are repository metadata normally excluded from published tarballs.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The .gitignore file is git metadata normally excluded from published tarballs.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The .pre-commit-config.yaml file is a development tool configuration excluded from published tarballs.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The .readthedocs.yaml file is a documentation hosting configuration excluded from published tarballs.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The CHANGES.rst changelog file is documentation excluded from the published tarball.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is a standard Python package metadata file generated during source distribution packaging.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The artwork directory containing the project logo is excluded from the published tarball.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"The examples directory is excluded from the published tarball.\"}, {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"The scripts directory containing a repository helper script is excluded from the published tarball.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 3561,
+    "output_tokens": 810,
+    "reasoning_tokens": 435
+  },
+  "wave": 1
+}

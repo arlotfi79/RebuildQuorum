@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00784925,
+  "job": "batch_6b0d62a73ecc8190b2f036d77f8a0906",
+  "key": "040a44991fa7ee7f372c108de1d8e1950b6ea5890bedb5bc88ce49537604c2f4",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "926844522c4ded838b61d991380be5274539933d471e6d71e4035c448f56e7ba",
+  "provider": "openai",
+  "release": "markupsafe-3.0.3-w024",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The archive omits developer-container setup files, including a script used to initialize that container, not to build or install MarkupSafe.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted EditorConfig file controls editor formatting, not package behavior.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The archive omits GitHub templates and repository automation. These files are not used when building or installing the published archive.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted Git ignore rules affect how Git reports untracked files, not the contents or behavior of the package.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted pre-commit configuration defines checks for contributors, not package build or installation hooks.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted Read the Docs configuration runs a hosted documentation build, not the package build or installation.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The added metadata identifies MarkupSafe 3.0.3 and declares Python >=3.9, with no dependency directives. The script snippet is presented as an escaping example in the description, not as executable package code.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"Although the diff is truncated, it shows the entire standalone benchmark being omitted, not replaced. The visible code invokes pyperf to time the escaping implementations.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The egg-info copy repeats the root PKG-INFO metadata and adds no dependency directives or executable instructions.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The manifest lists expected package, build, documentation, test, and metadata files with relative paths. It shows no unexpected payload or omission of a package source file.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The file contains only a newline, so it adds no dependency links for an installer to follow.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The metadata lists only the existing markupsafe import name; it does not add a module or entry point.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4053,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4401,
+    "output_tokens": 487,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

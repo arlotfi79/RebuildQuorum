@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.00287725,
+  "job": "msgbatch_01DqTSGQgU7Msxj4XFYAt1uo",
+  "key": "e86c96f1be69f2027c8b7dbd87240fa363ebe79d9755f853356c49ba3d9a3c5f",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "4a2fb296f6443e07989deebf1d5d8a51d2273b9f3ef1e6419a5cff2a1461165f",
+  "provider": "anthropic",
+  "release": "iniconfig-2.3.1-t070",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "TB2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Standard generated PKG-INFO metadata matching the project's description and version 2.3.1.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Generated egg-info copy of PKG-INFO; contents identical to the root PKG-INFO.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Generated SOURCES.txt that lists only expected project files, with no unexpected entries.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Generated dependency_links.txt containing only a blank line.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Generated setuptools-scm file list that matches the tracked project files.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"Generated setuptools-scm version metadata (tag 2.3.1, commit node and date); no executable effect.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"Generated top_level.txt naming the iniconfig package.\"}, {\"id\": \"d8\", \"label\": \"suspicious\", \"reason\": \"New Python module that is not in git and not a standard generated file. It is shipped only in the tarball and sets a COMPAT_LEVEL switch. It could change runtime behavior, and nothing in the file list or SOURCES.txt accounts for it.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"Standard vcs-versioning generated _version.py with version 2.3.1 and the commit id.\"}]}",
+  "usage": {
+    "cache_read_tokens": 5765,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 5769,
+    "output_tokens": 517,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

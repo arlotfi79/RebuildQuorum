@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.014108,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "1c0f1b9eee646b7ad537b40629c5f9878eac8897bb0ecd40077cebd7ef49d2ab",
+  "model": "claude-fable-5-2",
+  "prompt_key": "c282d71433abdc429635a25bd0385cfbd931639fa2780c0f07309a0e686dd37a",
+  "provider": "anthropic",
+  "release": "charset_normalizer-3.5.2-t029",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d15\", \"label\": \"harmless\", \"reason\": \"entry_points.txt in egg-info is a standard setuptools-generated sdist metadata file, and its only content is the project's ordinary `normalizer` console script pointing at the package's own CLI module. It adds no new code, path or external target.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1222,
+    "output_tokens": 461,
+    "reasoning_tokens": 358
+  },
+  "wave": 1
+}

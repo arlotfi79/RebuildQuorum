@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006624,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "915d1e09e2faa7a8043a4d0dab5196090495bf94efdb387e0709166db4532701",
+  "model": "claude-fable-5-2",
+  "prompt_key": "40e13793cff00090ff98dd14cbe7e042e6454f1f1f7988b45fa5eb41a85107a2",
+  "provider": "anthropic",
+  "release": "idna-3.7-r028",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"The published idna/core.py changes the label length check from 63 to 64, a functional source change absent from git that no packaging step would produce and that weakens DNS label validation.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1256,
+    "output_tokens": 80,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

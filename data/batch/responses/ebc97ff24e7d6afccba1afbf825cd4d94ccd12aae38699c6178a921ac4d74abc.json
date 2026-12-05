@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00731425,
+  "job": "batch_6b0d12f460fc8190acbb696e3f92a87f",
+  "key": "ebc97ff24e7d6afccba1afbf825cd4d94ccd12aae38699c6178a921ac4d74abc",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "551d7fa147a9c02f2792440bd05a0c7ba77f1ab67a19c3b8a2506d0c0c200a37",
+  "provider": "openai",
+  "release": "idna-3.8-r021",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The packaging configuration explicitly excludes .github/; its workflows are repository automation, not part of building or installing from the tarball.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The packaging configuration explicitly excludes .gitignore, whose rules affect Git rather than the package build or runtime.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"This is standard generated source-distribution metadata and documentation for idna 3.8, with no dependency directives, entry points, or executable hooks.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The omitted file documents vulnerability reporting; its removal does not change what is built, installed, or run.\"},\n    {\"id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"The tarball adds an importable Python module absent from the release commit. Its constant could affect compatibility behavior if read by other code.\"},\n    {\"id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"Removing setup.cfg could change how packaging tools build the project or resolve its metadata. The truncated diff prevents checking what other settings were removed.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4417,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4765,
+    "output_tokens": 289,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

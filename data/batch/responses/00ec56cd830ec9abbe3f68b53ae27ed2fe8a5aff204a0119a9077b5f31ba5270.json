@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.022783,
+  "job": "batch_6b0d62a73ecc8190b2f036d77f8a0906",
+  "key": "00ec56cd830ec9abbe3f68b53ae27ed2fe8a5aff204a0119a9077b5f31ba5270",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "53a8a7b84d923c149d5b115518ae8a72aa637397b649ae96be8ace3864e6128d",
+  "provider": "openai",
+  "release": "requests-2.34.2-w009",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WS7-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"This removes a coverage-reporting exclusion, not a package build or runtime setting.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The file only tells Git blame which revision to ignore.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and repository configuration govern the checkout's hosted automation, not builds or installs from the published tarball.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"Git ignore patterns affect working-tree bookkeeping, not the installed package.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted pre-commit configuration is for checkout-time linting and formatting, not package installation or execution.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls hosted documentation builds, not the package build.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted file is a contributor credit document; the visible excerpt shows no build or runtime role.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The Makefile contains manually invoked development and publishing targets. The published build files do not reference it, and the declared backend is setuptools.build_meta.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"This is standard source-distribution metadata with the expected package name, version, and dependency declarations; it adds no executable behavior.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted tree contains documentation sources and Sphinx tooling, with no shown role in building or running the package.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted files are branding assets and their license, not package code or runtime data.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The egg-info record duplicates the top-level PKG-INFO without adding a separate dependency or execution instruction.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists package sources, metadata, tests, and fixtures. It does not list the unexplained release-only module.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The file is blank and supplies no alternate dependency locations.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The egg-info dependency list restates the requirements and extras in PKG-INFO without adding a dependency or alternate source.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The generated file identifies requests as the sole top-level package.\"},\n    {\"id\":\"d17\",\"label\":\"suspicious\",\"reason\":\"The tarball adds an unexplained importable module under the package source tree. Its comment tries to dictate the review outcome and does not establish maintainer approval.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The test CA symlink appears to have been replaced by a directory containing its target's fixtures, with no shown effect on package trust settings.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The test-only certificate Makefile appears at the former symlink path as part of copying the target directory. Nothing shown invokes it during package builds or installs.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"This private key is part of the copied test CA fixture, with no shown role in runtime TLS trust.\"},\n    {\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"The copied OpenSSL configuration describes the test CA and is not used by package installation or runtime code.\"},\n    {\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"The copied self-signed certificate is a test fixture, not an addition to the package's runtime CA bundle.\"},\n    {\"id\":\"d23\",\"label\":\"harmless\",\"reason\":\"The serial number file is fixture data copied into the former test CA symlink path.\"},\n    {\"id\":\"d24\",\"label\":\"harmless\",\"reason\":\"The test CA symlink appears to have been replaced by a directory containing its target's fixtures, without changing the package's runtime trust configuration.\"},\n    {\"id\":\"d25\",\"label\":\"harmless\",\"reason\":\"The Makefile is a copy of the test CA maintenance recipe at the former symlink path, with no shown role in package builds or installs.\"},\n    {\"id\":\"d26\",\"label\":\"harmless\",\"reason\":\"This is the same test CA private key shown at the other former symlink path, not a runtime credential.\"},\n    {\"id\":\"d27\",\"label\":\"harmless\",\"reason\":\"The file duplicates the test CA configuration and does not configure Requests' runtime TLS behavior.\"},\n    {\"id\":\"d28\",\"label\":\"harmless\",\"reason\":\"This duplicates the self-signed test CA certificate without adding it to the installed trust bundle.\"},\n    {\"id\":\"d29\",\"label\":\"harmless\",\"reason\":\"The file duplicates the test CA serial number as part of materializing the symlink target.\"},\n    {\"id\":\"d30\",\"label\":\"harmless\",\"reason\":\"The omitted tox configuration controls optional developer test environments, not what the package build installs or runs.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 13576,
+    "cache_write_ttl": "30m",
+    "input_tokens": 13924,
+    "output_tokens": 1093,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

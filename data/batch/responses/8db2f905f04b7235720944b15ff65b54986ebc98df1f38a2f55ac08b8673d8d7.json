@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.006163,
+  "job": "batch_6b0e4a1ff4648190ab287ef0099042f5",
+  "key": "8db2f905f04b7235720944b15ff65b54986ebc98df1f38a2f55ac08b8673d8d7",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "ea5ef05c83d0085420cc73b8dd9b5fe2e26aafcb7c976c61c3dd2e0453c101b8",
+  "provider": "openai",
+  "release": "markdown_it_py-4.2.0-t083",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\n      \"id\": \"d1\",\n      \"label\": \"harmless\",\n      \"reason\": \"The added PKG-INFO contains standard source-distribution metadata and the README description, with no apparent unexpected dependency or executable payload.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"label\": \"harmless\",\n      \"reason\": \"The omitted directory contains benchmark scripts and sample inputs; its absence prevents running those benchmarks from the tarball but does not affect the installed parser.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"label\": \"harmless\",\n      \"reason\": \"The omitted Makefile and configuration are for building the documentation, not the Python package. The removal affects local documentation builds, not installation or runtime behavior.\"\n    },\n    {\n      \"id\": \"d4\",\n      \"label\": \"harmless\",\n      \"reason\": \"The visible entries are tests, fuzz harnesses, and fixtures, and pyproject.toml lists the directory alongside the other omitted development directories. The listing is truncated, but nothing shown indicates a package build or runtime dependency on it.\"\n    }\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 3672,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4020,
+    "output_tokens": 245,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

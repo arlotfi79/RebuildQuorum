@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.02276175,
+  "job": "batch_6b0d6456c85c81909354b774250f94d1",
+  "key": "a2665c80a148c20e4ca628fdf238e19837437c4d71e9876f7034b7e399666245",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "815ec303649f672549b7ee3dbf6c3c0667dccd4a19d3612b890f459ff82f75df",
+  "provider": "openai",
+  "release": "requests-2.34.1-w011",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Omits a repository coverage configuration; it does not affect package builds, installation, or runtime.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"Omits Git blame configuration used only when reviewing repository history.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"Omits GitHub workflows, templates, and project governance files, none of which are invoked when building or installing the source distribution.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"Omits Git ignore rules, which do not affect the contents of the already published archive or how it is installed.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"Omits developer pre-commit hooks, which are not package build or install hooks.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"Omits the hosted documentation build configuration, not the Python package build configuration.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"Omits the contributor credits document; the visible content has no build or runtime role.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The Makefile provides developer and release commands. The declared setuptools backend does not require it, and the published build files do not reference it.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"This is standard source-distribution metadata with a README description. The dependencies and extras agree with the generated requirements file.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"Omits the Sphinx documentation tree, which is not needed to build or run Requests.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"Omits logos and other artwork, not runtime resources or executable binaries.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The egg-info metadata duplicates the top-level PKG-INFO without introducing different dependencies or package settings.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The generated source manifest lists package sources, metadata, and tests. Its extra CA fixture paths correspond to the two materialized test symlinks.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file is blank and supplies no alternate dependency locations.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The generated requirements file mirrors the dependencies and extras in PKG-INFO and contains no direct URLs or alternate sources.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The generated top-level package list names only the expected requests package.\"},\n    {\"id\":\"d17\",\"label\":\"suspicious\",\"reason\":\"The published source lowers the default redirect limit from 30 to 29, so default sessions can reject redirect chains that the Git version would follow.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The source distribution replaces a relative test CA symlink with a directory containing the fixture files. It does not redirect runtime certificate lookup.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"This Makefile accompanies the materialized mTLS test fixture and only manages local test certificates when explicitly invoked.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"This is a test CA private key copied into the materialized fixture directory, not a credential used by the installed library.\"},\n    {\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"This OpenSSL configuration belongs to the materialized test CA fixture and does not configure Requests' runtime TLS behavior.\"},\n    {\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"This is a self-signed test CA certificate in the materialized fixture directory, not an addition to the runtime trust store.\"},\n    {\"id\":\"d23\",\"label\":\"harmless\",\"reason\":\"This is a serial-number file for the materialized test CA, not executable content or runtime configuration.\"},\n    {\"id\":\"d24\",\"label\":\"harmless\",\"reason\":\"The source distribution expands the relative symlink into a test fixture directory without changing the installed library's certificate paths.\"},\n    {\"id\":\"d25\",\"label\":\"harmless\",\"reason\":\"This duplicate Makefile manages local test CA fixtures and is not invoked by the setuptools package build.\"},\n    {\"id\":\"d26\",\"label\":\"harmless\",\"reason\":\"This duplicates the test CA key in the second materialized fixture directory; it is not an installed runtime credential.\"},\n    {\"id\":\"d27\",\"label\":\"harmless\",\"reason\":\"This duplicates the OpenSSL configuration for test fixture generation and does not alter package or runtime TLS settings.\"},\n    {\"id\":\"d28\",\"label\":\"harmless\",\"reason\":\"This duplicates the self-signed test CA certificate under the second fixture path without changing the runtime trust store.\"},\n    {\"id\":\"d29\",\"label\":\"harmless\",\"reason\":\"This duplicates the test CA serial-number file and has no package build or runtime effect.\"},\n    {\"id\":\"d30\",\"label\":\"harmless\",\"reason\":\"Omits the developer tox test matrix, which is not used by the package build backend or installed library.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 13587,
+    "cache_write_ttl": "30m",
+    "input_tokens": 13935,
+    "output_tokens": 1086,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

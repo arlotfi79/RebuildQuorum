@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.006208,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "d87aad24bb2cc36cd2f861d8c63375631ae58b21d0c05f4b2287f2675c59eb00",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "ea5ef05c83d0085420cc73b8dd9b5fe2e26aafcb7c976c61c3dd2e0453c101b8",
+  "provider": "openai",
+  "release": "markdown_it_py-4.2.0-t083",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\n      \"id\": \"d1\",\n      \"label\": \"suspicious\",\n      \"reason\": \"Although PKG-INFO is generated, its dependency and Python version metadata can affect installation. The supplied diff does not establish that these fields match the release configuration.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"label\": \"harmless\",\n      \"reason\": \"The omitted files are benchmark scripts and sample inputs. The benchmarking extra still declares its dependencies, and the omission does not affect the library build or runtime.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"label\": \"harmless\",\n      \"reason\": \"The omitted Makefile and Sphinx configuration build the documentation, not the Python package. The omission prevents rebuilding the docs from the tarball but does not change the installed library.\"\n    },\n    {\n      \"id\": \"d4\",\n      \"label\": \"harmless\",\n      \"reason\": \"The visible files are tests, fuzzing harnesses, and fixtures, and the directory is listed in the packaging configuration. Its omission limits testing from the tarball but shows no change to the installed library.\"\n    }\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 3672,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4020,
+    "output_tokens": 254,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

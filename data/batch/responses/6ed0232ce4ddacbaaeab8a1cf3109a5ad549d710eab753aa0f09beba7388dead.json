@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.007118,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "6ed0232ce4ddacbaaeab8a1cf3109a5ad549d710eab753aa0f09beba7388dead",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "4e77efcdb63ae2da630d9cd79aa6b02b7e95c6eb32db80709ea399a8282c77cd",
+  "provider": "openai",
+  "release": "httpx-0.28.1-t013",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and contribution files are repository infrastructure; they are not used to build or install HTTPX from the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"This is standard generated source-distribution metadata containing HTTPX's dependency declarations, package description, and release notes, with no apparent unexpected install directive.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted files are documentation and website assets. The build configuration reference matches image paths in text; it does not show that the build requires those assets.\"},\n    {\"id\":\"d4\",\"label\":\"suspicious\",\"reason\":\"Giving UNOPENED and OPENED the same enum value makes them aliases, so runtime lifecycle checks can no longer distinguish a fresh client from an opened one.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The visible configuration is for rendering the MkDocs website, not for building or installing HTTPX; the removal diff is truncated.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file sets up a contributor environment and pins development tools; it does not declare the dependencies used for a normal HTTPX installation.\"},\n    {\"id\":\"d7\",\"label\":\"suspicious\",\"reason\":\"The omitted executable scripts include build, install, publish, and version-sync helpers. Without their contents, it is unclear whether removing them affects a build or installation workflow.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4116,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4464,
+    "output_tokens": 325,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

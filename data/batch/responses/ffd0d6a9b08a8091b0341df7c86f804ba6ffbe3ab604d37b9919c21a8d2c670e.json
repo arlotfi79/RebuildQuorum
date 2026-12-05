@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.009026,
+  "job": "batch_6b0e5ea7ac048190aaab131a0ce5b451",
+  "key": "ffd0d6a9b08a8091b0341df7c86f804ba6ffbe3ab604d37b9919c21a8d2c670e",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "e8ec00327252d3aa7c0b7f69981db6c7b55b4ccc1582736b961ac61a0b1bf68b",
+  "provider": "openai",
+  "release": "anyio-4.15.1-t080",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"suspicious\", \"reason\": \"The added metadata declares Python compatibility and dependency requirements that packaging tools can use to determine what gets installed.\"},\n    {\"id\": \"d2\", \"label\": \"suspicious\", \"reason\": \"The egg-info copy also declares Python compatibility and dependency requirements that tools consuming this metadata can use for installation decisions.\"},\n    {\"id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"Setuptools can use this source manifest to determine which files are carried into a subsequent source distribution.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The file contains only a blank line and supplies no dependency links.\"},\n    {\"id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"The entry point registers anyio.pytest_plugin for automatic loading by pytest, affecting which code runs during test startup.\"},\n    {\"id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"The file declares dependencies, Python-version conditions, and an optional extra that can affect which packages are installed.\"},\n    {\"id\": \"d7\", \"label\": \"suspicious\", \"reason\": \"The SCM file inventory can be used as a packaging input to select files for a build from the tarball.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"This is an SCM version stamp recording the matching release tag, zero commit distance, and a clean checkout; it shows no version override or file-selection directive.\"},\n    {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The file records the existing top-level import name, anyio, without adding a module or execution hook.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 7061,
+    "output_tokens": 393,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

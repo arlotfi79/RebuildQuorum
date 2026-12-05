@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.005803,
+  "job": "batch_6b0e5ea7ac048190aaab131a0ce5b451",
+  "key": "cd07b39ba9de98c9f2a535ede6269649f3e937a2f938af18db1244dfafb9b724",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "64774ff6178c555d59c35f6d824c0d99b03c1de800805591823c23b2047f92d9",
+  "provider": "openai",
+  "release": "httpx-0.29.0-t082",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted GitHub workflows, templates, and contributor files are repository tooling, not inputs to building or installing from the tarball.\"},\n    {\"id\": \"d2\", \"label\": \"suspicious\", \"reason\": \"The generated metadata declares dependencies, extras, and a Python version constraint that can affect installation. The diff does not establish that these fields match the tracked packaging configuration.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The omitted files are documentation and site assets. The build-file reference matches image paths in description text, and the published metadata uses remote image URLs rather than requiring those local assets.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The visible configuration is for building the MkDocs website, not for building or installing the Python package.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"This requirements file sets up an editable development environment and pins contributor tools; it does not declare the published package's installation requirements.\"},\n    {\"id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"The omitted executables include build, install, publish, and version-sync helpers. The directory listing does not establish whether any of them are required by the release build.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4263,
+    "output_tokens": 308,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

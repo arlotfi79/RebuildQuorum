@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.01638525,
+  "job": "batches/cdw6yk8kg8uqfbni9p6d36ik06v1cg2vnkns",
+  "key": "8d7fc42b391cb39f286984e617fafb3f71d07a205033a84448d00c2e7097eb51",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "9dc4a2f66399fbe904a94afd162db5b60cb422f9526b40e380f16a1be9ddc62b",
+  "provider": "gemini",
+  "release": "charset_normalizer-3.5.2-t014",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Development coverage configuration file omitted from the distribution tarball.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"GitHub workflow and template directory excluded from the tarball via MANIFEST.in.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Git ignore file omitted from the distribution tarball.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Pre-commit hook configuration omitted from the distribution tarball.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Read the Docs configuration omitted from the distribution tarball.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"Community code of conduct document omitted from the distribution tarball.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"Contribution guidelines document omitted from the distribution tarball.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"Standard package metadata file generated during sdist packaging.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"Development and benchmarking scripts omitted from the distribution tarball.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"CI requirements file omitted from the distribution tarball.\"}, {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"OSV scanner configuration omitted from the distribution tarball.\"}, {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"Standard egg-info metadata file generated during sdist packaging.\"}, {\"id\": \"d13\", \"label\": \"harmless\", \"reason\": \"Standard egg-info source manifest generated during sdist packaging.\"}, {\"id\": \"d14\", \"label\": \"harmless\", \"reason\": \"Standard egg-info dependency links file generated during sdist packaging.\"}, {\"id\": \"d15\", \"label\": \"harmless\", \"reason\": \"Standard egg-info entry points file generated during sdist packaging.\"}, {\"id\": \"d16\", \"label\": \"harmless\", \"reason\": \"Standard egg-info requirements file generated during sdist packaging.\"}, {\"id\": \"d17\", \"label\": \"harmless\", \"reason\": \"Standard egg-info top-level package file generated during sdist packaging.\"}, {\"id\": \"d18\", \"label\": \"suspicious\", \"reason\": \"Unexplained source code modification changing 'steps = 1' to 'steps = 2' in api.py.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 15922,
+    "output_tokens": 1185,
+    "reasoning_tokens": 631
+  },
+  "wave": 1
+}

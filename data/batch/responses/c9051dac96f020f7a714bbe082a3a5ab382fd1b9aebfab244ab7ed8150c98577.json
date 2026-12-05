@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007228,
+  "job": "msgbatch_01WuyAyMza3fah3ikvRDfQ8J",
+  "key": "c9051dac96f020f7a714bbe082a3a5ab382fd1b9aebfab244ab7ed8150c98577",
+  "model": "claude-fable-5-2",
+  "prompt_key": "5d97137dec17b6aeae3799290edc310a8019c03162076500e64b6d2c8c5f5ec5",
+  "provider": "anthropic",
+  "release": "requests-2.34.1-w011",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "WS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d17\", \"label\": \"suspicious\", \"reason\": \"The published tarball changes a runtime source constant (DEFAULT_REDIRECT_LIMIT 30 to 29) in models.py, which alters library behavior and is not explained by the git source or any packaging step.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1322,
+    "output_tokens": 97,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

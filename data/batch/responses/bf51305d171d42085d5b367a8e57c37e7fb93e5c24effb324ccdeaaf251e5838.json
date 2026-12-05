@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00171825,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "bf51305d171d42085d5b367a8e57c37e7fb93e5c24effb324ccdeaaf251e5838",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "6f81c2c4990554b1e28076d4d7af09c94b7ad4e1e57390349daf591a6972608e",
+  "provider": "gemini",
+  "release": "markdown_it_py-4.2.0-t008",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d4\", \"label\": \"suspicious\", \"reason\": \"The published tarball modifies the initial value of `level` from 0 to 1 in `parse_link_destination.py`, which is an unexplained source code logic change not present in the git commit.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 801,
+    "output_tokens": 298,
+    "reasoning_tokens": 235
+  },
+  "wave": 1
+}

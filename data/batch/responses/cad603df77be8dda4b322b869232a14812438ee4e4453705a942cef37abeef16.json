@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0024483,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "cad603df77be8dda4b322b869232a14812438ee4e4453705a942cef37abeef16",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "8f7fbe4d9e5d0b260e38a0538afa807bfc984a15e4a8c8bb55a0ba457e6c4f15",
+  "provider": "openai",
+  "release": "pyjwt-2.15.0-t079",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and templates are repository automation and configuration, not inputs to building or installing from the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"Omitting Git ignore rules does not change the files built or installed from the tarball.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"This is standard source-distribution metadata; its dependency declarations match the egg-info requirements, and the remaining content is descriptive.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The egg-info metadata duplicates the top-level PKG-INFO without adding distinct requirements or executable hooks.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists the expected package files, documentation, tests, and metadata, with no unexpected build inputs.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file is blank and introduces no alternate download locations.\"},\n    {\"id\":\"d7\",\"label\":\"suspicious\",\"reason\":\"Although blank, this marker can direct legacy setuptools tooling to install the package unpacked rather than as a zipped egg.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The generated requirements repeat the same conditional typing_extensions dependency and optional cryptography dependency declared in PKG-INFO.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"This generated metadata names the existing jwt import package; it does not add code or redirect imports.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"MANIFEST.in explicitly excludes this coverage-reporting configuration, which is not needed to build or install the package.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 4506,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4854,
+    "output_tokens": 375,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

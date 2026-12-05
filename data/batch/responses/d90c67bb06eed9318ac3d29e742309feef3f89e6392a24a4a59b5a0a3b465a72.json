@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.026448,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "d90c67bb06eed9318ac3d29e742309feef3f89e6392a24a4a59b5a0a3b465a72",
+  "model": "claude-fable-5-2",
+  "prompt_key": "6b233ad48a6c7e75263fb67a4707ffb0040fc8e1cc171c87fc384dd0847b6059",
+  "provider": "anthropic",
+  "release": "httpx-0.29.0-t082",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d2\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is the standard metadata file a build backend generates for an sdist; its dependencies, extras and URLs are the expected httpx ones (no direct-URL or unfamiliar requirements), followed by the README and a changelog excerpt.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4507,
+    "output_tokens": 421,
+    "reasoning_tokens": 313
+  },
+  "wave": 1
+}

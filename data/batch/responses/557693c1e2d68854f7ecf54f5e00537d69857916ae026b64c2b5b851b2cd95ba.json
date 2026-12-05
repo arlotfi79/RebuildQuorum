@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.00078225,
+  "job": "msgbatch_01FneFiekAehwZSstK7y4QsF",
+  "key": "557693c1e2d68854f7ecf54f5e00537d69857916ae026b64c2b5b851b2cd95ba",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "403296caf75c12a6fc70de8bd446b018e99f8b5dcb2fe4004316226b9c43a33e",
+  "provider": "anthropic",
+  "release": "anyio-4.16.0-t085",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d2\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is a metadata file that setuptools generates at build time, so it is expected to be absent from a rebuild made straight from git. Its contents are the normal anyio 4.16.0 metadata (project URLs, classifiers, dependencies, README text), with no unexpected links, dependencies or code.\"}",
+  "usage": {
+    "cache_read_tokens": 2865,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 2869,
+    "output_tokens": 127,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

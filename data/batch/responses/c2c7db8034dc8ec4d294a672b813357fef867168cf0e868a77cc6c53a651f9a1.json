@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001614,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "c2c7db8034dc8ec4d294a672b813357fef867168cf0e868a77cc6c53a651f9a1",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "75860e16c4046645fa2af657cd1b09f05184380b4296d0fa80621354a0216676",
+  "provider": "gemini",
+  "release": "pyasn1-0.6.4-t026",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d7\", \"label\": \"harmless\", \"reason\": \"Excluding a development-only requirements file (devel-requirements.txt) from the published release tarball is normal packaging behavior and does not affect runtime or installation.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 742,
+    "output_tokens": 282,
+    "reasoning_tokens": 230
+  },
+  "wave": 1
+}

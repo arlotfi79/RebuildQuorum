@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.00283,
+  "job": "batch_6b0e42dec4fc8190a8e00561500e54c9",
+  "key": "2a4aa0289d0b1a978a620cc5c5dd5149cc57e3db197fb8830cdd24ccbcbd7a60",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "dd62f999edaeef40a1c6650c9290d006eed886aa4c255b88d4ef9e97fb6801cc",
+  "provider": "openai",
+  "release": "anyio-4.15.1-t080",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d2\",\"label\":\"suspicious\",\"reason\":\"The added PKG-INFO contains dependency and Python-version requirements that can affect what installers resolve and whether they accept the release. The diff does not establish that those values match the tracked packaging configuration.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 1784,
+    "cache_write_ttl": "30m",
+    "input_tokens": 2089,
+    "output_tokens": 59,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

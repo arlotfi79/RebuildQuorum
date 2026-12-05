@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.025728,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "15c976ae04b94a718037f8bf797662b0227fd6770768ddc30756a4fec89b980f",
+  "model": "claude-fable-5-2",
+  "prompt_key": "000ad090bb39914d04e2f2a15dd36ac0e8d871e0922407081f02838682453dfb",
+  "provider": "anthropic",
+  "release": "anyio-4.16.0-t043",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d7\", \"label\": \"harmless\", \"reason\": \"This is a generated egg-info metadata file from setuptools-scm listing git-tracked repository paths as plain JSON data; it contains no code, scripts, or build instructions and is an expected packaging artefact.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 5962,
+    "output_tokens": 94,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

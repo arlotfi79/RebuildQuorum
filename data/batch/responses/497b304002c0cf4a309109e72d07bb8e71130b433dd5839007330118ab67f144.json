@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.009393,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "497b304002c0cf4a309109e72d07bb8e71130b433dd5839007330118ab67f144",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "cd55e0f22c9796555c34da108bcc5b05c80bd4262ac945cb9b3c0d9c4e335ff2",
+  "provider": "openai",
+  "release": "markdown_it_py-4.3.0-t031",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted issue templates and GitHub automation are repository tooling, not part of building or running the package from the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"Omitting the Git ignore file affects checkout housekeeping, not package installation or runtime behavior.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted configuration defines developer pre-commit checks, not package build or install hooks.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted Read the Docs configuration controls hosted documentation builds, not the package build or installation.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted file is repository guidance for coding agents, not package code or build configuration.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is standard generated distribution metadata; the visible dependencies, extras, and README content show no unexpected install directives or code.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"Omitting the security reporting policy removes documentation without changing the package build or runtime.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omission removes benchmark tools and fixtures, and the build configuration references the directory in its source distribution exclusions.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted Codecov settings affect coverage reporting, not what the package builds or installs.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The build configuration lists the documentation directory for exclusion; its Makefile and Sphinx configuration are for building docs, not the Python package.\"},\n    {\"id\":\"d11\",\"label\":\"suspicious\",\"reason\":\"The published tarball adds an importable Python module absent from the release commit. Even though it only defines a constant, it changes the installed package contents.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted scripts support fuzzing and profiling, with no shown reference from the package build or installation configuration.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 5436,
+    "cache_write_ttl": "30m",
+    "input_tokens": 5784,
+    "output_tokens": 450,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00179725,
+  "job": "batch_6b0d12f460fc8190acbb696e3f92a87f",
+  "key": "8735bd51dd4bfc0db6b97744af5b14771b3eb8054c1ac6db049ef75845b57eda",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "6fa7b7ba4ef15b468c9502a73d472646ac25bce56114e13c2f3236f1803a5ee7",
+  "provider": "openai",
+  "release": "uredir-3.2-r016",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Omitting .gitignore changes only which files Git ignores, not what the release builds, installs, or runs.\"},\n    {\"id\": \"d2\", \"label\": \"suspicious\", \"reason\": \"Removing the Travis configuration removes CI instructions that build, install, and check the project.\"},\n    {\"id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"Changing bin_PROGRAMS to sbin_PROGRAMS changes the Automake install destination for uredir from bindir to sbindir.\"},\n    {\"id\": \"d4\", \"label\": \"suspicious\", \"reason\": \"Removing the executable bootstrap script eliminates the project's wrapper for regenerating the build system with specific autoreconf flags.\"},\n    {\"id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"The omitted Debian packaging files include debian/rules, so the tarball no longer provides the tracked Debian package build procedure.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The omitted Markdown file describes the UDP redirector design and has no indicated role in building, installing, or running the program.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 1485,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1833,
+    "output_tokens": 275,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

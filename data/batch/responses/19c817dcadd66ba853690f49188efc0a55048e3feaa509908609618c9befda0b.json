@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00629675,
+  "job": "batch_6b0e55ce69bc8190b5826e4e01bf3cc5",
+  "key": "19c817dcadd66ba853690f49188efc0a55048e3feaa509908609618c9befda0b",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "6c541bc296cf6c8e9962cff25c52e5f7d2ba71655096b8dfb4f498d378234259",
+  "provider": "openai",
+  "release": "jinja2-3.1.6-w002",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted setup script runs when creating a repository development container, not when building or installing Jinja2.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted EditorConfig file sets editor formatting preferences only.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"GitHub templates and workflows are used by the source repository, not by builds or installs from the tarball.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted ignore rules affect Git's handling of untracked files, not package contents or behavior.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted pre-commit configuration controls contributor checks, not package builds or installs.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted Read the Docs configuration controls hosted documentation builds, not how the source distribution builds or installs Jinja2.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The truncated diff shows a changelog being omitted, not the sandbox fix it describes being removed.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The generated PKG-INFO records the release's package metadata and description; the shown version, dependencies, and optional extra are consistent with Jinja2 3.1.6.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted SVG is project artwork, not an installed runtime asset.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted scripts and templates are standalone examples, not part of the installed library.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted executable is a maintainer tool for regenerating the identifier pattern; its absence does not change the existing pattern or runtime code.\"},\n    {\"id\":\"d12\",\"label\":\"suspicious\",\"reason\":\"The tarball adds an importable Python module absent from the release commit. Even though it only defines a constant, it changes the installed package and exposes a release-only compatibility value.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 2935,
+    "cache_write_ttl": "30m",
+    "input_tokens": 3283,
+    "output_tokens": 456,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

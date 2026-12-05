@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.003877,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "faa1f68113f4df26263e195f28c2dd4582ddb5db3cae34b9bb87fcba68afcce8",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "cb5bea59a445015708798e6785cc438d6cde796cbc47e4206c9d243e28f86bfd",
+  "provider": "openai",
+  "release": "pyasn1-0.6.4-t026",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Omitting the Bandit configuration removes repository lint settings, not package build or runtime settings.\"},\n    {\"id\":\"d2\",\"label\":\"suspicious\",\"reason\":\"The omitted directory includes CI and PyPI publishing workflows. Their omission does not affect a normal local install, but the workflow contents are not shown, so their role in rebuilding or publishing cannot be verified.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted Git ignore rules do not control which files are built or installed from the tarball.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted configuration selects the Read the Docs environment and Sphinx settings, not the Python package build.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The root PKG-INFO contains distribution metadata and README text, with no dependency declarations or executable build instructions.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted file is a contributor acknowledgments list with no build or runtime role.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted development requirements list only Sphinx for documentation, not package runtime dependencies.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted stylesheet affects documentation presentation, not the installed library.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"This is the omission of a documentation favicon, not a modified binary shipped in the release.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The egg-info PKG-INFO duplicates the root distribution metadata and README text without adding dependencies or executable instructions.\"},\n    {\"id\":\"d11\",\"label\":\"suspicious\",\"reason\":\"SOURCES.txt is a generated file inventory, but setuptools can use it when selecting files for a subsequent source distribution. Its entries can therefore affect what gets built into that archive.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file contains only a newline and supplies no dependency URLs.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The generated top-level metadata names the existing pyasn1 package and does not add an import target or entry point.\"},\n    {\"id\":\"d14\",\"label\":\"suspicious\",\"reason\":\"The zip-safe marker can influence whether legacy setuptools tooling installs the package as a zipped egg or unpacks it, even though the file contains only a newline.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file was empty and declared no dependencies.\"},\n    {\"id\":\"d16\",\"label\":\"suspicious\",\"reason\":\"The omitted tox configuration contains commands for testing, security scanning, and building and checking release artifacts. Its removal changes what tox can run from the tarball, and the diff is truncated.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 9180,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 9528,
+    "output_tokens": 614,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

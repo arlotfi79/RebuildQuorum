@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.00683625,
+  "job": "batches/7q6v5wbxitm1ay1m7quhzjszkanjcj2bucqc",
+  "key": "6f4f1c33bd0309a4fa0102e7a8db2b2b45daaac65b2d7bad30507bb7311bc680",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "37f1f22f640a829d568ea42567346c75bca624f967b39af891f45ff0710de4d8",
+  "provider": "gemini",
+  "release": "annotated_doc-0.0.6-t022",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"GitHub Actions workflows and repository configuration are routinely excluded from published source tarballs.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Git ignore files are repository metadata routinely excluded from published source tarballs.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Pre-commit configuration is a development-only file routinely excluded from published source tarballs.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The .python-version file is a local development configuration file routinely excluded from source tarballs.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"CITATION.cff is repository metadata routinely excluded from published source tarballs.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is standard package metadata generated automatically during Python source distribution building.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"pdm-backend routinely rewrites pyproject.toml in source distributions to resolve dynamic version metadata and reformat TOML.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"Release notes documentation is routinely excluded from published source tarballs.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The uv.lock file is a development lockfile routinely excluded from published source tarballs.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 6085,
+    "output_tokens": 606,
+    "reasoning_tokens": 290
+  },
+  "wave": 2
+}

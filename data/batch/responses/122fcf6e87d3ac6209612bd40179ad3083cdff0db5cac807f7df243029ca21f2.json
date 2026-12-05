@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.04486425,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "122fcf6e87d3ac6209612bd40179ad3083cdff0db5cac807f7df243029ca21f2",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "e8e6e03dea3c636bcae9a798ce95d4295573f724a4c8c8407c1a43fc2efe98b3",
+  "provider": "openai",
+  "release": "python_dotenv-1.2.4-t090",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows, Dependabot settings, and security policy are repository files that are not used when building or installing from the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore controls which untracked files Git reports; it does not affect installation or runtime behavior.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The generated root PKG-INFO contains release metadata and documentation, with the optional Click requirement matching the egg-info metadata and no unexpected dependency or hook.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The changelog symlink is replaced by a regular Markdown copy of its target, with no build or runtime effect.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The contributing guide symlink is replaced by a regular Markdown file; its shell commands are documentation, not build hooks.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The documentation index symlink is replaced by a regular Markdown copy of the README, not by executable code.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The license symlink is replaced by a regular file containing the license text.\"},\n    {\"id\":\"d8\",\"label\":\"suspicious\",\"reason\":\"The tarball omits the runtime module that implements IPython integration, so the documented `%load_ext dotenv` feature may fail in installations built from it.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The egg-info PKG-INFO duplicates the root package metadata and documentation without introducing a different dependency or hook.\"},\n    {\"id\":\"d10\",\"label\":\"suspicious\",\"reason\":\"The generated source manifest lists `src/dotenv/ipython.py` even though that module is absent from the tarball, so the recorded build inputs do not match the shipped files.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The dependency-links file contains only a blank line and supplies no dependency URLs.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The generated console-script metadata points the documented `dotenv` command at the package's own CLI entry point.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The generated requirements file agrees with PKG-INFO: Click is required only for the documented `cli` extra.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The generated top-level metadata simply names the existing `dotenv` import package.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 33397,
+    "cache_write_ttl": "30m",
+    "input_tokens": 33745,
+    "output_tokens": 554,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

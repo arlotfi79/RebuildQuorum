@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.010184,
+  "job": "msgbatch_01T5PgKcwGZQsewUjs7Ep5Ud",
+  "key": "93d8fb4c11e76a9fd606ce29890c0f4839f5b1c0c3069f47f7db596e3166577a",
+  "model": "claude-fable-5-2",
+  "prompt_key": "cf4208baa56ace1c75245879ef68c9e76eed05d735e8c346b720c62a6c49398a",
+  "provider": "anthropic",
+  "release": "colorama-0.4.4-r008",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The tracked Makefile is a developer cheatsheet omitted from the sdist (not in the manifest), and no published build file references it, so its absence does not change what is built, installed or run via setup.py.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 2096,
+    "output_tokens": 90,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

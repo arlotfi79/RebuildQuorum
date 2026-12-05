@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.006261,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "1f91b84b5c7766d40535898a54991d696dab7d96e4b167992a88b1eab58a6371",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "6073da7a7f1f17e4ee49386dc4dccf39a0fe09478f24683dd5657df69ac07b8d",
+  "provider": "openai",
+  "release": "annotated_doc-0.0.6-t022",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and repository settings are used by GitHub automation, not by package builds or installs from the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted file contains Git ignore rules for local development artifacts; it does not change the package contents being installed.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls developer pre-commit checks, not hooks invoked by the package build or installer.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted file pins a local development interpreter; the package metadata still declares Python 3.10 or newer.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted file contains citation metadata, not build or runtime inputs.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The added PKG-INFO contains standard distribution metadata and README text, with a Python requirement consistent with the release notes and no added dependencies or executable hooks.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omission removes the local changelog copy; the reference in pyproject.toml is a project URL, not a build-time file reference.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted uv lockfile records the development environment and is referenced in the packaging configuration; standard builds and installs from the source distribution do not use it to resolve dependencies.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4611,
+    "output_tokens": 330,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

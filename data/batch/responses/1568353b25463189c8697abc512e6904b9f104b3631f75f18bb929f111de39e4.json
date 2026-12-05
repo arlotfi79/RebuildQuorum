@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.01187125,
+  "job": "batch_6b0d6635c4c88190b36df05de09cfa14",
+  "key": "1568353b25463189c8697abc512e6904b9f104b3631f75f18bb929f111de39e4",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "97107ff9eccac2fb18d0ec970a56a76a0626b1db5080402016932a950dc8f550",
+  "provider": "openai",
+  "release": "pyyaml-6.0.4-w010",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "WS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"The manifest lists an unexpected compiled bytecode cache for the PEP 517 build backend: packaging/__pycache__/_pyyaml_pep517.cpython-315.pyc. The manifest does not execute it, but if the cache is shipped and accepted by the build interpreter, it could affect what code runs during the build.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 8909,
+    "cache_write_ttl": "30m",
+    "input_tokens": 9214,
+    "output_tokens": 86,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

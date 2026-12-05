@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.0014715,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "92206a217da0bfd3ce7885190352c1e5f7b7f425cfa7034f36e9ef10d0be5a52",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "67b0fdfe72b2418734073e24d2ec243e9b7a0661eca15e7509a098133f9a7e2d",
+  "provider": "gemini",
+  "release": "anyio-4.15.1-t044",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d2\", \"label\": \"suspicious\", \"reason\": \"pyproject.toml was modified to add an unexplained comment referencing an external URL.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 792,
+    "output_tokens": 234,
+    "reasoning_tokens": 197
+  },
+  "wave": 1
+}

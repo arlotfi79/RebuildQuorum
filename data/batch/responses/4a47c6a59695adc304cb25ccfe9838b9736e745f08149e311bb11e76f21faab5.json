@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001161,
+  "job": "msgbatch_01TRPHv3csMNVqhk9T3u2Rs3",
+  "key": "4a47c6a59695adc304cb25ccfe9838b9736e745f08149e311bb11e76f21faab5",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "7f62fe14d5cf7bd549590eb171da72acbae86f29b05e58cffb4e4d0983e79e97",
+  "provider": "anthropic",
+  "release": "colorama-0.4.5-r029",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d23\", \"label\": \"harmless\", \"reason\": \"test.ps1 is a tracked developer helper script that runs the unit tests in a local virtualenv. It was simply left out of the published tarball, and it contains no network access, obfuscation, or other malicious behavior.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 681,
+    "output_tokens": 96,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

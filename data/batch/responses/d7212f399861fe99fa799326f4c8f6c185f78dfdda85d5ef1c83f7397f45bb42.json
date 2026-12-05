@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.0053648,
+  "job": "msgbatch_01GZuuazy3TMepzn5VyDyNXT",
+  "key": "d7212f399861fe99fa799326f4c8f6c185f78dfdda85d5ef1c83f7397f45bb42",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "59f773ab627171e4af00b92382cba740cb8afc00200591d9e6e6980f93f8f0e0",
+  "provider": "anthropic",
+  "release": "colorama-0.4.4-r008",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "RS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"GitHub funding config left out of the sdist; not part of the build.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\".gitignore is a dev file not shipped in the sdist.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"CI config omitted from the tarball.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"Documentation file not packaged.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"Developer Makefile omitted; the install does not use it.\"},{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is generated metadata created by the sdist step.\"},{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"Security policy doc not packaged.\"},{\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"Dev bootstrap script omitted.\"},{\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"Dev build script omitted.\"},{\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"Dev clean script omitted.\"},{\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"Generated egg-info metadata from the sdist step.\"},{\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"Generated file list from setuptools; it lists only expected files.\"},{\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"Generated egg-info file, effectively empty.\"},{\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"Generated top_level.txt with the package name.\"},{\"id\":\"d15\",\"label\":\"suspicious\",\"reason\":\"Source code change in installed module: clear_screen default mode changed from 2 to 3, altering runtime behavior and differing from the git release commit.\"},{\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"Test files omitted from the tarball.\"},{\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"Dev release script omitted.\"},{\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"Dev requirements file omitted.\"},{\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"Requirements file containing only a comment, omitted.\"},{\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"Screenshots omitted from the tarball.\"},{\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"Release testing script omitted; the install does not use it.\"},{\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"Dev release test script omitted.\"},{\"id\":\"d23\",\"label\":\"harmless\",\"reason\":\"Dev test script omitted.\"},{\"id\":\"d24\",\"label\":\"harmless\",\"reason\":\"tox config omitted.\"}]}",
+  "usage": {
+    "cache_read_tokens": 22216,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 22220,
+    "output_tokens": 850,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

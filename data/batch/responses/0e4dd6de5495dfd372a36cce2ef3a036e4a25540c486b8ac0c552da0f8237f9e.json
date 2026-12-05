@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.004465899999999999,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "0e4dd6de5495dfd372a36cce2ef3a036e4a25540c486b8ac0c552da0f8237f9e",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "d919c3758130de1657f2b5ac5d67424bbf972bf87df0dc5714a90a7182240252",
+  "provider": "openai",
+  "release": "websockets-17.3-t004",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and templates serve the repository's CI and release process, not builds from the published tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"Removing .gitignore changes Git's handling of untracked files, not the package build or installation.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The removed configuration controls the hosted Read the Docs build, not the Python distribution build.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted code of conduct is contributor documentation with no build or runtime role.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The Makefile provides developer shortcuts, including an in-place extension build. The published package uses setuptools.build_meta and has no build-file reference to the Makefile.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The generated PKG-INFO contains release identity, compatibility metadata, and descriptive text, with no dependency or execution directive.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted security policy describes support and disclosure procedures; it does not implement security behavior.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted compliance clients, servers, and configurations are protocol test tooling, not installed components.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted files belong to the Sphinx documentation build. The visible pyproject.toml reference is a skip setting, not a package build input.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted examples and deployment demos are standalone materials, not part of the installed library.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted experiments and benchmarks are development tools outside the shipped package.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted fuzzing scripts are standalone test harnesses, not runtime parsers or build inputs.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"Omitting the logo assets may break the relative image reference in the description but does not affect installation or execution.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The egg-info PKG-INFO duplicates the top-level release metadata without adding dependencies or hooks.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists the expected package sources, build inputs, and metadata. It shows no unexpected payload or omission of a visible build input.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The blank dependency-links file introduces no dependency source.\"},\n    {\"id\":\"d17\",\"label\":\"suspicious\",\"reason\":\"The added console-script metadata directs the installed websockets command to execute websockets.cli:main. Verify that this mapping matches the tracked build configuration.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The generated metadata identifies the existing websockets top-level package without adding code or an execution hook.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"MANIFEST.in explicitly prunes the test suite. Its omission prevents running the bundled tests from the tarball but does not remove installed library code.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The omitted tox configuration defines contributor test and quality-check environments, not package installation requirements.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 8858,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 9206,
+    "output_tokens": 735,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

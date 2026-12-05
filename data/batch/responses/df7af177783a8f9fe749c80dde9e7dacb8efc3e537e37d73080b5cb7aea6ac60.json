@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00181875,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "df7af177783a8f9fe749c80dde9e7dacb8efc3e537e37d73080b5cb7aea6ac60",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "13e06b6292f9804ef1cc9ac545ba6fb574398858582a934235ca90cc2118e04e",
+  "provider": "gemini",
+  "release": "jmespath-1.1.0-t019",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d15\", \"label\": \"harmless\", \"reason\": \"The omitted scripts/ directory contains developer and release-maintenance scripts that are not referenced by setup.py or needed in the published tarball.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 795,
+    "output_tokens": 326,
+    "reasoning_tokens": 277
+  },
+  "wave": 1
+}

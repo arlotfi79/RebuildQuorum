@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.002592,
+  "job": "msgbatch_01URkoT5UbS4XeLbiAcQUGzP",
+  "key": "8377da2f46e3aa0fffdf21a1ea2db2bbd3c8ad7fc1d537f59ff045e05fb4f591",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "4b10bb7035a3ad91cfeeb8fec6ab90edf049d3a0265fd565eace19450d9bf513",
+  "provider": "anthropic",
+  "release": "sniffio-1.3.1-t102",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d8\", \"label\": \"suspicious\", \"reason\": \"sniffio/_impl.py is the core module of the package (defines current_async_library and AsyncLibraryNotFoundError), and it is missing from the published tarball even though it is tracked in git. Its absence would break the package's imports, and nothing shown explains the omission, so it needs investigation.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 989,
+    "cache_write_ttl": "1h",
+    "input_tokens": 993,
+    "output_tokens": 122,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

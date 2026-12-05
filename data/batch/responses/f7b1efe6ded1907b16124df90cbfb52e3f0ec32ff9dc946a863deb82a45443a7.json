@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006712,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "f7b1efe6ded1907b16124df90cbfb52e3f0ec32ff9dc946a863deb82a45443a7",
+  "model": "claude-fable-5-2",
+  "prompt_key": "affbb9116992f5bcae19a03cc508a56f7eae8f5e61ee6bc6ba4d99809ddab049",
+  "provider": "anthropic",
+  "release": "httpx-0.29.0-t088",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The scripts/ directory holds developer/CI helper scripts (build, lint, test, publish) that are routinely excluded from the published sdist; their omission adds no code and does not alter what is built, installed or run from the package.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1193,
+    "output_tokens": 97,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

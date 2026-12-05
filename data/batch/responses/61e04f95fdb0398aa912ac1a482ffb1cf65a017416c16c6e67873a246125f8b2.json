@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.002525,
+  "job": "msgbatch_01URkoT5UbS4XeLbiAcQUGzP",
+  "key": "61e04f95fdb0398aa912ac1a482ffb1cf65a017416c16c6e67873a246125f8b2",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "93d6465fcacce1dc2d46cf1cbc5a7b2b5bf1c358fdc97224b8cf6cfd09421383",
+  "provider": "anthropic",
+  "release": "httpx-0.29.0-t088",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The file is httpx's standard MockTransport test helper, with no network, exec, or obfuscated logic, and it is simply absent from the published tarball. Leaving it out removes functionality rather than adding anything malicious.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 1018,
+    "cache_write_ttl": "1h",
+    "input_tokens": 1022,
+    "output_tokens": 97,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

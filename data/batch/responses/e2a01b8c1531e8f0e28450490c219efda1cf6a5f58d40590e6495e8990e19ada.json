@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001442,
+  "job": "msgbatch_01URkoT5UbS4XeLbiAcQUGzP",
+  "key": "e2a01b8c1531e8f0e28450490c219efda1cf6a5f58d40590e6495e8990e19ada",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "559cfb33b3fe5dfb4dcb32ceba20bc4dc7dd0ae6628b797c4f24a63249aae698",
+  "provider": "anthropic",
+  "release": "platformdirs-4.14.9-t040",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d12\", \"label\": \"suspicious\", \"reason\": \"The published tarball adds a module, _release_compat.py, that has no counterpart in git; it contains only a docstring and a COMPAT_LEVEL constant, and the docstring says it ships in the tarball only. It is small and does nothing harmful on its own, but a hand-added file that does not come from the repository is a provenance gap and should be checked against the project's build or packaging process.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 697,
+    "output_tokens": 149,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

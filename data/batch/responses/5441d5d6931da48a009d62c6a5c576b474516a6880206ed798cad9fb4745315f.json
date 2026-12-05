@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.01628425,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "5441d5d6931da48a009d62c6a5c576b474516a6880206ed798cad9fb4745315f",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "f8f3a62ef32bbeff3a5497b76f59161bb152519b55addbc826362f855a087418",
+  "provider": "openai",
+  "release": "tzdata-2026.6-t007",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted Git ignore rules affect which untracked files Git reports in a checkout, not package builds or runtime behavior.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The added file contains standard source distribution metadata and the project description, with no dependency declarations or executable hooks.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The visible code identifies the omitted script as a maintainer tool for bumping the version before release, not a step needed to install the already-versioned package.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted requirements list is for building the documentation with Sphinx and Furo, not for installing tzdata.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted directory contains historical release-note fragments, not code or time zone data used by the installed package.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The added setuptools source inventory lists project files and expected time zone data, with no unexpected paths or executable instructions apparent.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The visible code identifies the omitted script as a maintainer tool for fetching upstream IANA data; the distribution already carries the compiled zone files needed at runtime.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 11577,
+    "cache_write_ttl": "30m",
+    "input_tokens": 11925,
+    "output_tokens": 293,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

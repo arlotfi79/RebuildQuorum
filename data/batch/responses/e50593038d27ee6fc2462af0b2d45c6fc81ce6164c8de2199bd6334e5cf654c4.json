@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007728,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "e50593038d27ee6fc2462af0b2d45c6fc81ce6164c8de2199bd6334e5cf654c4",
+  "model": "claude-fable-5-2",
+  "prompt_key": "28c32d284dca2a375a5c5713f5e6523249552b0d70f97985d471f7eafa3a9f77",
+  "provider": "anthropic",
+  "release": "colorama-0.4.5-r029",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d21\", \"label\": \"harmless\", \"reason\": \"The file is a maintainer-only release smoke-test script tracked in git but omitted from the published sdist; its absence adds no content and cannot change what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1527,
+    "output_tokens": 81,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

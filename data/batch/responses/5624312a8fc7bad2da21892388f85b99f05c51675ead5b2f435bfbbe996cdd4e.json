@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0289755,
+  "job": "batch_6b0d62a73ecc8190b2f036d77f8a0906",
+  "key": "5624312a8fc7bad2da21892388f85b99f05c51675ead5b2f435bfbbe996cdd4e",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "06985517176bd277ef06da376f8132fd6d786fdb354c3e94894fc2fbb9690d5d",
+  "provider": "openai",
+  "release": "python_dateutil-4.0.0-w046",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The source distribution excludes Git attributes used for checkout normalization and repository display; their omission does not affect package builds or runtime.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The packaging configuration excludes GitHub workflows and repository administration files, which are not used to build or install from the tarball.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The packaging configuration excludes maintainer pre-commit hooks, not hooks that run during package installation.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The excluded Read the Docs configuration controls the hosted documentation build, not the package build or installation.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The packaging configuration excludes this contributor guidance file, which is not used by the package build or runtime.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The 1,151-byte increase across 1,151 lines matches the explicit CRLF rule for NEWS. The diff is truncated, so the line-ending explanation is inferred rather than verified line by line.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"This is standard generated distribution metadata; the version, Python requirement, and tzdata dependency agree with the release information shown.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The packaging configuration excludes a maintainer release checklist, not a script that runs during the build.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted empty Git ignore file matches the packaging exclusion pattern and has no build or runtime effect.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The excluded Codecov configuration controls repository coverage reporting, not package build or runtime behavior.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The batch script has the same commands; the 242 added bytes are one carriage return per line, consistent with the Git attributes rule.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The generated module only defines the expected 4.0.0 version constants and an unset commit ID; it adds no operational logic.\"},\n    {\"id\":\"d13\",\"label\":\"suspicious\",\"reason\":\"The tarball omits a tracked public module, so builds from it can lack dateutil.easter and break callers even though the package metadata still advertises that feature.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 20798,
+    "cache_write_ttl": "30m",
+    "input_tokens": 21146,
+    "output_tokens": 526,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

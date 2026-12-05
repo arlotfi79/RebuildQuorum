@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0030361999999999997,
+  "job": "batch_6b0e573f7a148190929f43c45ddf6730",
+  "key": "6278f62ff27dcec83a07e24ed5bcc4399e4edf2b89272cbbd45e26d0254a6276",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "7fb5ea100e2db0a4450a90f4cdf77701346d6e4b70de765d6f331a38fe648aa0",
+  "provider": "openai",
+  "release": "pyyaml-6.0.4-w023",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted files support GitHub CI and repository security reporting, not builds or installs from the source tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted ignore rules affect Git's handling of untracked files, not package builds or installs from the tarball.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"This is standard generated source-distribution metadata for PyYAML 6.0.4, with no added dependencies or execution hooks.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The visible excerpt identifies the omitted file as a historical release announcement, not a build or runtime input.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The generated egg-info metadata matches the top-level PKG-INFO and adds no dependencies or execution hooks.\"},\n    {\"id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"The generated source manifest lists the unexpected build-backend bytecode from d9, which can cause that executable artifact to be carried into repackaged source distributions.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file contains only a blank line and provides no dependency URLs.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The generated metadata lists the existing top-level packages, _yaml and yaml; it does not define entry points or install new code.\"},\n    {\"id\":\"d9\",\"label\":\"suspicious\",\"reason\":\"The added binary is cached bytecode for the PEP 517 build backend. If a compatible interpreter accepts the cache, it can execute that bytecode during a build, and the diff does not establish that it matches the tracked source.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted tox configuration controls a developer test workflow, not the normal build, installation, or runtime of the package.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 11364,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 11712,
+    "output_tokens": 424,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

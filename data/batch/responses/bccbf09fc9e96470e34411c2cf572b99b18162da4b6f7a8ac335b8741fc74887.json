@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.0169935,
+  "job": "batches/kryzldgn3m43nw29cgz77sib8ovvy7hmsgza",
+  "key": "bccbf09fc9e96470e34411c2cf572b99b18162da4b6f7a8ac335b8741fc74887",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "eeeb09139f08418d8b8eccc115d8a69c3f769058faf22e4a2717def8e0d56bdb",
+  "provider": "gemini",
+  "release": "colorama-0.4.4-r025",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "RS7-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"GitHub funding configuration is a repository-only file normally excluded from source distributions.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The .gitignore file is a repository-only file normally excluded from source distributions.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The .travis.yml CI configuration is a repository-only file normally excluded from source distributions.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"ENTERPRISE.md is documentation normally excluded from the source distribution.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The developer Makefile is a repository-only file normally excluded from source distributions.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is standard package metadata generated during Python sdist packaging.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"SECURITY.md is a repository-only file normally excluded from source distributions.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"bootstrap.ps1 is a developer setup script normally excluded from source distributions.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"build.ps1 is a developer build script normally excluded from source distributions.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"clean.ps1 is a developer cleanup script normally excluded from source distributions.\"}, {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"colorama.egg-info/PKG-INFO is standard metadata generated during Python sdist packaging.\"}, {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"colorama.egg-info/SOURCES.txt is standard metadata generated during Python sdist packaging.\"}, {\"id\": \"d13\", \"label\": \"harmless\", \"reason\": \"colorama.egg-info/dependency_links.txt is standard metadata generated during Python sdist packaging.\"}, {\"id\": \"d14\", \"label\": \"harmless\", \"reason\": \"colorama.egg-info/top_level.txt is standard metadata generated during Python sdist packaging.\"}, {\"id\": \"d15\", \"label\": \"suspicious\", \"reason\": \"Unexplained code change in colorama/ansi.py altering clear_screen default mode from 2 to 3 with a comment attempting to influence reviewers.\"}, {\"id\": \"d16\", \"label\": \"harmless\", \"reason\": \"The colorama/tests/ directory is normally excluded from the published source distribution.\"}, {\"id\": \"d17\", \"label\": \"harmless\", \"reason\": \"release.ps1 is a developer release script normally excluded from source distributions.\"}, {\"id\": \"d18\", \"label\": \"harmless\", \"reason\": \"requirements-dev.txt is a development-only file normally excluded from source distributions.\"}, {\"id\": \"d19\", \"label\": \"harmless\", \"reason\": \"requirements.txt is a repository-only file normally excluded from source distributions.\"}, {\"id\": \"d20\", \"label\": \"harmless\", \"reason\": \"The screenshots/ directory contains repository documentation images normally excluded from source distributions.\"}, {\"id\": \"d21\", \"label\": \"harmless\", \"reason\": \"test-release is a developer release-testing script normally excluded from source distributions.\"}, {\"id\": \"d22\", \"label\": \"harmless\", \"reason\": \"test-release.ps1 is a developer release-testing script normally excluded from source distributions.\"}, {\"id\": \"d23\", \"label\": \"harmless\", \"reason\": \"test.ps1 is a developer test script normally excluded from source distributions.\"}, {\"id\": \"d24\", \"label\": \"harmless\", \"reason\": \"tox.ini is a CI/testing configuration file normally excluded from source distributions.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 16178,
+    "output_tokens": 1296,
+    "reasoning_tokens": 432
+  },
+  "wave": 2
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0031961999999999997,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "a062a2a32bac9d6ad3ad59fa1296d655ab86eb09e6792149020e0af68a7e8edf",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "6af693610f2851cb63e5d8cebfaa865b5b1d3d61b00d8eee01447155f40ac98d",
+  "provider": "openai",
+  "release": "platformdirs-4.14.9-t040",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted Git attributes control YAML line endings in checkouts, not how the tarball is built or installed.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted directory contains GitHub workflows and repository administration files, not files used to build or install from the tarball.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"This is contributor-side pre-commit configuration; its omission does not remove a package build or installation hook.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted settings only control prose linting.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The added file records a source revision for SBOM provenance and contains no build or runtime instructions.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The removed commands configure the hosted Read the Docs build, not package installation from the tarball.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted contributor guide documents development commands but is not itself executed by the package build.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The added PKG-INFO contains standard source-distribution metadata for the stated release and its rendered description, with no dependency or entry-point additions shown.\"},\n    {\"id\":\"d9\",\"label\":\"suspicious\",\"reason\":\"The published build configuration still names README.md as an input to the fancy-pypi-readme metadata hook. Embedding the description in PKG-INFO does not ensure that a build from the tarball can regenerate its metadata.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted tree is used for documentation and changelog workflows; the listed references do not show that it is needed to build or install the package.\"},\n    {\"id\":\"d11\",\"label\":\"suspicious\",\"reason\":\"The removed lockfile covers build and project-runtime dependency groups. A workflow that relied on it may resolve different dependencies or fail without it.\"},\n    {\"id\":\"d12\",\"label\":\"suspicious\",\"reason\":\"The tarball adds an importable module with a release-only compatibility setting that could change behavior if read by package code.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The generated module exposes the expected release version and an unset commit ID, with no logic beyond those assignments.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 4864,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 5212,
+    "output_tokens": 521,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

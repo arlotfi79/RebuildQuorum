@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.004971,
+  "job": "batches/cdw6yk8kg8uqfbni9p6d36ik06v1cg2vnkns",
+  "key": "24a43bd15d35ab7da574efcec868f47ecf9e66274b0c48ff50c4cd31f4999538",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "d5ab314a9bb0314e5e1ac55841b1e7447b7478f0a556fbbd829b24813e7cac31",
+  "provider": "gemini",
+  "release": "markdown_it_py-4.2.0-t008",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is a standard Python package metadata file generated during packaging.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The benchmarking directory is intentionally excluded from the sdist as configured in pyproject.toml.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The docs directory is intentionally excluded from the sdist as configured in pyproject.toml.\"}, {\"id\": \"d4\", \"label\": \"suspicious\", \"reason\": \"A source code file was modified to change 'level = 0' to 'level = 1' without being present in the git source.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The tests directory is intentionally excluded from the sdist as configured in pyproject.toml.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4683,
+    "output_tokens": 389,
+    "reasoning_tokens": 200
+  },
+  "wave": 1
+}

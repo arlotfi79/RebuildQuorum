@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00136725,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "5f255b58f2fcb88fe479a75059222ac42b774ed1aee53dfff3b24fd44b22961c",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "f8eada1ec5be27fff40ede9ebdc978175cb1e152104fa20ea33a1791d3fa7546",
+  "provider": "gemini",
+  "release": "jmespath-1.0.1-t071",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d14\", \"label\": \"harmless\", \"reason\": \"The perf/ directory contains performance benchmarks that are commonly excluded from published release tarballs.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 763,
+    "output_tokens": 212,
+    "reasoning_tokens": 173
+  },
+  "wave": 1
+}

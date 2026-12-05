@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.006109399999999999,
+  "job": "msgbatch_01R1LL7EvUN5CLH9UG7t1ch8",
+  "key": "af1a294a202eaffa1ee12ab14add1e338462950df9cab6487d8895642896985e",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "64cf7ae38b45a5707ccf1b11ed082c64f454d7054c0092e90eaae9d3aafd10ba",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.2-t047",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Devcontainer config left out of the sdist; dev tooling only, not part of the built package.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"GitHub funding and CI workflow files are normally excluded from an sdist and have no effect on the installed package.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\".gitignore is repository metadata and does not affect the build.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\".python-version is a dev environment hint only.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"Read the Docs config is not needed in the sdist.\"},{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"Editor settings left out of the sdist.\"},{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"AGENTS.md is contributor guidance and does not affect the build.\"},{\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"CLAUDE.md only points to AGENTS.md and has no build role.\"},{\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"Justfile is a dev task runner and is not used when installing from the sdist.\"},{\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is standard sdist metadata; its contents match the project (version 2.5.2, BSD-2-Clause, expected URLs).\"},{\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"Testing documentation left out of the sdist.\"},{\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"Blog posts are docs only and are not needed in the sdist.\"},{\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"Docs directory, including its Makefile, is not part of the sdist and has no effect on the installed package.\"},{\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"Example scripts are not part of the installed package.\"},{\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"pytest.ini is test configuration and does not affect the build.\"},{\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The egg-info PKG-INFO is a setuptools-generated sdist artifact that matches the top-level PKG-INFO.\"},{\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"SOURCES.txt is a setuptools-generated file list; it names only expected project files.\"},{\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"Generated egg-info file with a trivial one-byte (newline) body.\"},{\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"Generated egg-info marker file with a trivial one-byte (newline) body.\"},{\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"Generated requires.txt lists only the dev extras pytest and setuptools, matching the PKG-INFO metadata.\"},{\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"Generated top_level.txt lists the wrapt and wrapt-stubs packages, as expected.\"},{\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"The stubtest allowlist is a test-only file and is not used in the build.\"},{\"id\":\"d23\",\"label\":\"harmless\",\"reason\":\"uv.lock is a dev lockfile; the build does not use it.\"}]}",
+  "usage": {
+    "cache_read_tokens": 17408,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 17412,
+    "output_tokens": 1047,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

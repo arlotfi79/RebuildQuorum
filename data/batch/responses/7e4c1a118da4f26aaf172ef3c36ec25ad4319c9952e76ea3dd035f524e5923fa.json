@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.01387675,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "7e4c1a118da4f26aaf172ef3c36ec25ad4319c9952e76ea3dd035f524e5923fa",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "6debd5c74827b557b7190a9b7c8519d4856fbf8c076c0476ee399e76103897c4",
+  "provider": "openai",
+  "release": "jmespath-1.1.0-t019",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls developer coverage reporting, not the package build, installation, or runtime.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"These GitHub workflows and settings are used in the repository, not when building or installing from the tarball.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted ignore rules affect Git working-tree housekeeping, not the published package.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted .gitmodules file is empty and provides no submodule configuration.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted changelog is release documentation, not a build or runtime input.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"This is generated distribution metadata and README text. The Python requirement matches the release's stated support, and no dependencies or hooks are introduced.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The removed executable is a developer compliance runner, not the installed bin/jp.py command. Its omission removes a test utility, not an installed entry point.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted directory contains a developer property-based test, not installed library code.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"This generated egg-info record duplicates the top-level package metadata and adds no executable behavior or dependency declarations.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists the files shipped in the archive and contains no new code, hooks, or install directives.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The dependency-links file contains only a newline, so it cannot redirect dependency resolution.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The generated file names the existing jmespath import package and does not add an import target.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The omitted benchmark harness and fixtures are development tools, not inputs to the package build or runtime.\"},\n    {\"id\":\"d14\",\"label\":\"suspicious\",\"reason\":\"The omitted requirements file pins build-related tools, including wheel and setuptools. A build that uses this file to provision its environment would no longer use those pins.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The omitted scripts are repository maintenance tools. The setup.py reference identifies bin/jp.py, not anything in scripts/, as the installed command.\"},\n    {\"id\":\"d16\",\"label\":\"suspicious\",\"reason\":\"The tarball retains test modules but drops their package initializer and AST assertion helper. Tests that import the helper can fail to collect or run.\"},\n    {\"id\":\"d17\",\"label\":\"suspicious\",\"reason\":\"The tarball retains the compliance test module but omits its JSON cases, so the shipped suite could fail or run without its intended coverage.\"},\n    {\"id\":\"d18\",\"label\":\"suspicious\",\"reason\":\"The omitted legacy JSON fixture could change the behavior or coverage of the retained tests. The supplied evidence does not establish that it is unused.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The omitted tox configuration defines a developer test matrix, not a package build, install hook, or runtime setting.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 7931,
+    "cache_write_ttl": "30m",
+    "input_tokens": 8279,
+    "output_tokens": 723,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

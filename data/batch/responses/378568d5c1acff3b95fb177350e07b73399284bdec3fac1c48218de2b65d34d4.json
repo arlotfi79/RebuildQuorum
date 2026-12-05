@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001857,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "378568d5c1acff3b95fb177350e07b73399284bdec3fac1c48218de2b65d34d4",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "188cc174f23d7074cad75c12bdad44a58b4f151b7cf21b5b1ce4f636b39580d6",
+  "provider": "gemini",
+  "release": "httpx-0.29.0-t088",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The published tarball simply omits the repository's internal development and CI scripts directory, which is normal for a release archive.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 741,
+    "output_tokens": 347,
+    "reasoning_tokens": 302
+  },
+  "wave": 1
+}

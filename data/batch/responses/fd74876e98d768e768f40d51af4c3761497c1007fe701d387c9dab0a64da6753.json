@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.0020775,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "fd74876e98d768e768f40d51af4c3761497c1007fe701d387c9dab0a64da6753",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "01cd75e52e74574b26113c44e922a10a826dc3866ed1aab40a7dcb24deae3904",
+  "provider": "gemini",
+  "release": "tzdata-2026.5-t024",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d7\", \"label\": \"harmless\", \"reason\": \"update.py is a repository maintenance script for fetching IANA tzdata releases, which is normally excluded when packaging the published distribution tarball.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1030,
+    "output_tokens": 348,
+    "reasoning_tokens": 300
+  },
+  "wave": 1
+}

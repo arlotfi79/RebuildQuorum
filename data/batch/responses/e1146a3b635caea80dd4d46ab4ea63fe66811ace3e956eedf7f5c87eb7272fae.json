@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001028,
+  "job": "batch_6b0d14bdabc081909e2c7d75d0add74f",
+  "key": "e1146a3b635caea80dd4d46ab4ea63fe66811ace3e956eedf7f5c87eb7272fae",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "68e7e908387ad2d104be509c0ab8dbbc1f39a7aade4b40b4b120db476348a3da",
+  "provider": "openai",
+  "release": "idna-3.7-r028",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "RS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d5\",\"label\":\"suspicious\",\"reason\":\"The published code accepts 64-byte labels that the git version rejects, exceeding the DNS limit of 63 bytes per label. This changes runtime validation behavior.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 773,
+    "output_tokens": 51,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

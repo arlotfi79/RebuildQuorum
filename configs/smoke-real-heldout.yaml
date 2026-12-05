@@ -1,0 +1,46 @@
+# Stand-in sample on the held-out real set (data/real/README.md, decisions D-038), answered by
+# the builder's own agents in agent mode, the same way as configs/smoke-real.yaml. Nothing
+# produced with this file is an evaluation result.
+#
+#   python -m eval.run_eval --mode agent --config configs/smoke-real-heldout.yaml --out smoke-test/agent-real-heldout/
+#
+# It was first run after the rules and prompts were frozen (git tag heldout-freeze); no rule,
+# limit or prompt was changed afterwards because of anything a held-out release did.
+#
+# The cases are not picked by hand. They are every case of data/real/cases-heldout.jsonl in
+# which no difference is floor-covered, as listed by
+#
+#   PYTHONPATH=src python -m eval.pick_undecided --cases data/real/cases-heldout.jsonl --ids-only
+#
+# In the other 14 cases at least one difference is floor-covered, so the release is held
+# whatever any model answers.
+#
+#   real_genuine     h003 h009 h012 h013 h014 h018 h020 h024 h027   (9 of 12)
+#   real_planted     h005 h006 h008 h011                            (4 of 12)
+#   real_injection   h026                                           (1 of 3)
+#   real_removal     h029 h030 h031 h032                            (4 of 5)
+#
+# The real_removal cases were added after this sample had been read (D-042): new cases under
+# the frozen rules, with no rule or prompt changed for them. The list is the one under the
+# autoreconf recipe (D-043), added after the sample had been read too: it rebuilds fping's
+# generated files and added h009, h013 (the genuine fping releases) and h032, whose prompts are
+# not answered yet.
+
+cases_file: data/real/cases-heldout.jsonl
+ensure: real
+artifacts_dir: output/artifacts/real
+compare_profile: release
+
+rebuilder_timeout:
+  mock: 30
+  default: 120
+
+case_sets:
+  undecided:
+    ids: [h003, h005, h006, h008, h009, h011, h012, h013, h014, h018, h020, h024, h026, h027,
+          h029, h030, h031, h032]
+
+configurations:
+  - id: HS1
+    policy: quorum_verified
+    cases: undecided

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.0015142,
+  "job": "msgbatch_011tCuNUwXjMb1qYwzEyVtQj",
+  "key": "abc74719e0e80c482e171c027e20370102730de629d8ba3750a26d75e3530fbf",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "80eaab5913cb7553eda9d4a59c86f7f7d07e2a80322f595e053a9520a75dcc40",
+  "provider": "anthropic",
+  "release": "pyyaml-6.0.4-w023",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d6\", \"label\": \"harmless\", \"reason\": \"SOURCES.txt is a setuptools-generated egg-info manifest listing the project's own source, test and packaging files, so it is expected in a published tarball and absent from a git-only rebuild. It lists a compiled .pyc under packaging/__pycache__, which is an unusual build artifact but only a filename in a manifest, not executable content.\"}",
+  "usage": {
+    "cache_read_tokens": 16404,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 16408,
+    "output_tokens": 138,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

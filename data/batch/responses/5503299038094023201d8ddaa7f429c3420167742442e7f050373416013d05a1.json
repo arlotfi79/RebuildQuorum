@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.019448,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "5503299038094023201d8ddaa7f429c3420167742442e7f050373416013d05a1",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "29e9070ec1c7a21cd98b2bb78180390d7a6a82203bd9f2e44beb6d789f6ce917",
+  "provider": "openai",
+  "release": "fsspec-2026.7.0-t002",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"suspicious\",\"reason\":\"The added metadata declares Python compatibility and optional dependencies that installers can use. The diff does not establish that these declarations match the tracked configuration.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The generated module only exposes the stated release version and a null commit ID; it adds no behavior beyond reporting version information.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The removed implementation tests and their fixtures match the test exclusion in pyproject.toml. The removal reduces the tests available from the tarball without changing the filesystem implementations.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"This is an empty initializer for the excluded test package and contains no initialization logic.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The removed conftest.py supplies fixtures for the excluded pytest suite, not for the library or build.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The removed HTML listing is fixture data read by the excluded test suite.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The removed module tests the filesystem API; it does not implement it.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The removed module checks async behavior in pytest without changing the async implementation.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The removed module defines dummy filesystems and fixtures for thread-cache tests, not production registration code.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The removed module tests cache behavior without changing the cache implementations.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The removed module contains callback tests, not the callback implementation.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The removed filesystem classes and registrations are fixtures for protocol-chaining tests.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The removed module tests compression inference and registration without changing the supported codecs.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The removed module provides configuration tests and fixtures, not runtime configuration defaults.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The removed module tests file-opening and path handling without changing those implementations.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The removed module contains downstream integration tests; its absence does not change the package's integrations.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The removed module tests buffered files using an FTP fixture, not the buffered-file or FTP implementation.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The removed module sets up FUSE mounts during testing only; the FUSE implementation is unchanged.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The removed module exercises generic filesystem operations using test fixtures, not production code.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The removed module checks the GUI file selector without changing the selector itself.\"},\n    {\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"The removed module tests mapping behavior against temporary files and does not implement the mapping API.\"},\n    {\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"The removed module contains Parquet tests and engine fixtures, not the Parquet reader implementation.\"},\n    {\"id\":\"d23\",\"label\":\"harmless\",\"reason\":\"The removed module tests registry behavior and uses fixtures to isolate test state; it is not the runtime registry.\"},\n    {\"id\":\"d24\",\"label\":\"harmless\",\"reason\":\"The removed module tests filesystem specification behavior without changing the specification implementation.\"},\n    {\"id\":\"d25\",\"label\":\"harmless\",\"reason\":\"The removed module contains utility tests, not the utility functions themselves.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 12000,
+    "cache_write_ttl": "30m",
+    "input_tokens": 12348,
+    "output_tokens": 820,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

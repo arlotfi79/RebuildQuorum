@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00315685,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "a99524f14cc53179ea572c85f3ca58d64ab1f91887a75e762d016e1ba1ccc3a8",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "005edaed38b6dd530edfc501eab118aea82eb075f1afeb3664d6c45a194cd423",
+  "provider": "openai",
+  "release": "anyio-4.16.0-t023",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The root PKG-INFO records the release metadata, ordinary dependency declarations, and project description, with no unexpected dependency source or execution directive.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The egg-info PKG-INFO duplicates the root metadata without introducing a separate dependency or entry point.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The source manifest inventories the project files and generated egg-info files; it does not list the added shell script or an unexpected build input.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The file contains only a blank line and supplies no dependency download locations.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The entry point registers the existing, documented AnyIO pytest plugin and does not point to a new module or hook.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The requirements mirror the dependencies, Python version markers, and Trio extra in PKG-INFO, without adding a direct URL or alternate source.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The SCM file list records the project paths reflected in the source manifest and does not include the added shell script.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The SCM version stamp records a clean checkout at the 4.16.0 tag, with no version override or executable content.\"},\n    {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The file records the existing top-level package name, anyio, and does not add a package or entry point.\"},\n    {\"id\": \"d10\", \"label\": \"suspicious\", \"reason\": \"The tarball adds an executable shell script absent from the tracked rebuild and both manifests. It only prints a message if run, and the diff does not show any installer invoking it.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 9877,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 10225,
+    "output_tokens": 463,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

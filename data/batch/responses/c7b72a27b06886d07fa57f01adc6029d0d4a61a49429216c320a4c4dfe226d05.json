@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006904,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "c7b72a27b06886d07fa57f01adc6029d0d4a61a49429216c320a4c4dfe226d05",
+  "model": "claude-fable-5-2",
+  "prompt_key": "d50496a75a5faf693dddb55d84be0cbaf12ee87e24642c331683fc05efbd3c59",
+  "provider": "anthropic",
+  "release": "uredir-3.0-r006",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d3\", \"label\": \"harmless\", \"reason\": \"autogen.sh is a tracked three-line bootstrap helper that only invokes autoreconf; automake dist tarballs routinely omit it since configure is pre-generated, and its absence cannot change what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1226,
+    "output_tokens": 100,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00779425,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "946fd540ab115c4cbf759b4e3a6fadb3c24625f45769a3da999961ad5a3dd0ad",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "c12f8abc3a3f119da7c5ac1318581299dfffb5c5d1792187fc08ad2ec956406a",
+  "provider": "openai",
+  "release": "annotated_doc-0.0.6-t018",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and repository automation are not used to build or install the package from the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore controls Git's treatment of untracked files, not the contents or behavior of the published package.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted pre-commit configuration is for repository development checks, with no indication that the package build or installation invokes it.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted .python-version selects a local development interpreter; the published package still declares Python >=3.10.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted citation file contains attribution and citation metadata, not build or runtime instructions.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The added PKG-INFO contains standard distribution metadata and README text. Its usage examples are documentation, not install hooks or executable additions.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted release notes are documentation, and the reported pyproject.toml reference is an external changelog URL rather than a local build input.\"},\n    {\"id\":\"d8\",\"label\":\"suspicious\",\"reason\":\"The published Python source adds an unexplained external URL in a comment. The hash behavior is unchanged, but the release-only link warrants verification.\"},\n    {\"id\":\"d9\",\"label\":\"suspicious\",\"reason\":\"Omitting uv.lock removes pinned dependency resolutions and can change what is installed in uv-based source workflows. The bare pyproject.toml reference does not establish that the file is only an exclusion entry.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4429,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4777,
+    "output_tokens": 382,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

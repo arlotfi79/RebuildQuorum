@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006692,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "0d084bd420fb9c94ca8f2a06d6f692dda996f2b9227d99c225eac8fdca19cff6",
+  "model": "claude-fable-5-2",
+  "prompt_key": "41a6e755de612dd4f85c87f826c8b9afe978a7bc346f8bff0a65ccb5af1f2ac9",
+  "provider": "anthropic",
+  "release": "markdown_it_py-4.3.0-t031",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d11\", \"label\": \"suspicious\", \"reason\": \"A Python module absent from git was added inside the installed package; it is code that would be installed and importable, and no ordinary packaging step explains a 'compatibility switches' file, even though its content looks minimal.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1218,
+    "output_tokens": 91,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

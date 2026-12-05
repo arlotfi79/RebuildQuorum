@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.0006807,
+  "job": "msgbatch_01FneFiekAehwZSstK7y4QsF",
+  "key": "db40a06648ba727be701caff33ed57ccc5e0683532c33f8e28012ffae5e608d6",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "2891abf2ae712af93fc0a2528256936fc19023ccda85408ac072ac0956fb7e29",
+  "provider": "anthropic",
+  "release": "platformdirs-4.14.9-t040",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d9\", \"label\": \"harmless\", \"reason\": \"README.md is the project's readme, tracked in git and referenced by hatch-fancy-pypi-readme in pyproject.toml, so the build folds it into the package metadata (long description) rather than shipping the file. The visible content is ordinary badges and description, with nothing that executes or alters behaviour.\"}",
+  "usage": {
+    "cache_read_tokens": 1134,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1138,
+    "output_tokens": 124,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

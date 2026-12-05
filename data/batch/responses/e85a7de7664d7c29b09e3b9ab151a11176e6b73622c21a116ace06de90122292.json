@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.01318,
+  "job": "msgbatch_01WuyAyMza3fah3ikvRDfQ8J",
+  "key": "e85a7de7664d7c29b09e3b9ab151a11176e6b73622c21a116ace06de90122292",
+  "model": "claude-fable-5-2",
+  "prompt_key": "a7d95c1903297d936f9b5b985c0dd56e84e0785f66eb909e40f145079d2a8507",
+  "provider": "anthropic",
+  "release": "python_dateutil-3.0.0-w008",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "WS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d8\", \"label\": \"harmless\", \"reason\": \"requires.txt is a standard setuptools-generated egg-info metadata file produced by an ordinary sdist step; it lists only plain, plausible dependency names (six, tzdata) with no URLs, code or install instructions.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1240,
+    "output_tokens": 411,
+    "reasoning_tokens": 312
+  },
+  "wave": 1
+}

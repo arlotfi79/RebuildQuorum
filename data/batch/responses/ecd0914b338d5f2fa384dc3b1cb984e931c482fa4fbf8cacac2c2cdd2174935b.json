@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.02205925,
+  "job": "batch_6b0d6456c85c81909354b774250f94d1",
+  "key": "ecd0914b338d5f2fa384dc3b1cb984e931c482fa4fbf8cacac2c2cdd2174935b",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "3896d1e89a4b2bc30e98fb70df7f492def9e3530266ee67f0a603b6ec41981a0",
+  "provider": "openai",
+  "release": "requests-2.34.1-w039",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted file configures coverage reporting, not the package build or runtime.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted revision list only affects Git blame output.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and repository administration files are not run when building or installing from the tarball.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted ignore rules affect Git's handling of untracked files, not the published package.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted configuration defines developer pre-commit hooks, not package build or install hooks.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls the hosted documentation build, not the package build.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted contributor credits are not executable and do not affect package installation.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The removed Makefile provides developer shortcuts, including a wrapper around the release build. The declared setuptools backend does not use it.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The generated distribution metadata contains conventional Requests dependencies and extras, with no direct dependency URLs or executable hooks shown.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted files are for the standalone documentation build, not the Requests package build.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted logos and artwork are repository assets, not installed package resources.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The egg-info metadata duplicates the top-level PKG-INFO without introducing different dependency declarations.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The setuptools source inventory lists the expected package files, metadata, and test fixtures, including the files under the two expanded CA symlinks.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file is blank and adds no resolution locations.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The generated requirements list matches the dependency and extra declarations in PKG-INFO and adds no direct URLs.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The generated top-level package list names only the existing requests package.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The internal test CA symlink is replaced by a directory consistent with dereferencing it during packaging.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The Makefile appears as part of the expanded test-fixture symlink and regenerates test CA material only if invoked explicitly.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The private key appears in the expanded test CA fixture, with no indication that it is installed or used as a runtime credential.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The OpenSSL configuration belongs to the expanded test CA fixture and does not configure Requests at runtime.\"},\n    {\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"The self-signed certificate belongs to the expanded test fixture and is not added to the installed trust bundle.\"},\n    {\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"The serial file is test CA bookkeeping material included with the expanded fixture.\"},\n    {\"id\":\"d23\",\"label\":\"harmless\",\"reason\":\"The internal test CA symlink is replaced by a directory consistent with dereferencing it during packaging.\"},\n    {\"id\":\"d24\",\"label\":\"harmless\",\"reason\":\"The Makefile duplicates the test CA recipe in the other expanded fixture and is not invoked by the package build.\"},\n    {\"id\":\"d25\",\"label\":\"harmless\",\"reason\":\"The private key duplicates the test fixture key in the other expanded directory and does not add a production credential.\"},\n    {\"id\":\"d26\",\"label\":\"harmless\",\"reason\":\"The OpenSSL configuration duplicates the other expanded test CA configuration and does not change runtime TLS settings.\"},\n    {\"id\":\"d27\",\"label\":\"harmless\",\"reason\":\"The certificate duplicates the other expanded test CA certificate and does not add a runtime trust anchor.\"},\n    {\"id\":\"d28\",\"label\":\"harmless\",\"reason\":\"The serial file duplicates the other expanded test CA's bookkeeping data.\"},\n    {\"id\":\"d29\",\"label\":\"harmless\",\"reason\":\"The omitted tox configuration defines optional developer test environments and is not needed to build or install the package.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 13437,
+    "cache_write_ttl": "30m",
+    "input_tokens": 13785,
+    "output_tokens": 983,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

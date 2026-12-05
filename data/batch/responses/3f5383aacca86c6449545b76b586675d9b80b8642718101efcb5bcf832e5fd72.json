@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00645175,
+  "job": "batch_6b0d11bd53688190a0c67e95f95ca477",
+  "key": "3f5383aacca86c6449545b76b586675d9b80b8642718101efcb5bcf832e5fd72",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "f2c721709a7dacb43740f000bbe3ca68ef1cc0b1528c12fadb0fba779e250bac",
+  "provider": "openai",
+  "release": "idna-3.9-r019",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The packaging configuration explicitly excludes the GitHub workflows, which are not used to build or install the package from the tarball.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The packaging configuration explicitly excludes .gitignore, whose rules affect Git rather than the package build or installation.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"PKG-INFO contains standard distribution metadata and the project description. Its dependency entries are limited to development tools under the optional 'all' extra, with no default runtime dependencies or executable hooks added.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"SECURITY.md documents the project's vulnerability reporting policy; omitting it does not affect what is built, installed, or run.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4063,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4411,
+    "output_tokens": 205,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

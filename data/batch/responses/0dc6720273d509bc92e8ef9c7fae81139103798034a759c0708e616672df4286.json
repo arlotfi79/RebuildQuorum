@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.01443425,
+  "job": "batch_6b0d5abf77208190be37769ac2a375fc",
+  "key": "0dc6720273d509bc92e8ef9c7fae81139103798034a759c0708e616672df4286",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "cd4703e161499a0c932c2feaf395911e3da5e13172d570d49d93aef1d625c1c9",
+  "provider": "openai",
+  "release": "colorama-0.4.6-r015",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub funding and CI files are repository configuration, not inputs to building or installing the source distribution.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"Omitting the enterprise support documentation does not affect the build or installed package.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The Makefile is a maintainer command wrapper that invokes the Python build frontend, not a build input used by the declared Hatchling backend.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The added PKG-INFO contains standard generated release metadata and README text, with no runtime dependency declarations, hooks, or executable payload.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted contributor guide documents development workflows but is not itself a build input.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"Omitting the vulnerability-reporting policy does not affect package behavior.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted PowerShell script bootstraps a maintainer virtual environment; it is not part of package installation.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted PowerShell helper invokes the standard Python build frontend but is not required by the package build backend.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted PowerShell script cleans local development artifacts and is not run during package builds or installation.\"},\n    {\"id\":\"d10\",\"label\":\"suspicious\",\"reason\":\"The mode change from 0644 to 0755 makes the shell demo directly executable, even though its contents did not change.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted PowerShell script uploads already-built artifacts and does not affect their contents or installation.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file lists development tools and test dependencies, not dependencies installed for Colorama users.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file contains only a comment and declares no dependencies.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The omitted binary files are documentation screenshots, not runtime assets.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The visible portion identifies a maintainer smoke-test script for already-built releases, not a script invoked when building or installing the sdist.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The visible portion identifies a PowerShell smoke-test helper that checks a previously built release in a disposable environment.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The omitted PowerShell script wraps local unit-test discovery and is not an installation hook.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The omitted tox configuration defines maintainer test environments and does not control the package build or installation.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 8709,
+    "cache_write_ttl": "30m",
+    "input_tokens": 9057,
+    "output_tokens": 640,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.006007,
+  "job": "batch_6b0e55ce69bc8190b5826e4e01bf3cc5",
+  "key": "84cc0542f356ff742504d2faf4438eea9497c5f54a057d5c27ddeabaa694acd3",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "fcdef691a0c812530cc22a4bc15bfc5afda9d3eb4dc762fcec4ced1ce0e7c824",
+  "provider": "openai",
+  "release": "jinja2-3.1.6-w042",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE9",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted setup script runs when a development container is created, not when the package is built or installed.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The removed EditorConfig file sets editor formatting preferences, not package behavior.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"GitHub templates and workflows are used in the repository; omitting them from the tarball does not change the package build or runtime.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The removed ignore rules control which local files Git notices, not what is installed from the tarball.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The removed hooks run during contributor commits, not during package builds or installation.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The removed configuration controls hosted documentation builds, not the package build or installation.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The changelog is omitted, which removes release documentation but does not remove the fixes it describes.\"},\n    {\"id\": \"d8\", \"label\": \"suspicious\", \"reason\": \"The added metadata declares dependencies, an optional extra, and a Python version requirement that can affect installation. Verify those fields against the tagged packaging configuration.\"},\n    {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The omitted SVG is a logo, not package code or a build instruction.\"},\n    {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"The removed scripts and templates are standalone examples, not modules used by Jinja2 at runtime.\"},\n    {\"id\": \"d11\", \"label\": \"suspicious\", \"reason\": \"The omitted executable generates an identifier pattern. The listing alone does not establish whether the package build needs it to regenerate that pattern.\"},\n    {\"id\": \"d12\", \"label\": \"suspicious\", \"reason\": \"The tarball omits the AST visitor module used by the compiler and meta introspection, which can cause imports to fail.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 3497,
+    "output_tokens": 502,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

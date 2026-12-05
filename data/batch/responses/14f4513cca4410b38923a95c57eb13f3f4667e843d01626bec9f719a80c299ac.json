@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.00530025,
+  "job": "batches/gvlqrby6wqyotaj18u565pzlt0gdhuhlegfo",
+  "key": "14f4513cca4410b38923a95c57eb13f3f4667e843d01626bec9f719a80c299ac",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "9bd7ef6a1d5dfdaed875bc4ea2bc488bb9e49cb2507aabe495e324882e69f00f",
+  "provider": "gemini",
+  "release": "six-1.13.0-r011",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Git ignore file is normally excluded from published source tarballs.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Travis CI configuration is normally excluded from published source tarballs.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Contributors list is a non-functional text file omitted from the tarball.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is standard package metadata generated during Python sdist packaging.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"six.egg-info/PKG-INFO is standard metadata generated during Python sdist packaging.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"SOURCES.txt is a standard file list generated in egg-info during packaging.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"dependency_links.txt is an empty standard egg-info file generated during packaging.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"top_level.txt is a standard egg-info file listing the top-level module name.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"tox.ini is a test runner configuration file normally excluded from published tarballs.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 3872,
+    "output_tokens": 639,
+    "reasoning_tokens": 329
+  },
+  "wave": 1
+}

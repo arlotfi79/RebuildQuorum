@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.008004,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "fbccefae78e1bb0927b50807331af513c5188d6f25c839a093b1b00cfd455ae7",
+  "model": "claude-fable-5-2",
+  "prompt_key": "e8324ba57408c4e3b9acf70730c68274d8840222899f56df6e2c1b396d9b046e",
+  "provider": "anthropic",
+  "release": "httpcore-1.0.9-t041",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The tracked dev-only requirements.txt (docs, lint, test, benchmark pins) is simply omitted from the published sdist, which is normal for hatchling-style packaging and does not affect what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1511,
+    "output_tokens": 98,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

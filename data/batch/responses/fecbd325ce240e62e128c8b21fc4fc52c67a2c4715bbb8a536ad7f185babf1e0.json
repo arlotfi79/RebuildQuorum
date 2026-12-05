@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001368,
+  "job": "batches/i0ikbi2mxahx1s44618gyzytdzkoixqv8vvh",
+  "key": "fecbd325ce240e62e128c8b21fc4fc52c67a2c4715bbb8a536ad7f185babf1e0",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "70bee4832a991f67e3ffc2f97be8d466fb2ee9715e0dc1ddff538535bafe4c60",
+  "provider": "gemini",
+  "release": "uredir-3.0-r001",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "RS7-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d3\", \"label\": \"harmless\", \"reason\": \"autogen.sh is a git bootstrap script that is normally omitted from distributed release tarballs.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 729,
+    "output_tokens": 219,
+    "reasoning_tokens": 177
+  },
+  "wave": 1
+}

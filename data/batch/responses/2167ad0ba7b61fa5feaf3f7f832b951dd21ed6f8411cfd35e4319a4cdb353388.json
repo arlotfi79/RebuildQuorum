@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.01192425,
+  "job": "batch_6b0e4a1ff4648190ab287ef0099042f5",
+  "key": "2167ad0ba7b61fa5feaf3f7f832b951dd21ed6f8411cfd35e4319a4cdb353388",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "5e212cda8b3dbcf06aaf08ed96492e6af3b56ff2e428eb599e91b8519822b63e",
+  "provider": "openai",
+  "release": "httpcore-1.0.8-t005",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted GitHub templates and workflows support repository maintenance, CI, and publishing; they are not used to build or install from the tarball.\"},\n    {\"id\": \"d2\", \"label\": \"suspicious\", \"reason\": \"The generated metadata includes dependency constraints and optional extras that can affect what installers resolve. The diff does not establish that these fields match the release commit's packaging configuration.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The omitted Markdown files are user documentation and do not affect package builds, installation, or runtime behavior.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The removed MkDocs configuration controls the documentation site, not the Python package build or installation.\"},\n    {\"id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"The removed file contains an editable install directive and pinned tooling dependencies, so its omission changes what can be installed through the repository's requirements-based setup.\"},\n    {\"id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"The omitted directory contains executable build and install helpers and an unasync script. The directory listing does not establish that the package build is independent of these scripts.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 8073,
+    "cache_write_ttl": "30m",
+    "input_tokens": 8421,
+    "output_tokens": 297,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

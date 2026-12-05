@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.014229,
+  "job": "batch_6b0e5ea7ac048190aaab131a0ce5b451",
+  "key": "1fa4cb9a786bbd085de1fcd92168fba47b3cb35a788f3a39e0f603bde6890930",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "7b877e93ff8c74dcba1faeb5433967225f84382ab5bd30ac90be485ab03f1f11",
+  "provider": "openai",
+  "release": "jmespath-1.0.1-t067",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls development coverage reporting, not the package build or runtime.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub Actions workflow is repository CI configuration and does not run from the source distribution.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"Git ignore rules affect repository bookkeeping, not installation or runtime.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted .gitmodules file is empty and declares no submodules.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted changelog is release documentation, not a build or runtime input.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The added PKG-INFO records the release description and package metadata; it shows no new dependency, entry point, or build instruction.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted executable is a compliance-test runner, not the CLI declared for installation in setup.py.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted Makefile and Sphinx configuration build the documentation, not the Python package.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted Hypothesis test is development-only and is not part of the installed library.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The egg-info PKG-INFO duplicates the release metadata and does not introduce executable code or installation hooks.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists the expected package modules, declared CLI, metadata, and selected tests, with no unexpected build or runtime file.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file contains only a blank line and adds no dependency source.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The generated top-level inventory names only the existing jmespath package.\"},\n    {\"id\":\"d14\",\"label\":\"suspicious\",\"reason\":\"The parser's projection-stop threshold changes from 10 to 11. This changes a runtime parsing rule and is not explained by packaging.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The omitted benchmark runner and fixtures are performance-testing tools, not package build or runtime inputs.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file pins documentation tooling, not dependencies for installing jmespath.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file lists development and test tools; its removal does not change the package's declared dependencies.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The omitted executables are maintainer tools. The setup.py reference declares only bin/jp.py for installation, not anything in scripts/.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The omitted JSON fixtures reduce the compliance coverage available from the source distribution but do not affect installed query evaluation.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The omitted legacy literal fixture is test data, not input to the installed parser.\"},\n    {\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"The omitted module tests custom functions without providing any installed functionality.\"},\n    {\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"The omitted file is a unit-test module; it does not implement the functions it tests.\"},\n    {\"id\":\"d23\",\"label\":\"harmless\",\"reason\":\"The omitted file tests the lexer but does not change the lexer shipped in the package.\"},\n    {\"id\":\"d24\",\"label\":\"harmless\",\"reason\":\"The omitted module tests search behavior and options; it is not part of the installed search implementation.\"},\n    {\"id\":\"d25\",\"label\":\"harmless\",\"reason\":\"The omitted tox configuration defines development test environments and does not control package installation.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 9969,
+    "output_tokens": 852,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

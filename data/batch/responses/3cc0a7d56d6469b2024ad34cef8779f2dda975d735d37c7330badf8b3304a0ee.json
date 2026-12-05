@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.012416,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "3cc0a7d56d6469b2024ad34cef8779f2dda975d735d37c7330badf8b3304a0ee",
+  "model": "claude-fable-5-2",
+  "prompt_key": "63d877cc6ec8facef898b0eb225d10754ac8e7a445a14bec8a8323f3a348ced2",
+  "provider": "anthropic",
+  "release": "colorama-0.4.5-r029",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The Makefile is a git-tracked developer cheatsheet that the sdist simply leaves out; colorama builds and installs through setup.py, so its absence adds no content and does not change what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1624,
+    "output_tokens": 296,
+    "reasoning_tokens": 202
+  },
+  "wave": 1
+}

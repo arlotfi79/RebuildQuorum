@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0056055,
+  "job": "batch_6b0e4a1ff4648190ab287ef0099042f5",
+  "key": "87b4f46bc11b603e9704b13bcd89db3eeb18e9418d24561269d177dc736ff694",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "ee20e64a162cc05c2b33d992eb99467927264b87d7ed6d2998be40a7aedd436d",
+  "provider": "openai",
+  "release": "iniconfig-2.3.0-t039",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The added PKG-INFO contains standard release metadata and the project description, with no dependency declarations or build hooks.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"This egg-info file duplicates the top-level PKG-INFO without adding any dependency declarations or build hooks.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The generated source inventory lists the expected project files and packaging artifacts without introducing unexpected inputs or build instructions.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The file contains only a newline and supplies no dependency links.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The generated metadata identifies the existing iniconfig package and does not create an entry point.\"},\n    {\"id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"The published parser source adds an unexplained external URL not present in the tracked source. The comment does not change parsing behavior, but the release-only URL warrants verification.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The generated setuptools-scm module only exposes version and commit stamps, with no operational logic or side effects beyond defining those values.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 2974,
+    "cache_write_ttl": "30m",
+    "input_tokens": 3322,
+    "output_tokens": 308,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.005238,
+  "job": "batches/gvlqrby6wqyotaj18u565pzlt0gdhuhlegfo",
+  "key": "524fd24df444c76bd6212746c10386df048cc928cecc6e10123f3741dc7e8d9e",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "472f0af77a496dce57081174a703091a3c8f40a38678a617a858def241d98492",
+  "provider": "gemini",
+  "release": "six-1.14.0-r030",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Git ignore file is normally omitted from the published release tarball.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Travis CI configuration file is normally omitted from the published release tarball.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Contributors list file is omitted from the published release tarball.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Standard PKG-INFO metadata file generated during Python source distribution packaging.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Standard egg-info PKG-INFO metadata file generated during Python packaging.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"Standard egg-info SOURCES.txt manifest generated during Python packaging.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"Standard empty egg-info dependency_links.txt file generated during Python packaging.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"Standard egg-info top_level.txt file listing the six module, generated during Python packaging.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"Tox test configuration file is normally omitted from the published release tarball.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 3799,
+    "output_tokens": 637,
+    "reasoning_tokens": 342
+  },
+  "wave": 1
+}

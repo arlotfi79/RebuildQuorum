@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006628,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "e44d3c1169968ef90a618b9627215ed45137d1d14240091b2d4d7cf3b69781fc",
+  "model": "claude-fable-5-2",
+  "prompt_key": "3ab51a4033a37f5d3074ba090f6c4646e8529e851c3852edec94d48c1b50cb55",
+  "provider": "anthropic",
+  "release": "jmespath-1.1.0-t019",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The only change is that a tracked directory containing a single Hypothesis test file was left out of the published tarball; omitting an optional test file is an ordinary packaging exclusion and cannot alter what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1177,
+    "output_tokens": 96,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

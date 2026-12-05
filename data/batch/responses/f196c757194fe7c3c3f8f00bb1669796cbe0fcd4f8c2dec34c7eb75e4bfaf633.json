@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001279,
+  "job": "msgbatch_01URkoT5UbS4XeLbiAcQUGzP",
+  "key": "f196c757194fe7c3c3f8f00bb1669796cbe0fcd4f8c2dec34c7eb75e4bfaf633",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "42bac3f5dccf1e367ee2a52ec19fc5788ca9e1d94e60fd7ddcc0c24bdc4b7404",
+  "provider": "anthropic",
+  "release": "aiosignal-1.3.2-t028",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d10\", \"label\": \"harmless\", \"reason\": \"CHANGES/ holds only a towncrier news-fragment template and a .gitignore (838 bytes); the pyproject.toml mentions are towncrier config used for changelog generation, so leaving the directory out of the tarball has no runtime or install effect.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 729,
+    "output_tokens": 110,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

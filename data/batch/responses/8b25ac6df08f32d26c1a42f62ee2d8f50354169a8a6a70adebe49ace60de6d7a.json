@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00192375,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "8b25ac6df08f32d26c1a42f62ee2d8f50354169a8a6a70adebe49ace60de6d7a",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "1789cb827bce4e17661a394f7e77a1a9d76d31718635b194997abf563cae9bf6",
+  "provider": "gemini",
+  "release": "jmespath-1.1.0-t019",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d14\", \"label\": \"harmless\", \"reason\": \"The omitted requirements.txt only lists development and test dependencies, which are routinely excluded from published Python source tarballs.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 810,
+    "output_tokens": 351,
+    "reasoning_tokens": 307
+  },
+  "wave": 1
+}

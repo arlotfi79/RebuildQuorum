@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007884,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "131f09b2392772c5a224898854a33365c03bb448161548c009ccac15f899f42d",
+  "model": "claude-fable-5-2",
+  "prompt_key": "5f3f446ceca7f0b52eb1596ef264933b4c121f76bd2feea26c96c95639fec238",
+  "provider": "anthropic",
+  "release": "colorama-0.4.4-r002",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d20\", \"label\": \"harmless\", \"reason\": \"A tracked maintainer-only release-testing script was left out of the published sdist; it is not referenced by setup.py or the package, so its absence cannot change what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1551,
+    "output_tokens": 84,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

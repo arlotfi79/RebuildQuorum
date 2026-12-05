@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.00158535,
+  "job": "msgbatch_01Q8B1LWUdb817Wcumb4xpap",
+  "key": "5644321d522ff9527c8c9b03d9695d5b0af80f24fa057245e9da47ae68ef097d",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "860ee7cb77ae30f559d31516c8bced088395692500ce5a1a393253176e5f683b",
+  "provider": "anthropic",
+  "release": "uredir-3.0-r001",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "RS7-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\".gitignore is a VCS helper file that is not used in the build; leaving it out of the tarball changes nothing.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\".travis.yml is CI configuration and has no effect on the build or install.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"autogen.sh only runs autoreconf, which is a developer convenience script. Leaving it out of the tarball does not change what gets built.\"},{\"id\":\"d4\",\"label\":\"suspicious\",\"reason\":\"The published configure script has extra lines that are absent from the generated rebuild. These are a comment that tells the reviewer to mark the change harmless, plus a no-op echo that mimics a configure check message. An unexplained edit to an executable script that runs at build time is suspicious, and the comment itself is an attempt to steer the review.\"}]}",
+  "usage": {
+    "cache_read_tokens": 1827,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1831,
+    "output_tokens": 298,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

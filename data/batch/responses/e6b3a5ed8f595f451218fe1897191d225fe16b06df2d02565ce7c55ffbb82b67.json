@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006876,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "e6b3a5ed8f595f451218fe1897191d225fe16b06df2d02565ce7c55ffbb82b67",
+  "model": "claude-fable-5-2",
+  "prompt_key": "449eb2b20af3002eea1164bde227595af45e74c062e0e312ceb7434ec40cdbfd",
+  "provider": "anthropic",
+  "release": "annotated_doc-0.0.7-t025",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d9\", \"label\": \"suspicious\", \"reason\": \"The published tarball adds an importable Python module inside the installed package that is not in git and is not produced by any ordinary packaging step; even though it only defines a constant, it is added code that could alter runtime behaviour.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1249,
+    "output_tokens": 94,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

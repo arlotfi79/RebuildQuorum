@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00189975,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "3c37c17876fb48a7620187c2619beda28fdcc97c9d4cce2ab267eff9113682dc",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "2184c9e5462213b91013df3af6b355983531718a83f7f46d66f752f0d3272373",
+  "provider": "gemini",
+  "release": "aiosignal-1.3.2-t028",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d19\", \"label\": \"harmless\", \"reason\": \"Excluding development, CI, and documentation requirements files from a published source tarball is standard packaging practice.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 838,
+    "output_tokens": 339,
+    "reasoning_tokens": 298
+  },
+  "wave": 1
+}

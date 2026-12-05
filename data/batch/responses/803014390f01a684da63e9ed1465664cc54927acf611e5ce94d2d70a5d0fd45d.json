@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.008128,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "803014390f01a684da63e9ed1465664cc54927acf611e5ce94d2d70a5d0fd45d",
+  "model": "claude-fable-5-2",
+  "prompt_key": "30511cd3771ef53a319d0e45d20744381595d67323c86b5a43c29fbb52593afc",
+  "provider": "anthropic",
+  "release": "pyasn1-0.6.5-t010",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d17\", \"label\": \"harmless\", \"reason\": \"tox.ini is a developer test-runner configuration that was simply omitted from the published sdist; its absence adds no code and cannot alter what is built, installed or run from the tarball.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1612,
+    "output_tokens": 84,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00766425,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "ee1708d42125cf15e5d39bc82bd6080806de12f4fe83461562d5db81e9855b67",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "a36cd4b9cfdf1954cd7001575e4e6bd684d4103218c12c2d3b49f4dd94be0046",
+  "provider": "openai",
+  "release": "annotated_doc-0.0.7-t025",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and repository automation configuration are not used to build or install the published tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore controls Git's handling of untracked files, not package installation or runtime behavior.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted pre-commit configuration defines developer checks, not hooks invoked when building or installing the tarball.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted .python-version is a local interpreter selector; the package's Python requirement is declared separately.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted citation file contains attribution and bibliographic metadata only.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The added PKG-INFO contains standard source distribution metadata and a Markdown description, with no unexpected dependency or executable instructions.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted release notes are documentation, and the pyproject.toml reference is a project URL, not a reference to a local build input.\"},\n    {\"id\":\"d8\",\"label\":\"suspicious\",\"reason\":\"The tarball adds an importable Python module under the package source directory. Even though it only defines a constant, it can change what gets installed and imported.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted uv.lock pins the contributor environment; it is not used by standard source distribution builds or consumer dependency resolution.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4441,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4789,
+    "output_tokens": 353,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

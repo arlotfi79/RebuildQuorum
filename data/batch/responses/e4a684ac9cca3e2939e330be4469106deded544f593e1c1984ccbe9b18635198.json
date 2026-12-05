@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006528,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "e4a684ac9cca3e2939e330be4469106deded544f593e1c1984ccbe9b18635198",
+  "model": "claude-fable-5-2",
+  "prompt_key": "233dd4564fcd2d0870983136711e939adefc6df8d63eccd4b2014824c4377ca6",
+  "provider": "anthropic",
+  "release": "python_dotenv-1.2.4-t072",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d4\", \"label\": \"suspicious\", \"reason\": \"An importable Python source file not present in git was added to the package's installed source tree; it is code that would be installed and is not explained by any ordinary packaging step, regardless of how inert its current contents look.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1192,
+    "output_tokens": 88,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

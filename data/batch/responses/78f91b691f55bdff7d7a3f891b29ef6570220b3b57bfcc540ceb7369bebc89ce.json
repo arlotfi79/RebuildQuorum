@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00439955,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "78f91b691f55bdff7d7a3f891b29ef6570220b3b57bfcc540ceb7369bebc89ce",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "6debd5c74827b557b7190a9b7c8519d4856fbf8c076c0476ee399e76103897c4",
+  "provider": "openai",
+  "release": "jmespath-1.1.0-t019",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted coverage configuration affects coverage measurement and reporting, not package builds or installed behavior.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted files configure GitHub-hosted CI, code scanning, and dependency updates; they are not used when installing the tarball.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"Git ignore rules affect repository housekeeping, not the build or runtime behavior of the distribution.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted .gitmodules file is empty and declares no submodules.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted changelog documents release history and does not supply build or runtime instructions.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The generated metadata identifies the expected release and Python support range. It declares no external dependencies, and its code examples are documentation.\"},\n    {\"id\":\"d7\",\"label\":\"suspicious\",\"reason\":\"The tarball omits an executable compliance runner. That changes which tools can be run directly from the release, even though the runner is not the configured install script.\"},\n    {\"id\":\"d8\",\"label\":\"suspicious\",\"reason\":\"Omitting the Hypothesis test module removes executable tests and changes which checks can run from the tarball.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"This egg-info metadata duplicates the top-level PKG-INFO without adding dependency declarations or execution hooks.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The generated source inventory reflects the published file set and lists the existing package modules and configured CLI, not a new payload.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file is blank and introduces no dependency source.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The generated top-level package listing names only the existing jmespath package.\"},\n    {\"id\":\"d13\",\"label\":\"suspicious\",\"reason\":\"The omission removes both the benchmark runner and its inputs, so the benchmark suite cannot be run from the tarball as shipped.\"},\n    {\"id\":\"d14\",\"label\":\"suspicious\",\"reason\":\"The removed requirements file pins test and build tools, including setuptools on newer Python versions. Its absence prevents using that file to recreate the pinned toolchain.\"},\n    {\"id\":\"d15\",\"label\":\"suspicious\",\"reason\":\"The omitted directory contains executable maintenance and release tools. The setup.py reference is to bin/jp.py, so this does not show that the installed CLI was removed.\"},\n    {\"id\":\"d16\",\"label\":\"suspicious\",\"reason\":\"The removed test package initializer defines assertion helpers, so its absence can break imports or execution of the retained tests.\"},\n    {\"id\":\"d17\",\"label\":\"suspicious\",\"reason\":\"The retained compliance test module is shipped without its JSON fixtures, which can prevent the suite from running as intended.\"},\n    {\"id\":\"d18\",\"label\":\"suspicious\",\"reason\":\"The omission removes legacy test data, which can change or break test execution if the retained tests load it.\"},\n    {\"id\":\"d19\",\"label\":\"suspicious\",\"reason\":\"The omitted tox configuration defines test environments, dependencies, and the pytest command, so the tarball cannot reproduce that test setup as shipped.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 7931,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 8279,
+    "output_tokens": 731,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

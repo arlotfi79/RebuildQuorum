@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.013004,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "dee3cd3402be66b58af0ce3757b06add83a1d17a618f03c547f5ee2bf96a5b54",
+  "model": "claude-fable-5-2",
+  "prompt_key": "45d8ea3d532cb722fc22732b414bb01ba11a796388949ab7995c2f469c881080",
+  "provider": "anthropic",
+  "release": "platformdirs-4.14.8-t042",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d11\", \"label\": \"harmless\", \"reason\": \"pylock.toml is a tracked developer lock file that was simply left out of the published tarball; installers and build backends do not read it from an sdist, and its omission adds no code or instructions, so it cannot change what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1571,
+    "output_tokens": 336,
+    "reasoning_tokens": 236
+  },
+  "wave": 1
+}

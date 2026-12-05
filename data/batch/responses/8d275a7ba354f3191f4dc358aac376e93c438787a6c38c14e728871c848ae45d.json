@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001028,
+  "job": "batch_6b0d14bdabc081909e2c7d75d0add74f",
+  "key": "8d275a7ba354f3191f4dc358aac376e93c438787a6c38c14e728871c848ae45d",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "e037b3c36516c414d23f55db7dc3bd62729d05bb7885642ed378bdf738931bd4",
+  "provider": "openai",
+  "release": "idna-3.9-r017",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d5\",\"label\":\"suspicious\",\"reason\":\"The published tarball adds an executable shell script absent from the git rebuild. It only prints a message if invoked, and the diff does not show that it is registered as a post-install hook.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 733,
+    "output_tokens": 59,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

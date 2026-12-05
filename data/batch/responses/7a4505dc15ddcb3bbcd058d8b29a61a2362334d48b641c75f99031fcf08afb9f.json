@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00599925,
+  "job": "batch_6b0cc8a8adb88190a7ef483fc6147453",
+  "key": "7a4505dc15ddcb3bbcd058d8b29a61a2362334d48b641c75f99031fcf08afb9f",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "0aa1be5e9511bd033a54bc16aa878ac862dbc7144a6f9f812e5d9f632ddf810a",
+  "provider": "openai",
+  "release": "six-1.15.0-r010",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Omitting Git ignore rules does not change how the source distribution builds or installs.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The entire Travis CI configuration is omitted. This removes repository automation from the archive without changing the package's build or install instructions.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The omitted contributor acknowledgments are informational and do not affect the package.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The generated metadata identifies six 1.15.0 and declares Python compatibility consistent with the package description. It adds no dependencies or executable hooks.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The egg-info copy contains the same release metadata as the top-level PKG-INFO, with no additional dependencies or hooks.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The generated source manifest lists the expected package, test, documentation, and metadata files, with no unexpected paths.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The dependency-links file contains only a blank line, so it adds no dependency sources.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The generated top-level module list names only the existing six module.\"},\n    {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The omitted tox configuration only controls developer tests and linting, not the package build or installation.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 3021,
+    "cache_write_ttl": "30m",
+    "input_tokens": 3369,
+    "output_tokens": 375,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

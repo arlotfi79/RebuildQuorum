@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.01188425,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "9a6adc7bf12bcc29b9bfb384081325599017e5cda0fdd9d0a9ec5fdb28d81119",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "5e212cda8b3dbcf06aaf08ed96492e6af3b56ff2e428eb599e91b8519822b63e",
+  "provider": "openai",
+  "release": "httpcore-1.0.8-t005",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted GitHub templates and workflows support repository maintenance and CI; their absence from the tarball does not affect package builds or installs.\"},\n    {\"id\": \"d2\", \"label\": \"suspicious\", \"reason\": \"PKG-INFO declares Python compatibility, runtime dependencies, and optional extras that can affect dependency resolution. Verify those fields against the release commit's packaging configuration.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The omitted files are documentation pages, not package source or installation inputs.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"This configuration controls the documentation site, not how the Python package is built or installed.\"},\n    {\"id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"The omitted requirements file supplies an editable install command and pins tooling dependencies. Its removal changes what can be installed through that workflow from the tarball.\"},\n    {\"id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"The omitted directory contains executable build and install helpers and a Python script. Verify that the published package can be built without them and that no required generation step was skipped.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 8073,
+    "cache_write_ttl": "30m",
+    "input_tokens": 8421,
+    "output_tokens": 289,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

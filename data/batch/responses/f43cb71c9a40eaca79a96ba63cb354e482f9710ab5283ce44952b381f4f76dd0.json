@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00167395,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "f43cb71c9a40eaca79a96ba63cb354e482f9710ab5283ce44952b381f4f76dd0",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "1a42d50b9a18f0a66facdbece361cc7114d7f9203d94044c105f14165792103a",
+  "provider": "openai",
+  "release": "markdown_it_py-4.2.0-t008",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"This appears to be standard generated source-distribution metadata and README text, with no visible custom build or install logic.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The omitted files are benchmark scripts and fixtures, not inputs to the package build or runtime.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The omitted Makefile and Sphinx configuration support documentation builds, not the package build or runtime.\"},\n    {\"id\": \"d4\", \"label\": \"suspicious\", \"reason\": \"The published source starts the parenthesis nesting counter at 1 instead of 0, which can change how the parser recognizes link destinations.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The visible files and configuration references indicate that the omitted directory is the test suite, not an input to the installed package.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 3819,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4167,
+    "output_tokens": 227,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

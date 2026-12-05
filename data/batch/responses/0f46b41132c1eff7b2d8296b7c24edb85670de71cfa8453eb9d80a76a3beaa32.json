@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.01639925,
+  "job": "batch_6b0e4a1ff4648190ab287ef0099042f5",
+  "key": "0f46b41132c1eff7b2d8296b7c24edb85670de71cfa8453eb9d80a76a3beaa32",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "f8f3a62ef32bbeff3a5497b76f59161bb152519b55addbc826362f855a087418",
+  "provider": "openai",
+  "release": "tzdata-2026.6-t007",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted .gitignore contains only repository ignore rules and does not control package builds or installation.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"PKG-INFO records the release identity, Python compatibility, licensing, and description without adding dependencies, entry points, or build hooks.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The visible code identifies a maintainer tool for preparing version bumps; omitting it does not undo the version already set in the release.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The omitted requirements file lists only Sphinx and its theme, affecting documentation builds rather than package builds or installation.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The omitted files are Markdown release-note fragments, not runtime data or package build inputs.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"SOURCES.txt inventories project files and bundled time-zone data; it shows no unexpected paths or install directives.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The visible code identifies a maintainer tool for fetching and preparing upstream IANA updates; the tarball already contains the prepared time-zone data.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 11577,
+    "cache_write_ttl": "30m",
+    "input_tokens": 11925,
+    "output_tokens": 316,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

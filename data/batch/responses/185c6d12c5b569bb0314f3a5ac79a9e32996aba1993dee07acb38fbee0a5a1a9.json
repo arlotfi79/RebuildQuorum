@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.021943,
+  "job": "batch_6b0d5abf77208190be37769ac2a375fc",
+  "key": "185c6d12c5b569bb0314f3a5ac79a9e32996aba1993dee07acb38fbee0a5a1a9",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "3f62d5ec3a2b678009f69b149ad827f466309f02eedcce20f06230d237832471",
+  "provider": "openai",
+  "release": "colorama-0.4.4-r008",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub funding configuration does not affect package builds or installation.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted Git ignore rules affect repository housekeeping, not package behavior.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted Travis configuration is for repository CI, not the source distribution's build or install process.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted file is enterprise support documentation; the visible excerpt contains no build or runtime configuration.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted Makefile provides optional maintainer shortcuts. Its build target delegates to setup.py, and no published build file names the Makefile.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The generated source-distribution metadata contains the package description, classifiers, and Python compatibility declaration, with no added dependency or execution hook.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted security policy provides vulnerability reporting instructions, not executable configuration.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted PowerShell script bootstraps a maintainer's development environment and is not part of package installation.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted PowerShell helper invokes setup.py to produce release artifacts; it is not itself a package build hook.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted PowerShell helper cleans local development artifacts and is not used during installation.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The egg-info metadata duplicates the top-level PKG-INFO and introduces no separate dependency or execution hook.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists the package modules, documentation, demos, and standard packaging files without introducing an unexpected payload.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file is blank and supplies no dependency URLs.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The generated top-level module list names only the expected colorama package.\"},\n    {\"id\":\"d15\",\"label\":\"suspicious\",\"reason\":\"Changing clear_screen()'s default from 2 to 3 changes the emitted ANSI sequence for callers that omit the argument. Mode 3 can erase scrollback on terminals that support it, rather than performing mode 2's screen erase.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The omitted directory contains the repository's test suite, not library modules used at runtime. Its absence limits testing from the tarball but does not change normal package behavior.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The omitted PowerShell script uploads already-built artifacts and is not used to build or install the package.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file configures a developer environment, not the published package's runtime dependencies.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file contains only a comment and declares no dependencies.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The binary files are omitted documentation screenshots, not modified executable or runtime assets.\"},\n    {\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"The visible excerpt identifies the omitted shell script as an optional release smoke test for an already-built artifact, not an installation hook.\"},\n    {\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"The omitted PowerShell script is a maintainer smoke test that installs an already-built artifact in a disposable environment.\"},\n    {\"id\":\"d23\",\"label\":\"harmless\",\"reason\":\"The omitted PowerShell script is a shortcut for running the repository's unit tests.\"},\n    {\"id\":\"d24\",\"label\":\"harmless\",\"reason\":\"The omitted tox configuration defines test environments, not package build or installation settings.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 13824,
+    "cache_write_ttl": "30m",
+    "input_tokens": 14172,
+    "output_tokens": 863,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

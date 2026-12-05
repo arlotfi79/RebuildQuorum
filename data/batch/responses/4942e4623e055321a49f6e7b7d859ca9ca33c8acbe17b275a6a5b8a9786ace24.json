@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.0045401999999999994,
+  "job": "msgbatch_01Q8B1LWUdb817Wcumb4xpap",
+  "key": "4942e4623e055321a49f6e7b7d859ca9ca33c8acbe17b275a6a5b8a9786ace24",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "55937b3c2ecf62ea42c4884865bc69b379692b49329468efb834f279b914bda3",
+  "provider": "anthropic",
+  "release": "colorama-0.4.6-r033",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"CI/funding config under .github left out of the tarball; not part of the build or runtime.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"Documentation file omitted from the sdist.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"Developer Makefile cheatsheet omitted; the hatchling sdist does not use it.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is standard generated sdist metadata, and its content matches the project's README and metadata.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"Developer documentation omitted.\"},{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"Security policy doc omitted.\"},{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"Developer bootstrap script omitted from the tarball.\"},{\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"Developer build script omitted from the tarball.\"},{\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"Developer clean script omitted from the tarball.\"},{\"id\":\"d10\",\"label\":\"suspicious\",\"reason\":\"A demo shell script becomes executable (0644 -> 0755) in the published tarball, with no source change to explain it.\"},{\"id\":\"d11\",\"label\":\"suspicious\",\"reason\":\"A new executable shell script, demos/post-install.sh, is in the tarball but not in git. It looks like an install hook and could run code at install time.\"},{\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"Release upload script omitted from the tarball.\"},{\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"Dev requirements file omitted from the tarball.\"},{\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"Requirements file containing only '# none' omitted.\"},{\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"Screenshots omitted from the tarball; they are only documentation images.\"},{\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"Release testing script omitted from the tarball.\"},{\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"Release testing script omitted from the tarball.\"},{\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"Test runner script omitted from the tarball.\"},{\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"tox config omitted from the tarball.\"}]}",
+  "usage": {
+    "cache_read_tokens": 13924,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 13928,
+    "output_tokens": 768,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

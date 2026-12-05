@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00363675,
+  "job": "batch_6b0d12f460fc8190acbb696e3f92a87f",
+  "key": "5a7c8f80d2b6213d27b0b6afb5a81f61885861c997f2aace901cce2b7d9957f9",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "14fa0c6e11f0bdd866d102883c829e4ec74bb74de1c268c0fa99646d08f74685",
+  "provider": "openai",
+  "release": "uredir-3.3-r031",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Removing .gitignore changes which files Git reports as untracked, not what the release builds, installs, or runs.\"},\n    {\"id\": \"d2\", \"label\": \"suspicious\", \"reason\": \"The removed Travis configuration contains commands that control dependency installation and CI builds. Its removal means those steps no longer run through that configuration.\"},\n    {\"id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"The removed executable invokes autoreconf. Its omission removes the supplied bootstrap entry point for regenerating the build system.\"},\n    {\"id\": \"d4\", \"label\": \"suspicious\", \"reason\": \"The omitted Debian packaging directory includes debian/rules and other packaging inputs, so the tarball no longer provides the same Debian build and packaging workflow.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The removed Markdown file describes the redirector's design; the visible material is documentation, not build or runtime input.\"},\n    {\"id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"The published C source changes the default timeout from 3 to 30, altering runtime behavior when the default is used.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 1479,
+    "cache_write_ttl": "30m",
+    "input_tokens": 1827,
+    "output_tokens": 288,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

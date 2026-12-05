@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.010395,
+  "job": "batches/16e9l0jeqywepm2cwda5wprujpt99amdq24r",
+  "key": "109bf03781440e9fc5db9b6bad7d194e42b3767edda7fac99a40d87585c1566b",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "406a32b128d78d6f09c42401615943b473d33a5698210c6721931a6b8366120e",
+  "provider": "gemini",
+  "release": "pyyaml-6.0.3-w031",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "WS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d6\", \"label\": \"harmless\", \"reason\": \"SOURCES.txt is a standard setuptools-generated metadata file listing the files in the source distribution.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 12905,
+    "output_tokens": 191,
+    "reasoning_tokens": 148
+  },
+  "wave": 1
+}

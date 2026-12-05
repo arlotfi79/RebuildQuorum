@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0306605,
+  "job": "batch_6b0d62a73ecc8190b2f036d77f8a0906",
+  "key": "ace7764357384139e26ebef79d44f2689f2cd6de5d513a1face5168613cfcecd",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "761aa7ca15c4356f373e6e1ea78c10537b6d1a878b74d2711c0ebf75e0ecd28e",
+  "provider": "openai",
+  "release": "python_dateutil-3.0.0-w008",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"suspicious\",\"reason\":\"The size increase is consistent with adding one carriage return per line, but the diff is truncated before any published lines are shown, so a line-ending-only change cannot be verified.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The generated package metadata declares the release version and the six and tzdata dependencies described in the tracked release notes, with no unexpected dependency or source URL visible.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The batch file changes from LF to CRLF line endings; its commands and control flow are unchanged.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The generated Python module contains only version constants for 3.0.0, with no imports or executable logic beyond those assignments.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The egg-info metadata duplicates the root PKG-INFO, with the same release version and expected dependencies.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists project files and the expected packaging artifacts, with no unexpected paths or build directives.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The dependency-links file contains only a blank line, so it adds no alternate download location.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The generated requirements list matches the dependencies documented in the tracked release notes: six>=1.6 and tzdata.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The generated file records the expected top-level import name, dateutil, without adding a module or entry point.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The blank zip-safe file is a standard setuptools marker for legacy egg packaging and contains no code or custom instructions.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 22630,
+    "cache_write_ttl": "30m",
+    "input_tokens": 22978,
+    "output_tokens": 405,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.00628,
+  "job": "msgbatch_014f4oZWFjzzd6AmWxteZNKs",
+  "key": "53a1720cc7b4b6a19a7990a6205c0b8f8acb3a2f4733c50e288290f0fb0450b1",
+  "model": "claude-fable-5-2",
+  "prompt_key": "ab030c232484b42f70578aa19be0a15d0d92bebe7e6dfc53c886cfc8fd453379",
+  "provider": "anthropic",
+  "release": "python_dateutil-3.0.0-w008",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "WE2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The added egg-info/zip-safe file is a standard setuptools-generated marker containing only a single newline; it holds no code or build instructions and cannot change what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1145,
+    "output_tokens": 85,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

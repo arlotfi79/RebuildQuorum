@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.0014085,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "04e525d693e7228273b8e8c29e09faf262b499ae6cc711ee790b2bd4278d3b2e",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "8ca90572154ab0c58674e2e0337aa92b80833a5242c81df98fea125d71b30073",
+  "provider": "gemini",
+  "release": "wrapt-2.5.1-t015",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The .vscode/settings.json editor configuration directory was simply excluded from the published release tarball, which is normal and does not affect the package.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 703,
+    "output_tokens": 235,
+    "reasoning_tokens": 185
+  },
+  "wave": 1
+}

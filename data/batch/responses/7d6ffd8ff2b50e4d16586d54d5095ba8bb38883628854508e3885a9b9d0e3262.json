@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.026172,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "7d6ffd8ff2b50e4d16586d54d5095ba8bb38883628854508e3885a9b9d0e3262",
+  "model": "claude-fable-5-2",
+  "prompt_key": "1eaebe501611b1b987c00a2ac0fd8d25a6319aafc878daa031a296260504ceaf",
+  "provider": "anthropic",
+  "release": "anyio-4.16.0-t043",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The added file is a generated setuptools-scm egg-info inventory listing ordinary repository-relative paths in JSON; it contains no code, scripts, hooks, URLs or install directives and is an expected sdist packaging artefact.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 6033,
+    "output_tokens": 102,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

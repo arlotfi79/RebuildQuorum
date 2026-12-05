@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.00050575,
+  "job": "msgbatch_01CjqVhgKeqfYXgK9buZ54rc",
+  "key": "c44cf28c142f7bbcdce863bbb81b3589265902185a78273beb2ee16b7f0566e5",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "e1c186f8e21102fb85f298db88a9801e610682f78d0c62329a6ca824df30d1dd",
+  "provider": "anthropic",
+  "release": "uredir-3.1-r012",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d2\", \"label\": \"harmless\", \"reason\": \"This is a tracked Travis CI config that was simply left out of the published tarball. It only describes CI build steps, is not part of the shipped code or build, and the content looks like ordinary CI setup.\"}",
+  "usage": {
+    "cache_read_tokens": 1135,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1139,
+    "output_tokens": 89,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

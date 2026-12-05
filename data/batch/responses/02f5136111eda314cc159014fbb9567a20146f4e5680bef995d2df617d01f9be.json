@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.062684,
+  "job": "msgbatch_01WuyAyMza3fah3ikvRDfQ8J",
+  "key": "02f5136111eda314cc159014fbb9567a20146f4e5680bef995d2df617d01f9be",
+  "model": "claude-fable-5-2",
+  "prompt_key": "acf34d14d1354879e5e593a99293588d74a451e582d4b2c9525178c24bbeb3fe",
+  "provider": "anthropic",
+  "release": "python_dateutil-3.0.0-w008",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "WS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d1\", \"label\": \"harmless\", \"reason\": \"NEWS is a documentation changelog; every one of 1098 lines is replaced with a size increase of exactly 1098 bytes, consistent with an LF-to-CRLF line-ending conversion, which cannot affect what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 15136,
+    "output_tokens": 107,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

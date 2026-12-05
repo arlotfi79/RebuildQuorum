@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.01690175,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "e299a747e866587a689103ed599c9511e19e8082866b329969a7ac7aee78b696",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "07e6da8eb873f2dc8787eedf77c1b5da519c837bbee50fbb2fe96101a342bdfe",
+  "provider": "openai",
+  "release": "tzdata-2026.6-t075",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The removed .gitignore controls which untracked files Git notices, not how the published package is built, installed, or run.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"PKG-INFO records the release version, project details, and compatibility metadata, with no dependency or install-hook directives.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The removed script is a maintainer utility for bumping release versions; its omission does not change the version files already shipped in the tarball.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The removed requirements file lists Sphinx and its theme for building documentation, not dependencies for building or installing tzdata.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The omitted directory contains release-note fragments, not package code or time-zone data.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"SOURCES.txt inventories the source distribution's files, including the existing package and time-zone data. No anomalous paths or instructions are visible.\"},\n    {\"id\": \"d7\", \"label\": \"suspicious\", \"reason\": \"The tarball adds an executable shell script named like a post-install hook. It only prints a message if invoked, and the diff does not show it being registered as a hook.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The visible portion identifies update.py as a maintainer tool for fetching upstream time-zone releases. Its omission does not alter the time-zone data already shipped in the tarball.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 11675,
+    "cache_write_ttl": "30m",
+    "input_tokens": 12023,
+    "output_tokens": 392,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

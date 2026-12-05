@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0024259,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "e3e49732a1d43c0b21b8dae09d31bd6bfaa42d42b96558df7b38578c06c53d89",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "7f322b645c19ac3bbee8cfa4b7cb4cb7ffc74e3236f4c85247ef1e18c2cdf903",
+  "provider": "openai",
+  "release": "httpcore-1.0.9-t089",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted GitHub templates and workflows are repository automation and are not used to build or install the package from the tarball.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"This is standard generated package metadata with a README and changelog. The h11>=0.16 requirement matches the documented release change, and no unexpected dependency or install directive is visible.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The omitted files are Markdown documentation and do not affect package installation or runtime behavior.\"},\n    {\"id\": \"d4\", \"label\": \"suspicious\", \"reason\": \"The tarball omits a runtime module that defines exception classes and exception mapping. Code importing it can fail with ModuleNotFoundError.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The omitted MkDocs configuration controls the documentation site, not the Python package build or installation.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The omitted requirements file sets up a contributor environment; it does not supply the dependencies for a standard package installation.\"},\n    {\"id\": \"d7\", \"label\": \"suspicious\", \"reason\": \"The omission removes executable build and install helpers as well as a source-generation script. This could affect build or regeneration workflows run from the tarball.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 8458,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 8806,
+    "output_tokens": 331,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

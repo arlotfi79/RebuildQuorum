@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00123075,
+  "job": "batches/i0ikbi2mxahx1s44618gyzytdzkoixqv8vvh",
+  "key": "1a0df8d4eb257afc14ec31a30b9c4d8483ac8183e1e496e7a733276cc6d5288f",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "dbc58a2e57d7dc039bdd26b6ba2f9710f11f52ab5af5379ea92942f93f8520b4",
+  "provider": "gemini",
+  "release": "colorama-0.4.4-r002",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The .travis.yml file is a CI configuration file that is routinely excluded from published release tarballs.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 846,
+    "output_tokens": 159,
+    "reasoning_tokens": 114
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006472,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "b186fe13e5b875054d2e15304235cfa805fd4db0564dcec1d81df8a4bc2faafe",
+  "model": "claude-fable-5-2",
+  "prompt_key": "4073d2b9fd40a6859741401b2465f6a97194b1db388f1c15e5a7e12c7f31f386",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.2-t103",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d15\", \"label\": \"harmless\", \"reason\": \"The tracked pytest.ini holds only test-runner settings and was simply left out of the published tarball; its absence cannot change what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1243,
+    "output_tokens": 75,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

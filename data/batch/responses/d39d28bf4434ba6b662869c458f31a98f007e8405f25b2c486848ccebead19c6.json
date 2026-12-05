@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.061824,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "d39d28bf4434ba6b662869c458f31a98f007e8405f25b2c486848ccebead19c6",
+  "model": "claude-fable-5-2",
+  "prompt_key": "09459115a14300edcdece372ec671f74d76b213abc056cfbeff2cf7cb2dfeb55",
+  "provider": "anthropic",
+  "release": "python_dotenv-1.2.3-t059",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The added egg-info PKG-INFO is the standard setuptools-generated metadata file containing only package metadata, README and changelog text with project-consistent URLs and the expected optional click dependency; nothing in it alters what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 14931,
+    "output_tokens": 105,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

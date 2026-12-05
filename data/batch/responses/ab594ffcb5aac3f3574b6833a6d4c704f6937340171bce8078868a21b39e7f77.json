@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00183375,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "ab594ffcb5aac3f3574b6833a6d4c704f6937340171bce8078868a21b39e7f77",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "2b62b063c2dcbb31d7a49da6c8f1ed31a2ee763a0fffc08827112328453d1b53",
+  "provider": "gemini",
+  "release": "charset_normalizer-3.5.3-t084",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d18\", \"label\": \"harmless\", \"reason\": \"This is a standard setuptools egg-info metadata file generated during packaging that defines the expected normalizer console script entry point.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 780,
+    "output_tokens": 333,
+    "reasoning_tokens": 287
+  },
+  "wave": 1
+}

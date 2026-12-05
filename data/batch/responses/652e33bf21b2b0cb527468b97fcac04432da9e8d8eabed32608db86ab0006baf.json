@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006452,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "652e33bf21b2b0cb527468b97fcac04432da9e8d8eabed32608db86ab0006baf",
+  "model": "claude-fable-5-2",
+  "prompt_key": "a443268ceb5211d29772f03bcec2628d5343a4cff056b9cd98658b4b01b66608",
+  "provider": "anthropic",
+  "release": "colorama-0.4.6-r039",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d18\", \"label\": \"harmless\", \"reason\": \"test.ps1 is a small developer-only test runner script tracked in git but omitted from the published tarball; its absence cannot change what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1233,
+    "output_tokens": 76,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

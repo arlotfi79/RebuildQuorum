@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00173025,
+  "job": "batches/508phi83yvcr3gjd3jxhd0kkccqg0wbplffx",
+  "key": "908cf8e6756f1f50efd324df88530fb31e8f2c4dfd2032e857d52192719d03de",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "bb921fc2fd9a56bc317044fc106715805db8e5de5ac5a8bd1c3975bf68867642",
+  "provider": "gemini",
+  "release": "pyyaml-6.0.3-w031",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d11\", \"label\": \"harmless\", \"reason\": \"Removing tox.ini is a standard packaging omission of a development test configuration file.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 787,
+    "output_tokens": 304,
+    "reasoning_tokens": 266
+  },
+  "wave": 1
+}

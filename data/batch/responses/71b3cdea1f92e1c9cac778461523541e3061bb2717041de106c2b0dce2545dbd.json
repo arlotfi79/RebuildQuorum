@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.00568045,
+  "job": "msgbatch_01R1LL7EvUN5CLH9UG7t1ch8",
+  "key": "71b3cdea1f92e1c9cac778461523541e3061bb2717041de106c2b0dce2545dbd",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "d6effe2ccc5df81b29b00005fc82ef0730a052b30011f33307dab3b8b948242a",
+  "provider": "anthropic",
+  "release": "jmespath-1.0.1-t067",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "TS3-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Coverage config left out of the tarball; it has no effect on the installed package.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"CI workflow file is not shipped; it does not affect the install.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\".gitignore is a dev-only file.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"Empty .gitmodules file; no content and no effect.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"Changelog documentation omitted from the tarball.\"},{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is generated metadata added by packaging; its content matches the project description.\"},{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"Compliance test runner script is dev-only and is not referenced by setup.py, which uses bin/jp.py.\"},{\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"Documentation sources omitted from the tarball.\"},{\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"Hypothesis test file omitted from the tarball.\"},{\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"Generated egg-info PKG-INFO produced by packaging.\"},{\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"Generated SOURCES.txt listing files; benign.\"},{\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"Generated egg-info file that is just a newline.\"},{\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"Generated top_level.txt naming the jmespath package.\"},{\"id\":\"d14\",\"label\":\"suspicious\",\"reason\":\"Real code change in the parser: _PROJECTION_STOP changes from 10 to 11, which alters parsing behavior and differs from the git source.\"},{\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"Performance test files omitted from the tarball.\"},{\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"Docs requirements file is dev-only.\"},{\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"Dev requirements file for tests is not needed at install time.\"},{\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"Release helper scripts omitted. The setup.py mention is for bin/jp.py, not the scripts/ directory.\"},{\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"Compliance test data omitted from the tarball.\"},{\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"Legacy test data omitted from the tarball.\"},{\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"Test file omitted from the tarball.\"},{\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"Test file omitted from the tarball.\"},{\"id\":\"d23\",\"label\":\"harmless\",\"reason\":\"Test file omitted from the tarball.\"},{\"id\":\"d24\",\"label\":\"harmless\",\"reason\":\"Test file omitted from the tarball.\"},{\"id\":\"d25\",\"label\":\"harmless\",\"reason\":\"tox config is dev-only.\"}]}",
+  "usage": {
+    "cache_read_tokens": 14929,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 14933,
+    "output_tokens": 986,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

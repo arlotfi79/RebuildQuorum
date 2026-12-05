@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.01482175,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "53241ebac8cf18d179abcbb088269a931089b16f465f3b78c458c4a8d21e806f",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "c16f47b87ee4a35b7a1c392ec61d42d5d9569bb39000c58cde3757f1496bfc42",
+  "provider": "openai",
+  "release": "anyio-4.16.0-t085",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Standard sdist metadata for AnyIO 4.16.0, with project documentation and dependency declarations consistent with the egg-info metadata.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"Duplicates the root PKG-INFO without introducing different dependency declarations or hooks.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"Generated source manifest listing project files and packaging metadata. Its entry for the missing _resources.py records an inconsistency; it does not replace the file.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"Contains only a newline, so it adds no dependency locations.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"Records AnyIO's documented pytest plugin using the existing anyio.pytest_plugin module as its entry point.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"Generated dependency metadata matches the requirements, Python version markers, and Trio extra in PKG-INFO.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"Generated SCM inventory lists project paths, including the tracked _resources.py, without adding code or redirecting packaging to another location.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"Generated SCM metadata records a clean checkout at the requested 4.16.0 tag with zero commits past it.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"Identifies anyio as the existing top-level package without adding a module or hook.\"},\n    {\"id\":\"d10\",\"label\":\"suspicious\",\"reason\":\"The published tarball omits a tracked runtime module that both generated manifests list. Imports of that module or its aclose_forcefully helper can fail when AnyIO is installed from the tarball.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 9999,
+    "cache_write_ttl": "30m",
+    "input_tokens": 10347,
+    "output_tokens": 395,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

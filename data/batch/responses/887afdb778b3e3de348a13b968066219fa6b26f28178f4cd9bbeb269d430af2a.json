@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.002408,
+  "job": "msgbatch_01URkoT5UbS4XeLbiAcQUGzP",
+  "key": "887afdb778b3e3de348a13b968066219fa6b26f28178f4cd9bbeb269d430af2a",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "fe485a8d3755f6d421b517a9c9672c59e30854a0a99d0d3c7cf024fd79637031",
+  "provider": "anthropic",
+  "release": "websockets-17.4-t099",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d20\", \"label\": \"harmless\", \"reason\": \"The file is a deprecated alias shim that re-exports websockets.legacy.auth and only emits a DeprecationWarning, with no malicious behavior. Its absence from the tarball is likely a deliberate removal of the deprecated module (possibly alongside the legacy package), not an injected change.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 897,
+    "cache_write_ttl": "1h",
+    "input_tokens": 901,
+    "output_tokens": 122,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

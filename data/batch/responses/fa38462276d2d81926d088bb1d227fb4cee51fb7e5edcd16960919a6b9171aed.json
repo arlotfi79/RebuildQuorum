@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006864,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "fa38462276d2d81926d088bb1d227fb4cee51fb7e5edcd16960919a6b9171aed",
+  "model": "claude-fable-5-2",
+  "prompt_key": "6a28429025fede7405f52ea33fa94ba680e9285809e5e069edaa18fbe318acf2",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.1-t015",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d15\", \"label\": \"harmless\", \"reason\": \"A tracked pytest.ini containing only test-runner settings (test paths, verbose flag, ignored directories) was left out of the published tarball; it holds no code and cannot affect what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1251,
+    "output_tokens": 93,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

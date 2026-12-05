@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.01712175,
+  "job": "batch_6b0d6456c85c81909354b774250f94d1",
+  "key": "065ab5222d2d203e58ce2c97088a04b252a54a371f8f02fb95bbd850691de76b",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "bb16f30edb45cbd7c9d86543fdead45455f5ac6b4a31e09995a0e2e0baf2c8c7",
+  "provider": "openai",
+  "release": "pyyaml-6.0.3-w031",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows, action files, and security policy are repository-only files, not inputs to the source distribution's build or installation.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"Omitting .gitignore removes repository ignore rules without changing what the published tarball builds or installs.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"This is standard source distribution metadata for PyYAML 6.0.3; it adds no executable code or dependency directives.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The visible portion identifies this as an old release announcement. Its omission removes documentation, not a build input.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"This egg-info metadata duplicates the top-level PKG-INFO and adds no separate build instructions or dependencies.\"},\n    {\"id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"The generated source manifest explicitly includes a compiled cache for the PEP 517 build backend, recording its inclusion among the files shipped in the source distribution.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The file contains only a newline and supplies no dependency links.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The generated metadata lists the existing top-level packages, _yaml and yaml, without adding modules or changing their installation paths.\"},\n    {\"id\":\"d9\",\"label\":\"suspicious\",\"reason\":\"The tarball ships unreviewed Python 3.13 bytecode for the build backend. Python may execute it during a build if it accepts the cache, regardless of the file's execute permission bit.\"},\n    {\"id\":\"d10\",\"label\":\"suspicious\",\"reason\":\"The build now fetches setuptools from a direct external URL instead of resolving it through the configured package index. The fetched archive can run code during build dependency installation or the package build.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"Omitting tox.ini removes the repository's tox test configuration but does not change the package's build, installation, or runtime behavior.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 11547,
+    "cache_write_ttl": "30m",
+    "input_tokens": 11895,
+    "output_tokens": 468,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

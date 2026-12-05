@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.01094675,
+  "job": "batch_6b0e4a1ff4648190ab287ef0099042f5",
+  "key": "3a0b8e4f4f58b4c8b4f49a96ba3655381a100eea325f49591b46ed5bdb9433c6",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "21c79abc06427f2d394b6a83060d0a47c14ec6e5135e8c9946abf2e9ffce56f1",
+  "provider": "openai",
+  "release": "anyio-4.15.1-t044",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The generated distribution metadata contains the package description and dependency declarations mirrored in requires.txt, with no unexpected dependency or direct URL requirement shown.\"},\n    {\"id\":\"d2\",\"label\":\"suspicious\",\"reason\":\"The published build configuration adds an unexplained external tarball URL presented as a build helper. TOML treats it as a comment, so standard build tooling will not fetch it, but the release-only reference warrants verification.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"This generated egg-info metadata duplicates the top-level PKG-INFO and adds no separate dependency or entry point.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The generated source manifest lists the project files and expected egg-info outputs, with no unexpected paths shown.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file is blank and supplies no alternate dependency locations.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The generated entry-point metadata registers AnyIO's existing pytest plugin and shows no new target or extra hook.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The generated requirements file mirrors the dependencies, Python-version conditions, and Trio extra in PKG-INFO, without adding a direct URL or extra requirement.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The generated SCM file list inventories the same project sources as the source manifest, excluding generated egg-info files, and shows no unexpected paths.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The generated SCM stamp records the matching release tag at zero distance and a clean checkout.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The generated metadata identifies only the expected top-level package, anyio.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 6879,
+    "cache_write_ttl": "30m",
+    "input_tokens": 7227,
+    "output_tokens": 400,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

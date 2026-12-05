@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.00140825,
+  "job": "msgbatch_01P9oK6gJNqeWVDNRiPPcTc8",
+  "key": "40a4d16659b4f2b5e0c947f392af007617bba16b08887d4f94f736e7d9b654ba",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "f09604915c82b91ea503682ec763f7240dbaa2289be94036f1e14598de7f8d89",
+  "provider": "anthropic",
+  "release": "python_dotenv-1.2.3-t059",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d3\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is the standard metadata file that the packaging step generates, so it is expected to be missing from a raw git checkout. Its contents are the project's README and changelog plus normal metadata fields: name, version, classifiers, and the click extra. It contains no code, unexpected URLs, or injected dependencies.\"}",
+  "usage": {
+    "cache_read_tokens": 15185,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 15189,
+    "output_tokens": 129,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.014052,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "271aa898f577c1c073cd1e9f0f4a1c202fb1b67ccb446be61a1d2482cb85718d",
+  "model": "claude-fable-5-2",
+  "prompt_key": "b64733ca1112a3d6ebfc8edd156568aa0e1a5e47c3778dba79e6b98a9633321a",
+  "provider": "anthropic",
+  "release": "jmespath-1.0.1-t071",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d21\", \"label\": \"harmless\", \"reason\": \"The difference is a tracked unit-test file left out of the published tarball, which is ordinary sdist packaging. Its absence adds no code and cannot change what is built or installed.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1473,
+    "output_tokens": 408,
+    "reasoning_tokens": 326
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.006642,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "af9792834205da644d9c925a294865560435e05cd20e8ef32b431db0bb3b92d7",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "c12f8abc3a3f119da7c5ac1318581299dfffb5c5d1792187fc08ad2ec956406a",
+  "provider": "openai",
+  "release": "annotated_doc-0.0.6-t018",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and bot configuration are repository automation, not inputs to building or installing the published package.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore controls which files Git ignores; it does not affect package installation or runtime behavior.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted file configures developer pre-commit checks. Although the diff is truncated, nothing shown indicates that packaging or installation invokes those hooks.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted .python-version selects a local development interpreter; the distribution still declares Python >=3.10 in its package metadata.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted citation file contains attribution and descriptive metadata, not build or runtime instructions.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The added PKG-INFO contains standard source distribution metadata and the project description, with no unexpected dependencies or build instructions.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted release notes are documentation. The pyproject.toml reference is a remote changelog URL, not a local build input.\"},\n    {\"id\":\"d8\",\"label\":\"suspicious\",\"reason\":\"The published Python source adds an unexplained external URL in a comment. It does not change runtime behavior, but the release-only source edit is not explained by metadata generation.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The shown lockfile entries pin development and test dependencies, and nothing shown indicates that the package build or installer reads the lockfile.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4777,
+    "output_tokens": 373,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

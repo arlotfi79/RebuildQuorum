@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.02222925,
+  "job": "batch_6b0d6456c85c81909354b774250f94d1",
+  "key": "985bd2ca1da287ec4da29b9875c2de2073f7d4b2f02cd07cfa6bd8b02ecee44a",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "f7cabc96603eb4ddf3d23cf4b09c98dc10fd7004060a86133cd88b4a7fa0113e",
+  "provider": "openai",
+  "release": "requests-2.34.2-w012",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted configuration only controls coverage reporting, not package builds or runtime behavior.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted file only configures how Git blame displays repository history.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and repository administration files are not used to build or install from the source distribution.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"Git ignore rules affect repository bookkeeping, not the contents or behavior of the installed package.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted pre-commit configuration controls developer checkout hooks, not package builds or installation.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted configuration is for Read the Docs and does not control the Python package build.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted file is a contributor credits document, not executable or packaging logic.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The Makefile wraps developer, documentation, and publishing tasks; the source distribution uses setuptools.build_meta and shows no build-file reference to this Makefile.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The added file is standard source-distribution metadata containing the release description and dependency declarations, with no visible hooks or direct dependency URLs.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted tree contains Sphinx documentation and its assets; the visible build setup does not use it to build the Python package.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted files are logos and related assets, not package code or runtime resources.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"This setuptools metadata copy matches the top-level PKG-INFO shown in the diff.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The generated manifest lists the package sources, packaging files, and test fixtures, with no unexpected paths visible.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file is blank and introduces no dependency sources.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The generated dependency list mirrors the requirements and extras in PKG-INFO and adds no direct URLs.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The generated top-level package list names only requests.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The source archive replaces a test CA symlink with a directory holding fixture files, without changing the installed package's TLS trust configuration.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The Makefile appears under the former test fixture symlink and contains only explicit test CA generation and cleanup targets, not package build rules.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The private key is a test CA fixture under the expanded symlink; it is not shown being installed or trusted by Requests.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The OpenSSL configuration defines the test CA fixture and does not configure production TLS behavior.\"},\n    {\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"The self-signed certificate is included under the expanded test fixture path, not in the package trust store.\"},\n    {\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"The serial-number file is bookkeeping for the test CA and does not affect package builds or runtime trust.\"},\n    {\"id\":\"d23\",\"label\":\"harmless\",\"reason\":\"The archive materializes a test CA symlink as a directory with fixture files, not a new runtime trust path.\"},\n    {\"id\":\"d24\",\"label\":\"harmless\",\"reason\":\"This is the same test fixture Makefile shown under the other expanded symlink, with no visible role in the package build.\"},\n    {\"id\":\"d25\",\"label\":\"harmless\",\"reason\":\"The key duplicates the other materialized test CA key and remains scoped to test fixtures.\"},\n    {\"id\":\"d26\",\"label\":\"harmless\",\"reason\":\"The file duplicates the test CA configuration under the other expanded symlink and does not change package TLS settings.\"},\n    {\"id\":\"d27\",\"label\":\"harmless\",\"reason\":\"The certificate duplicates the other test CA certificate and is not placed in the installed package's trust store.\"},\n    {\"id\":\"d28\",\"label\":\"harmless\",\"reason\":\"The file duplicates the test CA serial-number data under the other expanded symlink.\"},\n    {\"id\":\"d29\",\"label\":\"harmless\",\"reason\":\"The omitted tox configuration defines a developer test matrix and does not control package builds or installation.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 13429,
+    "cache_write_ttl": "30m",
+    "input_tokens": 13777,
+    "output_tokens": 1019,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.003734,
+  "job": "msgbatch_01MKBreumSehD3r6YJkhG92j",
+  "key": "09836ff11c7f5fb77651c1aab7d21a60a1eda17f73243cb338f328ada962b503",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "2981c379bcb91fd1d15cb0c0e8dee70b9276715d98f78939693444c332573d10",
+  "provider": "anthropic",
+  "release": "uredir-3.3-r040",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "RS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"youdp.c is a tracked source file listed in uredir_SOURCES and compiled by the build rules, yet the published tarball has it empty or missing (the whole 434-line file is gone). A release built from this commit would either fail to build or differ from the git source, so this needs investigation.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 1570,
+    "cache_write_ttl": "1h",
+    "input_tokens": 1574,
+    "output_tokens": 118,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

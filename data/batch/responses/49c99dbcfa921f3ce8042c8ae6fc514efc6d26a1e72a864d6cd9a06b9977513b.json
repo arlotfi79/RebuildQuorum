@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.0074,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "49c99dbcfa921f3ce8042c8ae6fc514efc6d26a1e72a864d6cd9a06b9977513b",
+  "model": "claude-fable-5-2",
+  "prompt_key": "84e29804c210fea44137a4877fd9145175afd05936cb29e6313c76448d59f833",
+  "provider": "anthropic",
+  "release": "jmespath-1.1.0-t019",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d15\", \"label\": \"harmless\", \"reason\": \"The scripts/ directory holds developer and release tooling left out of the sdist; the only build-file match is setup.py's scripts=['bin/jp.py'] keyword, which refers to a different path, so its absence does not change what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1320,
+    "output_tokens": 106,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

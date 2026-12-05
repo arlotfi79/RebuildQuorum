@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.002612,
+  "job": "batch_6b0e573f7a148190929f43c45ddf6730",
+  "key": "a1e7f5317d15f8943e2f662c65acb2d9e65af1fd100e9ffa41bd8af351b61ae3",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "b2b04fceb926bbce05240c0e3313a843ec16bf9cbf54d4553bb08f2f535351a8",
+  "provider": "openai",
+  "release": "python_dateutil-4.0.0-w027",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The packaging configuration lists this Git attributes file for exclusion. Its checkout and line-ending rules do not affect building or installing from the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The packaging configuration lists .github for exclusion. Its workflows and repository configuration are not used when building or installing the tarball.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted file configures contributor pre-commit checks, not package build or installation hooks.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted file configures the hosted Read the Docs build, not the package build or installation.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The packaging configuration lists this contributor guidance file for exclusion. Its omission does not change the package build or runtime.\"},\n    {\"id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"The added metadata declares a tzdata dependency and a Python version constraint, both of which can affect installation. The diff does not establish that these fields match the source configuration.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The packaging configuration lists this maintainer release checklist for exclusion. It is documentation, not a script run when building or installing the tarball.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The empty .gitignore matches the configured exclusion pattern, and its omission does not affect the package.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted file controls Codecov reporting in CI, not package building, installation, or runtime behavior.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The generated module only exposes version and commit metadata. Its version matches 4.0.0, and it adds no operational logic.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 4580,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4928,
+    "output_tokens": 407,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001065,
+  "job": "batch_6b0e42dec4fc8190a8e00561500e54c9",
+  "key": "ba2adfebbe0986a333bf3c9d120d541079873ecae76d95df44e868b3974abc39",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "c343719e107df03cf61676fe10ff0928d5747bddd30f24f89081b29ee98315a4",
+  "provider": "openai",
+  "release": "websockets-17.4-t046",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d18\",\"label\":\"suspicious\",\"reason\":\"The added metadata declares a console entry point that can cause installation to create a `websockets` command invoking `websockets.cli:main`. Even if generated, it is not inert metadata.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 765,
+    "output_tokens": 60,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

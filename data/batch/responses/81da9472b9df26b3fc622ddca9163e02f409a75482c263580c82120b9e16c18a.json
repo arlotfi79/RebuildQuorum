@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.001304,
+  "job": "batch_6b0e4ef49884819092de13c3d14718ad",
+  "key": "81da9472b9df26b3fc622ddca9163e02f409a75482c263580c82120b9e16c18a",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "d51011945e462b72b0205883b293df2c008aec1d794cc83a734f8bbb3016f8dd",
+  "provider": "openai",
+  "release": "wrapt-2.5.1-t015",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d9\",\"label\":\"suspicious\",\"reason\":\"The published tarball omits a Justfile with executable packaging and installation recipes, so those workflows cannot be run through `just` as they can from the checkout. The truncated diff does not establish whether the remaining recipes are development-only.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 969,
+    "output_tokens": 67,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

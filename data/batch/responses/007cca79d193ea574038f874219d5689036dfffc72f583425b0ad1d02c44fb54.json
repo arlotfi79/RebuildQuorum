@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.01326,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "007cca79d193ea574038f874219d5689036dfffc72f583425b0ad1d02c44fb54",
+  "model": "claude-fable-5-2",
+  "prompt_key": "c47456dd128f52bce4873d1724bb85753c3481af696f95c8db617c94c65ff73d",
+  "provider": "anthropic",
+  "release": "websockets-17.4-t046",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d18\", \"label\": \"harmless\", \"reason\": \"The egg-info entry_points.txt is ordinary setuptools sdist metadata, and its only content is the project's usual console script pointing at the package's own websockets.cli:main, with the 51-byte size fully accounted for by those two lines.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1225,
+    "output_tokens": 418,
+    "reasoning_tokens": 314
+  },
+  "wave": 1
+}

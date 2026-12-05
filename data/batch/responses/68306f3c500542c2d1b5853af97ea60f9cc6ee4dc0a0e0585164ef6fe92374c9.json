@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.0050225,
+  "job": "batch_6b0cca75cff48190acc5b842f83732a0",
+  "key": "68306f3c500542c2d1b5853af97ea60f9cc6ee4dc0a0e0585164ef6fe92374c9",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "a653942be3f54cf9d08de6c7f967c06e6e4e1b38fd499bb3afdca370926a8260",
+  "provider": "openai",
+  "release": "idna-3.10-r005",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "RS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d3\",\"label\":\"suspicious\",\"reason\":\"PKG-INFO contains installer-facing metadata: Requires-Python can affect whether the release is eligible for installation, and the all extra can pull in four additional packages. Verify those fields against metadata generated from the tagged commit before treating the file as harmless.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 3494,
+    "cache_write_ttl": "30m",
+    "input_tokens": 3799,
+    "output_tokens": 70,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

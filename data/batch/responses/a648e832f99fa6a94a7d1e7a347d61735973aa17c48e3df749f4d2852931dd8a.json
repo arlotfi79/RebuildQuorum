@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.001344,
+  "job": "batch_6b0e50632a988190b6d398010a7d5428",
+  "key": "a648e832f99fa6a94a7d1e7a347d61735973aa17c48e3df749f4d2852931dd8a",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "317a87c486665daba2a5a81812bb7e19b45cbd41101d37020883de0cef577565",
+  "provider": "openai",
+  "release": "wrapt-2.5.1-t015",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"difference_id\": \"d22\",\n  \"label\": \"harmless\",\n  \"reason\": \"The removed file is a test-only allowlist for known stubtest discrepancies. Its omission can affect stubtest runs from the tarball, but it does not change how wrapt is built, installed, or run.\"\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 989,
+    "output_tokens": 71,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

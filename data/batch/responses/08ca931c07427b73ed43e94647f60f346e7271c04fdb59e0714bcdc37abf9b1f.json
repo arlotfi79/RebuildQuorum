@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.033152,
+  "job": "msgbatch_01FW7wBrSxtqoa2pwNGcY1AE",
+  "key": "08ca931c07427b73ed43e94647f60f346e7271c04fdb59e0714bcdc37abf9b1f",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "f0d97430ca840fb780f5f491bc948280776adeb61e98f09ae81b0be49413a833",
+  "provider": "anthropic",
+  "release": "websockets-17.3-t045",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"CI and GitHub config left out of the sdist; not used in the build.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\".gitignore is repo metadata and has no effect on the build.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"Read the Docs config is not part of the package.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"Code of conduct document, not used in the build.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"Dev Makefile, not referenced by the published build files and not used by setuptools.\"},{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is generated metadata that sdists normally include, and its content matches the project.\"},{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"Security policy document only.\"},{\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"Compliance test scripts, not part of the build.\"},{\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"Docs left out of the sdist. The only mention is a codespell skip setting.\"},{\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"Example code left out of the sdist, not used in the build.\"},{\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"Experiment scripts, not part of the package.\"},{\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"Fuzzing scripts, not part of the build.\"},{\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"Logo assets, not used in the build.\"},{\"id\":\"d14\",\"label\":\"suspicious\",\"reason\":\"build-system requires now pulls an extra package, websockets-build, from an unknown external URL. That runs third-party code at build time, and it is not in git.\"},{\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"Generated egg-info metadata, consistent with PKG-INFO.\"},{\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"Generated SOURCES.txt listing the expected package files.\"},{\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"Generated empty egg-info file.\"},{\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"Generated entry points; the console script matches the project's CLI.\"},{\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"Generated top_level.txt.\"},{\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"Tests are excluded on purpose; MANIFEST.in prunes them, so the removal is expected.\"},{\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"tox config is a dev tool and not used in the build.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 14474,
+    "cache_write_ttl": "1h",
+    "input_tokens": 14478,
+    "output_tokens": 840,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

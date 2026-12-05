@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006192,
+  "job": "msgbatch_01WuyAyMza3fah3ikvRDfQ8J",
+  "key": "e9949211463567cf1fad6823f2c9004ccec62f9fd1d919ef45b807e5e31abd93",
+  "model": "claude-fable-5-2",
+  "prompt_key": "4adeeb6441791d6e18db8205eb5f1c8dab0761ea24a6d3890defce2403700d5e",
+  "provider": "anthropic",
+  "release": "urllib3-2.7.0-w020",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "WS2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The ci/ directory contains only a small CI deploy script that is repository tooling normally excluded from an sdist; its absence adds no code and cannot change what is built, installed or run from the tarball.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1103,
+    "output_tokens": 89,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

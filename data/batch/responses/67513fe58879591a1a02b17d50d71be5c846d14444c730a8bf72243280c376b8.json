@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006352,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "67513fe58879591a1a02b17d50d71be5c846d14444c730a8bf72243280c376b8",
+  "model": "claude-fable-5-2",
+  "prompt_key": "eb61e21e8f960c21817d86772b89fa6ad414c8f405af175df371c6a07c930c06",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.1-t015",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The .python-version file is a developer-local interpreter pin for pyenv/uv that is routinely omitted from sdists; its absence adds no code and does not alter what the package builds or installs.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1153,
+    "output_tokens": 87,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

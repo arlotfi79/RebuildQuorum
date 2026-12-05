@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001051,
+  "job": "batch_6b0e42dec4fc8190a8e00561500e54c9",
+  "key": "63123af2050b425f9fc62de3a9530afd47f97a15467f600ff753f965d9a2543c",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "ecf6460f04a60a5de35fd869dc350709d4883abaf58350c0ae6355908b773e6c",
+  "provider": "openai",
+  "release": "markdown_it_py-4.2.0-t008",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d4\",\"label\":\"suspicious\",\"reason\":\"The published tarball initializes the link destination parser’s parenthesis nesting counter to 1 instead of 0, which can change which Markdown link destinations it accepts.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 791,
+    "output_tokens": 52,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

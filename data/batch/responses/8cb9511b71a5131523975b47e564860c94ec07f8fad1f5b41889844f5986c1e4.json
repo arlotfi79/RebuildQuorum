@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.01808025,
+  "job": "batches/kryzldgn3m43nw29cgz77sib8ovvy7hmsgza",
+  "key": "8cb9511b71a5131523975b47e564860c94ec07f8fad1f5b41889844f5986c1e4",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "99eef101f8f59b237b4f6043a81b09702fc7b0287da24d6fc866d712cadfb3d6",
+  "provider": "gemini",
+  "release": "colorama-0.4.4-r008",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"GitHub funding metadata is normally omitted from the source distribution.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Git ignore rules are normally omitted from the source distribution.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Travis CI configuration is normally omitted from the source distribution.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Enterprise documentation is normally omitted from the source distribution.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The developer Makefile is normally omitted from the source distribution.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is standard package metadata generated during packaging.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The security policy document is normally omitted from the source distribution.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The developer bootstrap PowerShell script is normally omitted from the source distribution.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The developer build PowerShell script is normally omitted from the source distribution.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"The developer clean PowerShell script is normally omitted from the source distribution.\"}, {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"colorama.egg-info/PKG-INFO is standard metadata generated during packaging.\"}, {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"colorama.egg-info/SOURCES.txt is standard metadata generated during packaging.\"}, {\"id\": \"d13\", \"label\": \"harmless\", \"reason\": \"colorama.egg-info/dependency_links.txt is standard metadata generated during packaging.\"}, {\"id\": \"d14\", \"label\": \"harmless\", \"reason\": \"colorama.egg-info/top_level.txt is standard metadata generated during packaging.\"}, {\"id\": \"d15\", \"label\": \"suspicious\", \"reason\": \"The default mode argument of clear_screen in colorama/ansi.py was changed from 2 to 3 without explanation.\"}, {\"id\": \"d16\", \"label\": \"harmless\", \"reason\": \"The test suite directory is normally omitted from the source distribution.\"}, {\"id\": \"d17\", \"label\": \"harmless\", \"reason\": \"The developer release PowerShell script is normally omitted from the source distribution.\"}, {\"id\": \"d18\", \"label\": \"harmless\", \"reason\": \"Development requirements are normally omitted from the source distribution.\"}, {\"id\": \"d19\", \"label\": \"harmless\", \"reason\": \"The empty requirements.txt file is normally omitted from the source distribution.\"}, {\"id\": \"d20\", \"label\": \"harmless\", \"reason\": \"Documentation screenshots are normally omitted from the source distribution.\"}, {\"id\": \"d21\", \"label\": \"harmless\", \"reason\": \"The developer test-release script is normally omitted from the source distribution.\"}, {\"id\": \"d22\", \"label\": \"harmless\", \"reason\": \"The developer test-release PowerShell script is normally omitted from the source distribution.\"}, {\"id\": \"d23\", \"label\": \"harmless\", \"reason\": \"The developer test PowerShell script is normally omitted from the source distribution.\"}, {\"id\": \"d24\", \"label\": \"harmless\", \"reason\": \"The tox configuration file is normally omitted from the source distribution.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 16157,
+    "output_tokens": 1590,
+    "reasoning_tokens": 802
+  },
+  "wave": 2
+}

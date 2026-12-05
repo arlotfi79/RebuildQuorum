@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.0048361,
+  "job": "msgbatch_01DqTSGQgU7Msxj4XFYAt1uo",
+  "key": "7c19bc6b89ce54aaae95b46966f9af143bb6edebe4d41e6358c3d1b16827e4e6",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "0c58cd39e2560243c1417425b8aa73b92ae7d7b780f60cd137a3bdd9d3be1ca2",
+  "provider": "anthropic",
+  "release": "jmespath-1.1.0-t055",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "TB2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Coverage config; dev-only, not part of the installed package.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"CI and dependabot config left out of the sdist; no effect on the build.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\".gitignore is a repository file and not needed in the tarball.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"Empty .gitmodules; no effect on the build.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"Changelog documentation omitted from the tarball.\"},{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is generated metadata by setuptools sdist; the content matches version 1.1.0.\"},{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"Dev compliance test runner script; setup.py installs bin/jp.py, not this one.\"},{\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"Hypothesis test file; dev-only.\"},{\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"Generated egg-info metadata, identical to PKG-INFO.\"},{\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"Generated SOURCES.txt manifest from sdist.\"},{\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"Generated egg-info file with trivial content.\"},{\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"Generated egg-info top_level.txt listing the package name jmespath.\"},{\"id\":\"d13\",\"label\":\"suspicious\",\"reason\":\"New module inside the installed package that is not in git; it says it is shipped in the tarball only and carries a COMPAT_LEVEL switch that could change runtime behavior. It needs review.\"},{\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"Performance test files; dev-only.\"},{\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"Dev requirements pins, not used for installation.\"},{\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"Release helper scripts; setup.py only references bin/jp.py, which is still present, so the mention does not concern scripts/.\"},{\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"Test helper package init; tests are not installed.\"},{\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"Compliance test data omitted from the tarball.\"},{\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"Legacy test data; dev-only.\"},{\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"tox config for testing; not part of the build.\"}]}",
+  "usage": {
+    "cache_read_tokens": 12642,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 12646,
+    "output_tokens": 840,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

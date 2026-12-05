@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.00230045,
+  "job": "msgbatch_01DqTSGQgU7Msxj4XFYAt1uo",
+  "key": "da8e41d340244725a49d0619e77a8793299191e7fb8b3f19f10bf865abfe87bc",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "ef8a6fc3a3816256f8a1da1de533b60a06a462970c1b554397deae5b7a69b0f9",
+  "provider": "anthropic",
+  "release": "httpx-0.29.0-t049",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"GitHub config, CI workflows and templates are not part of the installed package; normally excluded from sdist.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is standard generated sdist metadata; contents match the project's metadata and README.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"Documentation and images omitted from the tarball; the pyproject mention is only a readme substitution pattern for the docs image paths, not a build input.\"},{\"id\":\"d4\",\"label\":\"suspicious\",\"reason\":\"New Python module inside the httpx package that does not exist in git; it is shipped only in the tarball and would be installed and importable, so it needs review.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"mkdocs.yml is documentation site config, not used for the build or install.\"},{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"Dev requirements file with pinned tooling; excluded from the tarball and does not affect the installed package.\"},{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"Developer helper scripts left out of the tarball; not part of the installed package and no build files reference them.\"}]}",
+  "usage": {
+    "cache_read_tokens": 6529,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 6533,
+    "output_tokens": 394,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

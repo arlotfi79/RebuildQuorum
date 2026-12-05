@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006768,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "19a1305611c5a41cdea322f984c0cbaa9c1b424934fa701b34539df0c1174612",
+  "model": "claude-fable-5-2",
+  "prompt_key": "b4f28431091ecf98381645e8f6e0cfb897726d69ea9175624302ad5d05997737",
+  "provider": "anthropic",
+  "release": "jmespath-1.1.0-t094",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d18\", \"label\": \"harmless\", \"reason\": \"The published tarball only omits tracked JSON compliance test fixtures, a common packaging exclusion that removes data-only test inputs and cannot alter what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1272,
+    "output_tokens": 84,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

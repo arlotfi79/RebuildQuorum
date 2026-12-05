@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.005208,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "4867901935003554a82ddc3c9f5c29f239ad6e9d5a885a7f7ae717df191623f4",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "2cd81f8f52123616c705ffafbffd77f819f49f1720f037c050e5a464d11763bf",
+  "provider": "openai",
+  "release": "iniconfig-2.3.0-t066",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The added PKG-INFO records release metadata and the package description, with no dependency additions or executable instructions.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The egg-info copy duplicates the top-level package metadata without adding dependencies or build hooks.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The generated source inventory lists the project files and the other packaging artifacts shown here, with no unexpected paths or build directives.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The dependency-links file contains only a blank line, so it adds no dependency sources.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The file records the existing top-level package name and does not add a module or entry point.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The generated Python module exposes the release version and commit stamp; it contains no active imports, function calls, or behavior beyond defining those values and their typing metadata.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 2824,
+    "cache_write_ttl": "30m",
+    "input_tokens": 3172,
+    "output_tokens": 266,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

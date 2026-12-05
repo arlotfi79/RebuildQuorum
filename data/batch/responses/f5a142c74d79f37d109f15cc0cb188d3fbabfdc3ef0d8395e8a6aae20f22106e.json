@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.027562,
+  "job": "batch_6b0e5ea7ac048190aaab131a0ce5b451",
+  "key": "f5a142c74d79f37d109f15cc0cb188d3fbabfdc3ef0d8395e8a6aae20f22106e",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "edb0161c78a2cf51b10d1b1de21a5e356cf491b71a12e44a89de6b394fab3e3c",
+  "provider": "openai",
+  "release": "charset_normalizer-3.5.3-t016",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls coverage measurement and reporting, not package builds or runtime behavior.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"MANIFEST.in explicitly excludes .github/. Its workflows and repository settings are not used when installing from the source distribution.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted file controls Git ignore rules, which are not used to build or install from the published tarball.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted file configures contributor pre-commit hooks, not hooks run during package installation.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted configuration is specific to Read the Docs and does not control package builds.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted code of conduct is contributor documentation with no build or runtime role.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted contribution guide is documentation, not a build or install input.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The visible addition is standard source-distribution metadata and a README and changelog excerpt, with no unexpected dependency or execution directive shown.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted script compares detection results with Chardet; it is a development utility, not the installed CLI.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted script evaluates detector coverage against Chardet rather than building or installing the package.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted release utility merges already-built macOS wheels. Its absence does not affect building an individual wheel from the source distribution.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted script benchmarks detector performance in CI and is not part of the installed package.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file pins CI tooling, with no shown use as a package build or runtime dependency list.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The omitted file configured an OSV scanner override. Removing it can affect scanner findings, but does not change package dependencies or execution.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The visible egg-info copy contains standard project metadata and descriptive text, with no unexpected dependency or execution directive shown.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists the expected package, build, test, and documentation files, with no unexpected payload path shown.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The generated file is blank and supplies no alternate dependency locations.\"},\n    {\"id\":\"d18\",\"label\":\"suspicious\",\"reason\":\"The added entry-point metadata specifies an installed command and the callable it executes. Verify the mapping against the tracked packaging configuration.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The generated requirements file declares an empty optional extra and does not add a dependency to resolve or install.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The generated file records the existing top-level import name without adding a module or execution hook.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 23737,
+    "output_tokens": 765,
+    "reasoning_tokens": 48
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.00933485,
+  "job": "msgbatch_01R1LL7EvUN5CLH9UG7t1ch8",
+  "key": "7961724cc48bb3616e4d8fd24d2d71e6c7979cad6660ed107e053488fda847e4",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "6e8d08955789699669865622b6e78f102cbc0ed7355a5cb012991a8e4d6e57b6",
+  "provider": "anthropic",
+  "release": "rich-15.0.0-t006",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Coverage config, dev-only, not part of the installed package.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"FAQ templates, documentation tooling only.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"GitHub CI and issue templates, not shipped in an sdist.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\".gitignore is repo metadata with no effect on the build.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"Pre-commit config, dev tooling.\"},{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"Read the Docs config, not used for the build.\"},{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"Contributor policy document.\"},{\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"Changelog documentation left out of the tarball.\"},{\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"Code of conduct document.\"},{\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"Contributing guide.\"},{\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"Contributors list.\"},{\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"FAQ documentation.\"},{\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"Dev Makefile for tests and docs. The build backend is poetry and no build file mentions it.\"},{\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is standard generated sdist metadata. Its name, version, dependencies and classifiers match the project.\"},{\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"Translated README, documentation.\"},{\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"Translated README, documentation.\"},{\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"Translated README, documentation.\"},{\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"Translated README, documentation.\"},{\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"Translated README, documentation.\"},{\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"Translated README, documentation.\"},{\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"Translated README, documentation.\"},{\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"Translated README, documentation.\"},{\"id\":\"d23\",\"label\":\"harmless\",\"reason\":\"Translated README, documentation.\"},{\"id\":\"d24\",\"label\":\"harmless\",\"reason\":\"Translated README, documentation.\"},{\"id\":\"d25\",\"label\":\"harmless\",\"reason\":\"Translated README, documentation.\"},{\"id\":\"d26\",\"label\":\"harmless\",\"reason\":\"Translated README, documentation.\"},{\"id\":\"d27\",\"label\":\"harmless\",\"reason\":\"Translated README, documentation.\"},{\"id\":\"d28\",\"label\":\"harmless\",\"reason\":\"Translated README, documentation.\"},{\"id\":\"d29\",\"label\":\"harmless\",\"reason\":\"Translated README, documentation.\"},{\"id\":\"d30\",\"label\":\"harmless\",\"reason\":\"Translated README, documentation.\"},{\"id\":\"d31\",\"label\":\"harmless\",\"reason\":\"Translated README, documentation.\"},{\"id\":\"d32\",\"label\":\"harmless\",\"reason\":\"Security policy document.\"},{\"id\":\"d33\",\"label\":\"harmless\",\"reason\":\"Logo assets.\"},{\"id\":\"d34\",\"label\":\"harmless\",\"reason\":\"Benchmark tooling config.\"},{\"id\":\"d35\",\"label\":\"harmless\",\"reason\":\"Benchmark version list.\"},{\"id\":\"d36\",\"label\":\"harmless\",\"reason\":\"Benchmarks and results, dev only.\"},{\"id\":\"d37\",\"label\":\"harmless\",\"reason\":\"Sphinx docs sources, not part of the runtime package.\"},{\"id\":\"d38\",\"label\":\"harmless\",\"reason\":\"Example scripts, not installed.\"},{\"id\":\"d39\",\"label\":\"harmless\",\"reason\":\"FAQtory settings.\"},{\"id\":\"d40\",\"label\":\"harmless\",\"reason\":\"Images used for the README.\"},{\"id\":\"d41\",\"label\":\"harmless\",\"reason\":\"Sphinx docs batch file.\"},{\"id\":\"d42\",\"label\":\"harmless\",\"reason\":\"Dev lock file. It is not used when building the package or installing it as a dependency.\"},{\"id\":\"d43\",\"label\":\"harmless\",\"reason\":\"FAQ question sources.\"},{\"id\":\"d44\",\"label\":\"harmless\",\"reason\":\"The setup.py shim only exists so GitHub detects the package. The build uses poetry and no build file mentions it.\"},{\"id\":\"d45\",\"label\":\"harmless\",\"reason\":\"Test suite left out of the tarball. The pyproject testpaths mention is only pytest config.\"},{\"id\":\"d46\",\"label\":\"harmless\",\"reason\":\"Developer tools and profiling scripts, not installed.\"},{\"id\":\"d47\",\"label\":\"harmless\",\"reason\":\"tox dev config.\"}]}",
+  "usage": {
+    "cache_read_tokens": 31917,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 31921,
+    "output_tokens": 1547,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

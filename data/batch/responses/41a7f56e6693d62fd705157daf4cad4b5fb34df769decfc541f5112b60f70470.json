@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0030964,
+  "job": "batch_6b0e573f7a148190929f43c45ddf6730",
+  "key": "41a7f56e6693d62fd705157daf4cad4b5fb34df769decfc541f5112b60f70470",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "16b85cde2a4c80c2a54f69c7359478aadae6192a3859fe0a8137f92cb039a8dd",
+  "provider": "openai",
+  "release": "pyyaml-6.0.3-w026",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted files serve GitHub CI and repository security reporting, not the source distribution's build or installation.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Removing Git ignore rules does not affect how the published archive is built or installed.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The top-level PKG-INFO records release metadata, including the version and Python requirement, without adding a dependency or build hook.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The omitted file is an older release announcement, not build or runtime input.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The egg-info PKG-INFO duplicates the top-level release metadata and adds no separate build or runtime behavior.\"},\n    {\"id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"The generated source manifest lists a compiled build-backend cache, which could cause that bytecode to be carried into subsequent source distributions.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The dependency-links file is blank and introduces no dependency source.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The generated metadata lists the existing _yaml and yaml import names without adding modules or hooks.\"},\n    {\"id\": \"d9\", \"label\": \"suspicious\", \"reason\": \"The archive adds unverified Python 3.13 bytecode for the PEP 517 backend. If Python accepts the cache during import, it can execute during the build.\"},\n    {\"id\": \"d10\", \"label\": \"suspicious\", \"reason\": \"Removing tox.ini changes what happens when a downstream user runs tox, removing the configured test environments, Cython dependency, and test command.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 11368,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 11716,
+    "output_tokens": 436,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

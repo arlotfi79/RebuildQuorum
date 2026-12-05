@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.021212,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "e8f457cc8b86e65835593968de9399c6e526290f1ce332e6a3a1aead4e42247a",
+  "model": "claude-fable-5-2",
+  "prompt_key": "bf84851dd351ca79ff79434c8c73c911a93b68a95ce954ed1c127bb6636a733c",
+  "provider": "anthropic",
+  "release": "pyjwt-2.15.1-t037",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d4\", \"label\": \"harmless\", \"reason\": \"PyJWT.egg-info/PKG-INFO is the metadata file setuptools generates when building an sdist, so it is expected to be absent from a raw git checkout. Its contents are ordinary PyJWT metadata plus the README, with the usual typing_extensions and optional cryptography dependencies and the project's own URLs, and nothing executable.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 2848,
+    "output_tokens": 491,
+    "reasoning_tokens": 350
+  },
+  "wave": 1
+}

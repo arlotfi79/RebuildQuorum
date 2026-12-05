@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.01087175,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "d252e5e6a3585fcd18977658f8ffe84c9ea93642e8951ebceffde6d0473cb40b",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "21c79abc06427f2d394b6a83060d0a47c14ec6e5135e8c9946abf2e9ffce56f1",
+  "provider": "openai",
+  "release": "anyio-4.15.1-t044",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The generated source-distribution metadata describes the release and lists the same dependencies as requires.txt, with no unexpected dependency URL or hook.\"},\n    {\"id\":\"d2\",\"label\":\"suspicious\",\"reason\":\"The release-only comment points to an unverified archive and presents it as a build helper. TOML ignores the comment, so it does not itself change the backend or fetch the archive.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"This is a generated egg-info copy of the top-level PKG-INFO, with identical metadata and dependency declarations.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The generated source manifest lists the project files and expected packaging metadata, with no unexpected paths.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The generated file contains only a newline and adds no dependency links.\"},\n    {\"id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"The entry point registers anyio.pytest_plugin for automatic loading by pytest, so this metadata can affect what code runs.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The generated dependency list mirrors PKG-INFO, including the same version bounds, Python markers, and optional Trio extra.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The SCM file list inventories the tracked project files and shows no unexpected paths or instructions.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The generated SCM stamp records a clean checkout at the 4.15.1 tag with no version discrepancy.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The generated metadata names only the expected top-level package, anyio.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 6879,
+    "cache_write_ttl": "30m",
+    "input_tokens": 7227,
+    "output_tokens": 385,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00768925,
+  "job": "batch_6b0d6456c85c81909354b774250f94d1",
+  "key": "531955d18408260d6f8550701a3d806f480e6b2b92a1d77e62e424d727883703",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "bf6f78e2354e8dec732cbbf0ae925f48e8e9cf00d9d3f7d4bc34b99097e38809",
+  "provider": "openai",
+  "release": "pluggy-1.6.0-w018",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The added metadata describes pluggy 1.6.0 and lists dependencies only for the optional development and testing extras. The Python example is documentation, not code run during installation.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"This egg-info file duplicates the top-level package metadata, with no additional dependencies, entry points, or install directives.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The generated manifest lists the existing project files and the packaging artifacts shown in this comparison. It introduces no unexpected source paths or build instructions.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The dependency-links file contains only a newline and supplies no alternate dependency locations.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"This file mirrors the development and testing extras declared in PKG-INFO, adding no unconditional dependencies or alternate package sources.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The file records only the existing top-level package name, pluggy, and does not introduce another import target.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The generated module exposes the matching release version as a string and tuple, with no import-time behavior beyond defining version metadata.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4709,
+    "cache_write_ttl": "30m",
+    "input_tokens": 5057,
+    "output_tokens": 291,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001024,
+  "job": "batch_6b0e4ef49884819092de13c3d14718ad",
+  "key": "0bff53d13e2402f217f3c657b8de9cd82cfd90cd4c5d60eafa9ab943e6cb015b",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "4d9f95e43526402379695793411edf96f5eb7b0d942487f59d6e150cb1bb0e88",
+  "provider": "openai",
+  "release": "pyasn1-0.6.5-t010",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d15\",\"label\":\"suspicious\",\"reason\":\"The tarball adds a Python module absent from the git commit. If installed, it exposes a COMPAT_LEVEL constant that code could import to select different behavior.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 764,
+    "output_tokens": 52,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

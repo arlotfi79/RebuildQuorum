@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.0012,
+  "job": "batch_6b0e44932c5c8190bba6bc99ea119c4d",
+  "key": "669588f6eb94cf5876662ba8052ec4cc8b097f7f1cab42fe87c4a914b895a142",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "89f47c424ab69d907e01ce4ed96b3f98bbea5ed7b715ce6d9986e1a90c43c96d",
+  "provider": "openai",
+  "release": "sniffio-1.3.1-t102",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d8\",\"label\":\"suspicious\",\"reason\":\"The published tarball omits a runtime module that implements async-library detection. Without a replacement, imports that depend on sniffio._impl can fail.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 950,
+    "output_tokens": 50,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

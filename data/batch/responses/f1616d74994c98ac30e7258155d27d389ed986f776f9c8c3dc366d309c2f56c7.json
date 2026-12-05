@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.012876,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "f1616d74994c98ac30e7258155d27d389ed986f776f9c8c3dc366d309c2f56c7",
+  "model": "claude-fable-5-2",
+  "prompt_key": "55a1ffe22b6b4b36f296bead8954502410d3ae416fd8aa4fcfe8cf8734aec195",
+  "provider": "anthropic",
+  "release": "jmespath-1.1.0-t094",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The file is a developer-only compliance test runner tracked in git and left out of the published tarball, which is ordinary sdist manifest behaviour. Its absence adds no code and should not change what is built, installed or run for the library.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1499,
+    "output_tokens": 344,
+    "reasoning_tokens": 247
+  },
+  "wave": 1
+}

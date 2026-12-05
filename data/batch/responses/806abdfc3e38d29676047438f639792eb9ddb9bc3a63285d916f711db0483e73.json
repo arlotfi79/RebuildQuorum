@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00148875,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "806abdfc3e38d29676047438f639792eb9ddb9bc3a63285d916f711db0483e73",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "310387e12ce2cb1e57e9693236b533d84043f05d8a52c00b79c48d6fc39095da",
+  "provider": "gemini",
+  "release": "sniffio-1.3.0-t076",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The published tarball omits the repository's CI script, which is standard for release distributions and does not affect the packaged code.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 970,
+    "output_tokens": 203,
+    "reasoning_tokens": 157
+  },
+  "wave": 1
+}

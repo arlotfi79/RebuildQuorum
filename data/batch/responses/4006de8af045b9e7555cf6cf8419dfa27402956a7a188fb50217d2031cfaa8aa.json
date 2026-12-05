@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.008368,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "4006de8af045b9e7555cf6cf8419dfa27402956a7a188fb50217d2031cfaa8aa",
+  "model": "claude-fable-5-2",
+  "prompt_key": "f900f2a4a202650798214ab17a5b918b82223de51b71099675c905b207343233",
+  "provider": "anthropic",
+  "release": "pyjwt-2.15.1-t091",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d11\", \"label\": \"suspicious\", \"reason\": \"A tracked Python source module in the jwt package is absent from the published tarball, which no ordinary packaging step explains and which changes what is installed and run (e.g., breaking or altering imports of the JWKS cache).\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1607,
+    "output_tokens": 97,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

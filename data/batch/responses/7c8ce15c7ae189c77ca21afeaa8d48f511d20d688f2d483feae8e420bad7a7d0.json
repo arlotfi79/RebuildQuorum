@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.008212,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "7c8ce15c7ae189c77ca21afeaa8d48f511d20d688f2d483feae8e420bad7a7d0",
+  "model": "claude-fable-5-2",
+  "prompt_key": "16282c591939a54cfa2d120358d3cc3363d64acf58df8a44ef79b3f4d6537ce8",
+  "provider": "anthropic",
+  "release": "colorama-0.4.6-r039",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d17\", \"label\": \"harmless\", \"reason\": \"A tracked maintainer-only release-testing PowerShell script was omitted from the published sdist; its absence cannot change what is built, installed or run, and nothing references it in the build.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1633,
+    "output_tokens": 84,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

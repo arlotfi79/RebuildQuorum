@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001536,
+  "job": "batches/i0ikbi2mxahx1s44618gyzytdzkoixqv8vvh",
+  "key": "7c78531a2787b645da3adee098089e69eadde08926ff8209fc4deac2b30caf47",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "2203701ded8e8f24b9f65abfff638a24360e3ae151be6550a8f886d6a64a2d43",
+  "provider": "gemini",
+  "release": "idna-3.8-r021",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"The published tarball adds an untracked Python source file (idna/_compat.py) that is not present in the git repository.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 738,
+    "output_tokens": 262,
+    "reasoning_tokens": 211
+  },
+  "wave": 1
+}

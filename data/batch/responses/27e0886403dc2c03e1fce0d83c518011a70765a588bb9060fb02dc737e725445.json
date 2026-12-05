@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.033457,
+  "job": "msgbatch_014KYwxHsam6dpmKPtmLtVb1",
+  "key": "27e0886403dc2c03e1fce0d83c518011a70765a588bb9060fb02dc737e725445",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "80eaab5913cb7553eda9d4a59c86f7f7d07e2a80322f595e053a9520a75dcc40",
+  "provider": "anthropic",
+  "release": "pyyaml-6.0.4-w023",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "WS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d6\", \"label\": \"harmless\", \"reason\": \"SOURCES.txt is a setuptools-generated manifest of the sdist contents, listing only ordinary source, test, and data files. The `__pycache__/_pyyaml_pep517.cpython-315.pyc` entry is a build artifact picked up by the manifest, not executable content or a sign of tampering.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 16404,
+    "cache_write_ttl": "1h",
+    "input_tokens": 16408,
+    "output_tokens": 129,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

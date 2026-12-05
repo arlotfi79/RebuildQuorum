@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.00423875,
+  "job": "batch_6b0e590d6480819089cf5a62595bbb18",
+  "key": "1fac7718506affaf7afc813dd4dec58a47f1c7359659a77609fa171a57964dff",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "8e2a3e5ccfd82989a0d9630363ac4b3a1a0e3b92112064dd2cfe5d1ac5d5e51a",
+  "provider": "openai",
+  "release": "python_dateutil-3.0.0-w001",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "WE2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d4\",\"label\":\"suspicious\",\"reason\":\"The added PKG-INFO contains dependency declarations, notably the unconditional `Requires-Dist: tzdata`, and a `Requires-Python` constraint. These fields can affect dependency resolution and installation eligibility, so they should be checked against the commit’s packaging configuration.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 2859,
+    "cache_write_ttl": "30m",
+    "input_tokens": 3164,
+    "output_tokens": 72,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

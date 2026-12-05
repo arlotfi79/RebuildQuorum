@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001413,
+  "job": "msgbatch_01MKBreumSehD3r6YJkhG92j",
+  "key": "23b74335c2d9874f3d2ea4043c2a61281a80abd6e17a24764030242b9f49d6db",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "db666c5cb33c562987b862e2f01f1295ee8feac5f6e66127288f019aad37fc11",
+  "provider": "anthropic",
+  "release": "idna-3.8-r021",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"The published tarball contains an extra module, idna/_compat.py, that is absent from the git commit. It is a tiny constant-only file (COMPAT_LEVEL = 3), but idna 3.8 has no such file upstream and it is not produced by a normal packaging step. Content that exists only in the tarball and cannot be traced to the source needs a provenance check before it is trusted.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 658,
+    "output_tokens": 151,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

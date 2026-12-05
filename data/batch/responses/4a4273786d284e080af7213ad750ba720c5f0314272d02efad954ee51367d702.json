@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.005502600000000001,
+  "job": "msgbatch_01DqTSGQgU7Msxj4XFYAt1uo",
+  "key": "4a4273786d284e080af7213ad750ba720c5f0314272d02efad954ee51367d702",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "4b58277c98534c0fa4cb2c0d09e50a30d4ec64025ae43f5a455b01cc3b31105c",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.2-t030",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Dev container config left out of the sdist; not used in the build or at install.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"CI workflow and funding file are repository-only and not packaged.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\".gitignore is not part of the sdist.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"Dev Python version pin file, not packaged.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"Read the Docs config is not needed in the sdist.\"},{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"Editor settings are not packaged.\"},{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"AI agent guidance doc is not packaged.\"},{\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"Doc pointer file is not packaged.\"},{\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"Justfile is a dev task runner and is not packaged.\"},{\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The PKG-INFO that sdist generation adds; it matches the project metadata.\"},{\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"Testing documentation is not packaged.\"},{\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"Blog posts are not packaged.\"},{\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"Docs directory omitted from the sdist; it does not affect the build.\"},{\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"Example scripts are not packaged.\"},{\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"pytest config is not packaged.\"},{\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The egg-info PKG-INFO that setuptools generates.\"},{\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The SOURCES.txt that setuptools generates; it lists only expected project files.\"},{\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"Generated egg-info file.\"},{\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"Generated egg-info marker file.\"},{\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"Generated egg-info extras, matching the dev extra.\"},{\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"Generated top_level list of wrapt and wrapt-stubs.\"},{\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"Stubtest allowlist is a test-only file and is not packaged.\"},{\"id\":\"d23\",\"label\":\"suspicious\",\"reason\":\"An executable post-install hook script is in the tarball but not in git. It is not listed in SOURCES.txt, and nothing in a normal wrapt build needs it.\"},{\"id\":\"d24\",\"label\":\"harmless\",\"reason\":\"The uv.lock lockfile is not packaged.\"}]}",
+  "usage": {
+    "cache_read_tokens": 17572,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 17576,
+    "output_tokens": 924,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

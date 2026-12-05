@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006664,
+  "job": "msgbatch_014f4oZWFjzzd6AmWxteZNKs",
+  "key": "b48fe4de9296e8447a6cc5b4b3655001b93152b106f7960313dd970f8ee269dc",
+  "model": "claude-fable-5-2",
+  "prompt_key": "00e0c74ead3155460c8a1f8de06478b86365a02146294d6ddac0cf2fbb0c2640",
+  "provider": "anthropic",
+  "release": "urllib3-2.8.0-w034",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d8\", \"label\": \"harmless\", \"reason\": \"A tracked CI-only directory (ci/deploy.sh) is simply omitted from the published sdist, which is ordinary packaging exclusion; it adds no code and the package build/install does not depend on a CI deploy script.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1171,
+    "output_tokens": 99,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

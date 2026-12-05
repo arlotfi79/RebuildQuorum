@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0096505,
+  "job": "batch_6b0d62a73ecc8190b2f036d77f8a0906",
+  "key": "095a8bf4f35d2f271e63fe222cadf6959ac18bfb815f74d62dd9b54d56b821e9",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "5b4687c0cedd380d2685808e80b560e06f3fd7cf0cf607dcf36819b05d7432b9",
+  "provider": "openai",
+  "release": "pluggy-1.7.0-w047",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The top-level PKG-INFO contains standard distribution metadata and README text, with no unexpected dependencies or execution directives.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The egg-info PKG-INFO duplicates the top-level distribution metadata and does not introduce separate build or runtime behavior.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"SOURCES.txt is a generated inventory of project files and packaging metadata. Its listing of _tracing.py makes the omission in d8 notable, but the inventory does not itself remove the module.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The file contains only a newline and adds no dependency links.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The SCM file list records project paths, including _tracing.py, without adding external paths or executable instructions.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The generated SCM version record reports a clean checkout at the requested 1.7.0 tag, with no version override or executable content.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The generated top-level package metadata names only the expected pluggy package.\"},\n    {\"id\":\"d8\",\"label\":\"suspicious\",\"reason\":\"The published tarball omits a tracked Python runtime module that both generated inventories list. The omission changes the package contents and could break imports or tracing functionality.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 6130,
+    "cache_write_ttl": "30m",
+    "input_tokens": 6478,
+    "output_tokens": 328,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

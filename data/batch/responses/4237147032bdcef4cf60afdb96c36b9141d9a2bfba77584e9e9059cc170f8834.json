@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.002187,
+  "job": "batch_6b0e5ea7ac048190aaab131a0ce5b451",
+  "key": "4237147032bdcef4cf60afdb96c36b9141d9a2bfba77584e9e9059cc170f8834",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "f6ddb1bcdb0c9a60e7b7ca443214439312ae5379ada5ea91114f4f416dbfcc64",
+  "provider": "openai",
+  "release": "typing_inspection-0.4.5-t035",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\n      \"id\": \"d1\",\n      \"label\": \"harmless\",\n      \"reason\": \"This is standard generated source-distribution metadata, including the package's Python and dependency requirements. It contains no executable code or build hooks.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"label\": \"suspicious\",\n      \"reason\": \"The published tarball adds an executable shell script named like a post-install hook. Its only visible action is to print a message, and the diff does not show that it runs automatically.\"\n    }\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1537,
+    "output_tokens": 130,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

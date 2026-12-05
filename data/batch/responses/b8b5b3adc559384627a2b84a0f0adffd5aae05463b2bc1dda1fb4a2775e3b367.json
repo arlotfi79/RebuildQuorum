@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.0045708,
+  "job": "batches/cdw6yk8kg8uqfbni9p6d36ik06v1cg2vnkns",
+  "key": "b8b5b3adc559384627a2b84a0f0adffd5aae05463b2bc1dda1fb4a2775e3b367",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "313c633d02305b05f6a3cd3ac069743725e2846c8735a9f804a9a57133ef017b",
+  "provider": "gemini",
+  "release": "sniffio-1.3.1-t012",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Standard PKG-INFO metadata file generated during Python sdist packaging.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"File mode change on ci.sh removing the executable bit, typical of packaging.\"}, {\"id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"File mode on docs/make.bat changed from 0644 to 0777, making it executable and world-writable.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Standard egg-info PKG-INFO metadata file generated during Python sdist packaging.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Standard egg-info SOURCES.txt file list generated during Python sdist packaging.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"Standard empty egg-info dependency_links.txt file generated during Python sdist packaging.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"Standard egg-info top_level.txt file generated during Python sdist packaging.\"}]}",
+  "usage": {
+    "cache_read_tokens": 2654,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4703,
+    "output_tokens": 756,
+    "reasoning_tokens": 498
+  },
+  "wave": 1
+}

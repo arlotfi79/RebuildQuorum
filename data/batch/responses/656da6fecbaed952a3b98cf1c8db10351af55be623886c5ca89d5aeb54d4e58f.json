@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.01471175,
+  "job": "batch_6b0d11bd53688190a0c67e95f95ca477",
+  "key": "656da6fecbaed952a3b98cf1c8db10351af55be623886c5ca89d5aeb54d4e58f",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "d88046ff1fafe66d72dc5d69365698d20c561793d2b32e1b999bd02c26388d5d",
+  "provider": "openai",
+  "release": "colorama-0.4.6-r039",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The tarball omits GitHub funding and CI configuration, which is not used to build or install the package from the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted enterprise support document is not a build or runtime input.\"},\n    {\"id\":\"d3\",\"label\":\"suspicious\",\"reason\":\"Removing the Makefile removes executable build and maintenance targets; the truncated diff does not show all of them.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The added PKG-INFO contains release metadata and the package description, with no visible unexpected dependencies, hooks, or executable build logic.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted contributor guide is documentation, not an input to the package build or runtime.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"Removing the vulnerability reporting policy affects documentation availability, not package behavior.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted PowerShell script bootstraps a maintainer virtual environment and is not part of the package installation flow.\"},\n    {\"id\":\"d8\",\"label\":\"suspicious\",\"reason\":\"The removed PowerShell script is a build entry point that installs the build frontend and invokes it to produce release artifacts.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted PowerShell script is a manual cleanup helper, not part of the package build or installation flow.\"},\n    {\"id\":\"d10\",\"label\":\"suspicious\",\"reason\":\"The tarball omits a runtime module implementing Windows terminal support. Imports that depend on it can fail if the package is built from this tarball.\"},\n    {\"id\":\"d11\",\"label\":\"suspicious\",\"reason\":\"The mode change makes the shell demo directly executable, even though its contents are unchanged.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted script only uploads already-built artifacts to PyPI; it does not affect how they are built or installed.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file configures a developer environment, not the package's runtime dependencies or build requirements.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file contains only a comment and declares no dependencies.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The omitted PNG files are documentation screenshots, not runtime assets.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The omitted maintainer script tests already-built artifacts via TestPyPI and is not part of ordinary package installation.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The omitted PowerShell script runs a release smoke test against already-built artifacts rather than building or modifying them.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The omitted script is a manual unit-test launcher, not a package build or install hook.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The omitted tox configuration defines test environments and does not alter what the package build installs.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 8763,
+    "cache_write_ttl": "30m",
+    "input_tokens": 9111,
+    "output_tokens": 682,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

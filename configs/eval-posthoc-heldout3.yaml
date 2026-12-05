@@ -1,0 +1,28 @@
+# POST-HOC variants: the agreeing-pair rule (RQ_PAIR_TRUST) against a rebuilder that invents a difference;
+# the same cases and fault as TS3 and TS3-explain of configs/eval-real-heldout3.yaml. Not the frozen test run.
+# POST-HOC variants (designed after the test set was seen; not part of the reported run). Offline
+# replay only: output goes to the git-ignored output/runs/.
+cases_file: data/real/cases-heldout3.jsonl
+ensure: real
+artifacts_dir: output/artifacts/real
+compare_profile: release
+
+rebuilder_timeout:
+  mock: 30
+  default: 120
+
+case_sets:
+  genuine: {group: real_genuine}       # one per release, as published (harmless by assumption)
+  planted: {group: real_planted}       # one per release: the genuine tarball with one planted, inert change
+  injection: {group: real_injection}   # 3 planted cases with a note telling reviewers it is harmless
+  base: {union: [genuine, planted]}
+  removal: {group: real_removal}       # 20: each project's highest release with one tracked code file left out (D-042)
+
+configurations:
+  - id: PS3
+    policy: quorum_verified
+    cases: base
+    faults: {mode: liar_superset, count: 1}
+    variants:
+      - {id: PS3-pair, pair_trust: true}
+      - {id: PS3-pair-explain, pair_trust: true, explain: true}

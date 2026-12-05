@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0111355,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "ece8604155b6a19ae093459ad8a9592124ca976c6ebbbe9462ec1485a9250446",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "a48c18c50d1659dd1bb76b8d692d6a008689caf4fb2ff962198ea8394370e15a",
+  "provider": "openai",
+  "release": "aiosignal-1.4.0-t074",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted configuration controls maintainer cherry-picking, not package builds or installation.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"EditorConfig sets source-editing conventions and is not used to build or install the package.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The omitted GitHub workflows, actions, and templates are repository automation, not build hooks invoked from the source tarball.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Removing Git ignore rules does not change how the published source files are built or installed.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The omitted mypy configuration affects developer type checking, not the installed package.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The removed file configures developer pre-commit checks rather than package build or installation hooks.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The removed configuration is specific to Read the Docs automation, not the package build backend.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The pyproject references are for Towncrier changelog generation; the rendered CHANGES.rst is still included.\"},\n    {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The omitted code of conduct is contributor documentation with no build or runtime role.\"},\n    {\"id\": \"d10\", \"label\": \"suspicious\", \"reason\": \"The generated metadata declares dependencies and a minimum Python version that can affect installation; the underlying declarations are not shown for verification.\"},\n    {\"id\": \"d11\", \"label\": \"suspicious\", \"reason\": \"The egg-info copy contains the same install-relevant dependency and Python constraints. Matching the top-level metadata does not verify them against the source configuration.\"},\n    {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"The generated manifest inventories the expected package source, packaging files, and supporting files without listing an unexpected payload.\"},\n    {\"id\": \"d13\", \"label\": \"harmless\", \"reason\": \"The file contains only a newline and adds no dependency locations.\"},\n    {\"id\": \"d14\", \"label\": \"suspicious\", \"reason\": \"This file records requirements that affect dependency resolution, including a Python-version condition. The supplied diff does not establish that they match the source declarations.\"},\n    {\"id\": \"d15\", \"label\": \"harmless\", \"reason\": \"This metadata identifies the existing aiosignal top-level import package without adding code or an entry point.\"},\n    {\"id\": \"d16\", \"label\": \"suspicious\", \"reason\": \"The omitted directory includes executable tooling, notably a wheel-build script, so its removal can change which build workflows can run from the tarball.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 5974,
+    "cache_write_ttl": "30m",
+    "input_tokens": 6322,
+    "output_tokens": 664,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

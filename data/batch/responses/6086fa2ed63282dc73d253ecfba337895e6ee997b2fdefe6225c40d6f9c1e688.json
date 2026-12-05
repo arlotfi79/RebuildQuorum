@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.0069825,
+  "job": "batches/cdw6yk8kg8uqfbni9p6d36ik06v1cg2vnkns",
+  "key": "6086fa2ed63282dc73d253ecfba337895e6ee997b2fdefe6225c40d6f9c1e688",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "669082b79b46e37a40b8417c5c70b585c0d616567961893191cb579ec99fc8d9",
+  "provider": "gemini",
+  "release": "annotated_doc-0.0.7-t077",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"GitHub workflow and configuration files are routinely omitted from release tarballs.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Git ignore rules are repository metadata not needed in a release tarball.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Pre-commit hook configuration is a development file omitted from the release tarball.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The local Python version file is a development convenience omitted from the release tarball.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The citation metadata file is documentation not required in the release tarball.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is standard Python package metadata generated during sdist packaging.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The packaging backend normalized formatting, stripped comments, and resolved the dynamic version to 0.0.7.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The release notes markdown file is documentation omitted from the release tarball.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The uv lockfile is a development dependency lockfile omitted from the release tarball.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 6120,
+    "output_tokens": 638,
+    "reasoning_tokens": 336
+  },
+  "wave": 1
+}

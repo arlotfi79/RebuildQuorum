@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00111,
+  "job": "batch_6b0e42dec4fc8190a8e00561500e54c9",
+  "key": "9b3f69fe369c8cd2b44d2f1ab520118df55785c915911d5344e45c9690fdc96d",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "3b5dbb3b8601e9e61fddfe31c9940a8007a3045dbcd23c920715022db724ce44",
+  "provider": "openai",
+  "release": "tzdata-2026.5-t061",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"The published tarball adds a build dependency from an external URL that is absent from the release commit. Building from the tarball can fetch and install that package, potentially executing its code during the build process.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 805,
+    "output_tokens": 61,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

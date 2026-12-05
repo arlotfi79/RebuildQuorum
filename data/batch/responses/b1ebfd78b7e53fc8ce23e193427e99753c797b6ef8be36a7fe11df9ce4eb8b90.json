@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0035367,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "b1ebfd78b7e53fc8ce23e193427e99753c797b6ef8be36a7fe11df9ce4eb8b90",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "a48c18c50d1659dd1bb76b8d692d6a008689caf4fb2ff962198ea8394370e15a",
+  "provider": "openai",
+  "release": "aiosignal-1.4.0-t074",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls maintainer backports, not package builds or installation.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"EditorConfig controls editor formatting and does not affect the packaged code.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and repository settings are not invoked when building or installing the source distribution.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"Git ignore rules affect checkout housekeeping, not the contents installed from this tarball.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted file configures static type checking, not package builds or runtime behavior.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted file configures developer pre-commit hooks, which are not run during package installation.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The removed commands configure the hosted documentation build, not the package build or installation.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The pyproject references point to Towncrier changelog inputs. Their omission affects changelog generation, not package installation; CHANGES.rst is still included.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted code of conduct is contributor documentation with no build or runtime role.\"},\n    {\"id\":\"d10\",\"label\":\"suspicious\",\"reason\":\"The added metadata declares a Python version floor and dependency requirements that can affect installation. The supplied diff does not verify those fields against the tracked packaging configuration.\"},\n    {\"id\":\"d11\",\"label\":\"suspicious\",\"reason\":\"The egg-info metadata repeats installation-relevant Python and dependency requirements whose agreement with the tracked packaging configuration is not shown.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The generated inventory lists the expected source, packaging, documentation, test, and metadata files without showing an unexpected payload or omission.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The file contains only a newline and supplies no dependency links.\"},\n    {\"id\":\"d14\",\"label\":\"suspicious\",\"reason\":\"This file declares dependencies, including a Python-version condition that affects dependency resolution. Agreement with the tracked packaging configuration is not shown.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The file identifies the existing aiosignal top-level package and introduces no new import target.\"},\n    {\"id\":\"d16\",\"label\":\"suspicious\",\"reason\":\"The omitted executable tools include a wheel-build script. Removing it can change whether that build workflow can run from the tarball.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 5974,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 6322,
+    "output_tokens": 578,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

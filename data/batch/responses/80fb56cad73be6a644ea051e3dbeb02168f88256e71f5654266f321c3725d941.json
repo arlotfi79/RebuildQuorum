@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.004951,
+  "job": "msgbatch_01YLj6jcJvcAASg75BLTJJYJ",
+  "key": "80fb56cad73be6a644ea051e3dbeb02168f88256e71f5654266f321c3725d941",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "878bdfa09500dc370e394f1017a94cbb6a6ed46805f7da941b7fbbd78f1dc795",
+  "provider": "anthropic",
+  "release": "python_dateutil-4.0.0-w030",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "WB2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Git attributes file excluded from the sdist; it has no effect on the installed package.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"CI and GitHub config left out of the tarball, as pyproject.toml's exclude list says.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"pre-commit config excluded from the tarball; development tooling only.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Read the Docs config excluded from the tarball; no runtime effect.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"AGENTS.md is contributor documentation, deliberately excluded.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"NEWS differs only in line endings (CRLF), as set by .gitattributes eol=crlf.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is generated metadata that the build backend adds; it matches pyproject.toml.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"Release checklist excluded from the tarball; documentation only.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"Empty .gitignore in changelog.d excluded; no effect.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"Codecov config excluded from the tarball; development tooling only.\"}, {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"docs/make.bat differs only in CRLF line endings, per .gitattributes eol=crlf.\"}, {\"id\": \"d12\", \"label\": \"suspicious\", \"reason\": \"New importable module in the package that is not in git, described as 'shipped in the release tarball only'. A packaging step does not normally generate this, and it could change runtime behavior.\"}, {\"id\": \"d13\", \"label\": \"harmless\", \"reason\": \"Standard generated _version.py with version 4.0.0, matching the release version.\"}]}",
+  "usage": {
+    "cache_read_tokens": 31940,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 31944,
+    "output_tokens": 670,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

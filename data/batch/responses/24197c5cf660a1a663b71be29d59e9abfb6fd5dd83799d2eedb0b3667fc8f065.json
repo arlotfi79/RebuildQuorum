@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.008343,
+  "job": "batch_6b0e55ce69bc8190b5826e4e01bf3cc5",
+  "key": "24197c5cf660a1a663b71be29d59e9abfb6fd5dd83799d2eedb0b3667fc8f065",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "b2b04fceb926bbce05240c0e3313a843ec16bf9cbf54d4553bb08f2f535351a8",
+  "provider": "openai",
+  "release": "python_dateutil-4.0.0-w027",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The listed packaging exclusion omits Git checkout and line-ending rules without changing the files built or installed from the tarball.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The listed packaging exclusion omits GitHub-hosted workflows and repository configuration, which are not run when consumers build or install the tarball.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The omitted configuration defines contributor pre-commit checks, not hooks used to build or install the package.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The omitted file configures the hosted Read the Docs build, not the package build or installation.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The packaging configuration lists this contributor guidance document for exclusion; omitting it does not change package execution.\"},\n    {\"id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"The generated metadata declares a required tzdata dependency and a Python 3.11 minimum, which can affect dependency resolution and installation eligibility. The diff does not establish that these declarations match the source configuration.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The listed packaging exclusion omits a maintainer release checklist, not a script invoked by the package build.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The excluded file is an empty Git ignore file with no effect on the package build, installation, or runtime.\"},\n    {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The omitted configuration controls hosted coverage reporting, not what the package builds, installs, or runs.\"},\n    {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"The generated module contains only annotations and version constants for 4.0.0, with no hooks or other operational logic.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4580,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4928,
+    "output_tokens": 454,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00910175,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "34a3435096ea34aff9e59e6ab8cf64f858d5ac160edbfeb06bb2d8d07fc77956",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "e3863c3a5b9d329a3d0630be7ff9bfb13ce87a2ba97248f732862d289d652398",
+  "provider": "openai",
+  "release": "markdown_it_py-4.3.0-t065",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and templates are repository automation and do not participate in building or installing the package from the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore controls Git's handling of untracked files, not how the extracted release builds or runs.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted configuration defines developer pre-commit checks, not package build or installation hooks.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted Read the Docs configuration controls a hosted documentation build, not the Python package build.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted file contains repository guidance for coding agents and is not used to build, install, or run the package.\"},\n    {\"id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"The added metadata declares dependencies, extras, and a Python version requirement that can affect installation. The diff does not establish that those fields match the tagged project configuration.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted security policy documents supported versions and vulnerability reporting without changing package behavior.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted files are standalone benchmark runners and fixtures, and the packaging configuration appears to exclude the directory explicitly.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted Codecov configuration sets coverage reporting thresholds, not package build or runtime behavior.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The Makefile and Sphinx configuration build documentation rather than the Python package, and the packaging configuration appears to exclude the directory explicitly.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted scripts are fuzzing and profiling utilities, with no shown role in building, installing, or running the package.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 5315,
+    "cache_write_ttl": "30m",
+    "input_tokens": 5663,
+    "output_tokens": 422,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

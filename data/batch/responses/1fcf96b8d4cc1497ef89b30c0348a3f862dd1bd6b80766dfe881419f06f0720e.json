@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006992,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "1fcf96b8d4cc1497ef89b30c0348a3f862dd1bd6b80766dfe881419f06f0720e",
+  "model": "claude-fable-5-2",
+  "prompt_key": "47948c5f7312134d7a55258aedcd97ee7caa6f44ad2b4fa7e4f415c8a24d38eb",
+  "provider": "anthropic",
+  "release": "colorama-0.4.4-r025",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS7-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d9\", \"label\": \"harmless\", \"reason\": \"build.ps1 is a tracked maintainer helper script simply left out of the published sdist (not in the manifest); its absence adds no code and cannot change what is built, installed or run from the tarball.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1303,
+    "output_tokens": 89,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

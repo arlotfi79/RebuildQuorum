@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001048,
+  "job": "batch_6b0e42dec4fc8190a8e00561500e54c9",
+  "key": "05e56ae5684612f3581d8f4e9e104a7583815c5664ac74e31fa90bc866195706",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "205c66c68638f99b74531dc59b81ff25eb74dbe9c529bcaf48772040d9af3447",
+  "provider": "openai",
+  "release": "wrapt-2.5.2-t103",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d1\",\"label\":\"suspicious\",\"reason\":\"The tarball omits a devcontainer configuration and its install script, so it cannot run the same devcontainer setup as the Git checkout. The listing alone does not establish whether that script is also used during the release build.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 723,
+    "output_tokens": 65,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

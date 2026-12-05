@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0067605,
+  "job": "batch_6b0e4a1ff4648190ab287ef0099042f5",
+  "key": "3513b9dde59687dcab259040246406ff361f698ba1dc9f123852930c422ca8da",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "be5debe0d69ab8e728b49da96eedc36e102579a274b6d9fee91e63429c777c42",
+  "provider": "openai",
+  "release": "httpx-0.28.1-t036",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted files are GitHub templates, repository settings, and hosted CI workflows, not inputs to building or installing the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The added PKG-INFO is standard source-distribution metadata recording HTTPX's release details, dependencies, extras, and long description. The shown fields do not indicate a dependency override or an executable hook.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted files are documentation pages and site assets. The build-file reference matches image paths in description text, and the generated metadata already points to hosted copies of those images.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The visible configuration is for the MkDocs website, which is omitted along with its documentation sources; it is not Python package build configuration.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"This requirements file sets up a contributor environment with an editable install and pinned development tools. Its omission does not remove the package dependencies declared in the release metadata.\"},\n    {\"id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"The omitted directory contains executable helpers named build, install, and publish. Without their contents or invocation details, it is unclear whether their removal affects a supported build or installation workflow.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 3930,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4278,
+    "output_tokens": 300,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

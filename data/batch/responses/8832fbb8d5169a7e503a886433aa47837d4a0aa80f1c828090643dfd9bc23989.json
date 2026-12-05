@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001854,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "8832fbb8d5169a7e503a886433aa47837d4a0aa80f1c828090643dfd9bc23989",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "9715537293ffc0c896c833d70a7831b8fc6e71d5dc895b049284bab5a4ceacea",
+  "provider": "gemini",
+  "release": "httpcore-1.0.8-t020",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The scripts/ directory contains developer and CI helper scripts that are commonly excluded when packaging a Python release tarball.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 742,
+    "output_tokens": 346,
+    "reasoning_tokens": 304
+  },
+  "wave": 1
+}

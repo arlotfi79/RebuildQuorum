@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.002548,
+  "job": "msgbatch_01URkoT5UbS4XeLbiAcQUGzP",
+  "key": "432ae724ee80f7df7f4a6845353bfa648191e5406e74b5285d3e23718fccf2a0",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "f87681e514c1df2521b5a45d45551aeced2a7fe46f4ed48e042ba1035995e8a7",
+  "provider": "anthropic",
+  "release": "httpcore-1.0.9-t041",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d5\", \"label\": \"harmless\", \"reason\": \"requirements.txt is a development requirements file (docs, linting, tests, benchmarking pins) that is tracked in git but not shipped in the sdist/wheel; its omission from the tarball has no effect on installed code and the content contains nothing malicious.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 1002,
+    "cache_write_ttl": "1h",
+    "input_tokens": 1006,
+    "output_tokens": 108,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

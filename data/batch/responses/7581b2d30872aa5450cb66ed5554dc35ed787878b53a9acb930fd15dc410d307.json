@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.014583,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "7581b2d30872aa5450cb66ed5554dc35ed787878b53a9acb930fd15dc410d307",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "cb5bea59a445015708798e6785cc438d6cde796cbc47e4206c9d243e28f86bfd",
+  "provider": "openai",
+  "release": "pyasn1-0.6.4-t026",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted Bandit configuration only sets lint warning exclusions; it does not affect the package build or runtime.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted files configure GitHub funding and repository workflows, which are not run when building or installing the tarball.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted Git ignore rules govern working-tree bookkeeping, not package contents or behavior.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted Read the Docs configuration controls hosted documentation builds, not the Python package build.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The added PKG-INFO contains standard distribution metadata and a long description, with no dependency declarations or execution hooks.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted file is a contributor acknowledgment list.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file lists only Sphinx dependencies for documentation development.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted stylesheet affects documentation presentation only.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The binary difference is the omission of a documentation favicon, not the addition or modification of a shipped binary.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The egg-info PKG-INFO duplicates the top-level distribution metadata and does not add dependencies or hooks.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists package files, tests, documentation, and metadata; it does not introduce new code or build commands.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The dependency-links file contains only a newline and supplies no dependency source URLs.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The generated file records the existing top-level package name without changing where it is installed.\"},\n    {\"id\":\"d14\",\"label\":\"suspicious\",\"reason\":\"The marker declares the package safe for legacy zipped-egg installation, which can affect how compatible installers install and load it.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file was empty and declared no dependencies.\"},\n    {\"id\":\"d16\",\"label\":\"suspicious\",\"reason\":\"Removing tox.ini removes runnable test and release-build instructions from the tarball. The diff is truncated, so the full scope of the removal cannot be verified.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 9180,
+    "cache_write_ttl": "30m",
+    "input_tokens": 9528,
+    "output_tokens": 552,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

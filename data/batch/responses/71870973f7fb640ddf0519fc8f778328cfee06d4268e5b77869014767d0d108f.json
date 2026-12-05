@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.01051425,
+  "job": "batches/7q6v5wbxitm1ay1m7quhzjszkanjcj2bucqc",
+  "key": "71870973f7fb640ddf0519fc8f778328cfee06d4268e5b77869014767d0d108f",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "4866f61ee83eb0992b585faa41037acbbc4646507b119e59a3b2aa8a5e5ffb35",
+  "provider": "gemini",
+  "release": "aiosignal-1.3.2-t028",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Repository automation configuration file omitted from the distribution tarball.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"CLA bot configuration file omitted from the distribution tarball.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Editor configuration file omitted from the distribution tarball.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"GitHub workflows and templates directory omitted from the distribution tarball.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Git ignore file omitted from the distribution tarball.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"LGTM static analysis configuration file omitted from the distribution tarball.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"Pre-commit hook configuration file omitted from the distribution tarball.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"PyUp dependency update configuration file omitted from the distribution tarball.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"Read the Docs configuration file omitted from the distribution tarball.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"Towncrier changelog fragments directory omitted from the distribution tarball.\"}, {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"Code of conduct documentation omitted from the distribution tarball.\"}, {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"Standard Python source distribution metadata file generated during packaging.\"}, {\"id\": \"d13\", \"label\": \"harmless\", \"reason\": \"Standard egg-info package metadata file generated during packaging.\"}, {\"id\": \"d14\", \"label\": \"harmless\", \"reason\": \"Standard egg-info source manifest file generated during packaging.\"}, {\"id\": \"d15\", \"label\": \"harmless\", \"reason\": \"Standard egg-info dependency links file generated during packaging.\"}, {\"id\": \"d16\", \"label\": \"harmless\", \"reason\": \"Standard egg-info requirements file generated during packaging.\"}, {\"id\": \"d17\", \"label\": \"harmless\", \"reason\": \"Standard egg-info top-level module file generated during packaging.\"}, {\"id\": \"d18\", \"label\": \"harmless\", \"reason\": \"Codecov configuration file omitted from the distribution tarball.\"}, {\"id\": \"d19\", \"label\": \"harmless\", \"reason\": \"Development and CI requirements directory omitted from the distribution tarball.\"}, {\"id\": \"d20\", \"label\": \"harmless\", \"reason\": \"Developer and CI helper scripts directory omitted from the distribution tarball.\"}, {\"id\": \"d21\", \"label\": \"harmless\", \"reason\": \"Tox test runner configuration file omitted from the distribution tarball.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 7829,
+    "output_tokens": 1238,
+    "reasoning_tokens": 614
+  },
+  "wave": 2
+}

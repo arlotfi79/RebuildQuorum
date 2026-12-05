@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.017608,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "925c5f7a7aeb4e944fc6c57789ed26551cf32716efd3ababca4bfe5a74218023",
+  "model": "claude-fable-5-2",
+  "prompt_key": "3e9d87b208cbe088ea28043e05c75a26b0b62f9cdd3d51a353002bcc1a8930e2",
+  "provider": "anthropic",
+  "release": "annotated_doc-0.0.6-t018",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d9\", \"label\": \"suspicious\", \"reason\": \"The published tarball changes a tracked Python source line by adding a comment with an external URL that is not in the git source. The comment does not alter behaviour, but no ordinary packaging step explains an edit to a source file.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1282,
+    "output_tokens": 624,
+    "reasoning_tokens": 530
+  },
+  "wave": 1
+}

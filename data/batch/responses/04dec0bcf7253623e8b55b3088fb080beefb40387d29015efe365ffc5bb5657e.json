@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0069555,
+  "job": "batch_6b0e4a1ff4648190ab287ef0099042f5",
+  "key": "04dec0bcf7253623e8b55b3088fb080beefb40387d29015efe365ffc5bb5657e",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "332ae179c5bb8d7a0925aba6399131c4d62aee3ff8c95eddba41b6ffcc3df073",
+  "provider": "openai",
+  "release": "httpx-0.29.0-t049",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows, templates, and repository settings are not used to build, install, or run HTTPX from the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"suspicious\",\"reason\":\"The added metadata declares dependencies, extras, and a minimum Python version that can affect installation. The supplied diff does not establish that these fields match the release commit's configuration.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted files are documentation and site assets. The build-file reference matches image paths in text; it does not require the image files themselves.\"},\n    {\"id\":\"d4\",\"label\":\"suspicious\",\"reason\":\"The tarball adds an importable Python module defining a compatibility setting that is absent from the release commit, changing the installed package contents.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted MkDocs configuration is for building the documentation site, not for building or installing the HTTPX package.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file sets up a contributor environment with an editable install and pinned tooling; it does not define the package's installation dependencies.\"},\n    {\"id\":\"d7\",\"label\":\"suspicious\",\"reason\":\"The tarball omits executable build and install helpers, so those tracked packaging workflows cannot be run from the published source.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4034,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4382,
+    "output_tokens": 313,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

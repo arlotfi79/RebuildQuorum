@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0034309,
+  "job": "batch_6b0e573f7a148190929f43c45ddf6730",
+  "key": "6a6d767c42035bbe21048c9e53b9f3067441525f48acc08d6b7c45128721e831",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "69842105c341cd336b8d12da214be7d4293692eb2afdc90a3ed19ad0cdac73d7",
+  "provider": "openai",
+  "release": "pyyaml-6.0.4-w010",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted files support GitHub CI and security reporting, not the source distribution's build or installation.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Omitting Git ignore rules affects checkout bookkeeping, not what the tarball builds or installs.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The added PKG-INFO records release metadata, including the Python requirement, with no evidence that packaging changed the declared requirement or added a dependency.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The omitted file is an old release announcement; the visible reference to a Cython pin describes a past change rather than setting a build requirement.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The egg-info PKG-INFO duplicates the top-level release metadata and adds no distinct installation directive.\"},\n    {\"id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"The generated source manifest explicitly includes cached bytecode for the build backend, preserving an unexpected code artifact in the source distribution.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The generated dependency links file contains only a newline, so it adds no dependency source.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The generated top-level names match the existing package directories and do not add any modules.\"},\n    {\"id\": \"d9\", \"label\": \"suspicious\", \"reason\": \"The added binary is cached bytecode for the build backend and could run during a build if Python accepts the cache. The diff does not establish that it matches the tracked source.\"},\n    {\"id\": \"d10\", \"label\": \"suspicious\", \"reason\": \"The tarball adds an executable shell script absent from the tracked sources. It only prints a message if invoked, and the diff does not show an automatic hook registration.\"},\n    {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"The omitted tox configuration is for explicitly running the repository's test matrix, not for building or installing the source distribution.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 11458,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 11806,
+    "output_tokens": 502,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.002795,
+  "job": "batch_6b0e573f7a148190929f43c45ddf6730",
+  "key": "c7fb28dcd1f434d0cef5bff1217182a6d35e77819cd1aed2e70d3cbee9acb3e3",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "c2284fd30a2d29beae0cb378c6887377b1390999148c3b9a9bf3542514d7d59a",
+  "provider": "openai",
+  "release": "jinja2-3.1.5-w013",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"suspicious\",\"reason\":\"The omission removes an executable devcontainer setup script, changing what can run during development environment initialization.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted EditorConfig file sets editor formatting preferences, not package build or runtime behavior.\"},\n    {\"id\":\"d3\",\"label\":\"suspicious\",\"reason\":\"The omitted directory contains publishing and test workflows, so the removal changes what automation can run from this tree.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted file only controls which local files Git ignores; it does not change package build, installation, or runtime behavior.\"},\n    {\"id\":\"d5\",\"label\":\"suspicious\",\"reason\":\"Removing the pre-commit configuration removes the hook definitions that select which checks and formatters run at commit time.\"},\n    {\"id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"The omitted Read the Docs configuration specifies dependency installation and documentation build settings, so its absence can change that build.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The changelog is omitted in full, removing release documentation rather than changing the fixes it describes.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted contributor guide is documentation and does not control package build, installation, or execution.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The added PKG-INFO records the release identity, supported Python versions, expected MarkupSafe dependency, and optional Babel dependency. It shows no unexpected requirement or executable install hook.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted SVG is project artwork, with no indicated role in building, installing, or running Jinja.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted files are standalone examples and their templates, not installed package code or build inputs.\"},\n    {\"id\":\"d12\",\"label\":\"suspicious\",\"reason\":\"The omission removes an executable identifier-pattern generator, changing whether that code-generation step can run from the tarball.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 3040,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 3388,
+    "output_tokens": 459,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

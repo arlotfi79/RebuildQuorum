@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.03407175,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "83a4c7979b9f79a010186797f98d0872b433584a223733bf2e5ad71df7e6d93c",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "f1fc441c0fe67c2f21a1d6162bedf716576df42f321fd18b08bfc22d8e06faee",
+  "provider": "openai",
+  "release": "charset_normalizer-3.5.3-t073",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted configuration controls coverage measurement and reporting, not the package build or runtime.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"MANIFEST.in explicitly excludes the GitHub workflows and repository administration files from the source distribution.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The omitted file controls which untracked files Git ignores; it does not control installation or runtime behavior.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The omitted hooks configure contributor linting and formatting, not the package build or installation.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The omitted Read the Docs configuration applies to hosted documentation builds, not to building or installing the Python package.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The omitted code of conduct is community documentation with no build or runtime role.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The omitted contribution guide documents development practices and does not participate in packaging or execution.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The visible content is standard source-distribution metadata followed by a README and changelog; the metadata headers show no new dependency requirement.\"},\n    {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The omitted script compares detection results with Chardet for development checks and is not the installed CLI.\"},\n    {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"The omitted script measures detection coverage against a corpus rather than building or installing the package.\"},\n    {\"id\": \"d11\", \"label\": \"suspicious\", \"reason\": \"The omitted helper merges architecture-specific macOS wheels, so its absence changes whether the universal-wheel assembly step can run from the tarball.\"},\n    {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"The omitted script benchmarks detection performance and does not build the package or train its native extensions.\"},\n    {\"id\": \"d13\", \"label\": \"harmless\", \"reason\": \"The omitted hash-pinned requirements export is for CI tooling, not the dependencies used by package installers.\"},\n    {\"id\": \"d14\", \"label\": \"harmless\", \"reason\": \"The omission removes a vulnerability-scanner ignore rule without changing the package's build, dependencies, or runtime.\"},\n    {\"id\": \"d15\", \"label\": \"harmless\", \"reason\": \"The visible egg-info metadata matches the root PKG-INFO and shows no new dependency requirement or executable content.\"},\n    {\"id\": \"d16\", \"label\": \"harmless\", \"reason\": \"The generated source inventory lists the expected package files, build helpers, tests, and metadata, with no unexpected path in the listing.\"},\n    {\"id\": \"d17\", \"label\": \"harmless\", \"reason\": \"The dependency-links file is blank and supplies no alternate source for dependency downloads.\"},\n    {\"id\": \"d18\", \"label\": \"harmless\", \"reason\": \"The generated entry point records the existing normalizer command and points it at the package's CLI handler.\"},\n    {\"id\": \"d19\", \"label\": \"harmless\", \"reason\": \"The file declares an empty optional dependency group, so selecting it adds no dependency to install.\"},\n    {\"id\": \"d20\", \"label\": \"harmless\", \"reason\": \"The generated top-level listing records only the existing charset_normalizer import name.\"},\n    {\"id\": \"d21\", \"label\": \"suspicious\", \"reason\": \"The tarball contains an importable Python module absent from the release commit. Even though it only defines a constant, it changes the package's source contents and is not listed in SOURCES.txt.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 23523,
+    "cache_write_ttl": "30m",
+    "input_tokens": 23871,
+    "output_tokens": 864,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

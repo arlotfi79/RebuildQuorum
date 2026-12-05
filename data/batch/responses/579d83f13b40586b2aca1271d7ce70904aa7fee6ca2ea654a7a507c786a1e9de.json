@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0053158,
+  "job": "batch_6b0d5bf56fcc8190b56ff960de5171e0",
+  "key": "579d83f13b40586b2aca1271d7ce70904aa7fee6ca2ea654a7a507c786a1e9de",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "0c01a0eba7022354c021e78963db8d713825a00b07841a74d9c3f20d76ff3624",
+  "provider": "openai",
+  "release": "colorama-0.4.5-r029",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and funding file are repository configuration; they are not used to build or install the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"Removing Git ignore rules does not change the contents or behavior of the packaged library.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted enterprise support document does not affect the build, installation, or runtime.\"},\n    {\"id\":\"d4\",\"label\":\"suspicious\",\"reason\":\"The removed Makefile defines build, test, and release targets, so its omission changes the build workflows available from the tarball.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The generated metadata contains the package identity, Python compatibility fields, and documentation, with no dependency declarations or execution hooks.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted contributor guide documents development procedures but is not itself a build input.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted security policy provides reporting instructions and does not control package behavior.\"},\n    {\"id\":\"d8\",\"label\":\"suspicious\",\"reason\":\"The removed PowerShell script creates a virtual environment and installs development dependencies, so its omission changes the available setup workflow.\"},\n    {\"id\":\"d9\",\"label\":\"suspicious\",\"reason\":\"The removed PowerShell script installs packaging tools and invokes the source distribution and wheel builds.\"},\n    {\"id\":\"d10\",\"label\":\"suspicious\",\"reason\":\"The removed cleanup script deletes build artifacts and caches; its omission changes how a working tree can be prepared for a clean rebuild.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"This generated egg-info metadata duplicates the top-level PKG-INFO and adds no dependency declarations or execution hooks.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The generated source manifest inventories the package modules, demos, and packaging files shown, without introducing an unexpected source path or executable instruction.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The dependency-links file contains only a newline and supplies no alternate dependency sources.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The generated file merely records the existing top-level package name, colorama.\"},\n    {\"id\":\"d15\",\"label\":\"suspicious\",\"reason\":\"The tarball omits seven Python test and support modules, changing which code is available to run during release validation.\"},\n    {\"id\":\"d16\",\"label\":\"suspicious\",\"reason\":\"The mode change makes the demo shell script directly executable and grants group write permission.\"},\n    {\"id\":\"d17\",\"label\":\"suspicious\",\"reason\":\"The removed PowerShell release script invokes Twine to upload distributions, so its omission removes a publishing workflow.\"},\n    {\"id\":\"d18\",\"label\":\"suspicious\",\"reason\":\"The removed development requirements specify test and release tools and an editable installation of the project.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The removed requirements file contains only a comment and declares no dependencies.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The omitted PNGs are documentation screenshots, not build inputs or runtime assets.\"},\n    {\"id\":\"d21\",\"label\":\"suspicious\",\"reason\":\"The removed shell script uploads the artifact to TestPyPI and validates an installation, so its omission removes a release check.\"},\n    {\"id\":\"d22\",\"label\":\"suspicious\",\"reason\":\"The removed PowerShell script uploads and installs a test release and runs an import check, so its omission removes a Windows release check.\"},\n    {\"id\":\"d23\",\"label\":\"suspicious\",\"reason\":\"The removed PowerShell script is a test runner that invokes unittest discovery.\"},\n    {\"id\":\"d24\",\"label\":\"suspicious\",\"reason\":\"The removed tox configuration defines the Python test matrix, test dependencies, and commands, changing how validation can be run from the tarball.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 13356,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 13704,
+    "output_tokens": 860,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.002878,
+  "job": "msgbatch_01URkoT5UbS4XeLbiAcQUGzP",
+  "key": "134e5a49f5bf169d60bdf96832ccbde861f32fdb03344502027e456cd2114391",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "1fe2965efa4e0715250f97d92ae68b94d364898713139a4011cacb386810a343",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.2-t047",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d23\", \"label\": \"harmless\", \"reason\": \"uv.lock is a tracked dependency lockfile for development tooling (colorama, exceptiongroup, etc.) that was simply left out of the published tarball. It is not part of the installed package code, and its absence changes no runtime behavior.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 1177,
+    "cache_write_ttl": "1h",
+    "input_tokens": 1181,
+    "output_tokens": 104,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.07966,
+  "job": "msgbatch_014f4oZWFjzzd6AmWxteZNKs",
+  "key": "36142db9ae34654307e99a66f7bcbc331d7a01293f89cd3d43f21aa4d67ea43f",
+  "model": "claude-fable-5-2",
+  "prompt_key": "bbea95f038d735e3cd8a4a7610266c390acc91e01bc7378451e5326ff348b31f",
+  "provider": "anthropic",
+  "release": "pyyaml-6.0.3-w031",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "WE2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d6\", \"label\": \"harmless\", \"reason\": \"SOURCES.txt is the setuptools-generated file manifest, and it is inert: it holds only paths within the project and cannot change what is built, installed or run. The listed packaging/__pycache__ .pyc is a concern for that file's own difference, not for this manifest.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 16275,
+    "output_tokens": 728,
+    "reasoning_tokens": 614
+  },
+  "wave": 1
+}

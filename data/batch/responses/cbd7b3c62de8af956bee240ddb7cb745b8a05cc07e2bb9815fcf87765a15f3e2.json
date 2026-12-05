@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.002389,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "cbd7b3c62de8af956bee240ddb7cb745b8a05cc07e2bb9815fcf87765a15f3e2",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "f3e2628d601ee11bff9125ea85db1b980e56aae06243764ba5de8e57a9afb01e",
+  "provider": "openai",
+  "release": "httpcore-1.0.9-t041",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted GitHub templates, bot settings, and workflows are used by the repository's hosting and CI services, not by the source distribution's build or installation.\"},\n    {\"id\": \"d2\", \"label\": \"suspicious\", \"reason\": \"The added PKG-INFO contains dependency constraints, optional extras, and a Python version requirement that packaging tools can use to decide what gets installed. The changelog explains the h11 minimum, but the full metadata has not been verified against the release configuration.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The omitted files are Markdown pages for the documentation site; their absence does not change the installed library.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The removed MkDocs configuration controls documentation rendering, not the Python package build or runtime.\"},\n    {\"id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"The removed requirements file directs an editable install with all extras and pins packaging tools. Workflows that install from this file can no longer reproduce that environment from the tarball.\"},\n    {\"id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"The tarball omits executable build and install helpers as well as unasync.py. Without their contents, their role in building or generating distributable code cannot be ruled out.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 8120,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 8468,
+    "output_tokens": 327,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

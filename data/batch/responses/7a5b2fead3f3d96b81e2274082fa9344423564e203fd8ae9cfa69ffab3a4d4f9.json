@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007528,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "7a5b2fead3f3d96b81e2274082fa9344423564e203fd8ae9cfa69ffab3a4d4f9",
+  "model": "claude-fable-5-2",
+  "prompt_key": "3f4c342fafb749017a52c6d9d281f6571cc4c761b5979d9c4f0417d91babf8a3",
+  "provider": "anthropic",
+  "release": "jmespath-1.1.0-t094",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d17\", \"label\": \"harmless\", \"reason\": \"A tracked test helper file was simply left out of the published tarball; its omission adds no code and cannot change what is built, installed or run by the library.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1527,
+    "output_tokens": 71,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

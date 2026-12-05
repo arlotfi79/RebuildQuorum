@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.012536,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "317d64c9c163420a9e984717ff0a7aaec68d8220af56b6a143f4b98bf2340b16",
+  "model": "claude-fable-5-2",
+  "prompt_key": "27c72f917c6df5f313bbb0a740c30903f1c8c67ffa16f60a7643a42b2261f8e8",
+  "provider": "anthropic",
+  "release": "platformdirs-4.14.9-t092",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d9\", \"label\": \"suspicious\", \"reason\": \"README.md is missing from the published tarball even though pyproject.toml uses it as an input to the fancy-pypi-readme metadata hook, so building from the tarball would fail or produce different metadata. An ordinary packaging step would not drop a file the build reads.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1739,
+    "output_tokens": 279,
+    "reasoning_tokens": 168
+  },
+  "wave": 1
+}

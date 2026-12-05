@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00182585,
+  "job": "batch_6b0d12f460fc8190acbb696e3f92a87f",
+  "key": "d6a02ae1378094230fff093b68bb5fbfdd49947552781fb75640efd1e1c3f44e",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "94aa512a6d7a390c81e6ab9ed48e710d422b53513fe3129e16ec829a806d6688",
+  "provider": "openai",
+  "release": "idna-3.9-r017",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The packaging configuration explicitly excludes .github/, and the omitted CI and deployment workflows are not used to build or install the package from the tarball.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The packaging configuration explicitly excludes .gitignore, which only controls how Git treats untracked files.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"PKG-INFO contains standard source-distribution metadata and the project description. The listed development dependencies apply only to the optional all extra, not to a default install.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"SECURITY.md provides vulnerability-reporting guidance; its omission does not affect building, installing, or running the package.\"},\n    {\"id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"The published tarball adds an executable shell script named like an install hook. It only prints a message if run, and the diff does not show that installation invokes it.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 4157,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4505,
+    "output_tokens": 254,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

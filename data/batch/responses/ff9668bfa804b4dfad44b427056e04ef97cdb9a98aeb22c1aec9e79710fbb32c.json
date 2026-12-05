@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001281,
+  "job": "msgbatch_01URkoT5UbS4XeLbiAcQUGzP",
+  "key": "ff9668bfa804b4dfad44b427056e04ef97cdb9a98aeb22c1aec9e79710fbb32c",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "8a3212868f9a07050235600b7a63136c639ed0f1abd80f9850ff20a7134c2184",
+  "provider": "anthropic",
+  "release": "platformdirs-4.14.8-t042",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d12\", \"label\": \"suspicious\", \"reason\": \"The published tarball changes the symlink counter initial value from 0 to 1 in a path-safety walk (owners/writable checks, max_links=40), which differs from the git source and subtly alters security-relevant logic without any packaging explanation.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 761,
+    "output_tokens": 104,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

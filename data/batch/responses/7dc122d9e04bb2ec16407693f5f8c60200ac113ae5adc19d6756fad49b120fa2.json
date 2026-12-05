@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.0007763,
+  "job": "msgbatch_01FneFiekAehwZSstK7y4QsF",
+  "key": "7dc122d9e04bb2ec16407693f5f8c60200ac113ae5adc19d6756fad49b120fa2",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "baa570f34aa706d2f56cbe5c328814dfcbb3dc2270bac0b6ed560cbf22662266",
+  "provider": "anthropic",
+  "release": "anyio-4.16.0-t043",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d3\", \"label\": \"harmless\", \"reason\": \"SOURCES.txt is a setuptools-generated egg-info manifest that only lists the project's own docs, source, and test files, all consistent with the anyio repo layout. It contains no code or unexpected paths and has no runtime effect.\"}",
+  "usage": {
+    "cache_read_tokens": 5146,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 5150,
+    "output_tokens": 103,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

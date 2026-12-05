@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.030483,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "4141673368e32d31d352a38f134a90f1d40cc501934e27705b33b78416d072f1",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "6bb06ed5b84dd0bd1130c49325245e0450ef2916bfa6b21e3e7551534c8048de",
+  "provider": "openai",
+  "release": "charset_normalizer-3.5.2-t014",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted coverage configuration affects coverage reporting, not the package build, installation, or runtime.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"MANIFEST.in explicitly excludes .github, and the omitted workflows and repository settings are not used to build or install from the tarball.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore controls Git's handling of untracked files, not package behavior.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted pre-commit configuration is for contributor checks and is not run during package build or installation.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted Read the Docs configuration controls hosted documentation builds, not the Python package build.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted code of conduct is contributor documentation with no packaging or runtime role.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted contribution guide does not affect the package build, installation, or runtime.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The visible PKG-INFO contains standard distribution metadata, documentation, and changelog text, with no added dependency or execution instruction shown.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted scripts are development utilities, and the only build-file match is /usr/bin/env in a shebang, not a reference to the removed directory.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file pins CI tooling; no consumer build or installation use is shown.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"Omitting the OSV scanner override affects optional scanner reporting, not package dependencies or execution.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The visible egg-info PKG-INFO repeats the standard distribution metadata and documentation without showing an added dependency or execution instruction.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists the packaged project files and ordinary metadata, with no unexpected build input apparent.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The dependency-links file is blank and introduces no package source.\"},\n    {\"id\":\"d15\",\"label\":\"suspicious\",\"reason\":\"The added entry-point metadata declares an installed normalizer command that executes charset_normalizer.cli:cli_detect.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The generated requirements file declares an empty optional extra and adds no dependency to resolve or install.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The generated top-level metadata names the existing charset_normalizer package without adding code or an entry point.\"},\n    {\"id\":\"d18\",\"label\":\"suspicious\",\"reason\":\"Changing steps from 1 to 2 in runtime code can trigger the following chunk-size adjustment and alter how charset detection samples input.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 21500,
+    "cache_write_ttl": "30m",
+    "input_tokens": 21848,
+    "output_tokens": 652,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

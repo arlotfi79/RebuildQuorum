@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.00708,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "77e230fdefb251544af2134914449c0f26df4121ca779b750b5abd40c9d6d8f4",
+  "model": "claude-fable-5-2",
+  "prompt_key": "80a703ea4b78114990405517f1198ac1b650711e9f66c3364f587cef36a4f6fe",
+  "provider": "anthropic",
+  "release": "markdown_it_py-4.2.0-t008",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d4\", \"label\": \"suspicious\", \"reason\": \"The published file changes a source logic line (initial parenthesis nesting level 0 to 1) in the link destination parser, altering runtime parsing behaviour; no packaging step explains this and it does not match the git source.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1295,
+    "output_tokens": 95,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

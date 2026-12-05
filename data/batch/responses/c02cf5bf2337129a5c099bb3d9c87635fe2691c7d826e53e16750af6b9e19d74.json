@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.0039405,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "c02cf5bf2337129a5c099bb3d9c87635fe2691c7d826e53e16750af6b9e19d74",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "4238300630a6d90ddd01fe96de5c6188dc4bf4b5b55aabbfd4777fb44918de59",
+  "provider": "gemini",
+  "release": "anyio-4.16.0-t085",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d7\", \"label\": \"harmless\", \"reason\": \"This is a standard setuptools-scm metadata file generated during sdist packaging that lists the repository's tracked files.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4304,
+    "output_tokens": 190,
+    "reasoning_tokens": 146
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.00104815,
+  "job": "batch_6b0e44932c5c8190bba6bc99ea119c4d",
+  "key": "398fb65790a4b6987256a65bddc53f7f718b0c364dbeea80edb639ddd2fea940",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "fd0c26ddb180ea1a9e2bd570d5d725e594f41409ce0da3dfb22bb7e12341f93e",
+  "provider": "openai",
+  "release": "httpcore-1.0.9-t041",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"difference_id\": \"d2\",\n  \"label\": \"suspicious\",\n  \"reason\": \"Although PKG-INFO is normally generated, its Requires-Dist fields can affect which dependencies are installed, including the requirement for h11>=0.16. The diff alone does not verify that those requirements match the release commit’s packaging configuration.\"\n}",
+  "usage": {
+    "cache_read_tokens": 7063,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 7368,
+    "output_tokens": 78,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

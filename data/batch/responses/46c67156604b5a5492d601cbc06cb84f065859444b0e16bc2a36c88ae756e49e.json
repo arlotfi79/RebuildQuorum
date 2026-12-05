@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0207755,
+  "job": "batch_6b0e4a1ff4648190ab287ef0099042f5",
+  "key": "46c67156604b5a5492d601cbc06cb84f065859444b0e16bc2a36c88ae756e49e",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "6f3f93f41d984a4cfd49feb0bef9fc1d6f4ab9d80eed38d5970fc6f28399019f",
+  "provider": "openai",
+  "release": "charset_normalizer-3.5.2-t014",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls coverage measurement and reporting, not the package build or runtime.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The source-distribution manifest explicitly excludes the GitHub workflows and repository administration files.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted file controls Git ignore rules and has no role in installing or running the package.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted configuration is for contributor pre-commit checks, not package build or install hooks.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted Read the Docs configuration controls hosted documentation builds, not the Python package build.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted code of conduct is contributor documentation with no build or runtime role.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted contribution guide does not control package build, installation, or execution.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The generated metadata identifies the expected release, adds no dependency requirement, and its description was verified against tracked files.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted scripts are development utilities, and the only reported build-file match is the unrelated `/usr/bin/env` shebang.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted lockfile pins CI tooling rather than package build or runtime dependencies.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omission removes a vulnerability-scanner override, not package code or build configuration.\"},\n    {\"id\":\"d12\",\"label\":\"suspicious\",\"reason\":\"The visible metadata matches the top-level PKG-INFO, but this copy is truncated and was not independently verified in full.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The generated inventory lists the packaged sources, supporting files, and metadata without introducing an unexpected source or executable.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The file contains only a newline and supplies no dependency links.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The generated entry point registers the documented `normalizer` command using the existing package CLI.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The optional extra has no dependency entries and therefore does not add anything to install.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The generated file identifies the existing top-level package without changing its import path.\"},\n    {\"id\":\"d18\",\"label\":\"suspicious\",\"reason\":\"The published runtime code sets `steps` to 2 instead of 1, which can trigger the following chunk-size adjustment and change charset detection behavior.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 13874,
+    "cache_write_ttl": "30m",
+    "input_tokens": 14222,
+    "output_tokens": 617,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

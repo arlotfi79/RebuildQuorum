@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00101,
+  "job": "batch_6b0cca75cff48190acc5b842f83732a0",
+  "key": "aff14a0f0f7d845f877fdfeb0d4a9f55c936003e23d109222b5b93d9dec7af81",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "962f54926496647fca2c4cc07a2471e8edc08b4f44bee303cee97b4129e71d78",
+  "provider": "openai",
+  "release": "six-1.14.0-r007",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d9\",\"label\":\"suspicious\",\"reason\":\"The published source sets six.MAXSIZE to one less than sys.maxsize on Python 3, which can change how callers handle boundary values.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 770,
+    "output_tokens": 48,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

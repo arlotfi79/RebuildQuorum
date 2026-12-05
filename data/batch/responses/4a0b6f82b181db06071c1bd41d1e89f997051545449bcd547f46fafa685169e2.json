@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00174375,
+  "job": "batches/i0ikbi2mxahx1s44618gyzytdzkoixqv8vvh",
+  "key": "4a0b6f82b181db06071c1bd41d1e89f997051545449bcd547f46fafa685169e2",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "d4dcf7d107a3d1b872ca4f98ffc0baa64fcf166639f3c0102925d3bad4ac9c11",
+  "provider": "gemini",
+  "release": "colorama-0.4.6-r039",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "RS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d18\", \"label\": \"harmless\", \"reason\": \"A local PowerShell test runner script tracked in git was omitted from the published release tarball, which is a normal packaging exclusion.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 750,
+    "output_tokens": 315,
+    "reasoning_tokens": 265
+  },
+  "wave": 1
+}

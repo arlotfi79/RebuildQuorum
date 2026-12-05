@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001095,
+  "job": "batch_6b0cca75cff48190acc5b842f83732a0",
+  "key": "784fee744286a5577ed70cb6be0ca6c1c8298b79384c10d4b9a63785c05c7f28",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "e112e40719b3e48657c9e10576e7a453aae48fdbd971727d0e8a69e6b92a704d",
+  "provider": "openai",
+  "release": "colorama-0.4.4-r002",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"difference_id\": \"d22\",\n  \"label\": \"suspicious\",\n  \"reason\": \"The published tarball omits a PowerShell script that runs unittest discovery using the project's virtual environment. Any test workflow that invokes this script from the tarball can no longer run tests through it.\"\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 755,
+    "output_tokens": 68,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

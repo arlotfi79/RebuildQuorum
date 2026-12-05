@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.024864,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "3a90c4c54010048a3c587fb22ed61084db2ae059dd80b9309d040d09a27760cc",
+  "model": "claude-fable-5-2",
+  "prompt_key": "4d3e62dcb60f9fb7dd8d51db8cc18ed88e2a4f9d79c890659813d8bcd856c69d",
+  "provider": "anthropic",
+  "release": "idna-3.8-r021",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"The published tarball drops a tracked build configuration file that defines package metadata and version lookup, which can change what is built and installed. The diff is truncated and nothing shown confirms the claim that another build backend makes the omission inert.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1546,
+    "output_tokens": 934,
+    "reasoning_tokens": 835
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.011592,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "31e86a5601c2f48f33877060abb1cb9851e70af0dbcac31d60e5738803e16c1e",
+  "model": "claude-fable-5-2",
+  "prompt_key": "c81f120ff623a45352077780cfafe59f6f12fda604da7811b2608584ebd412a0",
+  "provider": "anthropic",
+  "release": "httpcore-1.0.8-t020",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The scripts/ directory holds developer helper scripts (test, lint, publish, unasync) that the project's sdist packaging ordinarily leaves out. The build and install go through pyproject.toml, so their absence adds no code and does not change what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1163,
+    "output_tokens": 347,
+    "reasoning_tokens": 235
+  },
+  "wave": 1
+}

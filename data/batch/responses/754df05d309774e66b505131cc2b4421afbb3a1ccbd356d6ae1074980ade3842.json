@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00651675,
+  "job": "batch_6b0d12f460fc8190acbb696e3f92a87f",
+  "key": "754df05d309774e66b505131cc2b4421afbb3a1ccbd356d6ae1074980ade3842",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "f2c721709a7dacb43740f000bbe3ca68ef1cc0b1528c12fadb0fba779e250bac",
+  "provider": "openai",
+  "release": "idna-3.9-r019",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The packaging configuration explicitly excludes .github/. The omitted workflows are for repository automation, not for building or installing the published tarball.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The packaging configuration explicitly excludes .gitignore. Its rules affect which files Git ignores, not how the published tarball is built or installed.\"},\n    {\"id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"The generated PKG-INFO declares a Python version requirement and dependencies for the optional all extra, which installers can use to determine compatibility and resolve dependencies. The supplied comparison does not verify those declarations against the tracked packaging configuration.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The omitted file documents the project's vulnerability reporting policy. Its removal does not change what is built, installed, or run.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4063,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4411,
+    "output_tokens": 218,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.007644,
+  "job": "batch_6b0e4ef49884819092de13c3d14718ad",
+  "key": "0cdc9d0002d64ec50414fe7fdeec5ee914ce425477446c33c5a63beb224ed61f",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "867d24365d005bdd0ff011d79aba83b238471692d514b24324c2f443b2977ef7",
+  "provider": "openai",
+  "release": "httpcore-1.0.8-t005",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d2\",\"label\":\"harmless\",\"reason\":\"This is standard source-distribution metadata for httpcore 1.0.8, with expected dependency and extra declarations followed by the README and changelog. The shell and Python snippets are documentation examples, not build or install hooks.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 7319,
+    "output_tokens": 65,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

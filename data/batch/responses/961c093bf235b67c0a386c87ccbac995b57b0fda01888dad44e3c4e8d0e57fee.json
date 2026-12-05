@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00128805,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "961c093bf235b67c0a386c87ccbac995b57b0fda01888dad44e3c4e8d0e57fee",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "70ca0938027ba0bde90d174506ace288ee7940077d4dff296b31817c79984cf7",
+  "provider": "openai",
+  "release": "typing_inspection-0.4.4-t011",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\n      \"id\": \"d1\",\n      \"label\": \"harmless\",\n      \"reason\": \"This is standard generated source-distribution metadata and README text. The declared runtime dependency is consistent with the lockfile, and the file adds no build hooks or executable code.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"label\": \"suspicious\",\n      \"reason\": \"The published build configuration adds a build dependency fetched from an external URL. Building the source distribution can execute code from that dependency.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"label\": \"harmless\",\n      \"reason\": \"The lockfile updates the local editable package's version to 0.4.4 without changing its source or dependencies.\"\n    }\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 1401,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1749,
+    "output_tokens": 174,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

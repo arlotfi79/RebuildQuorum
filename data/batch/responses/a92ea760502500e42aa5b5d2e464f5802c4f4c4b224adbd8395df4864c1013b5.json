@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001085,
+  "job": "msgbatch_01P9oK6gJNqeWVDNRiPPcTc8",
+  "key": "a92ea760502500e42aa5b5d2e464f5802c4f4c4b224adbd8395df4864c1013b5",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "d1fa523ff58873af065a46a6f37f6398a7ad3a50b606bc0fdcf7de71750c0efa",
+  "provider": "anthropic",
+  "release": "pyasn1-0.6.4-t026",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The .github/ directory holds only repository metadata (FUNDING.yml and CI workflow files) that is normally left out of sdist tarballs. Omitting it does not change any code installed or run from the package.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 625,
+    "output_tokens": 92,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

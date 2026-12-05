@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.00806,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "45971c77b9e74e80ee40a061be29d62572ef0e895ffb0bd13d4f37388fc99dc0",
+  "model": "claude-fable-5-2",
+  "prompt_key": "701bc3738ae8196502add9e990d3d3066326f0fe3bcc001ea2090b5c5d996f39",
+  "provider": "anthropic",
+  "release": "colorama-0.4.4-r002",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d21\", \"label\": \"harmless\", \"reason\": \"A tracked maintainer-only release-testing script was omitted from the published sdist (ordinary manifest exclusion); its absence cannot change what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1610,
+    "output_tokens": 81,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

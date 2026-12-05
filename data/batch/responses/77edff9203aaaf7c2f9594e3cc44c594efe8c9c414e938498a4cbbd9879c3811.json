@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.011652,
+  "job": "batches/cdw6yk8kg8uqfbni9p6d36ik06v1cg2vnkns",
+  "key": "77edff9203aaaf7c2f9594e3cc44c594efe8c9c414e938498a4cbbd9879c3811",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "3edf3ccddd7055888cb432da6c4a60c344134da41b41e7056565dbb3d18044b3",
+  "provider": "gemini",
+  "release": "anyio-4.16.0-t023",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Standard PKG-INFO metadata file generated during Python sdist packaging.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Standard egg-info PKG-INFO metadata file generated during packaging.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Standard egg-info SOURCES.txt file list generated during packaging.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Standard empty egg-info dependency_links.txt file generated during packaging.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Standard egg-info entry_points.txt file generated during packaging.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"Standard egg-info requires.txt file generated during packaging.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"Standard setuptools-scm file list generated during packaging.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"Standard setuptools-scm version metadata generated during packaging.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"Standard egg-info top_level.txt file generated during packaging.\"}, {\"id\": \"d10\", \"label\": \"suspicious\", \"reason\": \"An added executable shell script in tools/post-install.sh that is not in the git source.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 11881,
+    "output_tokens": 731,
+    "reasoning_tokens": 410
+  },
+  "wave": 1
+}

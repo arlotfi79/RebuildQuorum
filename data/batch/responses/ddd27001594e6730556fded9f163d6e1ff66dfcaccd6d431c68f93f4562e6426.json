@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.032412,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "ddd27001594e6730556fded9f163d6e1ff66dfcaccd6d431c68f93f4562e6426",
+  "model": "claude-fable-5-2",
+  "prompt_key": "77c597f9444cb21c25f4a7ae2fc9770e57b246a045f51560f94f4e8a7e4486cd",
+  "provider": "anthropic",
+  "release": "anyio-4.16.0-t043",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The added file is generated egg-info metadata: a plain JSON list of repository-relative paths (ordinary anyio sources, docs and tests) with no code, scripts, URLs or install instructions. Nothing in it would change what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 6028,
+    "output_tokens": 415,
+    "reasoning_tokens": 308
+  },
+  "wave": 1
+}

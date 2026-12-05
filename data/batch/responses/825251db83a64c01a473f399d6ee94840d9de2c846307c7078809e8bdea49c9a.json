@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00268115,
+  "job": "batch_6b0e573f7a148190929f43c45ddf6730",
+  "key": "825251db83a64c01a473f399d6ee94840d9de2c846307c7078809e8bdea49c9a",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "b41da41248c2d07bb48a72b2d280b3e81f9b5e958a95b5a7e7ce080b93515a77",
+  "provider": "openai",
+  "release": "markupsafe-3.0.4-w019",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted setup script belongs to the development container, not the package build or installation.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted EditorConfig file controls editor formatting, not package behavior.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub templates and workflows support repository maintenance and automation; they are not run when building or installing from the tarball.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted Git ignore rules affect working-tree housekeeping, not the files already packaged in the release.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted pre-commit configuration defines contributor checks, not package build or install hooks.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted configuration runs the hosted documentation build, not the Python package build.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The added metadata describes MarkupSafe 3.0.4 and its Python requirement without introducing dependencies or executable instructions.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The visible portion identifies the omitted script as a standalone pyperf benchmark, not a build or install step; the rest of the diff is truncated.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"This egg-info copy matches the top-level package metadata and adds no dependencies or hooks.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists the expected package sources, build files, documentation, tests, and metadata without referencing unexpected inputs.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The file contains only a newline and supplies no dependency links.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The metadata names the existing markupsafe package without adding code or changing its installation path.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 4063,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4411,
+    "output_tokens": 426,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

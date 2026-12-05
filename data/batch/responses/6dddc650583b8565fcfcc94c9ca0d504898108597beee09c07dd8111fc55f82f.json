@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.03333675,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "6dddc650583b8565fcfcc94c9ca0d504898108597beee09c07dd8111fc55f82f",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "f1fc441c0fe67c2f21a1d6162bedf716576df42f321fd18b08bfc22d8e06faee",
+  "provider": "openai",
+  "release": "charset_normalizer-3.5.3-t073",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Omitting the coverage configuration changes test reporting, not the package build or runtime.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The manifest explicitly excludes GitHub repository files; the hosted workflows are not run from the source distribution.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"Omitting Git ignore rules does not affect the build or installed package.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls developer pre-commit hooks, not package installation or execution.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted Read the Docs configuration controls hosted documentation builds, not package builds.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted code of conduct is contributor documentation, not a build or runtime input.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted contribution guide does not affect what is built, installed, or run.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The visible root PKG-INFO contains standard distribution metadata and project documentation, with no runtime dependency or install hook added.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted script compares detection results with Chardet and is not the installed CLI.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted script evaluates detection coverage and is not part of the package build or runtime.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted release helper merges already-built macOS wheels; it is not needed to build or install the package from this tarball.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted script benchmarks detector performance rather than building or installing the package.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The omitted hash-pinned requirements file is for CI tooling, not package dependency resolution.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The omission removes an OSV Scanner suppression rule; it does not change the package build or runtime.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The visible egg-info PKG-INFO repeats the standard distribution metadata and documentation shown in the root copy.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists the expected package, build, test, documentation, and metadata files without redirecting source paths.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file is blank and adds no dependency source.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The generated console entry point maps the documented normalizer command to the package's CLI handler.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The generated requirements file declares an empty extra and adds no installable dependency.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The generated top-level metadata only names the existing charset_normalizer package.\"},\n    {\"id\":\"d21\",\"label\":\"suspicious\",\"reason\":\"The tarball adds an importable Python module absent from the release commit. It defines a compatibility constant that could affect behavior if consumed, although no consumer is shown.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 23523,
+    "cache_write_ttl": "30m",
+    "input_tokens": 23871,
+    "output_tokens": 717,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

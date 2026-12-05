@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.012973,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "74ea5ff10832ac55d50bbaa555265069e1bca3b804a70f7d3d71c3118e43a2ec",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "f56486085fa82561ace2d56dff91bc1f4273c594dbe9164b616e3f276e72a012",
+  "provider": "openai",
+  "release": "aiosignal-1.4.0-t003",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls backport tooling, not package builds or installation.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"EditorConfig controls editor formatting and does not affect package behavior.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows, actions, and templates are repository automation, not hooks executed when building or installing the published tarball.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted Git ignore rules govern working-tree bookkeeping, not installation from the tarball.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted mypy settings govern developer type checking, not package builds or runtime behavior.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The removed file configures developer pre-commit hooks, rather than package installation hooks.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted Read the Docs configuration controls hosted documentation builds, not package installation.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The references in pyproject.toml point to changelog generation inputs; the generated CHANGES.rst remains in the source distribution.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"Omitting the contributor code of conduct does not change what is built, installed, or executed.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"This is standard source-distribution metadata with the expected project identity and dependency declarations, not an added build hook.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The egg-info metadata repeats the root PKG-INFO without introducing distinct dependency declarations or execution instructions.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The generated source manifest lists ordinary project files and packaging metadata; it contains no commands and does not list the added shell script.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file is blank and adds no dependency source.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The generated requirements file matches the dependencies and Python-version marker in PKG-INFO, with no extra requirement or direct URL.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The generated top-level package list names only aiosignal.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The omitted script supports the repository's legacy manylinux wheel-building workflow; no published build reference to it is shown.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The omitted script validates changelog fragments in a Git checkout and is invoked by the omitted developer pre-commit configuration.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The omitted helper prunes Git remote-tracking branches and has no package build or install role.\"},\n    {\"id\":\"d19\",\"label\":\"suspicious\",\"reason\":\"The published tarball adds an executable shell script named like an install hook. Its visible body only prints a message, and the diff does not show that anything invokes it.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The omitted script orchestrates the repository's legacy Docker wheel-building workflow; no published build reference to it is shown.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 7228,
+    "cache_write_ttl": "30m",
+    "input_tokens": 7576,
+    "output_tokens": 718,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

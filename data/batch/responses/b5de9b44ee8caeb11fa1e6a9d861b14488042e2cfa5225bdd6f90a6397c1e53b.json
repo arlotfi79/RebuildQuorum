@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.0005391,
+  "job": "msgbatch_01FneFiekAehwZSstK7y4QsF",
+  "key": "b5de9b44ee8caeb11fa1e6a9d861b14488042e2cfa5225bdd6f90a6397c1e53b",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "4939483dc0e0af0e09deb7b22dae2a3e961520a4a2561a3d18a00f1c9e9b56cd",
+  "provider": "anthropic",
+  "release": "jmespath-1.1.0-t019",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d16\", \"label\": \"harmless\", \"reason\": \"tests/__init__.py is a test helper module (an s-expression printer for AST assertions) with no network, exec, or install-time behavior. Leaving the tests directory out of the published tarball is a normal packaging choice.\"}",
+  "usage": {
+    "cache_read_tokens": 1002,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1006,
+    "output_tokens": 97,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

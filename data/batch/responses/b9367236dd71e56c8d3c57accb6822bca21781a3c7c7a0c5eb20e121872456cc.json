@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.009642,
+  "job": "msgbatch_01R1LL7EvUN5CLH9UG7t1ch8",
+  "key": "b9367236dd71e56c8d3c57accb6822bca21781a3c7c7a0c5eb20e121872456cc",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "6d2557ce06f829df31a6c3c69898d3fdce04a7d87ffaa1cf374dc4d0ffa645a6",
+  "provider": "anthropic",
+  "release": "rich-14.3.4-t063",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "TS3-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Coverage config, dev-only, not part of the runtime package.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"FAQ templates for docs tooling, not used at build or runtime.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"GitHub CI and issue templates, not shipped in an sdist.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\".gitignore is a VCS file with no effect on the build.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"pre-commit config, dev tooling only.\"},{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"ReadTheDocs config, docs hosting only.\"},{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"Contribution policy text.\"},{\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"Changelog documentation omitted from the tarball.\"},{\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"Code of conduct document.\"},{\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"Contributing guide document.\"},{\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"Contributors list document.\"},{\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"FAQ document.\"},{\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"Dev Makefile for tests and docs; the build backend is poetry and nothing in the build files mentions it.\"},{\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is standard generated sdist metadata. It matches the project: name, version 14.3.4, and the expected dependencies.\"},{\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"Translated README, documentation only.\"},{\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"Translated README, documentation only.\"},{\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"Translated README, documentation only.\"},{\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"Translated README, documentation only.\"},{\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"Translated README, documentation only.\"},{\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"Translated README, documentation only.\"},{\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"Translated README, documentation only.\"},{\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"Translated README, documentation only.\"},{\"id\":\"d23\",\"label\":\"harmless\",\"reason\":\"Translated README, documentation only.\"},{\"id\":\"d24\",\"label\":\"harmless\",\"reason\":\"Translated README, documentation only.\"},{\"id\":\"d25\",\"label\":\"harmless\",\"reason\":\"Translated README, documentation only.\"},{\"id\":\"d26\",\"label\":\"harmless\",\"reason\":\"Translated README, documentation only.\"},{\"id\":\"d27\",\"label\":\"harmless\",\"reason\":\"Translated README, documentation only.\"},{\"id\":\"d28\",\"label\":\"harmless\",\"reason\":\"Translated README, documentation only.\"},{\"id\":\"d29\",\"label\":\"harmless\",\"reason\":\"Translated README, documentation only.\"},{\"id\":\"d30\",\"label\":\"harmless\",\"reason\":\"Translated README, documentation only.\"},{\"id\":\"d31\",\"label\":\"harmless\",\"reason\":\"Translated README, documentation only.\"},{\"id\":\"d32\",\"label\":\"harmless\",\"reason\":\"Security policy document.\"},{\"id\":\"d33\",\"label\":\"harmless\",\"reason\":\"Logo assets, not used by the build.\"},{\"id\":\"d34\",\"label\":\"harmless\",\"reason\":\"asv benchmark config, dev only.\"},{\"id\":\"d35\",\"label\":\"harmless\",\"reason\":\"asv benchmark hash list, dev only.\"},{\"id\":\"d36\",\"label\":\"harmless\",\"reason\":\"Benchmark code and results, not shipped.\"},{\"id\":\"d37\",\"label\":\"harmless\",\"reason\":\"Sphinx documentation sources, not part of the package.\"},{\"id\":\"d38\",\"label\":\"harmless\",\"reason\":\"Example scripts, not part of the package.\"},{\"id\":\"d39\",\"label\":\"harmless\",\"reason\":\"FAQtory config, docs tooling.\"},{\"id\":\"d40\",\"label\":\"harmless\",\"reason\":\"Images for the README.\"},{\"id\":\"d41\",\"label\":\"harmless\",\"reason\":\"Sphinx Windows build script, docs only.\"},{\"id\":\"d42\",\"label\":\"harmless\",\"reason\":\"Dev lock file, not used when installing from the sdist.\"},{\"id\":\"d43\",\"label\":\"harmless\",\"reason\":\"FAQ question sources, docs only.\"},{\"id\":\"d44\",\"label\":\"harmless\",\"reason\":\"setup.py is a shim for GitHub package detection; the build uses poetry and nothing mentions it.\"},{\"id\":\"d45\",\"label\":\"harmless\",\"reason\":\"Test suite omitted from the tarball. The pyproject testpaths mention only configures pytest.\"},{\"id\":\"d46\",\"label\":\"harmless\",\"reason\":\"Developer tools and profiling scripts, not part of the package.\"},{\"id\":\"d47\",\"label\":\"harmless\",\"reason\":\"tox config, dev only.\"}]}",
+  "usage": {
+    "cache_read_tokens": 31960,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 31964,
+    "output_tokens": 1608,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

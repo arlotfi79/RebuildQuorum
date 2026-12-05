@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.00838,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "7a0b2ae7c65c6943b833507df0a44626c350b2bf569d7440201d0b3c8590f208",
+  "model": "claude-fable-5-2",
+  "prompt_key": "03bc16aa182eab7f6e15d7858b561fb6182f520e4b043f963d4abef9b7062d06",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.1-t015",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d23\", \"label\": \"harmless\", \"reason\": \"The uv.lock development lockfile is tracked in git but simply omitted from the published sdist; its absence adds no code or instructions and does not affect what a standard build or install of the tarball does.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1660,
+    "output_tokens": 87,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

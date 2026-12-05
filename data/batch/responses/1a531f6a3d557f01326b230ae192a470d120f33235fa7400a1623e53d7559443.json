@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.00615975,
+  "job": "batches/cdw6yk8kg8uqfbni9p6d36ik06v1cg2vnkns",
+  "key": "1a531f6a3d557f01326b230ae192a470d120f33235fa7400a1623e53d7559443",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "c76cb54202a4e3797e287379e12656c84747cc698b88dda69ee5f77f766568a7",
+  "provider": "gemini",
+  "release": "httpx-0.29.0-t088",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "TS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"GitHub repository metadata and CI workflow files are routinely excluded from source distribution tarballs.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is a standard package metadata file generated during Python sdist creation.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Documentation files and images are routinely excluded from published source tarballs.\"}, {\"id\": \"d4\", \"label\": \"suspicious\", \"reason\": \"A core library source file (httpx/_transports/mock.py) tracked in git is missing from the published tarball.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"mkdocs.yml is a documentation configuration file routinely excluded from source tarballs.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"requirements.txt is a development tooling file routinely excluded from source tarballs.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"Development and CI helper scripts in scripts/ are routinely excluded from source tarballs.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 5113,
+    "output_tokens": 620,
+    "reasoning_tokens": 371
+  },
+  "wave": 1
+}

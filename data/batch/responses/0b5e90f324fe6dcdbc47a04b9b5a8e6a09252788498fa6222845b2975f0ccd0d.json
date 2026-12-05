@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.002486,
+  "job": "msgbatch_01MKBreumSehD3r6YJkhG92j",
+  "key": "0b5e90f324fe6dcdbc47a04b9b5a8e6a09252788498fa6222845b2975f0ccd0d",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "aef447d17118511c481a426509639d6596418c4c9160be419dc5c6a816992f57",
+  "provider": "anthropic",
+  "release": "colorama-0.4.5-r029",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d21\", \"label\": \"harmless\", \"reason\": \"test-release is a tracked maintainer helper script for testing a release on test PyPI; leaving it out of the sdist only removes dev tooling and does not change the installed package code.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 1036,
+    "cache_write_ttl": "1h",
+    "input_tokens": 1040,
+    "output_tokens": 82,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

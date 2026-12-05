@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.103983,
+  "job": "msgbatch_01FW7wBrSxtqoa2pwNGcY1AE",
+  "key": "101b624fd332e8bab050093d598cab254a7b4df17e383d1d0d440c8b2ddeb129",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "141f6bc7c39b4be3f9d65e6010e940c2d379edae307de516a4ce5aafdd33849c",
+  "provider": "anthropic",
+  "release": "python_dotenv-1.2.4-t072",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "TB2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"GitHub CI/config files omitted from the sdist; they have no effect on the installed package.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \".gitignore left out of the tarball; it is not part of the build or runtime.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is standard generated sdist metadata; its content matches the README and changelog and the project metadata.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Symlink to CHANGELOG.md replaced by a regular file containing the changelog text; it is documentation only.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Symlink to CONTRIBUTING.md materialised as a regular file with the same documentation content.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"Symlink to README.md materialised as a regular file with the same documentation content.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"Symlink to LICENSE materialised as a regular file holding the license text.\"}, {\"id\": \"d8\", \"label\": \"suspicious\", \"reason\": \"New Python module inside the dotenv package that is absent from git. It is described as shipped in the tarball only, so the release carries code that is not in the source tree. Nothing in the diff imports it, but it could change behaviour.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"Generated egg-info PKG-INFO that duplicates the root PKG-INFO metadata.\"}, {\"id\": \"d10\", \"label\": \"suspicious\", \"reason\": \"The SOURCES.txt manifest omits src/dotenv/_release_compat.py, so the added module is not listed. This inconsistency is a sign that the file was injected after the build.\"}, {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"Standard generated egg-info file, effectively empty.\"}, {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"The console_scripts entry point dotenv = dotenv.__main__:cli matches the expected CLI.\"}, {\"id\": \"d13\", \"label\": \"harmless\", \"reason\": \"Generated requirements listing the cli extra with click>=5.0, which matches the project metadata.\"}, {\"id\": \"d14\", \"label\": \"harmless\", \"reason\": \"Generated top_level.txt listing the dotenv package.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 49992,
+    "cache_write_ttl": "1h",
+    "input_tokens": 49996,
+    "output_tokens": 799,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

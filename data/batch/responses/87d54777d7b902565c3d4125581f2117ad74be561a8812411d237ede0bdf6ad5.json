@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.00642,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "87d54777d7b902565c3d4125581f2117ad74be561a8812411d237ede0bdf6ad5",
+  "model": "claude-fable-5-2",
+  "prompt_key": "b95e0ad7af6068103d01b397ed5d09e84b521dda8da371a0456dc8aa493cae55",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.1-t015",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The .vscode/ directory holds only an editor settings file that is tracked in git but left out of the published tarball; omitting IDE configuration is ordinary packaging and cannot affect what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1135,
+    "output_tokens": 94,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

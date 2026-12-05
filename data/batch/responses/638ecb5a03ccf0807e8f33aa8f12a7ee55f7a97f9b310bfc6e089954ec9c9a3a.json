@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00871125,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "638ecb5a03ccf0807e8f33aa8f12a7ee55f7a97f9b310bfc6e089954ec9c9a3a",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "cfd1a97be1531b8673b45b4d2c7c3cc411071cfdfb4c23029389e2c44c022e46",
+  "provider": "gemini",
+  "release": "tzdata-2026.5-t024",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d6\", \"label\": \"harmless\", \"reason\": \"SOURCES.txt is a standard setuptools metadata file listing the package's source files, generated during packaging.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 10600,
+    "output_tokens": 203,
+    "reasoning_tokens": 161
+  },
+  "wave": 1
+}

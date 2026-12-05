@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.008818,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "32b2c2d88fb6a5cc242915a89bde75a088594b535c5779ce5cbbdccabdaf7417",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "95ae66397ad375d60a1d1e9b7206f248aefa905660bfb5d0ec15937bce2c1e98",
+  "provider": "openai",
+  "release": "annotated_doc-0.0.6-t022",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and configuration are repository automation, not inputs to building or installing the published tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore controls Git's treatment of untracked files, not how the package is built or installed.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted pre-commit configuration defines contributor checks, not hooks invoked when building or installing the package.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted .python-version is a local interpreter preference; the package's declared Python requirement is unchanged.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted citation file contains attribution and bibliographic information, not build or runtime inputs.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"PKG-INFO records the release version and project metadata, followed by the README description. It adds no dependency declarations or executable hooks.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The published configuration records the resolved release version, 0.0.6, instead of resolving it dynamically. The remaining edits preserve the build backend, dependencies, and configuration values.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted release notes are documentation. The build configuration references them only through an external changelog URL, not as a local build input.\"},\n    {\"id\":\"d9\",\"label\":\"suspicious\",\"reason\":\"The published build configuration still references the missing uv.lock. Its absence can prevent locked development or test installs or cause them to resolve different dependency versions.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 5288,
+    "cache_write_ttl": "30m",
+    "input_tokens": 5636,
+    "output_tokens": 372,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

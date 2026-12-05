@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.008213,
+  "job": "batch_6b0d6456c85c81909354b774250f94d1",
+  "key": "6346c6a2e628b61b33a50dba9d74b4bd594a60c8ccee61fcbda65697f7c3ded3",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "bcea874d90509925c94695c4d5c991b6c045123a136ba98691aae96307cd28c4",
+  "provider": "openai",
+  "release": "pluggy-1.6.0-w036",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The generated release metadata records version 1.6.0, the project description, and optional development and testing dependencies.\"},\n    {\"id\": \"d2\", \"label\": \"suspicious\", \"reason\": \"The published build configuration adds a direct-URL dependency, causing standard isolated source builds to fetch and install an external archive that can execute code during its own build.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"This generated egg-info metadata duplicates the top-level PKG-INFO and introduces no additional dependency declarations.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The generated source manifest lists the project files and packaging outputs shown in the diff, with no unexpected paths or build instructions.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The generated dependency-links file is blank and directs installers nowhere.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The generated requirements file records only the development and testing extras already listed in PKG-INFO.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The generated metadata names the existing top-level package, pluggy.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The setuptools-scm module only exposes version constants matching release 1.6.0; its type-checking imports do not run at runtime.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4896,
+    "cache_write_ttl": "30m",
+    "input_tokens": 5244,
+    "output_tokens": 349,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

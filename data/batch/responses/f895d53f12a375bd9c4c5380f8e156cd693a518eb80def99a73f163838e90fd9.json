@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.0029115,
+  "job": "batches/gvlqrby6wqyotaj18u565pzlt0gdhuhlegfo",
+  "key": "f895d53f12a375bd9c4c5380f8e156cd693a518eb80def99a73f163838e90fd9",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "1767111a6ded70b3d2867c51fd6d91a7cc4072fa4424622dbb6cd21749e1ca04",
+  "provider": "gemini",
+  "release": "uredir-3.2-r009",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The .gitignore file is git metadata commonly omitted from release tarballs.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The .travis.yml file is a CI configuration file commonly omitted from release tarballs.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The autogen.sh bootstrap script is not needed in a release tarball where configure is already generated.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The debian packaging directory is commonly excluded from upstream release tarballs.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The design.md documentation file was simply omitted from the release tarball.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1847,
+    "output_tokens": 407,
+    "reasoning_tokens": 230
+  },
+  "wave": 1
+}

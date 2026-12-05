@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.011432,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "d43c6f765a71268190a8f5c0e47ad895dd1642319562b8c72aa74edb045aa2cb",
+  "model": "claude-fable-5-2",
+  "prompt_key": "1ab77d19a90cac86bb2c19b1a22ff574e0f497f3686f704baa62d3016a285225",
+  "provider": "anthropic",
+  "release": "annotated_doc-0.0.6-t018",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d8\", \"label\": \"suspicious\", \"reason\": \"A source line in main.py was edited in the published tarball to add a comment with an external URL; although the comment does not change behaviour, neither the git source nor any ordinary packaging step explains a hand-edited source line.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1248,
+    "output_tokens": 322,
+    "reasoning_tokens": 228
+  },
+  "wave": 1
+}

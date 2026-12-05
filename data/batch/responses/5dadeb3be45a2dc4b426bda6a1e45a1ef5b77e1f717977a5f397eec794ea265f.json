@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006644,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "5dadeb3be45a2dc4b426bda6a1e45a1ef5b77e1f717977a5f397eec794ea265f",
+  "model": "claude-fable-5-2",
+  "prompt_key": "16e0753263903508c50205ec335db671cf12c0d55a14ab03f7530263cbb547ed",
+  "provider": "anthropic",
+  "release": "python_dotenv-1.2.4-t072",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d8\", \"label\": \"suspicious\", \"reason\": \"A Python source module absent from git was added inside the installed package; it holds code (a compatibility constant) that no ordinary packaging step explains and could affect runtime behavior if imported.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1236,
+    "output_tokens": 85,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

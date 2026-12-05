@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0340005,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "34ab740ff78fe0b4be0fe714e35d4fb95c8fc5d3be18ca61ae5c8bb5f0102f41",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "0e1a93973aca5de297e0379a9105a72c800ac908e57b8ec0b8c28cceff674631",
+  "provider": "openai",
+  "release": "charset_normalizer-3.5.3-t084",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls coverage collection and reporting, not package builds, installation, or runtime.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The manifest explicitly excludes the repository's GitHub workflows and administration files from the source distribution; they do not run when building from the tarball.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The Git ignore rules govern repository housekeeping and do not affect installation or runtime from the source distribution.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted pre-commit configuration controls contributor checks, not hooks invoked by the package build or installer.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"This file configures the hosted Read the Docs job, not the Python package build or installation.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted code of conduct is contributor documentation with no build or runtime role.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted contribution guide does not control the package build, installation, or runtime.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The shown PKG-INFO contains standard distribution metadata and a README and changelog description, with no dependency or execution instructions in the metadata headers.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted script is a standalone compatibility checker against Chardet, not an installed command or a package build input.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted script evaluates charset detection coverage and does not participate in package installation or runtime.\"},\n    {\"id\":\"d11\",\"label\":\"suspicious\",\"reason\":\"The omitted script fuses Intel and ARM macOS wheels. Its absence can affect whether the universal wheel can be produced from the release contents.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted script runs development benchmarks and does not build or install the package.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The omitted lockfile pins CI tooling; it is not shown to supply dependencies for building or installing the package from the tarball.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"Omitting the OSV Scanner override changes only standalone vulnerability scanning and does not alter the package build, installation, or runtime.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The shown egg-info PKG-INFO repeats standard distribution metadata and descriptive text without adding a dependency or execution directive.\"},\n    {\"id\":\"d16\",\"label\":\"suspicious\",\"reason\":\"This manifest can influence which files setuptools includes when repackaging. It lists legacy.py even though that runtime source file is absent from the published tarball.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The dependency-links file is blank and provides no dependency URLs for an installer to follow.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The generated entry point exposes the documented normalizer command through the package's existing cli_detect function; it is not an automatic install hook.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The generated requirements file declares an empty optional extra, so selecting it does not install any additional dependency.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The generated file names the existing top-level package and neither adds code nor changes its import path.\"},\n    {\"id\":\"d21\",\"label\":\"suspicious\",\"reason\":\"The tarball omits the runtime module that implements the documented legacy detect API. Imports that rely on it can fail, and the source manifest still lists the missing file.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 23710,
+    "cache_write_ttl": "30m",
+    "input_tokens": 24058,
+    "output_tokens": 803,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

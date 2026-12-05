@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.02851425,
+  "job": "batch_6b0d6456c85c81909354b774250f94d1",
+  "key": "ac64694b1b485444d90e15333bcec2ed6461e5c8581ce2304ffa86df1b71378c",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "61b67dc31a8c629351db174373ac424c8d06b065bd02059d5645710577a3c71d",
+  "provider": "openai",
+  "release": "python_dateutil-4.0.0-w030",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The packaging configuration lists this Git-only file for exclusion. Its omission does not affect installation or runtime behavior.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The packaging configuration excludes these GitHub workflows and repository templates, which are not needed to build or install from the tarball.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The excluded pre-commit configuration governs contributor checks, not package builds or installation.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The excluded Read the Docs configuration governs hosted documentation builds, not installation of the distribution.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The packaging configuration excludes this contributor guidance document; it is not a build or runtime input.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The 1,151-byte increase matches one carriage return per line and the Git rule specifying CRLF for NEWS. The truncated diff prevents a full content comparison.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"This is standard distribution metadata, and the Python requirement and tzdata dependency match the release notes.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The packaging configuration excludes this maintainer checklist, which is documentation rather than an executable release hook.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The empty Git ignore file is covered by the packaging exclusion and has no effect on the installed package.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The excluded Codecov configuration controls repository coverage reporting, not package installation or runtime behavior.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"All 242 lines differ only by an added carriage return, matching the Git CRLF rule for batch files. No commands changed.\"},\n    {\"id\":\"d12\",\"label\":\"suspicious\",\"reason\":\"The tarball adds an importable module that exposes a release-only compatibility setting. If package code reads it, the published release could behave differently from the Git checkout.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The generated module exposes the expected 4.0.0 version and related metadata without adding other behavior.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 20553,
+    "cache_write_ttl": "30m",
+    "input_tokens": 20901,
+    "output_tokens": 495,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

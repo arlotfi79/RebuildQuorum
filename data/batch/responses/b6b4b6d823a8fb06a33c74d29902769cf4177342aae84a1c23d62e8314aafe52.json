@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00117,
+  "job": "msgbatch_01LUTWjdbKdZm68QhsmHL4jp",
+  "key": "b6b4b6d823a8fb06a33c74d29902769cf4177342aae84a1c23d62e8314aafe52",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "11c6a27ad4af3e994ca7662e30ab6e7a02c046fd5ca79ea0701c74b4e12c6ec7",
+  "provider": "anthropic",
+  "release": "colorama-0.4.4-r002",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d22\", \"label\": \"harmless\", \"reason\": \"test.ps1 is a developer-only PowerShell helper that runs the unittest suite from a local virtualenv; it is simply left out of the published tarball and contains nothing network-related, obfuscated, or harmful.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 685,
+    "output_tokens": 97,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

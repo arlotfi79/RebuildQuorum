@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.01062925,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "d909b8ee7060acd433c02530b4f542cf583dfc1cfdf58a2456108354e2dfbd0c",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "e8ec00327252d3aa7c0b7f69981db6c7b55b4ccc1582736b961ac61a0b1bf68b",
+  "provider": "openai",
+  "release": "anyio-4.15.1-t080",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"suspicious\", \"reason\": \"The added release metadata declares dependencies and a Python version constraint that can affect installation.\"},\n    {\"id\": \"d2\", \"label\": \"suspicious\", \"reason\": \"The egg-info metadata duplicates dependency and compatibility declarations that packaging tools can consume. Duplication does not establish that they match the tracked configuration.\"},\n    {\"id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"Setuptools can use this source manifest to select files when building a source distribution.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The file contains only a newline and supplies no dependency links.\"},\n    {\"id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"The entry point registers anyio.pytest_plugin for automatic loading by pytest, so it can affect what code runs.\"},\n    {\"id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"The file declares dependency versions, Python-version markers, and a Trio extra that can affect dependency resolution.\"},\n    {\"id\": \"d7\", \"label\": \"suspicious\", \"reason\": \"This SCM file list can feed package file selection during a build, rather than merely recording a version or timestamp.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"This is an SCM version stamp for a clean checkout at tag 4.15.1, with no build commands or hooks.\"},\n    {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"This file records the existing top-level package name without directing installation or execution.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 6713,
+    "cache_write_ttl": "30m",
+    "input_tokens": 7061,
+    "output_tokens": 378,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.0153,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "e4b476031afa8c271c65e932ccb8ce30c22230a1568c7a486a4d7169071bc4a2",
+  "model": "claude-fable-5-2",
+  "prompt_key": "30d347890ac331ff0ffec098acf6c132d0a05705313c84fc12e7fb20f7c2be2f",
+  "provider": "anthropic",
+  "release": "anyio-4.15.1-t080",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d2\", \"label\": \"harmless\", \"reason\": \"PKG-INFO in egg-info is a standard setuptools-generated metadata file added to sdists; its content is ordinary project metadata and README text with expected dependencies and URLs, and it holds no code or build instructions.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 3335,
+    "output_tokens": 98,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

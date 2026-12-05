@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.001257,
+  "job": "batch_6b0e44932c5c8190bba6bc99ea119c4d",
+  "key": "6e3fcd731bb14a3774a12dbf85cee0eec7be9de6007b75dfc03e7f7f2de8d5d2",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "b3b71fd12cc25981da1e92de6f9b65673115dec61e5c268f733fa395b45eec0b",
+  "provider": "openai",
+  "release": "httpcore-1.0.9-t089",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d4\",\"label\":\"suspicious\",\"reason\":\"The published tarball omits a runtime module that defines HTTP exceptions and maps underlying errors to them. If the module is not restored during packaging, imports that depend on it can fail.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 972,
+    "output_tokens": 57,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

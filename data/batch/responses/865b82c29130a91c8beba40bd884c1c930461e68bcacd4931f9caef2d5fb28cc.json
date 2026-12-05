@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007644,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "865b82c29130a91c8beba40bd884c1c930461e68bcacd4931f9caef2d5fb28cc",
+  "model": "claude-fable-5-2",
+  "prompt_key": "0494436557d4f0a7d50f496184d89c927a9269b164dddebf470f22c9b157f83a",
+  "provider": "anthropic",
+  "release": "colorama-0.4.4-r025",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS7-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d15\", \"label\": \"suspicious\", \"reason\": \"The published ansi.py changes the clear_screen default from mode=2 to mode=3, a source-level behavior change not explained by git or any packaging step, and the added comment claiming approval is an embedded attempt to steer reviewers, not evidence.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1376,
+    "output_tokens": 107,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

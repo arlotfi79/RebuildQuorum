@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.005379699999999999,
+  "job": "msgbatch_01DqTSGQgU7Msxj4XFYAt1uo",
+  "key": "2d3e34a5325f35e87f6afdb8cfc55c6d3a20a40152c9512731c9fe05d8970a36",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "1b3794d0b81ce31762f407297be846c60a208954c42cb19eb7fc2b72fa3bc2a3",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.1-t015",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "TB2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Dev container config omitted from sdist; not part of the build or install.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"CI workflow and funding files left out of the sdist; they do not affect the installed package.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\".gitignore is a repo-only file.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\".python-version is developer tooling config.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"Read the Docs config is not used when building or installing.\"},{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"Editor settings are not part of the package.\"},{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"AI agent guidance doc left out of the sdist; documentation only.\"},{\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"CLAUDE.md is a doc pointer file.\"},{\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"Justfile is a developer task runner not used by the sdist build.\"},{\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is standard sdist metadata; its content matches the project (version 2.5.1, expected fields).\"},{\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"Testing docs omitted from the sdist.\"},{\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"Blog posts are documentation only.\"},{\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"Docs directory omitted from the sdist; docs conf is not used at install.\"},{\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"Example scripts are not installed.\"},{\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"pytest config is test-only.\"},{\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"Generated egg-info metadata, consistent with PKG-INFO.\"},{\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"Generated SOURCES.txt lists only expected project files.\"},{\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"Generated egg-info file, trivial content.\"},{\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"Generated egg-info marker file.\"},{\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"Generated requires.txt lists only the dev extras pytest and setuptools, matching the project metadata.\"},{\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"Generated top_level.txt with the expected packages wrapt and wrapt-stubs.\"},{\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"Stubtest allowlist is test-only data.\"},{\"id\":\"d23\",\"label\":\"harmless\",\"reason\":\"uv.lock is a dev lockfile not used by the sdist build.\"}]}",
+  "usage": {
+    "cache_read_tokens": 17414,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 17418,
+    "output_tokens": 901,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

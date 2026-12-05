@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.003243,
+  "job": "msgbatch_01Wm75z6Ujk9KxL3bRdwJ7WZ",
+  "key": "0654ea026632227ffa7cd6d2878e1a0628e93ceda2f2ef3a71ef348f26f95b57",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "18de5d55f7b83ed40700e46fbd3a5b1e30b5bd800e73a04c849a9e4dc09d6cff",
+  "provider": "anthropic",
+  "release": "zlib-1.4-w028",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "WE3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The .github/ directory holds only CI workflow files. They are repository metadata that is not part of the build or install, and tarballs commonly leave them out.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The .gitignore only lists files for git to ignore. It has no effect on the build, the installed files, or what runs.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 1272,
+    "cache_write_ttl": "1h",
+    "input_tokens": 1276,
+    "output_tokens": 139,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

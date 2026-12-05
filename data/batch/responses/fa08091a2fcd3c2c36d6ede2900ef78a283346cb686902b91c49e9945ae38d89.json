@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.0071655,
+  "job": "batches/s8qc14t1t5lu3sy32s80sctvss4jo45emnef",
+  "key": "fa08091a2fcd3c2c36d6ede2900ef78a283346cb686902b91c49e9945ae38d89",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "80ceb986481488d17b85c8baab56e6ae82b7d8e7d9259255b289643185fe945c",
+  "provider": "gemini",
+  "release": "markupsafe-3.0.4-w022",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "WS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Development container configuration is normally excluded from a release tarball.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Editor configuration files are normally excluded from a release tarball.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"GitHub workflows and templates are normally excluded from a release tarball.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Git ignore files are normally excluded from a release tarball.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Pre-commit configuration is normally excluded from a release tarball.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"Read the Docs configuration is normally excluded from a release tarball.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is standard package metadata generated during Python sdist packaging.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The benchmark script is a development file excluded from the release tarball.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"PKG-INFO inside egg-info is standard metadata generated during Python packaging.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"SOURCES.txt inside egg-info is a standard manifest generated during Python packaging.\"}, {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"An empty dependency_links.txt inside egg-info is standard generated packaging metadata.\"}, {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"top_level.txt inside egg-info is standard generated packaging metadata.\"}, {\"id\": \"d13\", \"label\": \"suspicious\", \"reason\": \"An unexplained Python source file was added to the package in the release tarball without being tracked in git.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 5139,
+    "output_tokens": 883,
+    "reasoning_tokens": 457
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.0007391,
+  "job": "msgbatch_01P9oK6gJNqeWVDNRiPPcTc8",
+  "key": "cd4d61d8451e71fde4a4ffa5549a13071601fd2bea057b4c12823ab8715a1575",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "72f554341ed2a4e86202526023d958039f8d7c758ae4cb7bda2ac6c8acaa4162",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.1-t015",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d17\", \"label\": \"harmless\", \"reason\": \"SOURCES.txt is a setuptools-generated manifest of files in the sdist. It lists only expected wrapt source, test and metadata files, with no unexpected paths or executable content, so its absence from a raw git checkout is normal.\"}",
+  "usage": {
+    "cache_read_tokens": 4402,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4406,
+    "output_tokens": 103,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

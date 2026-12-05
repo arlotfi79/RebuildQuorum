@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.027143,
+  "job": "msgbatch_01FW7wBrSxtqoa2pwNGcY1AE",
+  "key": "009e525329fb631a094c98bce659787f02be0f13066cdcf5bc517b48e86f9222",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "1c5927fd14a4e9e1e181792157a04c0ed2bd644ba17f715f3ff0327cfc6899d9",
+  "provider": "anthropic",
+  "release": "httpcore-1.0.9-t041",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "TB2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"CI and GitHub templates left out of the sdist; they are not part of the installed package.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is generated metadata added by the build backend. It matches the project (version 1.0.9, h11>=0.16, expected extras) and the README and changelog text.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"Documentation sources omitted from the tarball; they do not affect the built or installed code.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"mkdocs configuration for building docs, omitted from the tarball; no runtime effect.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"Development requirements file omitted from the tarball; install dependencies come from the package metadata, not this file.\"},{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"Developer helper scripts omitted from the tarball; they are not part of the installed package.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 12747,
+    "cache_write_ttl": "1h",
+    "input_tokens": 12751,
+    "output_tokens": 329,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

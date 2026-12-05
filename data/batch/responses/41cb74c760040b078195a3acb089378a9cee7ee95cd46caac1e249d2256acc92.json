@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.023331,
+  "job": "batch_6b0e55ce69bc8190b5826e4e01bf3cc5",
+  "key": "41cb74c760040b078195a3acb089378a9cee7ee95cd46caac1e249d2256acc92",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "9cda80042ed13cd70a48638a3ceab08a9446af14a2f1689fafd0a492192f5bc4",
+  "provider": "openai",
+  "release": "python_dateutil-4.0.0-w027",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE3-plain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The packaging configuration lists this Git attributes file for exclusion. Its rules govern checkout normalization and repository display, not package installation.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The packaging configuration excludes the repository's GitHub workflows and templates. They are not invoked when building or installing from the tarball.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The packaging configuration excludes these developer-side Git hooks, which are not used by the package build or installation.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The packaging configuration excludes this Read the Docs service configuration. Its commands configure the hosted documentation build, not the package build.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The packaging configuration excludes this contributor guidance file. Its removal does not add or change package execution instructions.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The 1,151-byte increase across 1,151 lines is consistent with the CRLF rule for NEWS in .gitattributes. The truncated diff prevents a full text comparison, but the visible evidence points to changelog line-ending normalization.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"This is standard source-distribution metadata. The version, Python requirement, and tzdata dependency agree with the visible release notes, and the description adds no install hook.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The packaging configuration excludes this maintainer release checklist. It documents manual release steps rather than supplying code executed by the package build.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The empty Git ignore file matches the packaging exclusion pattern and has no build or runtime effect.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The packaging configuration excludes these Codecov reporting settings, which do not alter the package build or installation.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The batch script's commands are unchanged; the diff only adds carriage returns to match the repository's CRLF rule for .bat files.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The generated module only declares and exposes version constants matching 4.0.0. It contains no executable logic beyond those declarations and assignments.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 20781,
+    "output_tokens": 510,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

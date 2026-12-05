@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.026688,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "b141dfad0ad18a4fec0aa250241a818f5bf23e3b2ea41df38b0e00e23293d00f",
+  "model": "claude-fable-5-2",
+  "prompt_key": "adb65215a263432c9b8cc554de07f42286576e9dd74808fd28b03b9601ed16b2",
+  "provider": "anthropic",
+  "release": "idna-3.7-r032",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"The published tarball drops setup.cfg, a tracked build configuration file that defines the package version, metadata and possibly package options, which could change what is built or installed. Nothing shown confirms the claim that another build backend makes it unused, and the diff is truncated.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1562,
+    "output_tokens": 1022,
+    "reasoning_tokens": 912
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00123825,
+  "job": "batches/i0ikbi2mxahx1s44618gyzytdzkoixqv8vvh",
+  "key": "6cf26f9532654f045de780fa2f8402694f81276b39e58155219cdc4668d45a36",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "fd38733620cac2d6db93e9f6b5b88d82d26afb72cd94c2fcc5747e9b1ea65abd",
+  "provider": "gemini",
+  "release": "colorama-0.4.5-r029",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d17\", \"label\": \"harmless\", \"reason\": \"The omitted release.ps1 file is a maintainer PyPI upload script that is not needed in the published source tarball.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 786,
+    "output_tokens": 173,
+    "reasoning_tokens": 124
+  },
+  "wave": 1
+}

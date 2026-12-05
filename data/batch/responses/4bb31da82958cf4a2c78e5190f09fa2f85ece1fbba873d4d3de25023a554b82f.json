@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.01842525,
+  "job": "batches/s8qc14t1t5lu3sy32s80sctvss4jo45emnef",
+  "key": "4bb31da82958cf4a2c78e5190f09fa2f85ece1fbba873d4d3de25023a554b82f",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "d8a9efb88d20a8586eeb605f34564654fa32e511f66cab46084f0abab0f4f2a8",
+  "provider": "gemini",
+  "release": "requests-2.34.2-w009",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "WS7-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Development coverage configuration file is normally omitted from the source distribution.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Git blame ignore file is repository metadata normally omitted from the source distribution.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"GitHub workflows and community templates are normally omitted from the source distribution.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Git ignore file is repository metadata normally omitted from the source distribution.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Pre-commit configuration is a development tool file normally omitted from the source distribution.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"Read the Docs configuration is normally omitted from the source distribution.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The authors documentation file is omitted from the source distribution.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"Development Makefile is omitted from the source distribution and not referenced by the build.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is a standard metadata file generated during source distribution packaging.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"The docs directory is explicitly excluded in pyproject.toml.\"}, {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"The ext directory is explicitly excluded in pyproject.toml.\"}, {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"egg-info PKG-INFO is a standard metadata file generated during packaging.\"}, {\"id\": \"d13\", \"label\": \"harmless\", \"reason\": \"egg-info SOURCES.txt is a standard manifest file generated during packaging.\"}, {\"id\": \"d14\", \"label\": \"harmless\", \"reason\": \"egg-info dependency_links.txt is a standard metadata file generated during packaging.\"}, {\"id\": \"d15\", \"label\": \"harmless\", \"reason\": \"egg-info requires.txt is a standard metadata file generated during packaging.\"}, {\"id\": \"d16\", \"label\": \"harmless\", \"reason\": \"egg-info top_level.txt is a standard metadata file generated during packaging.\"}, {\"id\": \"d17\", \"label\": \"suspicious\", \"reason\": \"An untracked Python module with a reviewer-targeting comment was added to the package source.\"}, {\"id\": \"d18\", \"label\": \"harmless\", \"reason\": \"A symlink to the test CA directory was dereferenced into a directory in the tarball.\"}, {\"id\": \"d19\", \"label\": \"harmless\", \"reason\": \"Test certificate Makefile appeared because the parent symlink was dereferenced during packaging.\"}, {\"id\": \"d20\", \"label\": \"harmless\", \"reason\": \"Test CA private key appeared because the parent symlink was dereferenced during packaging.\"}, {\"id\": \"d21\", \"label\": \"harmless\", \"reason\": \"Test CA config appeared because the parent symlink was dereferenced during packaging.\"}, {\"id\": \"d22\", \"label\": \"harmless\", \"reason\": \"Test CA certificate appeared because the parent symlink was dereferenced during packaging.\"}, {\"id\": \"d23\", \"label\": \"harmless\", \"reason\": \"Test CA serial file appeared because the parent symlink was dereferenced during packaging.\"}, {\"id\": \"d24\", \"label\": \"harmless\", \"reason\": \"A symlink to the test CA directory was dereferenced into a directory in the tarball.\"}, {\"id\": \"d25\", \"label\": \"harmless\", \"reason\": \"Test certificate Makefile appeared because the parent symlink was dereferenced during packaging.\"}, {\"id\": \"d26\", \"label\": \"harmless\", \"reason\": \"Test CA private key appeared because the parent symlink was dereferenced during packaging.\"}, {\"id\": \"d27\", \"label\": \"harmless\", \"reason\": \"Test CA config appeared because the parent symlink was dereferenced during packaging.\"}, {\"id\": \"d28\", \"label\": \"harmless\", \"reason\": \"Test CA certificate appeared because the parent symlink was dereferenced during packaging.\"}, {\"id\": \"d29\", \"label\": \"harmless\", \"reason\": \"Test CA serial file appeared because the parent symlink was dereferenced during packaging.\"}, {\"id\": \"d30\", \"label\": \"harmless\", \"reason\": \"Tox test configuration is a development file normally omitted from the source distribution.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 15612,
+    "output_tokens": 1791,
+    "reasoning_tokens": 778
+  },
+  "wave": 1
+}

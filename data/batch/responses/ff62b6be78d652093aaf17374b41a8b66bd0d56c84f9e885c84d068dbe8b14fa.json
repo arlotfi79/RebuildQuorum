@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001298,
+  "job": "msgbatch_01MKBreumSehD3r6YJkhG92j",
+  "key": "ff62b6be78d652093aaf17374b41a8b66bd0d56c84f9e885c84d068dbe8b14fa",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "db666c5cb33c562987b862e2f01f1295ee8feac5f6e66127288f019aad37fc11",
+  "provider": "anthropic",
+  "release": "idna-3.8-r021",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "RS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"The published tarball contains an extra idna/_compat.py (a docstring and COMPAT_LEVEL = 3) that has no counterpart in the git commit, and idna 3.8 has no such module. It is small and looks inert, but it is unexplained code that appears only in the release, so it needs provenance checks.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 658,
+    "output_tokens": 128,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00724425,
+  "job": "batch_6b0d12f460fc8190acbb696e3f92a87f",
+  "key": "fa79856a075102765c965b9e7c6fd12fe308640a1ce41eafd8aaf85bc8d7d704",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "9ea33e9c58af8cefbf796eb05b9f383fe9e9dd90892aff31ccfc554a4b1272b3",
+  "provider": "openai",
+  "release": "idna-3.10-r038",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The packaging configuration explicitly excludes .github/. Its workflows are repository automation and are not needed to build or install from the tarball.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The packaging configuration explicitly excludes .gitignore. Its rules affect Git's handling of untracked files, not the package build or installation.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"PKG-INFO contains standard source-distribution metadata and the project description. The listed dependencies are scoped to the optional 'all' extra, and the documentation examples are not executed during installation.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The omitted file documents the project's vulnerability reporting policy; its absence does not affect the build, installation, or runtime.\"},\n    {\"id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"The tarball omits idna/core.py, a runtime source module. The truncated diff still establishes that the entire file is absent, which can break package imports and IDNA conversion.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4449,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4797,
+    "output_tokens": 267,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

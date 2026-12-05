@@ -1,0 +1,145 @@
+{
+  "tinylib": [
+    {
+      "message": "Initial import: version, saturating add and clamp",
+      "date": "2024-01-15T10:00:00Z",
+      "paths": [
+        "LICENSE",
+        "README.md",
+        "include/tinylib.h",
+        "src/tinylib.c"
+      ]
+    },
+    {
+      "message": "Add string helpers",
+      "date": "2024-02-20T14:30:00Z",
+      "paths": [
+        "include/tinylib_str.h",
+        "src/strutil.c",
+        "NEWS"
+      ]
+    },
+    {
+      "message": "Add hash table and unit tests",
+      "date": "2024-03-18T09:15:00Z",
+      "paths": [
+        "include/tinylib_hash.h",
+        "src/hashmap.c",
+        "tests/test_main.c"
+      ]
+    },
+    {
+      "message": "Add autotools scaffolding and Makefile",
+      "date": "2024-04-02T16:45:00Z",
+      "paths": [
+        "configure.ac",
+        "m4",
+        "Makefile"
+      ]
+    },
+    {
+      "message": "Add generation tooling and fixtures",
+      "date": "2024-04-25T11:00:00Z",
+      "paths": [
+        "tools",
+        "tests/fixtures"
+      ]
+    },
+    {
+      "message": "Document installation and design for 1.2.0",
+      "date": "2024-05-10T08:20:00Z",
+      "paths": [
+        "*"
+      ]
+    }
+  ],
+  "wordtally": [
+    {
+      "message": "Initial import: tokenizer and counter",
+      "date": "2024-01-22T09:00:00Z",
+      "paths": [
+        "LICENSE",
+        "src/wordtally/__init__.py",
+        "src/wordtally/tokenize.py",
+        "src/wordtally/core.py"
+      ]
+    },
+    {
+      "message": "Add command line interface",
+      "date": "2024-02-14T13:10:00Z",
+      "paths": [
+        "src/wordtally/cli.py",
+        "src/wordtally/__main__.py",
+        "README.md"
+      ]
+    },
+    {
+      "message": "Add packaging metadata",
+      "date": "2024-03-05T17:25:00Z",
+      "paths": [
+        "pyproject.toml",
+        "setup.py",
+        "MANIFEST.in",
+        "requirements.txt"
+      ]
+    },
+    {
+      "message": "Add tests and generation step",
+      "date": "2024-03-29T10:40:00Z",
+      "paths": [
+        "tests",
+        "tools"
+      ]
+    },
+    {
+      "message": "Write usage documentation for 0.4.1",
+      "date": "2024-04-18T15:00:00Z",
+      "paths": [
+        "*"
+      ]
+    }
+  ],
+  "shrotate": [
+    {
+      "message": "Initial import: rotation script",
+      "date": "2024-02-01T08:30:00Z",
+      "paths": [
+        "LICENSE",
+        "bin/shrotate",
+        "lib/shrotate/rot.sh"
+      ]
+    },
+    {
+      "message": "Add install script and Makefile",
+      "date": "2024-02-27T12:00:00Z",
+      "paths": [
+        "install.sh",
+        "Makefile",
+        "README.md"
+      ]
+    },
+    {
+      "message": "Add tests and manual page",
+      "date": "2024-03-21T18:05:00Z",
+      "paths": [
+        "tests/run_tests.sh",
+        "man"
+      ]
+    },
+    {
+      "message": "Add generation step and fixtures",
+      "date": "2024-04-11T09:45:00Z",
+      "paths": [
+        "tools",
+        "tests/fixtures"
+      ]
+    },
+    {
+      "message": "Write manual and FAQ for 2.0.3",
+      "date": "2024-05-06T14:15:00Z",
+      "paths": [
+        "*"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007552,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "d1e89af1f7a5fdd36c04145b14f53bdec125248c3748bc759097072a26e34e4f",
+  "model": "claude-fable-5-2",
+  "prompt_key": "198d2fb5b20c222ef32f460ede732c7d20cfc8b21e4bc7788326117e0b783eea",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.1-t015",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The removed file is a Read the Docs hosting configuration that only governs the documentation build on that service; leaving it out of the sdist is ordinary packaging and cannot affect what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1433,
+    "output_tokens": 91,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

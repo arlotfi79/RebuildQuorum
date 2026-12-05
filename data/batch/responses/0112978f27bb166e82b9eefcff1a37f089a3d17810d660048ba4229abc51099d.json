@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.027561,
+  "job": "batch_6b0e5ea7ac048190aaab131a0ce5b451",
+  "key": "0112978f27bb166e82b9eefcff1a37f089a3d17810d660048ba4229abc51099d",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "f1fc441c0fe67c2f21a1d6162bedf716576df42f321fd18b08bfc22d8e06faee",
+  "provider": "openai",
+  "release": "charset_normalizer-3.5.3-t073",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls coverage measurement and reporting, not package builds or runtime behavior.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The source manifest explicitly excludes .github; the omitted workflows and repository settings are not run when building or installing from the tarball.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore controls Git's treatment of untracked files, not package installation.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted pre-commit configuration defines developer hooks, not hooks run by package consumers.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted Read the Docs configuration applies to hosted documentation builds, not the Python package build.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted code of conduct is contributor documentation and does not affect package behavior.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted contribution guidelines are documentation, not package build or install instructions consumed by tooling.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The visible PKG-INFO content is standard distribution metadata plus the README and changelog, with no unexpected dependency declaration in the shown headers.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted script compares detector compatibility and is not the installed CLI.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted script measures detection coverage against a corpus and is not part of package installation or runtime.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted release helper merges already-built macOS wheels; it is not used to build or install the package from the source tarball.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted script benchmarks detection performance for CI and is not an installed command.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The omitted hash-pinned requirements are for CI tooling, not dependencies installed with the package.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The omission removes a vulnerability-scanner ignore policy without changing package dependencies or execution.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The visible egg-info PKG-INFO repeats the standard release metadata and long description shown in the top-level copy.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists the packaged project files and metadata, with no unexpected paths shown.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file is blank and adds no package source.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The generated entry point registers the documented normalizer command against the existing CLI implementation.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The generated requirements file names an extra but lists no dependency to install.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The generated metadata names the existing top-level package and adds no code or hook.\"},\n    {\"id\":\"d21\",\"label\":\"suspicious\",\"reason\":\"The tarball adds an importable Python module absent from the release commit and the generated source inventory. Its only visible behavior is defining a constant, but it could still be installed and change the package's importable surface.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 23871,
+    "output_tokens": 738,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

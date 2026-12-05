@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001047,
+  "job": "msgbatch_01URkoT5UbS4XeLbiAcQUGzP",
+  "key": "dd3df4619ae3d2ff4938d5b14cd4cd8b1fbacc6feb42cfda99f9e2c988403005",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "bf66faeeda856d5dea5abf6247b922a86289b90cf025886b5315935dea4e76df",
+  "provider": "anthropic",
+  "release": "jmespath-1.1.0-t094",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The git-tracked extra/ directory holds only test_hypothesis.py, a test file that is normally left out of a packaged release. Omitting it has no runtime effect and does not point to tampering.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 602,
+    "output_tokens": 89,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

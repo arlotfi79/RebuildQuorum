@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.026184,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "8416e1c8cbc674f4728fe061cfbeb1d6e98ab02842391bab6e37a8b998f88e59",
+  "model": "claude-fable-5-2",
+  "prompt_key": "3ba9889b4a7a35d62ae542be94a8e6d8af1e59f75581d85cb60e697ca8598fbd",
+  "provider": "anthropic",
+  "release": "anyio-4.16.0-t085",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The added file is a setuptools-scm generated egg-info file list containing only ordinary repository paths in JSON, with no code, scripts, URLs or build instructions; it is an expected packaging artefact that cannot change what is built or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 6036,
+    "output_tokens": 102,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

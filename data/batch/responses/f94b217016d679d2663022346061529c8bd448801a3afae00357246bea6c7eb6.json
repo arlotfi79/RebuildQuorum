@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001227,
+  "job": "batches/i0ikbi2mxahx1s44618gyzytdzkoixqv8vvh",
+  "key": "f94b217016d679d2663022346061529c8bd448801a3afae00357246bea6c7eb6",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "bf45ca319956130bf304af2ce3cfe44d6cd19f16cbb8b874edccba94c7e3c7b6",
+  "provider": "gemini",
+  "release": "colorama-0.4.6-r033",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d11\", \"label\": \"suspicious\", \"reason\": \"An executable shell script (demos/post-install.sh) was added to the published tarball that is not present in the git source.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 731,
+    "output_tokens": 181,
+    "reasoning_tokens": 128
+  },
+  "wave": 1
+}

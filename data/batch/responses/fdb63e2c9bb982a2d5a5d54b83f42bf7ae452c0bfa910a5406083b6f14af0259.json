@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0021428000000000003,
+  "job": "batch_6b0e573f7a148190929f43c45ddf6730",
+  "key": "fdb63e2c9bb982a2d5a5d54b83f42bf7ae452c0bfa910a5406083b6f14af0259",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "bcea874d90509925c94695c4d5c991b6c045123a136ba98691aae96307cd28c4",
+  "provider": "openai",
+  "release": "pluggy-1.6.0-w036",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The generated release metadata and README description declare no mandatory runtime dependencies; the listed dependencies are scoped to the dev and testing extras.\"},\n    {\"id\":\"d2\",\"label\":\"suspicious\",\"reason\":\"The published build configuration adds a direct URL dependency on a remote source archive. A build frontend may download and build that dependency, allowing its build code to run before pluggy is built.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"This generated egg-info metadata duplicates the top-level PKG-INFO, including its optional dependency declarations.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The generated setuptools source manifest lists the project files and expected packaging artifacts without introducing an unexpected payload.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The file contains only a blank line and supplies no dependency links.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The generated requirements file repeats the dev and testing extras from PKG-INFO and adds no unconditional dependency.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The generated top-level package listing identifies only the existing pluggy package.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The generated setuptools-scm module exposes version constants matching 1.6.0 and adds no logic beyond the version stamp.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 4896,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 5244,
+    "output_tokens": 310,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

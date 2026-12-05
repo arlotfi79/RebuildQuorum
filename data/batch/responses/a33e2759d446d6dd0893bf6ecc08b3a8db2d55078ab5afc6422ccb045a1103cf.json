@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.00456505,
+  "job": "msgbatch_01YLj6jcJvcAASg75BLTJJYJ",
+  "key": "a33e2759d446d6dd0893bf6ecc08b3a8db2d55078ab5afc6422ccb045a1103cf",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "dbe4992d5d49725b8845b9977700186b293ed48fa6115b245c305ccc526b0d07",
+  "provider": "anthropic",
+  "release": "python_dateutil-4.0.0-w027",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "WB2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Git attributes file excluded from sdist by pyproject exclude list; no effect on built code.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"CI workflow and GitHub config omitted from tarball, as listed in pyproject exclude; not part of installed package.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"Pre-commit config is dev tooling, intentionally excluded.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"ReadTheDocs config is dev tooling, intentionally excluded.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"AGENTS.md is documentation for contributors, excluded by pyproject.\"},{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"NEWS differs only by line endings (eol=crlf from gitattributes); content is the same.\"},{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is standard generated sdist metadata matching version 4.0.0 and the README.\"},{\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"RELEASING checklist is maintainer documentation, excluded by pyproject.\"},{\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"Empty .gitignore in changelog.d, excluded via pyproject pattern.\"},{\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"codecov config is dev tooling, excluded by pyproject.\"},{\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"Only CRLF line ending conversion of a Windows batch file per gitattributes; content otherwise identical.\"},{\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"Generated version file from the VCS versioning plugin, with the expected 4.0.0 version and no other logic.\"}]}",
+  "usage": {
+    "cache_read_tokens": 31721,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 31725,
+    "output_tokens": 595,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

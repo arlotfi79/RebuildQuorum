@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.0055065,
+  "job": "batches/ngnnhm3tajeiozhc94nti2hlfn4obmzektjk",
+  "key": "13e40d8fc952a883d15a99a775c9f277e27df79120d9573ea29b21b5b3294920",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "35b17195968723ad8f639089a845392b1b3e07680526e3591b3633f7146702be",
+  "provider": "gemini",
+  "release": "idna-3.8-r035",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The .github/ directory is explicitly excluded in pyproject.toml.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The .gitignore file is explicitly excluded in pyproject.toml.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is standard package metadata generated during sdist creation.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"SECURITY.md is a documentation file omitted from the published tarball.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"setup.cfg is an unused legacy setuptools file since the package uses flit_core.buildapi.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4982,
+    "output_tokens": 472,
+    "reasoning_tokens": 302
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.013835,
+  "job": "batch_6b0e5ea7ac048190aaab131a0ce5b451",
+  "key": "d31a83245cebdc3271ee7e0b008c397daf151779f043fc390e9bc7800381961e",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "f8f3a62ef32bbeff3a5497b76f59161bb152519b55addbc826362f855a087418",
+  "provider": "openai",
+  "release": "tzdata-2026.6-t007",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted .gitignore only controls how Git treats untracked files in a checkout; it does not affect package builds or runtime behavior.\"},\n    {\"id\": \"d2\", \"label\": \"suspicious\", \"reason\": \"PKG-INFO contains installer-facing metadata, including the package version and Requires-Python constraint. Verify these fields against the release configuration because installers can use them to select or reject the distribution.\"},\n    {\"id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"The omitted script rewrites VERSION and the package's __version__. The truncated diff does not establish whether any packaging step depends on it.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The omitted requirements file lists only Sphinx and its theme for documentation builds; it does not declare dependencies for building or installing tzdata itself.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The omitted directory contains Markdown release-note fragments, while the tarball manifest still lists NEWS.md. Their omission does not change the installed time-zone data.\"},\n    {\"id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"Setuptools can use SOURCES.txt as a cached file manifest, so its contents can affect which files are packaged. Verify it against a clean build rather than treating it as a passive inventory.\"},\n    {\"id\": \"d7\", \"label\": \"suspicious\", \"reason\": \"The omitted script fetches upstream time-zone data and refers to package source and template directories. The truncated diff does not establish whether rebuilding or regenerating package data depends on it.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 11925,
+    "output_tokens": 382,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

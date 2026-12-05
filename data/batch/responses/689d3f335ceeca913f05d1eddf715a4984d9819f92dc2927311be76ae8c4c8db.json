@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006996,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "689d3f335ceeca913f05d1eddf715a4984d9819f92dc2927311be76ae8c4c8db",
+  "model": "claude-fable-5-2",
+  "prompt_key": "43fdad5044dd6c37da45c19d57d2adf29e9c7525e403e832ad6f94b0d13665ef",
+  "provider": "anthropic",
+  "release": "colorama-0.4.5-r020",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d10\", \"label\": \"harmless\", \"reason\": \"A tracked developer-only cleanup PowerShell script was left out of the published tarball; its absence is an ordinary sdist manifest omission and cannot change what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1319,
+    "output_tokens": 86,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

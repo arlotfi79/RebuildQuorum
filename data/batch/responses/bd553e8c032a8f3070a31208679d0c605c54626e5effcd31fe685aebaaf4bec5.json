@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0042432,
+  "job": "batch_6b0d5bf56fcc8190b56ff960de5171e0",
+  "key": "bd553e8c032a8f3070a31208679d0c605c54626e5effcd31fe685aebaaf4bec5",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "8208ffc755aa709f25564ddbff07b57c1c707d25bf467cffd5ba464b72861524",
+  "provider": "openai",
+  "release": "colorama-0.4.6-r033",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub funding and CI files are repository infrastructure, not inputs to the source distribution's build or install.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted file is enterprise support documentation; its removal does not affect package behavior.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The Makefile is a maintainer command wrapper that delegates packaging to Python's build frontend. The published distribution uses Hatchling and does not reference the Makefile.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"This is standard source distribution metadata and a project description, with no added dependency, entry point, or executable hook.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted contributor guide documents development procedures rather than implementing them.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted file documents how to report vulnerabilities and does not control package execution.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted PowerShell script sets up a maintainer's development environment, not the package installation.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted PowerShell script is a manual wrapper around Python's build frontend, not part of the build backend.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted cleanup script is a maintainer utility and does not participate in building or installing the package.\"},\n    {\"id\":\"d10\",\"label\":\"suspicious\",\"reason\":\"The mode change makes the demo shell script directly executable. No build-file reference was found, so the change does not establish automatic execution.\"},\n    {\"id\":\"d11\",\"label\":\"suspicious\",\"reason\":\"The tarball adds an executable script named like an install hook. Its visible body only prints a message, and the diff does not show that any installer invokes it.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted script manually uploads already-built artifacts and is not used to build or install them.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file supports developer setup; it does not declare dependencies for users installing the distribution.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file contains only a comment and declares no dependencies.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The omitted PNGs are documentation screenshots, not runtime assets or build inputs.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The visible portion identifies this as a maintainer smoke test for already-built artifacts, not an installation hook.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The visible PowerShell commands test an already-built release in a disposable environment; they are not part of normal package installation.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The omitted PowerShell script is a manual test runner and does not affect package builds or installs.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The omitted tox configuration defines developer test environments, not the distribution's build or runtime configuration.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 8804,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 9152,
+    "output_tokens": 691,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

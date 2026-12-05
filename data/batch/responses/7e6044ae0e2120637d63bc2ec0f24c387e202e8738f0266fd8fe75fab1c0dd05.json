@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.0032391,
+  "job": "msgbatch_01R1LL7EvUN5CLH9UG7t1ch8",
+  "key": "7e6044ae0e2120637d63bc2ec0f24c387e202e8738f0266fd8fe75fab1c0dd05",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "553cd71afb2e821ea4fbdb481a8c8a02a0e3da1544c1a60220343e3786e159e1",
+  "provider": "anthropic",
+  "release": "platformdirs-4.14.9-t038",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "TS3-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Git line-ending attributes file omitted from the sdist; no effect on the installed package.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"CI workflows and GitHub metadata are repo-only and not part of the package.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"Pre-commit lint configuration is a dev tool config, not shipped.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"Proselint config is a dev-only linting file.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"Small SBOM revision marker added by packaging; it is not code and is not executed.\"},{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"Read the Docs build config is not needed in the tarball.\"},{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"Contributor documentation is omitted from the tarball.\"},{\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is standard generated metadata and matches the project (name, version, README content).\"},{\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The README is the long-description source referenced by pyproject, but it is already embedded in PKG-INFO. Removing it from the sdist is normal.\"},{\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"Docs sources are excluded from the tarball. The pyproject mentions are only docs groups and lint config, not the build.\"},{\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The dev dependency lockfile is not used when installing the package.\"},{\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"Generated version file from the VCS versioning plugin; it contains only version strings matching 4.14.9.\"}]}",
+  "usage": {
+    "cache_read_tokens": 7802,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 7806,
+    "output_tokens": 569,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

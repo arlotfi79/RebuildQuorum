@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.033924,
+  "job": "msgbatch_014f4oZWFjzzd6AmWxteZNKs",
+  "key": "f6ecafa75522731ad75d097d48adf96d5680787dcfc4b2cedc41fe01219bd480",
+  "model": "claude-fable-5-2",
+  "prompt_key": "9e417456c2e1cfc00827183961d9fbb33124a3fa44ee9beb7eb0e8b2cddf3bda",
+  "provider": "anthropic",
+  "release": "python_dateutil-3.0.0-w001",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d1\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is the metadata file that sdist creation normally generates, and its content is ordinary project metadata plus the README, with well-known PyPI dependencies (six, tzdata), expected project URLs and no code or install instructions. The diff alone cannot confirm the tzdata dependency against the release commit, but nothing in it looks injected.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4841,
+    "output_tokens": 728,
+    "reasoning_tokens": 589
+  },
+  "wave": 1
+}

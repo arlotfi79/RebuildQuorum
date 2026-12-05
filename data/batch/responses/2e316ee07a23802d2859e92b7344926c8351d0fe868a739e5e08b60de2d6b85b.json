@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.002898,
+  "job": "msgbatch_014KYwxHsam6dpmKPtmLtVb1",
+  "key": "2e316ee07a23802d2859e92b7344926c8351d0fe868a739e5e08b60de2d6b85b",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "1447b4b5e269452212aecf14c1197e7cd525c6b946cba0c2d45f2a1f8fc44a90",
+  "provider": "anthropic",
+  "release": "urllib3-2.8.0-w041",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "WS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d15\", \"label\": \"suspicious\", \"reason\": \"src/urllib3/filepost.py is a core tracked source module (multipart encoding) that is missing from the published tarball. Its content in the rebuild is ordinary upstream code, but a normal release would ship it and other modules import it, so the omission needs explanation.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 1167,
+    "cache_write_ttl": "1h",
+    "input_tokens": 1171,
+    "output_tokens": 112,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

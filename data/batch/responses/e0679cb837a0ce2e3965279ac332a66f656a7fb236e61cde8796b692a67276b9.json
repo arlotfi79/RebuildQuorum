@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00165375,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "e0679cb837a0ce2e3965279ac332a66f656a7fb236e61cde8796b692a67276b9",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "6a8b19ffe7bf5c0161cbdefea9d6175609c98f07bc8873ac2aa074cd9f07ed67",
+  "provider": "gemini",
+  "release": "httpcore-1.0.8-t005",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The published tarball omits requirements.txt, which only lists development, documentation, and testing dependencies tracked in git.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1020,
+    "output_tokens": 237,
+    "reasoning_tokens": 194
+  },
+  "wave": 1
+}

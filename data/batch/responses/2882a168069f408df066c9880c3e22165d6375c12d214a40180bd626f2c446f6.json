@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.008364,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "2882a168069f408df066c9880c3e22165d6375c12d214a40180bd626f2c446f6",
+  "model": "claude-fable-5-2",
+  "prompt_key": "877dfb8dbda1724705b4530380f077c5bf41f71c245cd7c9c693e7244c2a9fd6",
+  "provider": "anthropic",
+  "release": "idna-3.8-r021",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"setup.cfg is a tracked build configuration file (package metadata, version attr, and truncated remaining options) that is missing from the published tarball; its removal changes how the package is built/installed and is not explained by an ordinary packaging step.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1576,
+    "output_tokens": 103,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

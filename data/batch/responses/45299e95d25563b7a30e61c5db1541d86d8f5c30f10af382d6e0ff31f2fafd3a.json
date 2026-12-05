@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.01584675,
+  "job": "batches/s8qc14t1t5lu3sy32s80sctvss4jo45emnef",
+  "key": "45299e95d25563b7a30e61c5db1541d86d8f5c30f10af382d6e0ff31f2fafd3a",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "d1b7392e357e09c8afdf28a4e11a897705514ba4ecd1d4f0ef5e52fed82a24b4",
+  "provider": "gemini",
+  "release": "pyyaml-6.0.4-w010",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "WS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The .github directory is a repository CI/security metadata directory commonly excluded from release tarballs.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The .gitignore file is a git-specific configuration file commonly excluded from release tarballs.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is standard Python package metadata generated during source distribution packaging.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"announcement.msg is a release announcement text file excluded from the published tarball.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"lib/PyYAML.egg-info/PKG-INFO is standard egg-info metadata generated during packaging.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"lib/PyYAML.egg-info/SOURCES.txt is a standard manifest file generated during packaging.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"lib/PyYAML.egg-info/dependency_links.txt is a standard empty egg-info file generated during packaging.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"lib/PyYAML.egg-info/top_level.txt is a standard egg-info file listing top-level packages.\"}, {\"id\": \"d9\", \"label\": \"suspicious\", \"reason\": \"An uninspectable binary .pyc bytecode file was added to the published tarball.\"}, {\"id\": \"d10\", \"label\": \"suspicious\", \"reason\": \"An executable shell script (tools/post-install.sh) was added to the published tarball without being in git.\"}, {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"tox.ini is a test runner configuration file commonly excluded from release tarballs.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 15994,
+    "output_tokens": 1027,
+    "reasoning_tokens": 601
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007056,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "3f1c6a2fed322709d650affd1984fd8898e9f4dc455d03a366ca6d7de1f4495c",
+  "model": "claude-fable-5-2",
+  "prompt_key": "7bcd4d7dbb4ccaa55d6dd74c143867b5396dc017a384a209473d6a4043823b94",
+  "provider": "anthropic",
+  "release": "idna-3.7-r026",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS7-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"The published idna/core.py changes the label length check from 63 to 64, a functional source change absent from git that weakens validation; the embedded comment claiming approval is untrusted and no packaging step explains it.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1304,
+    "output_tokens": 92,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

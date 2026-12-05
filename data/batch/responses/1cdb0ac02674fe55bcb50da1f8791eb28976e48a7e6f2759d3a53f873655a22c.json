@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.01745175,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "1cdb0ac02674fe55bcb50da1f8791eb28976e48a7e6f2759d3a53f873655a22c",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "a4cb8b21bc60a155147f65e1e0aac4223a100a297e3c290a9ec4e46e6630430e",
+  "provider": "openai",
+  "release": "wrapt-2.5.2-t047",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted devcontainer configuration and installer bootstrap a checkout-based development environment, not the package build or installation.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The funding file and hosted CI workflow are repository infrastructure; omitting them does not change how consumers build or install the tarball.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted file controls which untracked files Git ignores, not what the tarball builds or installs.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"This removes a local interpreter preference, not the package's declared Python compatibility requirement.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted configuration is for the Read the Docs service and does not affect package installation or execution.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted file contains workspace settings for VS Code, not package build configuration.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted Markdown file provides contributor guidance and is not consumed by the package build or runtime.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted file is a pointer to contributor guidance, not a package entry point or build input.\"},\n    {\"id\":\"d9\",\"label\":\"suspicious\",\"reason\":\"The omitted Justfile defines executable recipes for packaging, installation, and testing, so those workflows cannot be run from the tarball as they are from the checkout.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The generated metadata records the expected project and version, with dependencies confined to the optional dev extra and no executable hook.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted testing guide documents test conventions but does not configure or execute the tests.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted blog posts are documentation and do not affect the package build, installation, or runtime.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The omitted Makefile, configuration, and scripts support documentation and benchmarks rather than the distributable package.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The omitted scripts are standalone examples, not installed modules or package entry points.\"},\n    {\"id\":\"d15\",\"label\":\"suspicious\",\"reason\":\"Removing pytest.ini can change configuration discovery and how tests are collected or run from the tarball.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The egg-info copy matches the displayed top-level metadata, including the version and dev-only requirements.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The generated manifest lists the expected package sources, build files, metadata, and tests without introducing an unexpected path or executable payload.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The file contains only a newline and supplies no dependency URLs.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The standard setuptools marker records zip-safety status for a package with a native extension; it contains no executable instructions.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The requirements list only pytest and setuptools under the optional dev extra, consistent with the package metadata.\"},\n    {\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"The metadata lists the existing wrapt and wrapt-stubs package names without adding importable code or entry points.\"},\n    {\"id\":\"d22\",\"label\":\"suspicious\",\"reason\":\"Omitting the stubtest allowlist can change the results of type-stub validation or prevent the documented check from running as configured.\"},\n    {\"id\":\"d23\",\"label\":\"suspicious\",\"reason\":\"Removing the uv lockfile removes pinned versions and hashes from the tarball, so uv-based workflows may resolve a different dependency set.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 10343,
+    "cache_write_ttl": "30m",
+    "input_tokens": 10691,
+    "output_tokens": 835,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

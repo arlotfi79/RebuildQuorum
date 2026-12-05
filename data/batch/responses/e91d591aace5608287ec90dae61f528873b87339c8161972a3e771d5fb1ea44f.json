@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.01658175,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "e91d591aace5608287ec90dae61f528873b87339c8161972a3e771d5fb1ea44f",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "6c5e1621494f182b0d61359018ce3598022af9bb53d157be0cbb57632355e3b1",
+  "provider": "openai",
+  "release": "tzdata-2026.5-t024",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted .gitignore controls Git working-tree visibility, not package build or runtime behavior.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"PKG-INFO contains standard source-distribution metadata for the stated release, with no dependency additions, entry points, or build hooks.\"},\n    {\"id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"The omitted script writes version information into the package source. The truncated diff does not establish that the script is unused by the release build.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The omitted requirements file lists only Sphinx and its theme for documentation builds, not dependencies of the installed package.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The omitted files are Markdown release-note fragments, while the manifest still lists the consolidated NEWS.md. Their omission does not change the installed time-zone data.\"},\n    {\"id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"Setuptools can use SOURCES.txt as a cached file manifest, so its entries can affect which files are packaged in a subsequent build. The listing alone does not establish that it matches a fresh manifest.\"},\n    {\"id\": \"d7\", \"label\": \"suspicious\", \"reason\": \"The omitted script handles upstream time-zone data and references the package source directory. The truncated diff leaves it unclear whether omitting the script affects a build or regeneration step.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 11567,
+    "cache_write_ttl": "30m",
+    "input_tokens": 11915,
+    "output_tokens": 355,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

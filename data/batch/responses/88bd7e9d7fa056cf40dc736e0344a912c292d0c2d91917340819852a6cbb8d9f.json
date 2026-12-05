@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.01497425,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "88bd7e9d7fa056cf40dc736e0344a912c292d0c2d91917340819852a6cbb8d9f",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "9dc2ccc1e23c1107e626e99d057d516847b10031ea7f3e6b39a473e2d0ed6968",
+  "provider": "openai",
+  "release": "pyasn1-0.6.4-t056",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Omitting the Bandit configuration affects repository linting, not the package build, installation, or runtime.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted funding metadata and GitHub workflows are used by repository automation, not by builds or installs from the tarball.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted file contains only Git ignore rules.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls Read the Docs hosting and does not affect the Python package build or installation.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The generated metadata contains project information and README text, with no dependency directives or execution hooks.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted file is a contributor acknowledgments list.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file lists only Sphinx for documentation work, not a package build or runtime dependency.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted stylesheet affects only documentation presentation.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The binary difference is the omission of a documentation favicon, not a change to an executable or runtime asset.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"This is a duplicate of the generated root package metadata and adds no dependency directives or execution hooks.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The generated source manifest lists expected project files and packaging metadata, with no unexpected payload paths.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file is blank and introduces no dependency source.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The generated metadata lists only the expected top-level package, pyasn1.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The added file is a standard setuptools zip-safety marker with no code or hooks.\"},\n    {\"id\":\"d15\",\"label\":\"suspicious\",\"reason\":\"The published decoder raises the OID arc continuation-octet limit from 20 to 21, changing which inputs it can accept.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file was empty, so no dependency declarations were removed.\"},\n    {\"id\":\"d17\",\"label\":\"suspicious\",\"reason\":\"Omitting the tox configuration removes commands and checks used when building or validating the release through tox. The truncated diff prevents a full assessment of the omitted behavior.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 9397,
+    "cache_write_ttl": "30m",
+    "input_tokens": 9745,
+    "output_tokens": 576,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

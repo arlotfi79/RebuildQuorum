@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00159375,
+  "job": "batches/i0ikbi2mxahx1s44618gyzytdzkoixqv8vvh",
+  "key": "a43da85bf0fc7e256b9b8539b06d00a2f2594524f5f3fdc342aaeff424fe5239",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "216e8d4f7b2305da7f0f166b905a14b9c024265d7261a57dc0679aecae1f5b4f",
+  "provider": "gemini",
+  "release": "six-1.13.0-r011",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The .travis.yml file is a CI configuration file that is commonly excluded from published release tarballs and does not affect the package code or installation.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1065,
+    "output_tokens": 212,
+    "reasoning_tokens": 158
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00192825,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "9fabd2b7b55be5dd09fe40cceb80940f3e2ab949354b1e67cb8284b9c8afcc40",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "ecc50f40449d8eabb55efb70c24b7afe918228602d6bff8c023c82ce695e8625",
+  "provider": "gemini",
+  "release": "aiosignal-1.4.0-t074",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d14\", \"label\": \"harmless\", \"reason\": \"This is a standard setuptools egg-info metadata file listing package dependencies, which is expected to be generated during packaging.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 771,
+    "output_tokens": 360,
+    "reasoning_tokens": 315
+  },
+  "wave": 1
+}

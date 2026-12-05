@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.0034625,
+  "job": "batch_6b0e42dec4fc8190a8e00561500e54c9",
+  "key": "288ba6970c6bb744c15f0509e782dfb89dc3f5d089eabfab6d5067fec8f80998",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "89d3853bc5df3646f79086194d0a3c55f94469dc8b7aa5929a7604c44f78c803",
+  "provider": "openai",
+  "release": "wrapt-2.5.2-t103",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d17\",\"label\":\"harmless\",\"reason\":\"This is a standard setuptools source-distribution inventory listing project files, tests, and generated metadata. The entries record what was packaged; they do not add code, hooks, or installation directives.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 2298,
+    "cache_write_ttl": "30m",
+    "input_tokens": 2603,
+    "output_tokens": 57,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

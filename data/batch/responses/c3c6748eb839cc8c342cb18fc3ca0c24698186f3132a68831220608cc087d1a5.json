@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00239185,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "c3c6748eb839cc8c342cb18fc3ca0c24698186f3132a68831220608cc087d1a5",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "f8f3a62ef32bbeff3a5497b76f59161bb152519b55addbc826362f855a087418",
+  "provider": "openai",
+  "release": "tzdata-2026.6-t007",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore only controls how Git treats untracked files; it does not direct the package build or installation.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"PKG-INFO contains standard metadata for tzdata 2026.6, with no added dependencies, entry points, or build instructions.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The visible code identifies bump_version.py as a maintainer tool for updating version files before release. Its omission does not alter the already-versioned package.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file lists only documentation tooling, not dependencies needed to build or install tzdata.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted files are release-note fragments, not package code or time zone data.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"SOURCES.txt is a generated inventory of project files and zone data; it shows no unexpected paths or executable instructions.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The visible code identifies update.py as a maintainer tool for fetching upstream releases. Omitting it does not change the bundled time zone data or how it is installed.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 11577,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 11925,
+    "output_tokens": 293,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

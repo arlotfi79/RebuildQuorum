@@ -1,0 +1,22 @@
+Tokenizer rules
+===============
+
+A word starts with an ASCII letter or digit and continues through letters,
+digits, apostrophes and hyphens.
+
+Examples
+--------
+  don't        one word
+  well-known   one word
+  -dash        the leading hyphen is skipped
+  x_y          two words: x and y
+
+Normalisation
+-------------
+Words are lower-cased. Trailing apostrophes and hyphens are removed after
+tokenizing, so "dogs'" counts as "dogs".
+
+Not handled
+-----------
+  * Non-ASCII letters are treated as separators.
+  * No stemming or stop-word removal.

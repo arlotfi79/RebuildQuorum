@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006612,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "343d783b821742d6f9db0f1d4689b9fbb6ed8ea3d7e6b3b921b2dd7e65b3a78a",
+  "model": "claude-fable-5-2",
+  "prompt_key": "6aa5012f97806327d2e5ed5099e932ceb130eb5069734eefaecb559f71351f6b",
+  "provider": "anthropic",
+  "release": "websockets-17.4-t052",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d21\", \"label\": \"suspicious\", \"reason\": \"An executable shell script named as a post-install hook was added to the published tarball without being in git or explained by any packaging step; even though its current content is only an echo, an added script file is a potential execution vector.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1213,
+    "output_tokens": 88,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

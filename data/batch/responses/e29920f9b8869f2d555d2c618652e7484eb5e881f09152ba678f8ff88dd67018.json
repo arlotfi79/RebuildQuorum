@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.0014805,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "e29920f9b8869f2d555d2c618652e7484eb5e881f09152ba678f8ff88dd67018",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "d60b9d1b34f95662d9279f02f31979cecc5214eb400690826cd3edb0a9b6b061",
+  "provider": "gemini",
+  "release": "pyasn1-0.6.5-t100",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d15\", \"label\": \"suspicious\", \"reason\": \"A core Python source module (pyasn1/codec/ber/eoo.py) present in the git commit was removed from the published tarball without explanation.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1004,
+    "output_tokens": 194,
+    "reasoning_tokens": 139
+  },
+  "wave": 1
+}

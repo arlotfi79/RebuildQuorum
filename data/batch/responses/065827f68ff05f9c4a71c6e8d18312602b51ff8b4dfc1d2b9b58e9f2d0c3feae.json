@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.0017355,
+  "job": "batches/amkjz5x0ln8jcv1g6voeawk6jm3x5u686bwe",
+  "key": "065827f68ff05f9c4a71c6e8d18312602b51ff8b4dfc1d2b9b58e9f2d0c3feae",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "533dcb6ba18c9d52e0fef39a8f2fb3477d5bc96b953b86aeee352a2e54c1b62b",
+  "provider": "gemini",
+  "release": "colorama-0.4.6-r039",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "RS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d11\", \"label\": \"suspicious\", \"reason\": \"The file demos/demo.sh has its permissions changed to executable (0644 to 0755) in the published tarball without explanation.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 734,
+    "output_tokens": 316,
+    "reasoning_tokens": 259
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.010264,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "d2eeb81cb2902abaf9161d3107879b29122ebeb66e635fd4ffdc8195a8958770",
+  "model": "claude-fable-5-2",
+  "prompt_key": "09f85713162a4bc0a845c32861a73a7932d12c41b37a6dc7f8da3b7ee2469228",
+  "provider": "anthropic",
+  "release": "six-1.13.0-r011",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d4\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is setuptools-generated sdist metadata containing only the expected name, version, README description, classifiers and Requires-Python for six 1.13.0, with no code, hooks, dependencies or unexpected URLs.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 2056,
+    "output_tokens": 102,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.0027915,
+  "job": "batches/gvlqrby6wqyotaj18u565pzlt0gdhuhlegfo",
+  "key": "6720549bbd89d261968d8b8e76a305a23db3ab17881a82782d0f30f23c97ba8c",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "08428f5be9f6b19ab6717f69854fdbdc5f09c210859c2cd4c57ad40120dd125c",
+  "provider": "gemini",
+  "release": "uredir-3.3-r022",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Git ignore file is normally excluded from a release tarball.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Travis CI configuration file is normally excluded from a release tarball.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Autotools bootstrap script is normally omitted from a release tarball.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Debian packaging directory is commonly excluded from upstream release tarballs.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Design documentation file was simply omitted from the release tarball.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1847,
+    "output_tokens": 375,
+    "reasoning_tokens": 218
+  },
+  "wave": 1
+}

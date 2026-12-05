@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.01447925,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "59c8d7c84fb8b2063ad88500dbf91c528e05f823a3841c06ce956e5d2f3f82d0",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "4d0db2abff61d0f36cde1205c56a6b20d2e1eaa4569726f7304195def6d8c432",
+  "provider": "openai",
+  "release": "jmespath-1.1.0-t094",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted file configures coverage collection and reporting, not the package build or runtime.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and configuration are repository automation, not part of the tarball's build or installation.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"Git ignore rules affect working-tree bookkeeping, not the contents or behavior of the installed package.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted .gitmodules file is empty and defines no submodules.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted changelog is release documentation, with no indication that the build consumes it.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The added PKG-INFO contains standard release metadata and the project description; the Python requirement agrees with the documented support change.\"},\n    {\"id\":\"d7\",\"label\":\"suspicious\",\"reason\":\"The tarball removes an executable compliance runner, so that test command is no longer available from the archive.\"},\n    {\"id\":\"d8\",\"label\":\"suspicious\",\"reason\":\"The omitted directory contains executable Python test code, removing the Hypothesis tests from the distributed source.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"This egg-info file duplicates the standard release metadata and project description in the top-level PKG-INFO.\"},\n    {\"id\":\"d10\",\"label\":\"suspicious\",\"reason\":\"The source manifest can influence which files are packaged, and it lists jmespath/ast.py even though the tarball omits it.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file is blank and adds no dependency source.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The generated file names the existing jmespath top-level package without adding code or hooks.\"},\n    {\"id\":\"d13\",\"label\":\"suspicious\",\"reason\":\"The tarball omits a package source module that the source manifest still lists, potentially breaking imports and expression parsing.\"},\n    {\"id\":\"d14\",\"label\":\"suspicious\",\"reason\":\"The omission removes the performance test runner and its fixtures, preventing the bundled benchmarks from running.\"},\n    {\"id\":\"d15\",\"label\":\"suspicious\",\"reason\":\"The removed requirements file pins both test dependencies and packaging tools, so workflows that use it can no longer reproduce that environment from the tarball.\"},\n    {\"id\":\"d16\",\"label\":\"suspicious\",\"reason\":\"The tarball omits executable maintenance and release tools. Setup's scripts setting points to bin/jp.py, so the omission affects those tooling workflows rather than the installed command.\"},\n    {\"id\":\"d17\",\"label\":\"suspicious\",\"reason\":\"Removing the test package initializer removes helper code and can change how the remaining tests are imported.\"},\n    {\"id\":\"d18\",\"label\":\"suspicious\",\"reason\":\"The tarball retains the compliance test module but drops its JSON cases, so the suite may fail or run without its intended coverage.\"},\n    {\"id\":\"d19\",\"label\":\"suspicious\",\"reason\":\"The omitted legacy JSON fixture can affect any tests that still load it; the supplied diff does not establish that it is unused.\"},\n    {\"id\":\"d20\",\"label\":\"suspicious\",\"reason\":\"Removing tox.ini removes the configured test command and Python-version matrix for running tests from the tarball.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 8297,
+    "cache_write_ttl": "30m",
+    "input_tokens": 8645,
+    "output_tokens": 752,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

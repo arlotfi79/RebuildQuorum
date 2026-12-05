@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.0069,
+  "job": "msgbatch_014f4oZWFjzzd6AmWxteZNKs",
+  "key": "a5b796277bac1554acca552c0ea5597a24d15d6bd88452933d23e8759bdabcbf",
+  "model": "claude-fable-5-2",
+  "prompt_key": "662f4f3465ca61c3e350eaaff56e6caab4c02c3cee75735606606167d5c076f8",
+  "provider": "anthropic",
+  "release": "jinja2-3.1.5-w013",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d12\", \"label\": \"harmless\", \"reason\": \"The scripts/ directory holds only a developer helper (generate_identifier_pattern.py) used to regenerate a checked-in file; its omission from the sdist is ordinary packaging and adds or changes nothing that is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1205,
+    "output_tokens": 104,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

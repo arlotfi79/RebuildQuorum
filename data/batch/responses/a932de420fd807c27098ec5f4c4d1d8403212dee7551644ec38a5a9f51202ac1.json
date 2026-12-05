@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007252,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "a932de420fd807c27098ec5f4c4d1d8403212dee7551644ec38a5a9f51202ac1",
+  "model": "claude-fable-5-2",
+  "prompt_key": "897ab6ac05146224914d1c9ca7efe0c96c4fcb9c646c11b9b417e759374dc25d",
+  "provider": "anthropic",
+  "release": "httpx-0.28.1-t013",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d4\", \"label\": \"suspicious\", \"reason\": \"The published tarball changes a source line in httpx/_client.py (UNOPENED = 1 to 2, colliding with OPENED), altering runtime client state logic; no packaging step or the git source explains this.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1343,
+    "output_tokens": 94,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

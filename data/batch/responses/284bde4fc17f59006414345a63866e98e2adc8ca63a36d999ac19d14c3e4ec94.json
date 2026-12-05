@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.0005059,
+  "job": "msgbatch_01FneFiekAehwZSstK7y4QsF",
+  "key": "284bde4fc17f59006414345a63866e98e2adc8ca63a36d999ac19d14c3e4ec94",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "1f943207b91427ac73ab7ce3089324ac0fb7f47f7ac764edbe9c5ee0c2d24db3",
+  "provider": "anthropic",
+  "release": "rich-15.0.0-t097",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d44\", \"label\": \"harmless\", \"reason\": \"The file is a small debug-only timer context manager that just prints elapsed time, with no network, exec, or other risky behavior. Leaving it out of the published tarball is an omission that does not add any malicious code.\"}",
+  "usage": {
+    "cache_read_tokens": 838,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 842,
+    "output_tokens": 92,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

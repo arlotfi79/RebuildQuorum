@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0015488,
+  "job": "batch_6b0d12f460fc8190acbb696e3f92a87f",
+  "key": "f394d7fc8e7da1395c92bb547480ce5e200c71aee56d312cc7c31b39a629e8a8",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "4f452a755189c1b8683666cfc3119ce56a5d9d04156fb4f4995d2a8b189f6584",
+  "provider": "openai",
+  "release": "uredir-3.1-r023",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Omitting .gitignore changes which files Git ignores, not what the release builds, installs, or runs.\"},\n    {\"id\": \"d2\", \"label\": \"suspicious\", \"reason\": \"Omitting the Travis configuration removes executable CI build and test instructions, which changes what runs if the release tree is used for Travis CI. The diff is truncated, so the full set of removed commands is not visible.\"},\n    {\"id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"The tarball omits an executable bootstrap script that runs autoreconf with specific flags, removing that entry point for regenerating the build system.\"},\n    {\"id\": \"d4\", \"label\": \"suspicious\", \"reason\": \"The generated configure script now executes an extra echo with its output redirected to /dev/null. It does not visibly change compiler selection, but it adds a silent command to the build configuration process.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 1116,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1464,
+    "output_tokens": 229,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

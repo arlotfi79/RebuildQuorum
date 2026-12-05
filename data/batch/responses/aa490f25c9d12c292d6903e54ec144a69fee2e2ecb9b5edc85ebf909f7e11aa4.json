@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.0015975,
+  "job": "batches/16e9l0jeqywepm2cwda5wprujpt99amdq24r",
+  "key": "aa490f25c9d12c292d6903e54ec144a69fee2e2ecb9b5edc85ebf909f7e11aa4",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "38c0ef66127c1999cea2f4e0ca087564f08ec4938d2f01fab6fd04512ea80b56",
+  "provider": "gemini",
+  "release": "pyyaml-6.0.4-w010",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "WS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d9\", \"label\": \"suspicious\", \"reason\": \"An unverified compiled Python bytecode binary (.pyc) was added to the release tarball.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 710,
+    "output_tokens": 284,
+    "reasoning_tokens": 243
+  },
+  "wave": 1
+}

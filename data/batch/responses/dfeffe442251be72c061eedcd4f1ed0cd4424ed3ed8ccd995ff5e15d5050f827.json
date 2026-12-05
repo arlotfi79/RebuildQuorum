@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00314355,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "dfeffe442251be72c061eedcd4f1ed0cd4424ed3ed8ccd995ff5e15d5050f827",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "025f0679ca16d0233d850a3a43d00c64dcf5cbc9b24ff5bd27ad627f0dc7e281",
+  "provider": "openai",
+  "release": "platformdirs-4.14.8-t042",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted Git attributes file controls YAML line endings during checkout, not how the packaged files are built or run.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and repository policies are used by the hosted repository, not by consumers building or installing the tarball.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted pre-commit configuration defines contributor checks, with no indication that the package build or runtime uses it.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted configuration only controls prose linting.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The added SBOM revision file records a commit identifier without adding code or build instructions.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The removed commands configure the hosted Read the Docs build, not the package build or installation.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted contributor guide documents development tasks but does not drive the package build.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The added PKG-INFO records the release version, Python compatibility, and project description without introducing dependencies or execution hooks.\"},\n    {\"id\":\"d9\",\"label\":\"suspicious\",\"reason\":\"The published build configuration still names README.md as an input to its metadata hook. The description in PKG-INFO does not establish that a build from the tarball can regenerate metadata without that file.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The remaining references concern documentation, linting, and changelog tooling; none shown requires the omitted directory to build or install the library.\"},\n    {\"id\":\"d11\",\"label\":\"suspicious\",\"reason\":\"The omitted lockfile includes a build dependency group. If build tooling uses that lockfile, its absence could change which dependency versions are resolved.\"},\n    {\"id\":\"d12\",\"label\":\"suspicious\",\"reason\":\"Starting the symlink counter at one instead of zero consumes one slot in the traversal budget before any link is followed, changing which paths can pass the limit.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The generated module only exposes version and commit metadata as constants, and its version matches the release.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 4911,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 5259,
+    "output_tokens": 510,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

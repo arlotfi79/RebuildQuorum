@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001072,
+  "job": "msgbatch_01AnWsCeJPAuaeVTdobhbe8A",
+  "key": "797b79e8799cf18fb73fc1c1e9bf73026029cbbf4fc3017ea5db43f1bcfebf1f",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "82befbd869e652e5397c48ce23f5d933360ea4ae4480540513dc1aaddd84d3f1",
+  "provider": "anthropic",
+  "release": "urllib3-2.7.0-w020",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The ci/ directory holds a single 183-byte CI deploy script tracked in git but left out of the tarball. Dropping CI-only tooling from a release is normal, and nothing is added to the published artifact.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 602,
+    "output_tokens": 94,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

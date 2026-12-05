@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001056,
+  "job": "batch_6b0d14bdabc081909e2c7d75d0add74f",
+  "key": "1d447b950ff14d873d6ca1de90b3b46398a0bc1cbbebd4f25e88337625685ac2",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "e1da10db7316d7a949d315e1f8bd3016a9a70700b3d477e1797cd857236ce151",
+  "provider": "openai",
+  "release": "colorama-0.4.5-r020",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "RS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d15\",\"label\":\"suspicious\",\"reason\":\"The published tarball adds a Python module absent from the git rebuild. It defines COMPAT_LEVEL = 3, which changes the package's importable contents and could affect behavior if other code reads it.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 751,
+    "output_tokens": 61,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

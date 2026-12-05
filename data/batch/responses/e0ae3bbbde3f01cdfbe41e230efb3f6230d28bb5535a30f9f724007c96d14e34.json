@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001172,
+  "job": "msgbatch_01URkoT5UbS4XeLbiAcQUGzP",
+  "key": "e0ae3bbbde3f01cdfbe41e230efb3f6230d28bb5535a30f9f724007c96d14e34",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "5d56bfdd763e4f0d8726b54fd8c2f0408099d4f51abd62774b50f1bd71ad28dd",
+  "provider": "anthropic",
+  "release": "jmespath-1.0.1-t071",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d14\", \"label\": \"harmless\", \"reason\": \"The perf/ directory holds benchmark test cases and a perftest.py script that is tracked in git but left out of the tarball. Leaving out dev-only benchmark files does not change the installed library code and adds nothing malicious.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 677,
+    "output_tokens": 99,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

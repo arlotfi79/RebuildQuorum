@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00280675,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "fd4f7ae5b3d0ef70f5a2b49ad5098c0b4a6b828093728e246e3e4fc3740a9320",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "07e6da8eb873f2dc8787eedf77c1b5da519c837bbee50fbb2fe96101a342bdfe",
+  "provider": "openai",
+  "release": "tzdata-2026.6-t075",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Omitting .gitignore removes Git ignore rules, not package code or build instructions.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"This is standard generated distribution metadata for tzdata 2026.6, with no runtime dependencies or execution hooks.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The tarball omits a maintainer script used to bump release versions; the shown changes do not alter the packaged version files.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The omitted requirements file lists Sphinx and Furo for documentation builds, not dependencies for installing or running tzdata.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The omitted directory contains changelog fragments, not code or time zone data, and the tarball retains NEWS.md.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The generated source manifest inventories package data and project files without introducing executable content or unusual paths.\"},\n    {\"id\": \"d7\", \"label\": \"suspicious\", \"reason\": \"The tarball adds an untracked executable shell script named like an installation hook. It only prints a message and no invocation is shown, but it adds executable content to the release.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The visible portion identifies update.py as a maintainer tool for refreshing IANA data. Its omission does not change the compiled time zone data shipped in the tarball.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 11675,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 12023,
+    "output_tokens": 375,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

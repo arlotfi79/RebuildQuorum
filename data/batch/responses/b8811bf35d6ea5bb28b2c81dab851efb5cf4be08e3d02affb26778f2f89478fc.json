@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007712,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "b8811bf35d6ea5bb28b2c81dab851efb5cf4be08e3d02affb26778f2f89478fc",
+  "model": "claude-fable-5-2",
+  "prompt_key": "5a593b4c46e0bd13ad6ba534fa7db2b20c0fcd2d4931ad0751adf614e3e94e47",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.1-t015",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d13\", \"label\": \"harmless\", \"reason\": \"The docs/ directory (Sphinx sources, docs Makefile, conf.py, benchmark helpers) is simply omitted from the published tarball, a normal packaging exclusion; removing documentation files adds no code and does not change what is built, installed or run for the package.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1363,
+    "output_tokens": 113,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

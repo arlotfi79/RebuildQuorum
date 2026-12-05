@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007776,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "071b88c867c139b7c7025323e3cd399cb351427b5818fb39735bece36d832071",
+  "model": "claude-fable-5-2",
+  "prompt_key": "3e9b637be6f4d98fc278ae2f1f932a692edf61c4c9ff18e93a600734312593f1",
+  "provider": "anthropic",
+  "release": "jmespath-1.1.0-t094",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d17\", \"label\": \"harmless\", \"reason\": \"A tracked test-only helper was left out of the published tarball; its omission is an ordinary packaging exclusion that adds no code and does not change what is built, installed or run by the library.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1529,
+    "output_tokens": 83,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

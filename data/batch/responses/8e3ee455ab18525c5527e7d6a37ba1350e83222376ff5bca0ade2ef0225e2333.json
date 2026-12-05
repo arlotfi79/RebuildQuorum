@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.007742,
+  "job": "batch_6b0e4a1ff4648190ab287ef0099042f5",
+  "key": "8e3ee455ab18525c5527e7d6a37ba1350e83222376ff5bca0ade2ef0225e2333",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "3c3b03a6837865afd8e0efc23417ca62380598bc1456bd0d0f35fd2602b0d1c1",
+  "provider": "openai",
+  "release": "annotated_doc-0.0.6-t018",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and repository settings do not run when the published tarball is built or installed.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore controls Git tracking, not the contents or behavior of an installation from the tarball.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted configuration is for contributor pre-commit hooks, not package build or install hooks.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted file provides a local Python version default; the package's declared Python requirement remains unchanged.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted file contains citation metadata, not build or runtime instructions.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"PKG-INFO records the expected release version, Python requirement, and project description without adding dependencies or executable hooks.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The sdist records the resolved version as 0.0.6 and reformats equivalent TOML without changing the backend or dependencies.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted release notes are documentation, and the reference in pyproject.toml is a project URL rather than a local build input.\"},\n    {\"id\":\"d9\",\"label\":\"suspicious\",\"reason\":\"The published source adds an unexplained external URL in a comment. It does not change Python execution, but the URL warrants verification.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted uv lockfile pins development and test tooling, not dependencies used by the declared PDM build or normal package installation.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 5812,
+    "output_tokens": 386,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.009536,
+  "job": "msgbatch_014f4oZWFjzzd6AmWxteZNKs",
+  "key": "9628d4c4366f42c054706e3ce5ea41d5fb5ff0cc36f6ca4cab15c7edb6640af4",
+  "model": "claude-fable-5-2",
+  "prompt_key": "2c44ecbec9f5571cfee9e1bb5a192cea4366d40ee65e9a2c82588d2ff783f5b5",
+  "provider": "anthropic",
+  "release": "markupsafe-3.0.4-w044",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "WE9",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d13\", \"label\": \"suspicious\", \"reason\": \"The tracked C source for the markupsafe._speedups extension is missing from the published tarball while setup.py still builds from that path, which changes what gets built and installed and is not explained by any ordinary packaging step.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1914,
+    "output_tokens": 94,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

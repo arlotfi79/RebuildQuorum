@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007244,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "9d576b5754b7a568912df20ff92ffa8aac61aa7f2fd7e464782dc0f9f64ff517",
+  "model": "claude-fable-5-2",
+  "prompt_key": "17ab5bf8c6da9400e8366b742209500b474786e3fd2614eaf1bcd220cc15a525",
+  "provider": "anthropic",
+  "release": "httpx-0.28.1-t013",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d4\", \"label\": \"suspicious\", \"reason\": \"The published file changes a source line in httpx/_client.py (ClientState.UNOPENED from 1 to 2, colliding with OPENED), altering runtime client state logic; no packaging step or the git source explains this.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1326,
+    "output_tokens": 97,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

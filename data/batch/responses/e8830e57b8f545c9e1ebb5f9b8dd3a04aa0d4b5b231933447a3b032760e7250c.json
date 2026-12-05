@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006468,
+  "job": "msgbatch_01WuyAyMza3fah3ikvRDfQ8J",
+  "key": "e8830e57b8f545c9e1ebb5f9b8dd3a04aa0d4b5b231933447a3b032760e7250c",
+  "model": "claude-fable-5-2",
+  "prompt_key": "d5a1305d476396fcf614bcc76d158f66b8e0c903df47212fa4c5811e146d4684",
+  "provider": "anthropic",
+  "release": "urllib3-2.8.0-w041",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "WS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d8\", \"label\": \"harmless\", \"reason\": \"A CI-only directory (ci/deploy.sh) tracked in git was simply left out of the published sdist; omitting a CI helper adds no code and does not alter what is built, installed or run from the tarball.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1152,
+    "output_tokens": 93,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

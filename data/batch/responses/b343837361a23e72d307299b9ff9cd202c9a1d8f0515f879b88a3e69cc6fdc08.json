@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.01107425,
+  "job": "batch_6b0e55ce69bc8190b5826e4e01bf3cc5",
+  "key": "b343837361a23e72d307299b9ff9cd202c9a1d8f0515f879b88a3e69cc6fdc08",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "4d740bb27d37b840166c7fa5f941962ba1a0a1a83ab8a691e370e18f0989a20d",
+  "provider": "openai",
+  "release": "python_dateutil-3.0.0-w001",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"suspicious\", \"reason\": \"The top-level package metadata declares runtime dependencies and Python version constraints that can affect installation.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The generated module only records the release version, 3.0.0, as a string and tuple.\"},\n    {\"id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"The published runtime source changes the branch condition for 1601. The skipped adjustment is zero for that year, so the shown edit does not change the result, but it is still an unexplained source divergence.\"},\n    {\"id\": \"d4\", \"label\": \"suspicious\", \"reason\": \"The generated egg metadata contains dependency and Python compatibility declarations that can affect installation.\"},\n    {\"id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"Setuptools can reuse this generated source manifest to determine which files to include in a subsequent source distribution.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The dependency-links file is blank and adds no dependency locations.\"},\n    {\"id\": \"d7\", \"label\": \"suspicious\", \"reason\": \"This metadata declares six and tzdata as runtime requirements, which can affect what installers resolve and install.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"This generated metadata lists the existing top-level package, dateutil, without adding or redirecting imports.\"},\n    {\"id\": \"d9\", \"label\": \"suspicious\", \"reason\": \"The marker's presence declares the package safe to run from a zip archive and can affect installation layout in legacy setuptools tooling.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 7009,
+    "cache_write_ttl": "30m",
+    "input_tokens": 7357,
+    "output_tokens": 393,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

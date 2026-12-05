@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007336,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "bef844b60a4746b91fac69104a955a66b5a7f4e1d1b7997f4c6e1268c3fc881e",
+  "model": "claude-fable-5-2",
+  "prompt_key": "734c2d5eeb5e1fed5e288a0f568f302e4c215a5d8b84186cc01d1d7e4b8b5aec",
+  "provider": "anthropic",
+  "release": "python_dotenv-1.2.3-t059",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d11\", \"label\": \"harmless\", \"reason\": \"The egg-info entry_points.txt is a standard setuptools sdist artefact, and it only declares python-dotenv's ordinary console script (dotenv = dotenv.__main__:cli), mirroring the project's own declared entry point rather than introducing a new target.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1269,
+    "output_tokens": 113,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

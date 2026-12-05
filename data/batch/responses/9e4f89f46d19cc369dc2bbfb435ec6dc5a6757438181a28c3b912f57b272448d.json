@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.00073055,
+  "job": "msgbatch_011tCuNUwXjMb1qYwzEyVtQj",
+  "key": "9e4f89f46d19cc369dc2bbfb435ec6dc5a6757438181a28c3b912f57b272448d",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "f3af03c7472eaa37924500a4470031b8cfaebebe3620d7ca2ce953296a1abe1b",
+  "provider": "anthropic",
+  "release": "python_dateutil-4.0.0-w027",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d6\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is standard metadata that the packaging step generates, so it appears as added in a rebuild that ran no build. Its content is ordinary project metadata and the README, with no install hooks, unexpected URLs, or injected instructions.\"}",
+  "usage": {
+    "cache_read_tokens": 4031,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4035,
+    "output_tokens": 105,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

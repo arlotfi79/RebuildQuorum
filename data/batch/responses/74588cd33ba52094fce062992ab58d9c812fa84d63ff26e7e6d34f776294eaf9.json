@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.0015844000000000001,
+  "job": "msgbatch_01Q8B1LWUdb817Wcumb4xpap",
+  "key": "74588cd33ba52094fce062992ab58d9c812fa84d63ff26e7e6d34f776294eaf9",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "94a01e9811ed101a6b03922b7f12240b07472c652f1b415cd6563e1b229c27a2",
+  "provider": "anthropic",
+  "release": "uredir-3.1-r023",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "RS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"A tracked .gitignore left out of the tarball; it only affects git ignore rules and has no effect on the build.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"A tracked CI config (.travis.yml) left out of the tarball; it is not used when building or installing.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"A developer helper script (autogen.sh) that runs autoreconf, left out of the tarball; the tarball ships a generated configure, so it is not needed.\"}, {\"id\": \"d4\", \"label\": \"suspicious\", \"reason\": \"The published configure has an extra line that is not in the autoreconf output. It is a no-op echo to /dev/null with a misleading 'checking for' message, but it is an unexplained edit to an executable script that runs at build time, so it needs review.\"}]}",
+  "usage": {
+    "cache_read_tokens": 1808,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1812,
+    "output_tokens": 298,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.0040825,
+  "job": "batch_6b0e42dec4fc8190a8e00561500e54c9",
+  "key": "37de0e06f33544debe14b5d2295a58552ae830dd4d9e3d6e32cd6f231f766daf",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "efd617efeea787ce758fb2c14c93a5e162e40ecdce332410592cd798fa3cf7ee",
+  "provider": "openai",
+  "release": "markdown_it_py-4.2.0-t083",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"difference_id\": \"d1\",\n  \"label\": \"suspicious\",\n  \"reason\": \"PKG-INFO is normally generated, but its Requires-Dist and Requires-Python fields can affect dependency resolution and installation eligibility. The diff alone does not establish that these fields match the packaging configuration at the release commit.\"\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 2730,
+    "cache_write_ttl": "30m",
+    "input_tokens": 3035,
+    "output_tokens": 73,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

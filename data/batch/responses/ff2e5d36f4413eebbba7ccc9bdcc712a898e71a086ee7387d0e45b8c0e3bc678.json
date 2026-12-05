@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0031514,
+  "job": "batch_6b0d6456c85c81909354b774250f94d1",
+  "key": "ff2e5d36f4413eebbba7ccc9bdcc712a898e71a086ee7387d0e45b8c0e3bc678",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "16b85cde2a4c80c2a54f69c7359478aadae6192a3859fe0a8137f92cb039a8dd",
+  "provider": "openai",
+  "release": "pyyaml-6.0.3-w026",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted GitHub workflows, action helpers, and security policy are repository files, not inputs to the tarball's build or installation.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The omitted .gitignore controls Git's treatment of untracked files, not package build or installation behavior.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"This is standard distribution metadata for PyYAML 6.0.3, with no added dependencies, entry points, or build instructions.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The visible portion identifies the omitted file as an old release announcement, not a build or runtime input.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The egg-info metadata duplicates the root PKG-INFO and adds no separate instructions or dependencies.\"},\n    {\"id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"The generated source manifest includes the build backend's .pyc file, which can cause executable bytecode to be carried into subsequent source distributions.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The dependency-links file is blank and supplies no dependency locations.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The metadata lists the existing yaml and _yaml import names without adding modules or entry points.\"},\n    {\"id\": \"d9\", \"label\": \"suspicious\", \"reason\": \"The added binary is Python bytecode for the build backend. It may be loaded if Python accepts it as a valid cache, and the diff does not show whether it matches the tracked source.\"},\n    {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"The omitted tox configuration defines a developer test workflow, not the package's build or installation configuration.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 11368,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 11716,
+    "output_tokens": 447,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

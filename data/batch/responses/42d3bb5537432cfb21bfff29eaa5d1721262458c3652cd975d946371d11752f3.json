@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.001299,
+  "job": "batch_6b0e44932c5c8190bba6bc99ea119c4d",
+  "key": "42d3bb5537432cfb21bfff29eaa5d1721262458c3652cd975d946371d11752f3",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "6f7d74888ab3c329447487b5c4d3a1c3517806a9d940fc122da6b924300afac0",
+  "provider": "openai",
+  "release": "tzdata-2026.5-t024",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d7\",\"label\":\"suspicious\",\"reason\":\"The tarball omits a Python script that appears to download upstream time-zone data. The truncated diff does not establish whether the script is only a maintainer tool or is needed to prepare the package from source.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 989,
+    "output_tokens": 62,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

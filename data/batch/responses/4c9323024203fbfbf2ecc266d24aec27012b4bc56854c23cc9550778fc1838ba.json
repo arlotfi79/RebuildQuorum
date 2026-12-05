@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00762675,
+  "job": "batch_6b0e55ce69bc8190b5826e4e01bf3cc5",
+  "key": "4c9323024203fbfbf2ecc266d24aec27012b4bc56854c23cc9550778fc1838ba",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "b41da41248c2d07bb48a72b2d280b3e81f9b5e958a95b5a7e7ce080b93515a77",
+  "provider": "openai",
+  "release": "markupsafe-3.0.4-w019",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted executable is a dev-container setup hook, not a package build or install hook.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted file defines editor formatting preferences and does not affect package behavior.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub templates and hosted workflows are repository automation, not inputs to building or installing the published tarball.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted file controls which working-tree files Git ignores, not what the published tarball builds or installs.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted configuration runs checks in developer Git workflows and does not register package build or install hooks.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted configuration is specific to the hosted Read the Docs build and does not change the package build or installation.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The added source-distribution metadata describes MarkupSafe 3.0.4 and declares no dependencies or execution hooks.\"},\n    {\"id\":\"d8\",\"label\":\"suspicious\",\"reason\":\"The visible portion is a standalone benchmark, but the diff is truncated, so its full role cannot be verified from the supplied evidence.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The egg-info metadata duplicates the top-level PKG-INFO and introduces no additional dependencies or hooks.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists the expected packaging files, sources, docs, tests, and metadata without introducing an unexpected build input.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The file contains only a newline and supplies no dependency links.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The metadata records the existing markupsafe import name and does not add or redirect any installed module.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4063,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4411,
+    "output_tokens": 440,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

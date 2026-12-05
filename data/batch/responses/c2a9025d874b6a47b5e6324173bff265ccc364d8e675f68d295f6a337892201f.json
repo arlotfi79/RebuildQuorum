@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.015232,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "c2a9025d874b6a47b5e6324173bff265ccc364d8e675f68d295f6a337892201f",
+  "model": "claude-fable-5-2",
+  "prompt_key": "b2955985dedef2aff631ec265859add6b3c70729218f21ee10a811bb52eeeef1",
+  "provider": "anthropic",
+  "release": "anyio-4.15.1-t080",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d2\", \"label\": \"harmless\", \"reason\": \"This is the standard setuptools-generated egg-info PKG-INFO metadata; its dependencies, URLs and README text are the expected ones for anyio, with no code, scripts or unusual dependency sources.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 3338,
+    "output_tokens": 94,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

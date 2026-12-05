@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.012924,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "784837002adb146c0c3a1d42b3df9accc615b652338e5a7aec4aa6f459772fbb",
+  "model": "claude-fable-5-2",
+  "prompt_key": "c99645338ace7bbbf259fec88382bd304b144e3ff6fe3e20bf6cec80278d500f",
+  "provider": "anthropic",
+  "release": "platformdirs-4.14.8-t053",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d11\", \"label\": \"harmless\", \"reason\": \"pylock.toml is a tracked development lockfile that was simply left out of the published tarball; standard build and install steps do not read it, and its absence adds no code, script or instruction that could change what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1561,
+    "output_tokens": 334,
+    "reasoning_tokens": 240
+  },
+  "wave": 1
+}

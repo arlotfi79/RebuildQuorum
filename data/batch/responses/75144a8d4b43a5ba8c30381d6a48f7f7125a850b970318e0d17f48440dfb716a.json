@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006732,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "75144a8d4b43a5ba8c30381d6a48f7f7125a850b970318e0d17f48440dfb716a",
+  "model": "claude-fable-5-2",
+  "prompt_key": "dee1e6a579e4130012973b0bba4089a7929b17f721066f506706695455abe95b",
+  "provider": "anthropic",
+  "release": "jmespath-1.0.1-t071",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d18\", \"label\": \"harmless\", \"reason\": \"The published tarball only omits tracked JSON compliance test fixtures, a normal sdist exclusion; nothing is added or altered that could change what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1278,
+    "output_tokens": 81,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

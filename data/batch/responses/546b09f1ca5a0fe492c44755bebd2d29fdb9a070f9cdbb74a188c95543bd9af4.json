@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00155025,
+  "job": "batches/i0ikbi2mxahx1s44618gyzytdzkoixqv8vvh",
+  "key": "546b09f1ca5a0fe492c44755bebd2d29fdb9a070f9cdbb74a188c95543bd9af4",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "91bd3cd5ce5ed9f0d6f0861b31349d6b62b7cb68305b3171284126404df0ca15",
+  "provider": "gemini",
+  "release": "colorama-0.4.5-r020",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d10\", \"label\": \"harmless\", \"reason\": \"clean.ps1 is a local developer cleanup script that is normally omitted from the published release tarball.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 797,
+    "output_tokens": 254,
+    "reasoning_tokens": 209
+  },
+  "wave": 1
+}

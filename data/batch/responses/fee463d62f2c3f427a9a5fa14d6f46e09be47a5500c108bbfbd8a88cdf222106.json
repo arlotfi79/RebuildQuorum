@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.00654,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "fee463d62f2c3f427a9a5fa14d6f46e09be47a5500c108bbfbd8a88cdf222106",
+  "model": "claude-fable-5-2",
+  "prompt_key": "7e931e555db73e8c7ec0a412b5281806ca601cf593f92cd630eb7d9081e86630",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.1-t015",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d15\", \"label\": \"harmless\", \"reason\": \"The removed file is a small pytest configuration tracked in git but left out of the sdist, an ordinary packaging omission; it contains no code and cannot change what is built, installed or run by the package.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1200,
+    "output_tokens": 87,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

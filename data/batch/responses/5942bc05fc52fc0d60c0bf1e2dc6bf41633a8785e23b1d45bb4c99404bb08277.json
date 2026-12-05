@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.013508,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "5942bc05fc52fc0d60c0bf1e2dc6bf41633a8785e23b1d45bb4c99404bb08277",
+  "model": "claude-fable-5-2",
+  "prompt_key": "cb7e2de38e9c565a73d54804a1220c62d4ed1535e3ecb4f4a6545f4a9ae8bf1f",
+  "provider": "anthropic",
+  "release": "sniffio-1.3.1-t012",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Only the permission bits of ci.sh changed (exec bit dropped, as is typical of a tarball packed on a filesystem without Unix modes); the content is identical and no build file references the script, so nothing built, installed or run is affected.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1132,
+    "output_tokens": 449,
+    "reasoning_tokens": 347
+  },
+  "wave": 1
+}

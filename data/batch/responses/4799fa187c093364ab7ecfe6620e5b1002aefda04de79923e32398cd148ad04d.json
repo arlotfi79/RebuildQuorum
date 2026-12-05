@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00222665,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "4799fa187c093364ab7ecfe6620e5b1002aefda04de79923e32398cd148ad04d",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "5e212cda8b3dbcf06aaf08ed96492e6af3b56ff2e428eb599e91b8519822b63e",
+  "provider": "openai",
+  "release": "httpcore-1.0.8-t005",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted GitHub templates and workflows are used by the repository, not by builds or installations from the source tarball.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The addition is standard source-distribution metadata with the declared dependencies and extras, followed by release documentation. It shows no unexpected dependency, install hook, or executable payload.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The omitted files are documentation pages, not inputs to the Python package build or runtime.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The removed configuration controls the MkDocs site build, not the Python package build or installation.\"},\n    {\"id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"The removed file is a pip input that requests an editable install with all extras and pins development tools. Its omission changes what can be installed through that workflow from the tarball.\"},\n    {\"id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"The omitted directory contains executable build and install helpers and a source-generation script. Removing them can change how the package is built or installed from the tarball.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 8073,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 8421,
+    "output_tokens": 295,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

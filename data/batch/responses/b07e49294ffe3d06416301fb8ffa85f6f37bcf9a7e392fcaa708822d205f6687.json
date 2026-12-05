@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.002181,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "b07e49294ffe3d06416301fb8ffa85f6f37bcf9a7e392fcaa708822d205f6687",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "b5b6f0e9a0cb00421e3396a56326dfab8cb0e490e6c8501ff041a8f8d1f28f9d",
+  "provider": "gemini",
+  "release": "aiosignal-1.4.0-t074",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d11\", \"label\": \"harmless\", \"reason\": \"The added aiosignal.egg-info/PKG-INFO file is standard Python package metadata and README documentation generated during the sdist packaging step.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1988,
+    "output_tokens": 184,
+    "reasoning_tokens": 133
+  },
+  "wave": 1
+}

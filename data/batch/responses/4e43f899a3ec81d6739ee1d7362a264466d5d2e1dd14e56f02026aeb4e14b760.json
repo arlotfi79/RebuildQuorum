@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.011884,
+  "job": "batch_6b0e5ea7ac048190aaab131a0ce5b451",
+  "key": "4e43f899a3ec81d6739ee1d7362a264466d5d2e1dd14e56f02026aeb4e14b760",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "2bccfaa785c2eb3b730f8874afa101a6d9b8b59ef1cf52f9aef8f5038a9926c0",
+  "provider": "openai",
+  "release": "jmespath-1.1.0-t055",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls coverage measurement and reporting, not package installation or runtime behavior.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub files configure repository automation and are not used to build or install the tarball.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"Git ignore rules do not affect building or running the unpacked distribution.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted .gitmodules file is empty and defines no submodules.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted changelog is release documentation, with no indication that packaging or runtime code consumes it.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The generated package metadata reports version 1.1.0 and the documented Python 3.9 minimum; it adds no dependency or execution hook.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted executable is a developer compliance runner, not the CLI that setup.py installs.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted Hypothesis test is developer-only and does not affect the installed library.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"This generated egg-info file duplicates the top-level package metadata and adds no dependency or execution hook.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The generated source manifest lists ordinary package, test, and metadata files, with no unexpected paths or build instructions.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file is blank and introduces no dependency sources.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The generated top-level package listing contains only the expected jmespath name.\"},\n    {\"id\":\"d13\",\"label\":\"suspicious\",\"reason\":\"The tarball adds a Python module absent from Git that exposes a release-only compatibility setting. It could be installed with the package even though the shown module only defines a constant.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The omitted benchmark runner and fixtures are development tooling, not installed package components.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file pins development tools; no package build or installation reference is shown.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The omitted scripts are maintainer utilities. The setup.py match refers to the scripts keyword and names only bin/jp.py for installation.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The omission can affect source-tree tests that use the AST assertion helper, but it does not affect the installed library.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The omitted JSON fixtures reduce compliance testing available from the tarball but do not affect installed behavior.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The omitted legacy JSON fixture is test data, not runtime package data.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The omitted tox configuration defines developer test environments, not package build or installation behavior.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 8399,
+    "output_tokens": 697,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

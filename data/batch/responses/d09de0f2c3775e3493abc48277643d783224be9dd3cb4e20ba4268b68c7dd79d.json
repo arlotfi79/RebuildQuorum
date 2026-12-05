@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.01768925,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "d09de0f2c3775e3493abc48277643d783224be9dd3cb4e20ba4268b68c7dd79d",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "2106da9b4418f944a97746f0469baf100d623a79d044f21c57ea59b624fe0b00",
+  "provider": "openai",
+  "release": "wrapt-2.5.1-t015",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"suspicious\",\"reason\":\"Removing the devcontainer configuration and executable install script changes how the development environment can be provisioned from the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"suspicious\",\"reason\":\"The funding file is inert, but the omitted workflow defines build, test, and release automation that cannot be run from the extracted tree as before.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted file controls Git ignore rules, not package build, installation, or execution.\"},\n    {\"id\":\"d4\",\"label\":\"suspicious\",\"reason\":\"Removing the Python 3.13 pin can change which interpreter version-management tools select for builds or tests.\"},\n    {\"id\":\"d5\",\"label\":\"suspicious\",\"reason\":\"The removed Read the Docs configuration selects the build environment, Python version, Sphinx configuration, and requirements to install.\"},\n    {\"id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"The omitted VS Code settings are listed by name only, so their effect on interpreter selection or test execution cannot be ruled out.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"This is contributor guidance about running tests; removing it does not remove the test commands or configure their execution.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"This file only references the contributor guidance in AGENTS.md and is not package build or runtime configuration.\"},\n    {\"id\":\"d9\",\"label\":\"suspicious\",\"reason\":\"The omitted Justfile contains executable recipes for provisioning environments, installing the package, and building the source distribution.\"},\n    {\"id\":\"d10\",\"label\":\"suspicious\",\"reason\":\"The added distribution metadata declares the supported Python range and the dependencies to install when the dev extra is requested.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted testing guide documents test conventions but does not itself control test collection or execution.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted files are blog articles and a README; no package code or execution configuration is shown.\"},\n    {\"id\":\"d13\",\"label\":\"suspicious\",\"reason\":\"The omitted directory includes the documentation Makefile, executable Python configuration, dependency list, and benchmark scripts, affecting documentation builds and benchmark runs.\"},\n    {\"id\":\"d14\",\"label\":\"suspicious\",\"reason\":\"The omission removes runnable Python examples, even though they are not part of the installed library.\"},\n    {\"id\":\"d15\",\"label\":\"suspicious\",\"reason\":\"Removing pytest configuration can alter test discovery or invocation, depending on how pytest interprets the file and what other configuration it finds.\"},\n    {\"id\":\"d16\",\"label\":\"suspicious\",\"reason\":\"The added egg-info metadata records Python compatibility constraints and optional dependencies that packaging tools can consume.\"},\n    {\"id\":\"d17\",\"label\":\"suspicious\",\"reason\":\"Setuptools can reuse this generated source manifest when repackaging, so its file list can affect which sources and tests are shipped.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The file contains only a newline and supplies no dependency links for installers to follow.\"},\n    {\"id\":\"d19\",\"label\":\"suspicious\",\"reason\":\"The marker is meaningful by its presence: legacy egg tooling can use it to install the package unpacked rather than as a zip archive.\"},\n    {\"id\":\"d20\",\"label\":\"suspicious\",\"reason\":\"The added requirements metadata tells tooling to install pytest and setuptools when the dev extra is selected.\"},\n    {\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"This inventory names the existing wrapt and wrapt-stubs packages; it does not add modules or control package discovery at build time.\"},\n    {\"id\":\"d22\",\"label\":\"suspicious\",\"reason\":\"Removing the allowlist changes which discrepancies stubtest suppresses and can break test invocations that reference the file.\"},\n    {\"id\":\"d23\",\"label\":\"suspicious\",\"reason\":\"Removing the uv lockfile discards pinned dependency versions and artifact hashes, so uv can resolve a different environment from the tarball.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 10341,
+    "cache_write_ttl": "30m",
+    "input_tokens": 10689,
+    "output_tokens": 883,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

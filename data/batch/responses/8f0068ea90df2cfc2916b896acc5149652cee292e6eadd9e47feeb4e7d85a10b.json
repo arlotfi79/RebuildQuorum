@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.010388,
+  "job": "msgbatch_018TFduKULai4fHoNBSFK6hZ",
+  "key": "8f0068ea90df2cfc2916b896acc5149652cee292e6eadd9e47feeb4e7d85a10b",
+  "model": "claude-fable-5-2",
+  "prompt_key": "64ae3cd4fea40a45b0c22a5780bfd5ac83c0ce26123f455cc8e89e8291acc92d",
+  "provider": "anthropic",
+  "release": "six-1.13.0-r011",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d5\", \"label\": \"harmless\", \"reason\": \"PKG-INFO in egg-info is standard setuptools-generated metadata produced at sdist time; its contents are only the expected name, version, README description, classifiers and Requires-Python for six 1.13.0, with no code, dependencies or install instructions.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 2052,
+    "output_tokens": 109,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

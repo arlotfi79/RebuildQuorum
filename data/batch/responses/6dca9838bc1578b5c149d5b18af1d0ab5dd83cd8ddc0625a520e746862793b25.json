@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.01254675,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "6dca9838bc1578b5c149d5b18af1d0ab5dd83cd8ddc0625a520e746862793b25",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "4e65c059213d2867777e15660c498fc87e363df5f6d906a1df02b75ce578372c",
+  "provider": "openai",
+  "release": "aiosignal-1.3.2-t027",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted cherry-picker configuration is used for repository maintenance, not package builds or installation.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted CLA bot file only configures contributor checks in the repository.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted EditorConfig file defines editor formatting preferences and does not change the shipped source.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and templates are repository automation files, not inputs to the source distribution build.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted Git ignore rules affect repository bookkeeping, not the files installed from the tarball.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted LGTM configuration only controls a repository static-analysis query.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted configuration defines developer pre-commit checks, which are not invoked by package installation.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted PyUp configuration only schedules and labels dependency-update pull requests.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted Read the Docs configuration controls hosted documentation builds, not Python package builds.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The remaining references are Towncrier settings for generating release notes; the source distribution already includes the assembled CHANGES.rst.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted code of conduct is contributor documentation and has no build or runtime role.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"This is generated distribution metadata declaring Python >=3.9 and frozenlist>=1.1.0. The lower minimums in the description are documentation, not installer directives.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The egg-info copy matches the top-level distribution metadata and adds no separate dependency or execution directive.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The generated source manifest lists the packaged files and shows no unexpected source, script, or build input.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file is blank and supplies no alternate download location.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The generated requirements file repeats the same frozenlist constraint as PKG-INFO and introduces no additional dependency or URL.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The generated top-level package list contains only the expected aiosignal import name.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The omitted Codecov file controls coverage reporting, not package build or runtime behavior.\"},\n    {\"id\":\"d19\",\"label\":\"suspicious\",\"reason\":\"An unexpected build-helper archive URL was added alongside the backend declaration. TOML treats it as a comment, so it does not trigger a download, but it could mislead someone into using an unverified build input.\"},\n    {\"id\":\"d20\",\"label\":\"suspicious\",\"reason\":\"The shipped Makefile still invokes pip with requirements/dev.txt, so omitting that file breaks those dependency-install targets.\"},\n    {\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"The omitted executables are repository maintenance and release tooling; setuptools does not need them to build or install the distribution.\"},\n    {\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"The omitted tox configuration defines optional developer checks and test environments, not the package build backend or installation behavior.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 6607,
+    "cache_write_ttl": "30m",
+    "input_tokens": 6955,
+    "output_tokens": 788,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

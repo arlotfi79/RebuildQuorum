@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007776,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "b13124ecb568a015f7700f654841ee1ef6d51d5d8c498eaac0b41d3c50217541",
+  "model": "claude-fable-5-2",
+  "prompt_key": "b6d4972e8f15cdfe314d83152a97b03299e4f5a9fe5355eed104c6c333884c11",
+  "provider": "anthropic",
+  "release": "annotated_doc-0.0.7-t098",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d8\", \"label\": \"suspicious\", \"reason\": \"The published tarball omits a tracked Python source module that defines the package's core Doc class; this changes what is installed and run and is not explained by any ordinary packaging step.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1544,
+    "output_tokens": 80,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

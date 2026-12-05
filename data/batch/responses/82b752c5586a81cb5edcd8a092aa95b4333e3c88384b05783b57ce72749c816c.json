@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.008072925,
+  "job": "batches/7q6v5wbxitm1ay1m7quhzjszkanjcj2bucqc",
+  "key": "82b752c5586a81cb5edcd8a092aa95b4333e3c88384b05783b57ce72749c816c",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "613fa1e3aa3188b10063c0e4de8c762b3492558b575cf7030256b94e55439688",
+  "provider": "gemini",
+  "release": "jmespath-1.0.1-t067",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Coverage configuration file excluded from the published source distribution.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"GitHub Actions workflow directory excluded from the published source distribution.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Git ignore file excluded from the published source distribution.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Git submodules file excluded from the published source distribution.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Changelog documentation file excluded from the published source distribution.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"Standard PKG-INFO metadata file generated during Python sdist packaging.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"Compliance test runner script excluded from the published source distribution.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"Documentation directory excluded from the published source distribution.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"Extra test directory excluded from the published source distribution.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"Standard egg-info PKG-INFO metadata file generated during packaging.\"}, {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"Standard egg-info SOURCES.txt manifest generated during packaging.\"}, {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"Standard egg-info dependency_links.txt file generated during packaging.\"}, {\"id\": \"d13\", \"label\": \"harmless\", \"reason\": \"Standard egg-info top_level.txt file generated during packaging.\"}, {\"id\": \"d14\", \"label\": \"suspicious\", \"reason\": \"Unexplained code change to _PROJECTION_STOP in jmespath/parser.py compared to the git source.\"}, {\"id\": \"d15\", \"label\": \"harmless\", \"reason\": \"Performance benchmark directory excluded from the published source distribution.\"}, {\"id\": \"d16\", \"label\": \"harmless\", \"reason\": \"Documentation requirements file excluded from the published source distribution.\"}, {\"id\": \"d17\", \"label\": \"harmless\", \"reason\": \"Development requirements file excluded from the published source distribution.\"}, {\"id\": \"d18\", \"label\": \"harmless\", \"reason\": \"Developer and release scripts directory excluded from the published source distribution.\"}, {\"id\": \"d19\", \"label\": \"harmless\", \"reason\": \"Compliance test data directory excluded from the published source distribution.\"}, {\"id\": \"d20\", \"label\": \"harmless\", \"reason\": \"Legacy test data directory excluded from the published source distribution.\"}, {\"id\": \"d21\", \"label\": \"harmless\", \"reason\": \"Unit test file excluded from the published source distribution.\"}, {\"id\": \"d22\", \"label\": \"harmless\", \"reason\": \"Unit test file excluded from the published source distribution.\"}, {\"id\": \"d23\", \"label\": \"harmless\", \"reason\": \"Unit test file excluded from the published source distribution.\"}, {\"id\": \"d24\", \"label\": \"harmless\", \"reason\": \"Unit test file excluded from the published source distribution.\"}, {\"id\": \"d25\", \"label\": \"harmless\", \"reason\": \"Tox test configuration file excluded from the published source distribution.\"}]}",
+  "usage": {
+    "cache_read_tokens": 9649,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 11698,
+    "output_tokens": 1550,
+    "reasoning_tokens": 792
+  },
+  "wave": 2
+}

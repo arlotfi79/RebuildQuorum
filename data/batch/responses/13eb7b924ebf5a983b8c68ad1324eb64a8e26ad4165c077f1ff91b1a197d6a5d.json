@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.0004725,
+  "job": "msgbatch_01FneFiekAehwZSstK7y4QsF",
+  "key": "13eb7b924ebf5a983b8c68ad1324eb64a8e26ad4165c077f1ff91b1a197d6a5d",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "fb0c94016a46c56385167d9681638c242fc902fde1df274a3b7495cc147b3552",
+  "provider": "anthropic",
+  "release": "jmespath-1.1.0-t094",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d10\", \"label\": \"harmless\", \"reason\": \"SOURCES.txt is an auto-generated setuptools manifest listing only the project's own source, test, and metadata files; it has no executable content and nothing unexpected is listed.\"}",
+  "usage": {
+    "cache_read_tokens": 970,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 974,
+    "output_tokens": 84,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.0019725,
+  "job": "batches/gvlqrby6wqyotaj18u565pzlt0gdhuhlegfo",
+  "key": "50bc19e070171101b22e21547b60364dbecedf621fb884617f0464671c701b90",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "98054ecabe7a7d61aded9d355bb8c7003b246a0fbb3aad77439feb01decabafc",
+  "provider": "gemini",
+  "release": "uredir-3.1-r012",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Release tarballs normally omit gitignore files.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Release tarballs normally omit CI configuration files like .travis.yml.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Release tarballs normally omit autogen.sh because configure is already generated.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1390,
+    "output_tokens": 248,
+    "reasoning_tokens": 148
+  },
+  "wave": 1
+}

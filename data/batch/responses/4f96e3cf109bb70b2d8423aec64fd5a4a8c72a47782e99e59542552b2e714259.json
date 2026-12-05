@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007108,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "4f96e3cf109bb70b2d8423aec64fd5a4a8c72a47782e99e59542552b2e714259",
+  "model": "claude-fable-5-2",
+  "prompt_key": "a19219af59111a1fb9636749c71dd6d0634c7db8429d18abf4e9cba91a2624cc",
+  "provider": "anthropic",
+  "release": "httpcore-1.0.9-t017",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The scripts/ directory is developer tooling (test, lint, publish, unasync helpers) that the project's sdist configuration ordinarily leaves out; its absence adds no content and does not alter what is built, installed or run from the tarball, which uses pyproject.toml rather than these scripts.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1172,
+    "output_tokens": 121,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

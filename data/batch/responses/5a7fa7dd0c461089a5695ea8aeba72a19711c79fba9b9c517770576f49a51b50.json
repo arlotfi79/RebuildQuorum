@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.0055185,
+  "job": "batches/r3o6k6kj21u8edrgexosnpvitve80xyobozd",
+  "key": "5a7fa7dd0c461089a5695ea8aeba72a19711c79fba9b9c517770576f49a51b50",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "a2bb713e561f79c224248e36fa0c0f0dc8cf7652d374cd8c453ccb14b66055b6",
+  "provider": "gemini",
+  "release": "idna-3.10-r038",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "RS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The .github directory is explicitly excluded in pyproject.toml and is not needed in the release tarball.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The .gitignore file is explicitly excluded in pyproject.toml and is not needed in the release tarball.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is a standard metadata file generated during Python source distribution packaging.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"SECURITY.md is a documentation file whose omission does not affect code or build behavior.\"}, {\"id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"The core library source file idna/core.py was removed from the published tarball.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4968,
+    "output_tokens": 478,
+    "reasoning_tokens": 290
+  },
+  "wave": 2
+}

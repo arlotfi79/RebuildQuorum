@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0010551500000000001,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "c90f45549ed59a97d00915b8135dae0e8581dfa024d6bdc7449b8529d4be1da0",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "8294ddd1f9dcf0df0647eeb3906d1810793c890de8e5d9224d30f9f24a9b5d03",
+  "provider": "openai",
+  "release": "typing_inspection-0.4.4-t001",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\n      \"id\": \"d1\",\n      \"label\": \"harmless\",\n      \"reason\": \"This is standard generated source-distribution metadata recording the release version, Python and dependency requirements, and README text; it adds no executable code or build hooks.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"label\": \"harmless\",\n      \"reason\": \"The lockfile updates only the local editable project's version stamp from 0.4.2 to 0.4.4, leaving its source and dependencies unchanged.\"\n    }\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 1243,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1591,
+    "output_tokens": 129,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

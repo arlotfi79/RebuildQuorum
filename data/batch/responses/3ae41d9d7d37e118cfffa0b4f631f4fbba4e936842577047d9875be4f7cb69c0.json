@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.007313,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "3ae41d9d7d37e118cfffa0b4f631f4fbba4e936842577047d9875be4f7cb69c0",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "41dc2ebedb7bff9bfbd39ac76621390f9a44014506f01be28ec70a3ea61581cc",
+  "provider": "openai",
+  "release": "sniffio-1.3.1-t102",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Generated package metadata records the release identity, Python requirement, and README without adding dependencies or executable hooks.\"},\n    {\"id\": \"d2\", \"label\": \"suspicious\", \"reason\": \"The mode change removes execute permission from the CI script, so direct invocation can fail even though the script contents are unchanged.\"},\n    {\"id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"The mode change makes a documentation build script executable and writable by all users, even though no build-file reference was found.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The egg-info copy duplicates the release metadata and README without adding dependencies or executable hooks.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"This generated source inventory lists project files and packaging metadata; it does not itself add build instructions or restore the missing implementation module it lists.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The generated dependency-links file contains only a newline and adds no dependency source.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The generated metadata names the existing top-level package, sniffio, without changing what is installed or run.\"},\n    {\"id\": \"d8\", \"label\": \"suspicious\", \"reason\": \"The published archive omits the module implementing async-library detection, which can break package imports or core functionality.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4184,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4532,
+    "output_tokens": 347,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.008388,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "9b2302f7b9377f10083c6ad8e4fe4d58ea4ecd7d15a92e13ba2ae05a97b3888d",
+  "model": "claude-fable-5-2",
+  "prompt_key": "73c02a77fa5de72de2c4553234feb03b93581fe607c64f9e9ecc7897242b2fd1",
+  "provider": "anthropic",
+  "release": "platformdirs-4.14.9-t040",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d11\", \"label\": \"harmless\", \"reason\": \"pylock.toml is a tracked development lock file that sdist packaging commonly leaves out; its absence adds no code or instructions and does not alter what the package builds or installs, since the build backend does not consume the lock file.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1617,
+    "output_tokens": 96,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

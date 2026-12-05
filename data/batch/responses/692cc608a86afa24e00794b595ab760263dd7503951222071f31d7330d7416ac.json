@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.030473,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "692cc608a86afa24e00794b595ab760263dd7503951222071f31d7330d7416ac",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "6bb06ed5b84dd0bd1130c49325245e0450ef2916bfa6b21e3e7551534c8048de",
+  "provider": "openai",
+  "release": "charset_normalizer-3.5.2-t014",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls coverage measurement and reporting, not package builds or runtime behavior.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"MANIFEST.in explicitly excludes .github/, whose workflows and repository settings are not used when installing from the tarball.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore controls which files Git reports as untracked; it does not change the installed package.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls developer pre-commit checks, not hooks run during package installation.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted file configures the hosted Read the Docs build, not the Python package build.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted code of conduct is contributor documentation with no build or runtime role.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted contribution guidelines do not affect the package build, installation, or runtime.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The visible PKG-INFO contains conventional distribution metadata and README and changelog text, with no unexpected dependency or execution directive shown.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted files are development and benchmarking helpers. The reported setup.py match is a shebang, not a reference to those scripts.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted lock file pins CI tooling and is not shown to supply package build or runtime dependencies.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omission removes an OSV scanner suppression rule, not a package dependency or build setting.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The visible egg-info PKG-INFO repeats the release metadata and descriptive text, with no unexpected dependency or execution directive shown.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists the existing package sources, build files, tests, documentation, and metadata without introducing an unexpected build input.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file is blank and does not redirect dependency resolution.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The generated entry point registers the documented normalizer command against the package's existing CLI function.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The generated requirements file declares an extra but lists no dependencies to install.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The generated top-level metadata names the existing charset_normalizer package without adding an import or execution hook.\"},\n    {\"id\":\"d18\",\"label\":\"suspicious\",\"reason\":\"The published runtime source sets steps to 2 instead of 1, which can trigger the following chunk-size adjustment and change how input is sampled for detection.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 21500,
+    "cache_write_ttl": "30m",
+    "input_tokens": 21848,
+    "output_tokens": 650,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

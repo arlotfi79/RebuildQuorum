@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.006034,
+  "job": "batch_6b0e5ea7ac048190aaab131a0ce5b451",
+  "key": "a55bb6f67b2e8bd13c1f82bbec73a6c890f3a0bfc4578fafb94cbb80a7a15dd9",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "2e3a9ea2e5d496352020563be9ab4a588ed03c8888230dbf66474367059cb04f",
+  "provider": "openai",
+  "release": "sniffio-1.3.1-t057",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"This is standard source-distribution metadata and README text, with no dependency declarations or execution hooks.\"},\n    {\"id\": \"d2\", \"label\": \"suspicious\", \"reason\": \"Removing the execute bits prevents direct invocation of the CI script, and the new mode makes it world-writable.\"},\n    {\"id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"The new mode makes the documentation build script executable and world-writable on POSIX systems.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"This egg-info file duplicates the top-level package metadata and adds no execution hooks or dependencies.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"This is a generated source manifest listing the existing project files and standard packaging metadata, with no unexpected entries.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The generated dependency-links file is blank and introduces no dependency sources.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The generated top-level package listing names only the existing sniffio package.\"},\n    {\"id\": \"d8\", \"label\": \"suspicious\", \"reason\": \"The tarball adds an importable Python module under sniffio. Even though it only defines a constant, it could be installed and change the package's importable contents.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4349,
+    "output_tokens": 337,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

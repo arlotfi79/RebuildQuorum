@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00147525,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "e922f789e55cb2b25513f4972551bae27fbd25a37e789138836960255a0753e3",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "7565379421c726beb7df3ae71aee330f63bcda738a21678fc1266e70ad8b49ad",
+  "provider": "gemini",
+  "release": "jmespath-1.1.0-t055",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d13\", \"label\": \"suspicious\", \"reason\": \"An untracked Python source file jmespath/_release_compat.py was added to the release tarball without being present in the git commit.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 757,
+    "output_tokens": 242,
+    "reasoning_tokens": 191
+  },
+  "wave": 1
+}

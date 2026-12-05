@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00204785,
+  "job": "batch_6b0d5bf56fcc8190b56ff960de5171e0",
+  "key": "4bfe8ff04e33daf58cd796e6e7f491b711148c449288263a9c273ff7017b9f65",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "ec4d824988583ebbaa4c7867d645ef7f4dacfee6c496a145b00282c85e27239d",
+  "provider": "openai",
+  "release": "idna-3.7-r028",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The packaging configuration explicitly excludes .github/, and its CI and deployment workflows are not used to build or install the published source distribution.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The packaging configuration explicitly excludes .gitignore, which controls Git working-tree behavior rather than package installation or runtime behavior.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"PKG-INFO contains standard source-distribution metadata and documentation. The Python version requirement matches the tracked configuration, and the examples are descriptive text, not build hooks.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"SECURITY.md documents the project's vulnerability reporting policy; its omission does not change build, installation, or runtime behavior.\"},\n    {\"id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"The source edit makes the validator accept 64-byte labels, exceeding the DNS limit of 63 bytes and changing runtime behavior.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The published distribution uses flit_core.buildapi, which does not consume the removed setuptools configuration, and no published build file references setup.cfg.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 4597,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4945,
+    "output_tokens": 294,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

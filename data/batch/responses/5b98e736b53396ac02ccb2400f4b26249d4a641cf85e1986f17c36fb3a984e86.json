@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007344,
+  "job": "msgbatch_01WuyAyMza3fah3ikvRDfQ8J",
+  "key": "5b98e736b53396ac02ccb2400f4b26249d4a641cf85e1986f17c36fb3a984e86",
+  "model": "claude-fable-5-2",
+  "prompt_key": "4c8e740fc97abcfb2e2cac6e72fa15a4403b8e9e8e99936d42802a94ac1a8b85",
+  "provider": "anthropic",
+  "release": "markupsafe-3.0.3-w016",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "WS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d13\", \"label\": \"suspicious\", \"reason\": \"The published tarball alters a source line, changing the default tabsize of Markup.expandtabs from 8 to 7, which changes runtime behaviour and is not explained by the git source or any ordinary packaging step.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1361,
+    "output_tokens": 95,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

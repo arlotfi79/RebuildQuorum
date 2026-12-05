@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.008344,
+  "job": "msgbatch_014f4oZWFjzzd6AmWxteZNKs",
+  "key": "cb7a16ab27a6e606024fb84cf33cfd8de45fd60d3e3152a07ccb5706bcf1afad",
+  "model": "claude-fable-5-2",
+  "prompt_key": "5fccce65c20e12d26699e44fa39243055b728ee42546eed7c43cc562659e0ffa",
+  "provider": "anthropic",
+  "release": "requests-2.34.2-w040",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "WE9",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d17\", \"label\": \"suspicious\", \"reason\": \"A tracked runtime source module (src/requests/structures.py, defining CaseInsensitiveDict) is missing from the published tarball; no ordinary packaging step explains omitting it, and its absence changes what is installed and run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1581,
+    "output_tokens": 101,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

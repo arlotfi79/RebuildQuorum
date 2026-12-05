@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.0013,
+  "job": "msgbatch_01URkoT5UbS4XeLbiAcQUGzP",
+  "key": "445867ee006bea93fcd21c1cb4c357d74ffa071edf51c88a0a5fba552c723613",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "0e21a34162d9b0aea2ead91e33d287aecfdf1c03ca3b766ad977403f711f9ea1",
+  "provider": "anthropic",
+  "release": "httpcore-1.0.8-t020",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"The published pyproject.toml adds a build requirement, 'httpcore-build', fetched from an unrelated external URL. It is absent from the git source, so arbitrary code would run at build time. This is a typical supply-chain injection, not a packaging artifact.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 745,
+    "output_tokens": 111,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

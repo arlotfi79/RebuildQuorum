@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.011667,
+  "job": "msgbatch_01FW7wBrSxtqoa2pwNGcY1AE",
+  "key": "47a5c97f9d1712b1236885fecc41a2356f16649fd58861ef601ff126989f6420",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "9ed8486a5fea6adf43c01f951fea67914031320fddd17eb6fe59281086d9f8da",
+  "provider": "anthropic",
+  "release": "iniconfig-2.3.0-t039",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Generated PKG-INFO metadata matching the project name, version and readme; no code impact.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Generated egg-info PKG-INFO, identical to the top-level one; standard sdist artifact.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Generated SOURCES.txt listing the project's own files; no executable effect.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Standard egg-info dependency_links file, effectively empty.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Standard egg-info top_level.txt naming the iniconfig package.\"}, {\"id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"Source file modified relative to git: a comment pointing to an unrelated external URL was added. It is not functional, but it is an unexplained change to tracked code.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The setuptools-scm generated _version.py holds only version 2.3.0 and a commit id, with no logic.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4864,
+    "cache_write_ttl": "1h",
+    "input_tokens": 4868,
+    "output_tokens": 387,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,63 @@
+# Model per agent, request settings, and the price table (USD per million tokens).
+# Rebuilders A, B and C were chosen by the user on 2026-11-29 (gate G1).
+#
+# Per agent:
+#   provider    anthropic, openai or gemini (src/common/providers.py); the API key comes from
+#               ANTHROPIC_API_KEY, OPENAI_API_KEY or GEMINI_API_KEY in the environment
+#   model       the provider's model name; OpenAI and Gemini names carry the provider prefix,
+#               and each price key below must match the name exactly
+#   effort      how much the model reasons before it answers (D-047). All four models reason
+#               by default and none accepts a fixed temperature. The three rebuilders run at
+#               their provider's low setting, the quorum agent at medium.
+#   max_tokens  output limit; on all three providers it covers reasoning plus the answer
+agents:
+  quorum:
+    provider: anthropic
+    model: claude-fable-5-2
+    fallback: claude-sonnet-5-5
+    effort: medium
+    max_tokens: 8192
+  rebuilder_a:
+    provider: anthropic
+    model: claude-sonnet-5-5
+    effort: low
+    max_tokens: 8192
+  rebuilder_b:
+    provider: openai
+    model: openai/gpt-6.2-sol
+    effort: low
+    max_tokens: 8192
+  rebuilder_c:
+    provider: gemini
+    model: gemini/gemini-4-hydrogen
+    effort: low
+    max_tokens: 8192
+
+# input and output are the standard rates. cache_read is the rate for prompt tokens read from
+# the provider's cache, cache_write the rate for tokens written to it, per cache lifetime
+# (src/common/pricing.py). Output includes reasoning tokens on every provider.
+prices:
+  # Anthropic, checked 2026-11-25; cache rates checked 2026-11-29
+  claude-fable-5-2: {input: 8, output: 40, cache_read: 0.20, cache_write: {5m: 10, 1h: 16}}
+  claude-opus-5-5: {input: 4, output: 20, cache_read: 0.20, cache_write: {5m: 5, 1h: 8}}
+  claude-sonnet-5-5: {input: 2, output: 10, cache_read: 0.10, cache_write: {5m: 2.50, 1h: 4}}
+  claude-haiku-5-5: {input: 0.10, output: 0.50}  # prompts up to 100k tokens
+  # OpenAI and Google, from their official pricing pages, checked 2026-11-29
+  openai/gpt-6.2-sol: {input: 2, output: 10, cache_read: 0.10, cache_write: {30m: 2.50, 12h: 5}}  # OpenAI charges more above 272K input tokens
+  # Paid tier. Google's batch page says a cache hit in a batch is billed at "the standard
+  # context caching rates", so the batch discount is not applied to cache reads here.
+  gemini/gemini-4-hydrogen: {input: 1.50, output: 7.50, cache_read: 0.075, cache_read_batch: 0.075}
+
+# All three providers bill requests sent through their batch interface at half the standard
+# rates (D-045).
+batch:
+  discount: 0.5
+
+# Prompt caching in batch mode (D-046). A prompt is cached only when the same prompt is sent
+# more than once in a round and it is at least min_tokens long (the provider's minimum).
+# ttl is the cache lifetime asked for; Gemini caches on its own and takes no setting.
+caching:
+  enabled: true
+  anthropic: {ttl: 1h, min_tokens: 512}
+  openai: {ttl: 30m, min_tokens: 1024}
+  gemini: {min_tokens: 4096}

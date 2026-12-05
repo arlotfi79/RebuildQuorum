@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.003391,
+  "job": "batch_6b0e42dec4fc8190a8e00561500e54c9",
+  "key": "96a20f1e7ccd9ba1589afcfb21173d5184f048ebe9aa420fbc5102eb61f440cc",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "2e66f3b2f3d41bcd34d38d586e9a046f9c26d939283e796e287a9bb25b62dbae",
+  "provider": "openai",
+  "release": "jmespath-1.0.1-t071",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"difference_id\": \"d6\",\n  \"label\": \"harmless\",\n  \"reason\": \"The added PKG-INFO contains standard source distribution metadata and the project's long description. Its commands and code snippets are documentation examples, not build or install hooks.\"\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 3091,
+    "output_tokens": 60,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

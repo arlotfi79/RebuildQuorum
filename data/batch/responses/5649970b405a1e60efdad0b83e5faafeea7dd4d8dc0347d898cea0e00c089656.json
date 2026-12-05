@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.008448,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "5649970b405a1e60efdad0b83e5faafeea7dd4d8dc0347d898cea0e00c089656",
+  "model": "claude-fable-5-2",
+  "prompt_key": "43fa6aa0ce73045c2da505b9bd43d7425988927d69d55646d4572472c343ccf3",
+  "provider": "anthropic",
+  "release": "pyasn1-0.6.5-t100",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d15\", \"label\": \"suspicious\", \"reason\": \"A tracked runtime source module (pyasn1/codec/ber/eoo.py, defining endOfOctets used by the BER codec) is missing from the published tarball; no ordinary packaging step explains dropping it, and its absence changes what is installed and run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1557,
+    "output_tokens": 111,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

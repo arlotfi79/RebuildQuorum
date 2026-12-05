@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.012328,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "6b451655a524272211df452dd800720534ea56b08ee5ccfde655d86465a86874",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "52d5062881008106276ee6edc5b5f37ed7d3ccaca7a8d6854d0219ddb9d1b106",
+  "provider": "openai",
+  "release": "httpcore-1.0.9-t017",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted GitHub workflows and repository templates are used for repository automation, not for building or installing the package from the tarball.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"This is standard generated source-distribution metadata and documentation. The h11>=0.16 requirement matches the release change described in the changelog.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The omitted files are Markdown documentation for the website, not package source or installation inputs.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The removed configuration controls the documentation website build, not the Python package build.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The omitted requirements file sets up a developer environment for docs, packaging tools, testing, and benchmarks; it does not define the package's install dependencies.\"},\n    {\"id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"The release omits executable build helpers and unasync.py. The listing does not establish whether the package build can run unchanged without them.\"},\n    {\"id\": \"d7\", \"label\": \"suspicious\", \"reason\": \"The tarball adds an executable shell script named like an installation hook that is absent from the release commit. Its visible body only prints a message, and the diff does not establish that it is invoked automatically.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 8216,
+    "cache_write_ttl": "30m",
+    "input_tokens": 8564,
+    "output_tokens": 342,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

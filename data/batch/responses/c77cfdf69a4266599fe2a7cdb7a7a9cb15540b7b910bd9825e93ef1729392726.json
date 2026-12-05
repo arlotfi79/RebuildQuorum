@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.002091,
+  "job": "batch_6b0d6456c85c81909354b774250f94d1",
+  "key": "c77cfdf69a4266599fe2a7cdb7a7a9cb15540b7b910bd9825e93ef1729392726",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "ff63d7e6148cc01323bde4ad42340ec9b36db35b4024dde6e8009e7187edf10c",
+  "provider": "openai",
+  "release": "zlib-1.3.2-w004",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted GitHub Actions workflows are repository CI configuration and are not used to build, install, or run zlib from the tarball.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The omitted .gitignore only controls which untracked files Git ignores; it does not affect the build or installation.\"},\n    {\"id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"Lowering TOO_FAR from 4096 to 4095 can cause the compressor to discard length-three matches at distance 4096, changing its output.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1296,
+    "output_tokens": 159,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

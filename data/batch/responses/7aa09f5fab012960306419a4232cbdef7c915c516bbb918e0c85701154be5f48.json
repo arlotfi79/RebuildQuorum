@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.016116,
+  "job": "batches/7q6v5wbxitm1ay1m7quhzjszkanjcj2bucqc",
+  "key": "7aa09f5fab012960306419a4232cbdef7c915c516bbb918e0c85701154be5f48",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "6ec4edd646342a824dc2d8b33fd646b2b8abfe02f0a5d3affdd09e4264bf697e",
+  "provider": "gemini",
+  "release": "wrapt-2.5.2-t103",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Development container configuration excluded from the source distribution.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"GitHub Actions workflows and funding metadata excluded from the source distribution.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Git ignore rules excluded from the source distribution.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Local Python version file excluded from the source distribution.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Read the Docs configuration excluded from the source distribution.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"Editor settings directory excluded from the source distribution.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"AI agent documentation excluded from the source distribution.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"AI agent documentation excluded from the source distribution.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"Developer task runner file excluded from the source distribution.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"Standard package metadata file generated during sdist packaging.\"}, {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"Testing documentation excluded from the source distribution.\"}, {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"Blog post markdown files excluded from the source distribution.\"}, {\"id\": \"d13\", \"label\": \"harmless\", \"reason\": \"Documentation source directory excluded from the source distribution.\"}, {\"id\": \"d14\", \"label\": \"harmless\", \"reason\": \"Example scripts directory excluded from the source distribution.\"}, {\"id\": \"d15\", \"label\": \"harmless\", \"reason\": \"Pytest configuration file excluded from the source distribution.\"}, {\"id\": \"d16\", \"label\": \"harmless\", \"reason\": \"Standard egg-info metadata file generated during sdist packaging.\"}, {\"id\": \"d17\", \"label\": \"harmless\", \"reason\": \"Standard egg-info file manifest generated during sdist packaging.\"}, {\"id\": \"d18\", \"label\": \"harmless\", \"reason\": \"Standard egg-info dependency links file generated during sdist packaging.\"}, {\"id\": \"d19\", \"label\": \"harmless\", \"reason\": \"Standard egg-info zip-safe marker generated during sdist packaging.\"}, {\"id\": \"d20\", \"label\": \"harmless\", \"reason\": \"Standard egg-info requirements file generated during sdist packaging.\"}, {\"id\": \"d21\", \"label\": \"harmless\", \"reason\": \"Standard egg-info top-level packages file generated during sdist packaging.\"}, {\"id\": \"d22\", \"label\": \"suspicious\", \"reason\": \"Core Python source file src/wrapt/__wrapt__.py is missing from the published tarball despite being listed in SOURCES.txt.\"}, {\"id\": \"d23\", \"label\": \"harmless\", \"reason\": \"Mypy stubtest allowlist file excluded from the source distribution.\"}, {\"id\": \"d24\", \"label\": \"harmless\", \"reason\": \"Development dependency lockfile excluded from the source distribution.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 13148,
+    "output_tokens": 1668,
+    "reasoning_tokens": 944
+  },
+  "wave": 2
+}

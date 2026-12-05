@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.00242625,
+  "job": "batches/gvlqrby6wqyotaj18u565pzlt0gdhuhlegfo",
+  "key": "962c6c2ecad2b2ffb8a68eabeb4a2ebb208f70c40936fd1ef95972fa3153a70e",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "70bc601b99befd0296504ad8d9141a194032fe8395eea086b7add0e0fe0e28db",
+  "provider": "gemini",
+  "release": "uredir-3.0-r006",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Removing .gitignore is standard when creating a release tarball.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Removing .travis.yml CI configuration is standard in release tarballs.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Removing autogen.sh is normal in a release tarball that already includes configure.\"}, {\"id\": \"d4\", \"label\": \"suspicious\", \"reason\": \"An unexplained echo statement was manually added to the configure script.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1580,
+    "output_tokens": 331,
+    "reasoning_tokens": 198
+  },
+  "wave": 1
+}

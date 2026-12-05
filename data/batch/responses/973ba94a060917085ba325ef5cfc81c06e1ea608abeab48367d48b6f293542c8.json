@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.034866,
+  "job": "batch_6b0e4a1ff4648190ab287ef0099042f5",
+  "key": "973ba94a060917085ba325ef5cfc81c06e1ea608abeab48367d48b6f293542c8",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "419892182bf06c1589986f4e635e127fd4ffec3c5040577e8cba24e28a3b3d40",
+  "provider": "openai",
+  "release": "python_dotenv-1.2.3-t059",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The source distribution omits GitHub workflows and repository administration files, which are not used when building or installing the package from the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The entire .gitignore is omitted; its rules govern Git's treatment of untracked files, not package installation or execution.\"},\n    {\"id\":\"d3\",\"label\":\"suspicious\",\"reason\":\"The added PKG-INFO contains Python compatibility and optional dependency declarations that packaging tools can use for installation decisions.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The changelog symlink is replaced with regular-file changelog text, with no build or runtime behavior added.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The contributing guide symlink is replaced with Markdown text; the example commands are documentation, not build hooks.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The documentation index symlink is replaced with README content, without adding executable package behavior.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The license symlink is replaced with regular-file license text, which does not affect package execution.\"},\n    {\"id\":\"d8\",\"label\":\"suspicious\",\"reason\":\"The egg-info PKG-INFO declares a minimum Python version and an optional Click dependency, both of which can affect installation decisions.\"},\n    {\"id\":\"d9\",\"label\":\"suspicious\",\"reason\":\"SOURCES.txt is a packaging manifest that can influence which files a subsequent source distribution build includes.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The dependency-links file contains only a blank line and adds no dependency source.\"},\n    {\"id\":\"d11\",\"label\":\"suspicious\",\"reason\":\"The new console entry-point declaration can cause installers to create a dotenv command that invokes dotenv.__main__:cli.\"},\n    {\"id\":\"d12\",\"label\":\"suspicious\",\"reason\":\"The requirements metadata directs installers to resolve Click when the cli extra is selected.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The top-level metadata records the existing dotenv import name without adding a module, dependency, or hook.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 32436,
+    "output_tokens": 486,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

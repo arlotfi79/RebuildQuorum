@@ -1,0 +1,60 @@
+{
+  "cost_usd": 53.51780924999993,
+  "failed_requests": 0,
+  "kind": "provider",
+  "ledger_usd": 53.51780925,
+  "models": {
+    "claude-fable-5-2": {
+      "cache_read_tokens": 0,
+      "cache_requested": 0,
+      "cache_write_tokens": 0,
+      "calls": 1429,
+      "cost_usd": 16.899479999999986,
+      "input_tokens": 3090585,
+      "output_tokens": 226857,
+      "reasoning_tokens": 88371,
+      "stops": {
+        "end": 1429
+      }
+    },
+    "claude-sonnet-5-5": {
+      "cache_read_tokens": 12163083,
+      "cache_requested": 1713,
+      "cache_write_tokens": 3690306,
+      "calls": 2699,
+      "cost_usd": 15.92027114999999,
+      "input_tokens": 19022424,
+      "output_tokens": 952494,
+      "reasoning_tokens": 2685,
+      "stops": {
+        "end": 2699
+      }
+    },
+    "gemini/gemini-4-hydrogen": {
+      "cache_read_tokens": 106614,
+      "cache_requested": 0,
+      "cache_write_tokens": 0,
+      "calls": 1555,
+      "cost_usd": 7.912340549999995,
+      "input_tokens": 6827400,
+      "output_tokens": 763668,
+      "reasoning_tokens": 466117,
+      "stops": {
+        "end": 1555
+      }
+    },
+    "openai/gpt-6.2-sol": {
+      "cache_read_tokens": 2744166,
+      "cache_requested": 1410,
+      "cache_write_tokens": 5084305,
+      "calls": 2494,
+      "cost_usd": 12.785717549999957,
+      "input_tokens": 10941589,
+      "output_tokens": 636002,
+      "reasoning_tokens": 415,
+      "stops": {
+        "end": 2494
+      }
+    }
+  }
+}

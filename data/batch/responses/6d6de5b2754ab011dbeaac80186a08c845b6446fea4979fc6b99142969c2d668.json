@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.01246425,
+  "job": "batches/cdw6yk8kg8uqfbni9p6d36ik06v1cg2vnkns",
+  "key": "6d6de5b2754ab011dbeaac80186a08c845b6446fea4979fc6b99142969c2d668",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "ef37c616626635b8eaefe60e41305b59ff95700cfdd13940fd3c7697d95f8c5b",
+  "provider": "gemini",
+  "release": "pyasn1-0.6.4-t026",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Bandit linter configuration file excluded from the source distribution.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"GitHub Actions workflows and funding configuration excluded from the source distribution.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Git ignore file excluded from the source distribution.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Read the Docs configuration file excluded from the source distribution.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Standard Python package metadata file generated during sdist creation.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"Contributor acknowledgments file excluded from the source distribution.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"Development requirements file excluded from the source distribution.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"Documentation static CSS file excluded from the source distribution.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"Documentation favicon file excluded from the source distribution.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"Standard egg-info metadata file generated during sdist creation.\"}, {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"Standard egg-info file listing packaged sources generated during sdist creation.\"}, {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"Standard empty egg-info dependency links file generated during sdist creation.\"}, {\"id\": \"d13\", \"label\": \"harmless\", \"reason\": \"Standard egg-info top-level package file generated during sdist creation.\"}, {\"id\": \"d14\", \"label\": \"harmless\", \"reason\": \"Standard egg-info zip-safe marker file generated during sdist creation.\"}, {\"id\": \"d15\", \"label\": \"harmless\", \"reason\": \"Empty requirements file excluded from the source distribution.\"}, {\"id\": \"d16\", \"label\": \"harmless\", \"reason\": \"Tox test configuration file excluded from the source distribution.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 11054,
+    "output_tokens": 1113,
+    "reasoning_tokens": 631
+  },
+  "wave": 1
+}

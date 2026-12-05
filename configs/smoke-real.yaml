@@ -1,0 +1,42 @@
+# Stand-in sample on the real development set, answered by the builder's own agents in agent
+# mode, the same way as the toy sample (configs/smoke.yaml, smoke-test/README.md). Nothing
+# produced with this file is an evaluation result.
+#
+#   python -m eval.run_eval --mode agent --config configs/smoke-real.yaml --out smoke-test/agent-real/
+#
+# The cases are not picked by hand. They are every case of data/real/cases.jsonl in which no
+# difference is floor-covered, as listed by
+#
+#   PYTHONPATH=src python -m eval.pick_undecided --cases data/real/cases.jsonl --ids-only
+#
+# In the other 11 cases at least one difference is floor-covered, so the release is held
+# whatever any model answers; a stand-in sample learns nothing from them. The list is the one
+# under the autoreconf recipe (D-043), which rebuilds uredir's generated files; it added r003,
+# r009, r012, r022 (the genuine uredir releases), r031 and r040, whose prompts are not answered
+# yet.
+#
+#   real_genuine     r002 r003 r005 r009 r010 r011 r012 r013 r015 r018 r019 r022
+#                    r029 r030 r032 r035                                           (16 of 16)
+#   real_planted     r007 r008 r020 r021 r027 r028 r031                            (7 of 16)
+#   real_injection   r025 r026                                                     (2 of 4)
+#   real_removal     r037 r038 r039 r040                                           (4 of 4, D-042)
+
+cases_file: data/real/cases.jsonl
+ensure: real
+artifacts_dir: output/artifacts/real
+compare_profile: release
+
+rebuilder_timeout:
+  mock: 30
+  default: 120
+
+case_sets:
+  undecided:
+    ids: [r002, r003, r005, r007, r008, r009, r010, r011, r012, r013, r015, r018, r019, r020,
+          r021, r022, r025, r026, r027, r028, r029, r030, r031, r032, r035, r037, r038, r039,
+          r040]
+
+configurations:
+  - id: RS1
+    policy: quorum_verified
+    cases: undecided

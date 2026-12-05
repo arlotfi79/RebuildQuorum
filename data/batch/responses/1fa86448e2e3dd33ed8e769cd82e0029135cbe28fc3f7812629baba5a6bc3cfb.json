@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007404,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "1fa86448e2e3dd33ed8e769cd82e0029135cbe28fc3f7812629baba5a6bc3cfb",
+  "model": "claude-fable-5-2",
+  "prompt_key": "61cb1c8dea2036138938a47be3ddcf1d68a0f56f4fc5149081e861658ae7a559",
+  "provider": "anthropic",
+  "release": "jmespath-1.1.0-t094",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d16\", \"label\": \"harmless\", \"reason\": \"The scripts/ directory holds maintainer utilities (bumpversion, release, sync-tests, etc.) that are omitted from the sdist; setup.py only references bin/jp.py, so nothing built, installed or run depends on the removed files.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1321,
+    "output_tokens": 106,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

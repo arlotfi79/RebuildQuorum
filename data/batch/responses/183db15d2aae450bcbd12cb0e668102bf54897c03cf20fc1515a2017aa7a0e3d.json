@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.02840925,
+  "job": "batch_6b0d62a73ecc8190b2f036d77f8a0906",
+  "key": "183db15d2aae450bcbd12cb0e668102bf54897c03cf20fc1515a2017aa7a0e3d",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "9cda80042ed13cd70a48638a3ceab08a9446af14a2f1689fafd0a492192f5bc4",
+  "provider": "openai",
+  "release": "python_dateutil-4.0.0-w027",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The packaging configuration lists .gitattributes for exclusion. Its Git checkout rules are not needed to build or install from the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The excluded .github directory contains repository CI, publishing, and contribution files, not hooks invoked when building or installing the tarball.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The excluded pre-commit configuration controls developer Git hooks, not package build or installation behavior.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The excluded file configures the hosted Read the Docs service and is not used to build or install the Python package.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The packaging configuration excludes this contributor guidance document; its omission does not change package behavior.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The unchanged line count and increase of one byte per line match the CRLF rule for NEWS in .gitattributes. Because the diff is truncated, this is inferred rather than verified line by line.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"This is standard source-distribution metadata for version 4.0.0. Its Python requirement and tzdata dependency match the release notes, and the description contains no build hooks.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The packaging configuration excludes this maintainer release checklist, which is not an input to building or installing the tarball.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The zero-byte .gitignore is covered by the packaging exclusion for Git ignore files and has no build or runtime effect.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The excluded Codecov configuration affects coverage reporting, not the package build or installed code.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The batch script's commands are unchanged; the published copy adds a carriage return to each line, matching the CRLF rule for .bat files.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The generated module exposes the expected 4.0.0 version constants. It adds no build hooks, external calls, or other runtime behavior.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 20433,
+    "cache_write_ttl": "30m",
+    "input_tokens": 20781,
+    "output_tokens": 504,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

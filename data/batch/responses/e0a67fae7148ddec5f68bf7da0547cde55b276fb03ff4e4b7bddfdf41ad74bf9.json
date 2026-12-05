@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.015358,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "e0a67fae7148ddec5f68bf7da0547cde55b276fb03ff4e4b7bddfdf41ad74bf9",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "30a4d16c424274317a756699863833883c75a6bc491d70875136243cd48af3c1",
+  "provider": "openai",
+  "release": "pyasn1-0.6.5-t100",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted Bandit configuration affects developer linting, not the package build or runtime.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The source distribution omits GitHub funding and repository workflow files; they are not run as part of installing the package.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore controls Git's handling of untracked files and has no effect on package installation or runtime.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted configuration is specific to Read the Docs and does not control the Python package build.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"This is standard source-distribution metadata for the stated release, with no dependency declarations or execution hooks.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted file contains contributor acknowledgments, not build or runtime instructions.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file lists only Sphinx for development documentation builds, not package installation dependencies.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted stylesheet affects documentation presentation, not the installed library.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The removed binary is a documentation favicon, not an executable or a package runtime asset.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"This egg-info file duplicates the top-level package metadata and adds no dependency declarations or execution hooks.\"},\n    {\"id\":\"d11\",\"label\":\"suspicious\",\"reason\":\"The generated source manifest lists pyasn1/codec/ber/eoo.py even though that module is absent from the published archive. This discrepancy warrants checking how the archive contents were selected.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file contains only a blank line and adds no dependency sources.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The generated file identifies the existing top-level package, pyasn1, without adding modules or changing install paths.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"This is a standard setuptools zip-safety marker; it contains no code or instructions for the normal wheel-based installation.\"},\n    {\"id\":\"d15\",\"label\":\"suspicious\",\"reason\":\"The published archive omits a tracked runtime module that defines the BER end-of-octets sentinel. Its absence can break imports and disrupt BER decoding.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file is empty and declares no dependencies.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The visible tox configuration orchestrates repository testing, documentation, linting, and release checks; it is not the package build backend or an install hook.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 9516,
+    "cache_write_ttl": "30m",
+    "input_tokens": 9864,
+    "output_tokens": 623,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

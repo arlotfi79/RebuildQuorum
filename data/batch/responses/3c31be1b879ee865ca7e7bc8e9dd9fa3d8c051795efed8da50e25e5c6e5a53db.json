@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.00465,
+  "job": "msgbatch_01URkoT5UbS4XeLbiAcQUGzP",
+  "key": "3c31be1b879ee865ca7e7bc8e9dd9fa3d8c051795efed8da50e25e5c6e5a53db",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "1cadaf09deefb2544d4f52ef247b5d51748b398e2304c8bc92de0b5f2a39b0f4",
+  "provider": "anthropic",
+  "release": "charset_normalizer-3.5.3-t084",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d16\", \"label\": \"harmless\", \"reason\": \"SOURCES.txt is a file list that setuptools generates in egg-info at build time, so it appears as added in a rebuild that ran no packaging step. Every entry is an ordinary project source, doc, data or test file, including the expected _build_hook and Cython files, and nothing in it is executable or points to unexpected content.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 1998,
+    "cache_write_ttl": "1h",
+    "input_tokens": 2002,
+    "output_tokens": 130,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

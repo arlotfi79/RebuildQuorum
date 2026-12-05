@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00487515,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "f5fd23990d06342e054ef2a6f5166363be7d22620f3f33e0c2d2f1beadbaa981",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "a4cb8b21bc60a155147f65e1e0aac4223a100a297e3c290a9ec4e46e6630430e",
+  "provider": "openai",
+  "release": "wrapt-2.5.2-t047",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted install script belongs to the development container, not the package installation process.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"GitHub funding metadata and hosted CI workflows are not used to build or install the extracted tarball.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"Removing Git ignore rules does not change the source distribution's build or runtime behavior.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted Python 3.13 pin is for local interpreter selection and does not change the package's declared Python requirement.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The removed configuration controls Read the Docs builds, not the package build or installation.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted VS Code settings affect the editor, not the distributed package.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"This removes contributor guidance, not a file used by the package build or runtime.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The removed file only points contributor tooling to AGENTS.md.\"},\n    {\"id\":\"d9\",\"label\":\"suspicious\",\"reason\":\"The omitted Justfile contains executable recipes for packaging and installation, so those build workflows are no longer available from the tarball.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The added core metadata identifies the expected release and lists only optional development dependencies; the rest is descriptive text.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted testing guide documents contributor workflows but does not configure or execute them.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The removed directory contains blog articles that are not part of the package build or runtime.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The omitted Makefile, scripts, and requirements are for documentation and benchmarks, not the package build.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The omitted scripts are standalone examples, not installed modules or entry points.\"},\n    {\"id\":\"d15\",\"label\":\"suspicious\",\"reason\":\"Removing pytest configuration can change test discovery and invocation when tests are run from the tarball.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The egg-info metadata duplicates the root PKG-INFO and adds no separate dependency or execution behavior.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists the expected build files, package sources, stubs, metadata, and tests, with no unexpected paths shown.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The dependency-links file is blank and adds no package source or URL.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The blank file is a conventional setuptools marker consistent with a package containing a native extension; it contains no executable instructions.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The file repeats the optional dev dependencies declared in PKG-INFO and adds no default installation requirements.\"},\n    {\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"The generated inventory names the existing wrapt and wrapt-stubs packages without defining any entry points.\"},\n    {\"id\":\"d22\",\"label\":\"suspicious\",\"reason\":\"Removing the stubtest allowlist changes how that validation command handles known discrepancies and can cause a run that references the file to fail.\"},\n    {\"id\":\"d23\",\"label\":\"suspicious\",\"reason\":\"Without the lockfile, uv-based workflows can resolve different dependency versions or artifacts instead of using the recorded pins and hashes.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 10343,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 10691,
+    "output_tokens": 802,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

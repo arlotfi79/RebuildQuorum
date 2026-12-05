@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.00752,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "42d2babbe2dee0fa04446373cc9fca3fe86e739ba31be8ed793964482d9e36b1",
+  "model": "claude-fable-5-2",
+  "prompt_key": "0be5825e3bea7455a109efc90ab11b2551bc3b978a8398fada8a896443105a8e",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.1-t015",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d13\", \"label\": \"harmless\", \"reason\": \"The docs/ directory holds only Sphinx documentation sources and doc-related helper scripts; omitting it from the published sdist is an ordinary packaging exclusion that adds nothing and cannot change what is built, installed or run for the package.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1360,
+    "output_tokens": 104,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

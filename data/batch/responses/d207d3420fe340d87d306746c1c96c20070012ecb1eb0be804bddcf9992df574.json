@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0050944499999999995,
+  "job": "batch_6b0d12f460fc8190acbb696e3f92a87f",
+  "key": "d207d3420fe340d87d306746c1c96c20070012ecb1eb0be804bddcf9992df574",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "12f70c6540d3f71f8ce05f78c28301c14d609bbb804139a85d02653be3ba52d7",
+  "provider": "openai",
+  "release": "colorama-0.4.5-r029",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Omitting repository CI workflows and funding configuration does not change how the source distribution builds or installs.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The removed file controls Git ignore rules, not package contents or installation.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted enterprise support document is not a build or runtime input.\"},\n    {\"id\":\"d4\",\"label\":\"suspicious\",\"reason\":\"Removing the Makefile removes command targets used in the project's build and release workflow.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The generated metadata identifies Colorama 0.4.5 and includes its README; it shows no added dependency or execution hook.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted contributor guide documents development workflows but does not implement them.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted security policy documents vulnerability reporting and does not affect package behavior.\"},\n    {\"id\":\"d8\",\"label\":\"suspicious\",\"reason\":\"Removing the bootstrap script removes commands that create the Windows build environment and install its dependencies.\"},\n    {\"id\":\"d9\",\"label\":\"suspicious\",\"reason\":\"Removing the Windows build script removes the commands that upgrade packaging tools and produce the source and wheel distributions.\"},\n    {\"id\":\"d10\",\"label\":\"suspicious\",\"reason\":\"Removing the cleanup script removes commands that clear build artifacts and caches before a subsequent build.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The egg-info copy repeats the release metadata and README without adding a dependency or execution hook.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The generated manifest enumerates the shipped sources, demos, and metadata without introducing a new payload or hook.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The dependency-links file contains only a blank line and adds no dependency location.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The generated metadata names only the existing top-level colorama package.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The omitted files are the test suite; no production module is removed. The omission limits testing from the tarball but does not change normal library execution.\"},\n    {\"id\":\"d16\",\"label\":\"suspicious\",\"reason\":\"The shell demo gains execute permissions and group write permission, changing how it can be invoked and who can modify it.\"},\n    {\"id\":\"d17\",\"label\":\"suspicious\",\"reason\":\"Removing the release script removes executable instructions that select and upload distribution artifacts to PyPI.\"},\n    {\"id\":\"d18\",\"label\":\"suspicious\",\"reason\":\"Removing the development requirements file removes dependency specifications and the editable install instruction used to bootstrap the project.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The removed requirements file contains only a comment and declares no dependencies.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The omitted binary files are documentation screenshots, not runtime assets or build inputs.\"},\n    {\"id\":\"d21\",\"label\":\"suspicious\",\"reason\":\"Removing the release smoke-test script removes the workflow that uploads built artifacts to TestPyPI and checks an installation from there.\"},\n    {\"id\":\"d22\",\"label\":\"suspicious\",\"reason\":\"Removing the PowerShell release test removes commands that upload, install, and execute the packaged release for verification.\"},\n    {\"id\":\"d23\",\"label\":\"harmless\",\"reason\":\"The omitted PowerShell helper only launches unit-test discovery and is not part of package build or installation.\"},\n    {\"id\":\"d24\",\"label\":\"harmless\",\"reason\":\"The omitted tox configuration controls developer test environments, not the package's build or installation.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 13029,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 13377,
+    "output_tokens": 819,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

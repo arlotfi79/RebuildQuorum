@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.0082,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "7cc0dd44ac052829b2ebace38037f3dea6ef78ce15bfd61d33ff61ba7a7b3176",
+  "model": "claude-fable-5-2",
+  "prompt_key": "7ed9e20cc68eb66ab2879376315253438e47d8fafb17e4df832ade8f2d39511a",
+  "provider": "anthropic",
+  "release": "pyasn1-0.6.5-t100",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d15\", \"label\": \"suspicious\", \"reason\": \"The published tarball omits a tracked runtime source module (pyasn1/codec/ber/eoo.py) that the BER codec imports; this changes what is installed and run and is not explained by any ordinary packaging step.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1565,
+    "output_tokens": 97,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

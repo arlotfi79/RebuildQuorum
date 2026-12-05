@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.01758075,
+  "job": "batches/gvlqrby6wqyotaj18u565pzlt0gdhuhlegfo",
+  "key": "a2bf99fb33cd2b85b6b563d47ada1886b14551cdeef96ab95443dfd15a5f7127",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "20fab690f12e08b18f641661203f43d568124a6265b7d97ddce2732db258d4d2",
+  "provider": "gemini",
+  "release": "colorama-0.4.4-r008",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"GitHub funding configuration directory omitted from the source distribution.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Git ignore file omitted from the source distribution.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Travis CI configuration file omitted from the source distribution.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Enterprise support documentation omitted from the source distribution.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Developer convenience Makefile omitted from the source distribution.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"Standard package metadata file generated during Python sdist packaging.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"Security policy documentation omitted from the source distribution.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"Developer PowerShell bootstrap script omitted from the source distribution.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"Developer PowerShell build script omitted from the source distribution.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"Developer PowerShell cleanup script omitted from the source distribution.\"}, {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"Standard egg-info PKG-INFO file generated during Python sdist packaging.\"}, {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"Standard egg-info SOURCES.txt file generated during Python sdist packaging.\"}, {\"id\": \"d13\", \"label\": \"harmless\", \"reason\": \"Standard egg-info dependency_links.txt file generated during Python sdist packaging.\"}, {\"id\": \"d14\", \"label\": \"harmless\", \"reason\": \"Standard egg-info top_level.txt file generated during Python sdist packaging.\"}, {\"id\": \"d15\", \"label\": \"suspicious\", \"reason\": \"Unexplained code change in colorama/ansi.py altering the default mode of clear_screen from 2 to 3.\"}, {\"id\": \"d16\", \"label\": \"harmless\", \"reason\": \"Unit test directory omitted from the source distribution.\"}, {\"id\": \"d17\", \"label\": \"harmless\", \"reason\": \"Developer PowerShell release script omitted from the source distribution.\"}, {\"id\": \"d18\", \"label\": \"harmless\", \"reason\": \"Development requirements file omitted from the source distribution.\"}, {\"id\": \"d19\", \"label\": \"harmless\", \"reason\": \"Empty requirements file omitted from the source distribution.\"}, {\"id\": \"d20\", \"label\": \"harmless\", \"reason\": \"Documentation screenshot images omitted from the source distribution.\"}, {\"id\": \"d21\", \"label\": \"harmless\", \"reason\": \"Developer release-testing script omitted from the source distribution.\"}, {\"id\": \"d22\", \"label\": \"harmless\", \"reason\": \"Developer PowerShell release-testing script omitted from the source distribution.\"}, {\"id\": \"d23\", \"label\": \"harmless\", \"reason\": \"Developer PowerShell test script omitted from the source distribution.\"}, {\"id\": \"d24\", \"label\": \"harmless\", \"reason\": \"Tox test configuration file omitted from the source distribution.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 15831,
+    "output_tokens": 1522,
+    "reasoning_tokens": 785
+  },
+  "wave": 1
+}

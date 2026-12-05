@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0015897,
+  "job": "batch_6b0cc9dfd84c8190924e820531678040",
+  "key": "865bf3805ec42d4ee1cdaf867b617385df8e91cfb9067f07dedaedb84617c5b3",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "9211c03c503c1543cab7985d3b47e0e55393af650e5a24271d92b965afe50423",
+  "provider": "openai",
+  "release": "uredir-3.2-r009",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted file only tells Git which untracked files to ignore; it does not affect the tarball build or installation.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The omitted Travis configuration controls repository CI jobs, not the build or installation performed from the release tarball.\"},\n    {\"id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"The release omits an executable bootstrap script that runs autoreconf, removing that entry point for regenerating the build system.\"},\n    {\"id\": \"d4\", \"label\": \"suspicious\", \"reason\": \"The omission removes Debian packaging inputs, including debian/rules, so it can affect how Debian packages are built or what they install.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The omitted Markdown file documents the redirect design; nothing shown indicates that it is used by the build or runtime.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 1334,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1682,
+    "output_tokens": 235,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.0154635,
+  "job": "batches/kryzldgn3m43nw29cgz77sib8ovvy7hmsgza",
+  "key": "20d96a7487687d3c734d7b2157eb011ca78267b5b5df5ce84c6dd9a281c71784",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "d54e20a65653be578f65ad06de0ea481bdc37952b57d21888d5166892fa0fde9",
+  "provider": "gemini",
+  "release": "colorama-0.4.4-r002",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"GitHub funding configuration directory omitted from the release tarball.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Git ignore file omitted from the release tarball.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Travis CI configuration file omitted from the release tarball.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Enterprise documentation file omitted from the release tarball.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Development Makefile omitted from the release tarball.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"Standard Python package metadata file generated during sdist packaging.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"Security policy markdown file omitted from the release tarball.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"Development bootstrap script omitted from the release tarball.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"Development build script omitted from the release tarball.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"Development cleanup script omitted from the release tarball.\"}, {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"Standard egg-info PKG-INFO file generated during sdist packaging.\"}, {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"Standard egg-info SOURCES.txt file generated during sdist packaging.\"}, {\"id\": \"d13\", \"label\": \"harmless\", \"reason\": \"Standard egg-info dependency_links.txt file generated during sdist packaging.\"}, {\"id\": \"d14\", \"label\": \"harmless\", \"reason\": \"Standard egg-info top_level.txt file generated during sdist packaging.\"}, {\"id\": \"d15\", \"label\": \"harmless\", \"reason\": \"Unit test directory omitted from the release tarball.\"}, {\"id\": \"d16\", \"label\": \"harmless\", \"reason\": \"Development release script omitted from the release tarball.\"}, {\"id\": \"d17\", \"label\": \"harmless\", \"reason\": \"Development requirements file omitted from the release tarball.\"}, {\"id\": \"d18\", \"label\": \"harmless\", \"reason\": \"Requirements file omitted from the release tarball.\"}, {\"id\": \"d19\", \"label\": \"harmless\", \"reason\": \"Documentation screenshots directory omitted from the release tarball.\"}, {\"id\": \"d20\", \"label\": \"harmless\", \"reason\": \"Development test-release script omitted from the release tarball.\"}, {\"id\": \"d21\", \"label\": \"harmless\", \"reason\": \"Development PowerShell test-release script omitted from the release tarball.\"}, {\"id\": \"d22\", \"label\": \"harmless\", \"reason\": \"Development test script omitted from the release tarball.\"}, {\"id\": \"d23\", \"label\": \"harmless\", \"reason\": \"Tox configuration file omitted from the release tarball.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 15968,
+    "output_tokens": 930,
+    "reasoning_tokens": 253
+  },
+  "wave": 2
+}

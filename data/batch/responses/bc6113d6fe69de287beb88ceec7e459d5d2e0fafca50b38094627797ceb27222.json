@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.01449175,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "bc6113d6fe69de287beb88ceec7e459d5d2e0fafca50b38094627797ceb27222",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "65a40117f8b642bb6225e1b7aebf3ae35c91e026252f40e2bf13bc9b4c659588",
+  "provider": "openai",
+  "release": "anyio-4.16.0-t043",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"suspicious\", \"reason\": \"The generated metadata declares a Python version requirement and dependencies that installers can use to decide what to install.\"},\n    {\"id\": \"d2\", \"label\": \"suspicious\", \"reason\": \"The egg-info copy matches the root metadata, but it also contains Python compatibility and dependency declarations that packaging tools can consume.\"},\n    {\"id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"This is a source manifest, not just a report: setuptools can use it to determine which files go into a source distribution.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The file contains only a newline and supplies no dependency links.\"},\n    {\"id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"The entry point allows pytest to automatically import and run the existing AnyIO plugin when plugin autoloading is enabled.\"},\n    {\"id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"The dependency declarations, environment markers, and Trio extra can affect which packages are installed.\"},\n    {\"id\": \"d7\", \"label\": \"suspicious\", \"reason\": \"SCM-aware packaging tools can use this file list to select files for a build from the source archive.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"This records the requested release tag and clean commit state as a generated version stamp, without adding code or hooks.\"},\n    {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"This records the existing top-level package name without creating a package or registering an execution hook.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 9783,
+    "cache_write_ttl": "30m",
+    "input_tokens": 10131,
+    "output_tokens": 383,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

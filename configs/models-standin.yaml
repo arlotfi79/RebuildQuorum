@@ -1,0 +1,29 @@
+# The model names the stand-in samples were recorded under (smoke-test/agent*/). An
+# agent-mode answer is found by a key that includes the model name, so replaying those samples
+# needs these names: RQ_MODELS_FILE=configs/models-standin.yaml. Nothing here is ever sent to
+# a provider; the models of the paid run are in configs/models.yaml.
+# Model per agent and price table (USD per million tokens).
+# rebuilder_b and rebuilder_c are for the humans to fill in at gate G1.
+agents:
+  quorum:
+    provider: anthropic
+    model: claude-fable-5-2
+    fallback: claude-sonnet-5-5
+  rebuilder_a:
+    provider: anthropic
+    model: claude-haiku-5-5
+  rebuilder_b:
+    provider: null
+    model: unset-second-provider-small
+  rebuilder_c:
+    provider: null
+    model: unset-third-provider-or-local
+    # local: true   # set on the model entry below if it runs locally (cost 0)
+
+prices:  # checked 2026-11-25
+  claude-fable-5-2: {input: 8, output: 40}
+  claude-opus-5-5: {input: 4, output: 20}
+  claude-sonnet-5-5: {input: 2, output: 10}
+  claude-haiku-5-5: {input: 0.10, output: 0.50}  # prompts up to 100k tokens
+  unset-second-provider-small: {input: null, output: null}
+  unset-third-provider-or-local: {input: null, output: null}  # add `local: true` here for a local model

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.003942,
+  "job": "batch_6b0e573f7a148190929f43c45ddf6730",
+  "key": "d5428c0c91dcd735ea5167355244838e833a3c2991bdd8427545863b002f2ca3",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "7aab571ed2e33ad34789ce7d88a91104e8e2f85052e8ec252c7b0d6d57101bbc",
+  "provider": "openai",
+  "release": "requests-2.34.1-w011",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted configuration only controls coverage reporting; it does not affect the package build or runtime.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted file only tells Git blame which formatting revision to ignore.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and repository community files are not used to build or run the package from the tarball.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted Git ignore rules affect repository housekeeping, not package installation or execution.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted pre-commit configuration defines contributor checks and formatting hooks, not package build or runtime hooks.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted configuration is for the hosted documentation build, not the Python package build.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted contributor credits are documentation, with no indicated role in building, installing, or running the package.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted Makefile provides maintainer targets, including a publish target that invokes the build frontend. The declared setuptools backend has no indicated dependency on it.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The top-level PKG-INFO is standard source-distribution metadata, duplicates the egg-info copy, and shows no unexpected dependency or install directive.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted directory contains Sphinx documentation sources and assets, not inputs to the package build.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted files are branding assets and their license; none is needed by the installed library.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"This is the standard egg-info copy of the release metadata and matches the top-level PKG-INFO.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The generated manifest lists the package sources, release files, and test fixtures without introducing an unexpected path or build instruction.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file is blank and adds no package source.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The generated requirements file mirrors the dependencies and extras in PKG-INFO, with no additional requirement or source override.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The generated top-level package listing contains only the expected name, requests.\"},\n    {\"id\":\"d17\",\"label\":\"suspicious\",\"reason\":\"The published source lowers the default redirect limit from 30 to 29, so requests at the previous limit can now fail.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The omitted tox configuration defines developer test environments, not the package build or installed behavior.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 7580,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 7928,
+    "output_tokens": 643,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

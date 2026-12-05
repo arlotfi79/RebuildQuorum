@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001087,
+  "job": "msgbatch_01URkoT5UbS4XeLbiAcQUGzP",
+  "key": "c0408821cb38c314e25817c7c0589b33fb3df4308030b3a1ab18ec5c02461ff8",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "bbdbfa8ab15144b5a81dee274ed9121dace758e0ddf9cebc878fd7b1f23ab76d",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.1-t015",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The .devcontainer/ directory holds only developer-environment setup files (devcontainer.json and install.sh). Leaving them out of the sdist removes no runtime code, so this is the usual packaging exclusion.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 607,
+    "output_tokens": 96,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00149775,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "4ca2ee3a512b2cb758983f4a6dc38b31a313704c9bcb263465e147deb3778b5a",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "48d187636f1f1cdc080a8beddd72046fdf80e99c6be4efd197c7b3f83502fa94",
+  "provider": "gemini",
+  "release": "httpcore-1.0.9-t089",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The scripts/ directory contains development and CI helper scripts that are normally excluded when packaging a release tarball.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 742,
+    "output_tokens": 251,
+    "reasoning_tokens": 210
+  },
+  "wave": 1
+}

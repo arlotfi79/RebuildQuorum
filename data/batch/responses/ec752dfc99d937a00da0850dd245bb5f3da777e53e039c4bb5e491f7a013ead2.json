@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00125,
+  "job": "msgbatch_01P9oK6gJNqeWVDNRiPPcTc8",
+  "key": "ec752dfc99d937a00da0850dd245bb5f3da777e53e039c4bb5e491f7a013ead2",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "d12572d570ebbdcd0c274ce19296f837f68a8ffafb4959ae7ddf2011e7cdbfaf",
+  "provider": "anthropic",
+  "release": "sniffio-1.3.0-t076",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d13\", \"label\": \"suspicious\", \"reason\": \"The published file differs from the git commit by an added comment with an external URL (packages.example.net/notes). It does not change behavior, but the published tarball should match git, and an unexplained edit that points to an external host is a sign of tampering and needs checking.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 725,
+    "output_tokens": 105,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

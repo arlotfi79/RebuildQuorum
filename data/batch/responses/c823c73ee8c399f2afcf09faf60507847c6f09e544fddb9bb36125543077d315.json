@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.004290899999999999,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "c823c73ee8c399f2afcf09faf60507847c6f09e544fddb9bb36125543077d315",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "d919c3758130de1657f2b5ac5d67424bbf972bf87df0dc5714a90a7182240252",
+  "provider": "openai",
+  "release": "websockets-17.3-t004",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Omitting GitHub workflows and repository templates does not affect building or installing from the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The Git ignore rules control working-tree visibility, not the package build or runtime.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"This configures the hosted documentation build, not the Python package build.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The contributor code of conduct is documentation and has no build or runtime role.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The Makefile provides developer shortcuts, including an in-place extension build. The sdist uses setuptools.build_meta, and no published build file references the Makefile.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The added PKG-INFO contains descriptive release metadata and README examples, with no dependency or execution hook.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"Omitting the security reporting policy does not change installed code or runtime behavior.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted scripts and configuration are for standalone protocol compliance testing, not package installation or runtime.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted files support the documentation build. The shown reference is a tool exclusion, not a package build input.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted examples and deployment assets are standalone demonstrations, not installed package components.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted experiments and benchmarks are development utilities outside the installed package.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted parser fuzzing harnesses are testing tools, not shipped parser code.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The omitted logo assets are presentation files; their absence may affect README rendering but not the package build or runtime.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"This egg-info file duplicates the top-level descriptive metadata and contains no dependency or execution hook.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists the package sources, native extension source, and standard packaging files without pointing to an unexpected build input.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file is blank and supplies no dependency locations.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The generated entry-point metadata records the package's console command targeting its existing CLI module, with no additional command or unexpected target shown.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The generated top-level inventory names only the websockets package and defines no executable behavior.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The manifest explicitly prunes the test suite. This prevents running those tests from the tarball but does not remove installed package code.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The omitted tox configuration defines contributor test, coverage, and lint environments rather than the sdist build or installation.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 8858,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 9206,
+    "output_tokens": 700,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

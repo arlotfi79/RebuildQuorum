@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00857425,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "fb19158e608f18db7c444de8c304cb824a9c4511eb36a3a795ee858200b6568c",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "8426da5948882709097636e0d254589ab1f0a644e7ec4f71ee83814a0412830b",
+  "provider": "openai",
+  "release": "platformdirs-4.14.8-t053",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted Git attributes only normalize YAML line endings in checkouts; they do not affect building or installing the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted files configure GitHub-hosted workflows and repository administration, not the build or installation of the published tarball.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls contributor pre-commit checks, not package build or installation hooks.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted settings only disable two prose-lint checks.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The added file contains only a revision identifier for SBOM provenance, with no code or build instructions.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted commands are specific to the Read the Docs build and are not part of the package build or installation.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted contributor guide documents development tasks but does not configure or run them.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The added file contains standard distribution metadata and the project description, with no dependency declarations or execution hooks.\"},\n    {\"id\":\"d9\",\"label\":\"suspicious\",\"reason\":\"The published build configuration still names README.md as an input to its metadata hook. Omitting it could break metadata generation during a rebuild even though PKG-INFO already contains the description.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted files are inputs to documentation and changelog tooling; the shown references do not make them inputs to the package build.\"},\n    {\"id\":\"d11\",\"label\":\"suspicious\",\"reason\":\"The omitted lockfile covers build as well as development dependencies. If the build workflow uses it, its absence can change dependency resolution.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The generated module only defines version and commit-ID constants; it reports the expected release version and adds no runtime logic.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4737,
+    "cache_write_ttl": "30m",
+    "input_tokens": 5085,
+    "output_tokens": 461,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

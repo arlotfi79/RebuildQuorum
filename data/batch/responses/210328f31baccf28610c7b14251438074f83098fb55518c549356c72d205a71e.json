@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006908,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "210328f31baccf28610c7b14251438074f83098fb55518c549356c72d205a71e",
+  "model": "claude-fable-5-2",
+  "prompt_key": "1be5927679961bb2043bfe0e511850ac4a0559948c3b39c487bdb360cec5085c",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.2-t103",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d15\", \"label\": \"harmless\", \"reason\": \"The published tarball merely omits a tracked pytest.ini containing only test-runner settings (testpaths, verbosity, ignored dirs); its absence is an ordinary sdist exclusion and cannot change what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1212,
+    "output_tokens": 103,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

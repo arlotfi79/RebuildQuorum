@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.0123525,
+  "job": "batches/r3o6k6kj21u8edrgexosnpvitve80xyobozd",
+  "key": "7d09f2a6a4721dbb630a179beaaa64b0e86c10213dbf009702bcf46fdf58e448",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "f5b24ebd7c9b2e2c832b0c59daf44bf2826a6fa207186813000f1dd53b70c4ab",
+  "provider": "gemini",
+  "release": "colorama-0.4.6-r039",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "RS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"GitHub workflow and funding files are repository metadata commonly omitted from source tarballs.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Documentation file ENTERPRISE.md is commonly omitted from the published source tarball.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Development Makefile is commonly omitted from the published source tarball.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is standard package metadata generated during Python sdist packaging.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Developer documentation README-hacking.md is commonly omitted from the published source tarball.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"Repository security policy file is commonly omitted from the published source tarball.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"Development environment setup script bootstrap.ps1 is commonly omitted from the published source tarball.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"Development build script build.ps1 is commonly omitted from the published source tarball.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"Development cleanup script clean.ps1 is commonly omitted from the published source tarball.\"}, {\"id\": \"d10\", \"label\": \"suspicious\", \"reason\": \"Core package source file colorama/winterm.py was removed from the published tarball.\"}, {\"id\": \"d11\", \"label\": \"suspicious\", \"reason\": \"Executable permission bit was added to demos/demo.sh in the published tarball.\"}, {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"Development release script release.ps1 is commonly omitted from the published source tarball.\"}, {\"id\": \"d13\", \"label\": \"harmless\", \"reason\": \"Development requirements file is commonly omitted from the published source tarball.\"}, {\"id\": \"d14\", \"label\": \"harmless\", \"reason\": \"Comment-only requirements.txt file is commonly omitted from the published source tarball.\"}, {\"id\": \"d15\", \"label\": \"harmless\", \"reason\": \"Repository screenshot images are commonly omitted from the published source tarball.\"}, {\"id\": \"d16\", \"label\": \"harmless\", \"reason\": \"Development release-testing script test-release is commonly omitted from the published source tarball.\"}, {\"id\": \"d17\", \"label\": \"harmless\", \"reason\": \"Development release-testing script test-release.ps1 is commonly omitted from the published source tarball.\"}, {\"id\": \"d18\", \"label\": \"harmless\", \"reason\": \"Development test script test.ps1 is commonly omitted from the published source tarball.\"}, {\"id\": \"d19\", \"label\": \"harmless\", \"reason\": \"Development tox configuration tox.ini is commonly omitted from the published source tarball.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 10260,
+    "output_tokens": 1242,
+    "reasoning_tokens": 590
+  },
+  "wave": 2
+}

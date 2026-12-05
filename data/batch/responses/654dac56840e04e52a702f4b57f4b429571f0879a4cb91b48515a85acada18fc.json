@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.001299,
+  "job": "batch_6b0d175c13488190afa82e6484b0343f",
+  "key": "654dac56840e04e52a702f4b57f4b429571f0879a4cb91b48515a85acada18fc",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "7d1c0d490505ec5e388fd61c03bcb55de30b08dd29c9141b4120d9f81018ab15",
+  "provider": "openai",
+  "release": "idna-3.10-r038",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "RS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d5\",\"label\":\"suspicious\",\"reason\":\"The published tarball omits a tracked Python module containing core IDNA logic. Unless the module is shipped elsewhere, the omission can break package imports and IDNA encoding and decoding.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1019,
+    "output_tokens": 56,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.025176,
+  "job": "msgbatch_014f4oZWFjzzd6AmWxteZNKs",
+  "key": "774c6e650719bc2b3816f715cce59378abf287b821ea7ab579aedb4d69d22271",
+  "model": "claude-fable-5-2",
+  "prompt_key": "0bac1bd7c82fa296a429c9f645d540191e28c3a9be0147902ed51631ca27d194",
+  "provider": "anthropic",
+  "release": "python_dateutil-4.0.0-w027",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d6\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is the metadata file an ordinary sdist packaging step generates, and its content is just standard project metadata plus the README, with the expected project URLs, a plausible tzdata dependency, and no code, hooks or install instructions.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4419,
+    "output_tokens": 375,
+    "reasoning_tokens": 270
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.005670850000000001,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "e2bbd44e78af31377e7f8a3d0a9809a97fafb49534cf4324425135a89f3c4055",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "0c19866ce0fe551129d4a99ad6f8952392222d8af0997f61644a5e68bf96d197",
+  "provider": "openai",
+  "release": "fsspec-2026.9.0-t068",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The added PKG-INFO is standard distribution metadata with a README and optional dependencies scoped to extras. It introduces no visible unconditional dependency, direct dependency URL, or build hook.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The generated module only defines version and commit metadata. Its version matches the release, and it performs no other work at import time.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The removed implementation tests and fixtures match the test exclusion shown in pyproject.toml. The omission reduces what can be tested from the tarball, not what the filesystem implementations do.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"This is an empty test-package marker omitted along with the surrounding test suite.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"This pytest fixture module is omitted with the test suite; its HTTP server and data setup support tests, not the installed library.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The removed HTML listing is fixture data read by the omitted pytest configuration.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The exclusion removes API tests using the memory filesystem, not the API implementation.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The exclusion removes async and sync behavior tests, not the async filesystem implementation.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The removed test module registers dummy filesystems inside a pytest fixture to test caching across threads. It does not change runtime filesystem registration.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The exclusion removes cache tests without changing the cache implementations they exercise.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The removed file contains callback tests; the callback implementation is unchanged.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The removed module defines test-only filesystems and pytest fixtures for checking protocol chaining.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The removal omits compression tests, including temporary test codec registration, without changing the library's compression support.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The removed tests exercise configuration parsing with fixture state and synthetic environment values; they do not supply production configuration.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The exclusion removes core API tests and their temporary archive helper, not the core file-opening code.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The removed file contains optional downstream integration tests. Its omission leaves less integration coverage in the tarball but does not change installed integrations.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The removed module tests the buffered-file API using an FTP fixture; it is not the buffered-file or FTP implementation.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The removed process-launching and mount code belongs to a FUSE test harness, not the installed FUSE command.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The removed tests use server and memory-filesystem fixtures to exercise generic filesystem behavior; the generic implementation is unchanged.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The removed file contains optional GUI smoke tests, not the GUI implementation.\"},\n    {\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"The removed module tests mapping behavior with temporary files and test filesystems; it does not implement the mapping API.\"},\n    {\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"The removed module is a Parquet test suite with optional engine fixtures, not the Parquet reader.\"},\n    {\"id\":\"d23\",\"label\":\"harmless\",\"reason\":\"The removed module contains prefetcher tests and mock fetchers; the runtime prefetcher is unchanged.\"},\n    {\"id\":\"d24\",\"label\":\"harmless\",\"reason\":\"The removed module mocks registry and import state for tests; it does not define the installed filesystem registry.\"},\n    {\"id\":\"d25\",\"label\":\"harmless\",\"reason\":\"The exclusion removes filesystem conformance tests and test data, not the filesystem specification implementation.\"},\n    {\"id\":\"d26\",\"label\":\"harmless\",\"reason\":\"The removed file tests utility functions; it does not supply those functions to the installed package.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 12357,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 12705,
+    "output_tokens": 941,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

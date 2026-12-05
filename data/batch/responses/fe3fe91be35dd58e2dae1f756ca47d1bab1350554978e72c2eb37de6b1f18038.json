@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001592,
+  "job": "msgbatch_01P9oK6gJNqeWVDNRiPPcTc8",
+  "key": "fe3fe91be35dd58e2dae1f756ca47d1bab1350554978e72c2eb37de6b1f18038",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "1f53ffc02b12a00a211e82cbec05f4c303a3c41cfe7fc44d851b8ffb73113cc7",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.2-t047",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d22\", \"label\": \"harmless\", \"reason\": \"This is a tracked test-support file (a mypy stubtest allowlist containing only comments and regex patterns) that was left out of the published tarball. It has no runtime effect on the installed package, and omitting it is a normal packaging choice.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1082,
+    "output_tokens": 102,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

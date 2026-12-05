@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.009383,
+  "job": "batch_6b0d6456c85c81909354b774250f94d1",
+  "key": "73c1426607c66b68e5d02183d590cca0c589fa3ea18a7667a81b44b0907e703d",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "54b8be4c21c905f4db5601869e1ee629e4b258f38c2da4b332fb155c4a286443",
+  "provider": "openai",
+  "release": "pluggy-1.7.0-w017",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The generated package metadata contains the release description and README, with no added dependencies or installation hooks.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The egg-info copy duplicates the top-level package metadata without adding build or installation directives.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The generated source manifest lists the project files and egg-info outputs; it does not list the added shell script.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The file contains only a blank line and supplies no dependency links.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The generated SCM inventory records project-relative file paths without adding the published-only script to the list.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The generated SCM stamp records a clean checkout at the 1.7.0 tag and agrees with the package metadata.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The generated metadata names the existing top-level package, pluggy, without defining an entry point.\"},\n    {\"id\": \"d8\", \"label\": \"suspicious\", \"reason\": \"The tarball adds an executable shell script named like a post-install hook. It only prints a message if invoked, and the diff does not show a hook registration.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 5860,
+    "cache_write_ttl": "30m",
+    "input_tokens": 6208,
+    "output_tokens": 342,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

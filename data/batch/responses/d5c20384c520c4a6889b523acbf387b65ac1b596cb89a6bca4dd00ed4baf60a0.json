@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.00682,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "d5c20384c520c4a6889b523acbf387b65ac1b596cb89a6bca4dd00ed4baf60a0",
+  "model": "claude-fable-5-2",
+  "prompt_key": "e0b81ed40c239dcf6d4dff68a63ed20f8cabbc683fc24f489553274a540824f3",
+  "provider": "anthropic",
+  "release": "httpx-0.28.1-t036",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The scripts/ directory holds httpx's developer/CI helper scripts, which the hatchling sdist configuration ordinarily leaves out; their absence adds no code and does not affect the pyproject-driven build or install of the package.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1200,
+    "output_tokens": 101,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

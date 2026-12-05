@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.015653,
+  "job": "batch_6b0e4a1ff4648190ab287ef0099042f5",
+  "key": "3790e7aacd3b99c1e7e622ae10db786b246b636f3669fb2ad618a8ee474cee1e",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "af67677c7708a2eacd229dab419684e58195650793568a646146f02267fa3500",
+  "provider": "openai",
+  "release": "websockets-17.3-t045",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows, templates, and settings are repository tooling, not inputs to a build from the source tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"Removing .gitignore changes Git's handling of untracked files, not the package build or installation.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls the hosted documentation build, not the Python package build.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted code of conduct is contributor documentation, not a build or runtime input.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The Makefile provides maintainer commands, including a manual in-place extension build. The published tarball uses setuptools.build_meta and its build files do not reference this Makefile.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The added PKG-INFO contains package metadata and README text, with no added dependency or execution hook.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted file documents the security support and reporting policy; it does not control package behavior.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted compliance clients, servers, and configurations are test tooling outside the installed library.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omission removes documentation sources, assets, and Sphinx tooling. The only reported reference is a tooling skip list, not a package build input.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted examples and deployment samples are outside the installed package. Their executable and binary flags describe removed files, not code or binaries added to the release.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted experiments are standalone prototypes and benchmarks, not inputs to the package build or runtime.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted fuzzing scripts exercise parsers but are not part of the distributed library or its build.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The omitted branding assets may leave a relative image reference unresolved, but they do not affect the installed package.\"},\n    {\"id\":\"d14\",\"label\":\"suspicious\",\"reason\":\"The published pyproject.toml adds a direct-URL build dependency absent from the release commit. A frontend building the sdist with isolation can fetch and build that external source archive, allowing its build code to run even though the project's backend is unchanged.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"This egg-info file duplicates the generated package metadata and description without adding a dependency or execution hook.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists the package sources, packaging files, and egg-info records; it does not introduce an unexpected build input.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file is blank and adds no dependency source.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The generated entry-point record maps the websockets command to the existing websockets.cli:main function, with no unexpected target.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The generated top-level package list contains only the expected websockets package name.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"MANIFEST.in explicitly prunes tests from the source distribution. Their omission removes the test suite, not library code or required build inputs.\"},\n    {\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"The omitted tox configuration defines developer test and analysis environments, not package build or installation requirements.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 9008,
+    "cache_write_ttl": "30m",
+    "input_tokens": 9356,
+    "output_tokens": 809,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

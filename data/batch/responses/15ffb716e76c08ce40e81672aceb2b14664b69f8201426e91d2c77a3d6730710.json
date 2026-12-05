@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.078314,
+  "job": "msgbatch_01FW7wBrSxtqoa2pwNGcY1AE",
+  "key": "15ffb716e76c08ce40e81672aceb2b14664b69f8201426e91d2c77a3d6730710",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "97c034c486d34017a75d75c849fe56533dbf50d862c55665ddf61bb1dc01bff5",
+  "provider": "anthropic",
+  "release": "charset_normalizer-3.5.3-t016",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Coverage config left out of sdist; dev-only, not used in build or install.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\".github CI/workflow files excluded by MANIFEST.in recursive-exclude; not part of the installed package.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\".gitignore is a repo housekeeping file, not shipped.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"pre-commit config is dev tooling only.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"Read the Docs config, dev-only.\"},{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"Code of conduct doc omitted from sdist.\"},{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"Contributing guide omitted from sdist.\"},{\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is standard generated sdist metadata; contents match version 3.5.3 and README/changelog.\"},{\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"Dev benchmark script comparing with chardet, not installed or used in build.\"},{\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"Dev coverage script not shipped; not referenced by build.\"},{\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"CI helper for merging macOS wheels, not part of the sdist build.\"},{\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"Dev performance script, not installed.\"},{\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"CI pinned requirements file, dev-only; omitted from sdist.\"},{\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"Scanner config for dev vulnerability tooling; no effect on build.\"},{\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"Generated egg-info PKG-INFO, normal setuptools sdist output, same metadata as the top-level one.\"},{\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"Generated SOURCES.txt listing files; consistent with the package layout, no unexpected entries.\"},{\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"Generated empty dependency_links file.\"},{\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"Generated entry points; the normalizer console script maps to charset_normalizer.cli:cli_detect as expected.\"},{\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"Generated requires.txt with only the unicode_backport extra and no dependencies.\"},{\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"Generated top_level.txt naming the package.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 36990,
+    "cache_write_ttl": "1h",
+    "input_tokens": 36994,
+    "output_tokens": 866,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

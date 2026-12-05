@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001325,
+  "job": "msgbatch_01URkoT5UbS4XeLbiAcQUGzP",
+  "key": "a5ad058645827b189e92e869308ab53595e0cd103f803bb51e8d808ebe5a91df",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "648ba753597a54bc2775d63853f262f267f29e0f2900e261f8492bf5e1e1f5a4",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.1-t015",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d13\", \"label\": \"harmless\", \"reason\": \"The docs/ directory holds only Sphinx documentation sources (rst files, conf.py, Makefile, logos, benchmark scripts), and leaving it out of the sdist is a normal packaging choice. It has no effect on the installed package code.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 795,
+    "output_tokens": 106,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00848425,
+  "job": "batch_6b0e4a1ff4648190ab287ef0099042f5",
+  "key": "1b4afe83bc9269fc28eec01ba790a8c29d24bc9c393940a6304699e16223ced8",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "a7869d509b1e983147071673434d6babd2edf1e4c06aa0fe7532e6842e71487c",
+  "provider": "openai",
+  "release": "sniffio-1.3.0-t076",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub Actions workflow is repository CI configuration, not an input to building or installing the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore controls which untracked files Git reports, not how the release is built or installed.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted mypy configuration affects developer type checking, not packaging or runtime behavior.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted Read the Docs configuration controls hosted documentation builds, not the package build or installation.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The added PKG-INFO contains standard release metadata and README text, with no unexpected dependency or execution directive.\"},\n    {\"id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"The removed file is an executable script that installs tooling and runs checks. The diff is truncated, so its full role cannot be verified.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file supports the Read the Docs workflow and is not a package installation dependency list.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The pyproject.toml reference points to a changelog-fragment directory containing only a placeholder and README; its omission affects release-note tooling, not the package build.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The egg-info PKG-INFO duplicates the top-level release metadata and adds no separate dependencies or hooks.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The generated source manifest lists expected package sources, tests, documentation, and packaging files without introducing an unexpected build input.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The dependency links file contains only a blank line and supplies no package sources.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The generated top-level package listing names only the expected sniffio package.\"},\n    {\"id\":\"d13\",\"label\":\"suspicious\",\"reason\":\"The published implementation contains an unexplained external URL absent from the release commit. The URL is in a comment, so it does not itself change runtime behavior.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4529,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4877,
+    "output_tokens": 495,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

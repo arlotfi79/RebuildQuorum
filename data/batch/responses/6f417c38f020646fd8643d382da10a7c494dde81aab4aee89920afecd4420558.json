@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006564,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "6f417c38f020646fd8643d382da10a7c494dde81aab4aee89920afecd4420558",
+  "model": "claude-fable-5-2",
+  "prompt_key": "46a33c8bdac712ddaf01535f438978dbc0220066e10330f5ebcf07bf15c7e6bd",
+  "provider": "anthropic",
+  "release": "six-1.15.0-r027",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d9\", \"label\": \"suspicious\", \"reason\": \"A Python source module absent from git was added to the published tarball and is not something an ordinary packaging step generates; even though its current content is a trivial constant, it is unexplained code that could be installed and imported.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1191,
+    "output_tokens": 90,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

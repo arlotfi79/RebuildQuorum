@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.0016,
+  "job": "batch_6b0ccb3264108190b0c29a1307631574",
+  "key": "8211e268a7a68c07af5eafb1211369d469c55a1665e4e1b2a0fab68fa2862c93",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "2198c8b6b24ab7ea9f6dfe50f4cde0bff03181fd277a2fd062889b323ce15c04",
+  "provider": "openai",
+  "release": "six-1.13.0-r011",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "RS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d4\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is standard source distribution metadata that the git-only rebuild does not generate. It records the package description and supported Python versions without adding dependencies, executable code, or build or install hooks.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1305,
+    "output_tokens": 59,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

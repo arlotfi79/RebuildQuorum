@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001515,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "c16e5e7481a0e71eea243831b5e74b08906bc220c990f48a7cc920ada4d2d369",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "05a8f2783eb255a82fa2342d3f76ec59d5e3502cc86192512a0c03c730a6b1a3",
+  "provider": "gemini",
+  "release": "charset_normalizer-3.5.3-t084",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d21\", \"label\": \"suspicious\", \"reason\": \"A Python source module (src/charset_normalizer/legacy.py) tracked in git is missing from the published tarball, which is an unexplained content removal.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 985,
+    "output_tokens": 207,
+    "reasoning_tokens": 152
+  },
+  "wave": 1
+}

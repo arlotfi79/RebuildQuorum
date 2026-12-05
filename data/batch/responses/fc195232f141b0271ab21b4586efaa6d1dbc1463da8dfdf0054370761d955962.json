@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0035828,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "fc195232f141b0271ab21b4586efaa6d1dbc1463da8dfdf0054370761d955962",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "36884d535474ee2af60f255aa6dfe79fdf3f404ba58c31b3b9221d22d3556b50",
+  "provider": "openai",
+  "release": "pyasn1-0.6.5-t048",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted Bandit configuration affects repository linting, not the package build, installation, or runtime.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The funding file and GitHub Actions workflows are repository infrastructure and are not used when building or installing from the tarball.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted Git ignore rules only affect how Git treats untracked files.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted configuration drives Read the Docs hosting, not the Python package build or installation.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The generated package metadata contains descriptive fields and the README, with no dependency or execution hooks.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted acknowledgments file does not affect the package build or runtime.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted development requirements list only Sphinx for documentation, not package build or runtime dependencies.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted stylesheet affects documentation appearance, not installed package behavior.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The binary difference is the omission of a documentation favicon, not a change to an installed binary.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"This egg-info file duplicates the top-level package metadata without adding dependencies or execution hooks.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists the expected package, test, documentation, and metadata files, with no unexpected paths.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The dependency-links file contains only a newline and introduces no dependency source.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The generated metadata identifies the existing top-level package, pyasn1.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The marker records legacy egg zip-safety metadata and does not change a standard wheel build or installation.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file was empty, so its removal does not drop any dependencies.\"},\n    {\"id\":\"d16\",\"label\":\"suspicious\",\"reason\":\"Omitting tox.ini removes the configured tox build and artifact-check commands from the tarball, changing what runs if tox is invoked there. The diff is truncated, so the full impact cannot be verified.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 9196,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 9544,
+    "output_tokens": 555,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

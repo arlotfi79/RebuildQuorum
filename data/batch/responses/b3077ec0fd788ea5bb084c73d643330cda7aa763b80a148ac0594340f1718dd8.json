@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0043544,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "b3077ec0fd788ea5bb084c73d643330cda7aa763b80a148ac0594340f1718dd8",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "f56486085fa82561ace2d56dff91bc1f4273c594dbe9164b616e3f276e72a012",
+  "provider": "openai",
+  "release": "aiosignal-1.4.0-t003",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted cherry-picker configuration controls repository backports, not package builds or installation.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted EditorConfig specifies editor formatting preferences only.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows, actions, and templates are checkout-side automation and are not run when building or installing the tarball.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted ignore rules affect Git tracking, not the files already included in the tarball.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted mypy settings affect developer type checks, not package contents or runtime behavior.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted pre-commit configuration controls checkout-time developer checks, not package installation.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted Read the Docs configuration controls hosted documentation builds, not the package built from the tarball.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The remaining references point to Towncrier's changelog inputs, not package build inputs. The assembled CHANGES.rst is still included.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted code of conduct is contributor documentation and has no build or runtime role.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"This is standard source-distribution metadata with the expected project identity and dependency declarations; it adds no hooks or direct dependency URLs.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The egg-info copy mirrors the top-level package metadata without introducing different requirements or execution instructions.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists the packaged sources, configuration, and metadata without adding commands or hook entries.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The dependency-links file contains only a blank line and supplies no alternate download locations.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The generated requirements file records the same dependency bounds and Python version marker as PKG-INFO.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The generated top-level module listing names only the existing aiosignal package.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The removed executable is a checkout-side manylinux wheel-production helper, not a hook invoked by the tarball's normal build.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The removed script is a Git-dependent changelog validator used by the omitted pre-commit configuration, not by package installation.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The removed script only prunes stale Git remote-tracking branches and has no package build role.\"},\n    {\"id\":\"d19\",\"label\":\"suspicious\",\"reason\":\"The tarball adds an executable named like an install hook that is absent from the release commit and the generated source inventory. It only prints a message if invoked, and the diff does not establish automatic invocation.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The removed script orchestrates Docker-based release wheel builds from a checkout, not normal builds or installs from the tarball.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 7228,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 7576,
+    "output_tokens": 729,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

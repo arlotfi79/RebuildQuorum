@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.01766925,
+  "job": "batch_6b0e4a1ff4648190ab287ef0099042f5",
+  "key": "0de35cacedfc92648bf1d26e96a4e533b2c6805df873e105178778110f6b0ba4",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "2106da9b4418f944a97746f0469baf100d623a79d044f21c57ea59b624fe0b00",
+  "provider": "openai",
+  "release": "wrapt-2.5.1-t015",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"suspicious\",\"reason\":\"The omitted devcontainer files include an executable install script, so the tarball cannot run the same container provisioning workflow.\"},\n    {\"id\":\"d2\",\"label\":\"suspicious\",\"reason\":\"The omission removes the GitHub Actions build, test, and release workflow, changing what automation can run from the tarball.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The removed file controls which untracked paths Git ignores; it does not direct the package build or installation.\"},\n    {\"id\":\"d4\",\"label\":\"suspicious\",\"reason\":\"Removing the Python 3.13 pin can change which interpreter version managers select for builds or tests.\"},\n    {\"id\":\"d5\",\"label\":\"suspicious\",\"reason\":\"The omitted Read the Docs configuration specifies the documentation build environment, Sphinx configuration, and dependency installation.\"},\n    {\"id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"Only the filename is shown, so it is unclear whether the omitted VS Code settings affect interpreter selection or test execution.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"This is a contributor guide. Its testing instructions are prose, not configuration applied by the build or test tools.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The removed file only references a contributor guide; it does not configure the package build, installation, or runtime.\"},\n    {\"id\":\"d9\",\"label\":\"suspicious\",\"reason\":\"The omitted Justfile contains runnable recipes for creating the build environment, building the source distribution, and installing the package.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"This is standard source-distribution metadata and README text. The only listed dependencies are pytest and setuptools under the optional dev extra, with no direct dependency URLs.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted Markdown guide documents testing conventions; it is not executable test configuration.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted files are standalone Markdown articles, not package sources or build inputs shown in the manifest.\"},\n    {\"id\":\"d13\",\"label\":\"suspicious\",\"reason\":\"The omission removes the documentation Makefile and Sphinx configuration, as well as benchmark scripts and documentation dependency declarations.\"},\n    {\"id\":\"d14\",\"label\":\"suspicious\",\"reason\":\"The omission removes runnable Python examples, so those programs can no longer be executed from the tarball.\"},\n    {\"id\":\"d15\",\"label\":\"suspicious\",\"reason\":\"Removing the pytest configuration can affect configuration-file selection, test discovery, and runner options.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The egg-info copy matches the top-level package metadata and adds no executable code, hooks, or default runtime dependencies.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The generated manifest lists the expected package sources, stubs, tests, and metadata. It shows no unexpected payload or path outside the source tree.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The dependency-links file contains only a blank line, so it does not introduce a dependency source.\"},\n    {\"id\":\"d19\",\"label\":\"suspicious\",\"reason\":\"Although its contents are blank, the marker's presence can make legacy setuptools tooling install an egg unpacked rather than zipped.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The file repeats the same optional dev dependencies declared in PKG-INFO and adds no default dependencies or alternate sources.\"},\n    {\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"The generated metadata records the existing package and stub names; it does not install an additional module or register an entry point.\"},\n    {\"id\":\"d22\",\"label\":\"suspicious\",\"reason\":\"Removing the stubtest allowlist changes which discrepancies are accepted when checking the published type stubs.\"},\n    {\"id\":\"d23\",\"label\":\"suspicious\",\"reason\":\"Without the lockfile, uv workflows may resolve and install different dependency versions instead of using the recorded versions and hashes.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 10341,
+    "cache_write_ttl": "30m",
+    "input_tokens": 10689,
+    "output_tokens": 879,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

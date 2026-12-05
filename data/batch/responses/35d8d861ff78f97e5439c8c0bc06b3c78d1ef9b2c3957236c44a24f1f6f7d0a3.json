@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00773425,
+  "job": "batch_6b0e4a1ff4648190ab287ef0099042f5",
+  "key": "35d8d861ff78f97e5439c8c0bc06b3c78d1ef9b2c3957236c44a24f1f6f7d0a3",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "a36cd4b9cfdf1954cd7001575e4e6bd684d4103218c12c2d3b49f4dd94be0046",
+  "provider": "openai",
+  "release": "annotated_doc-0.0.7-t025",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and repository automation configs are not used when building or installing from the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted file only controls which local files Git ignores; it does not affect package installation or runtime.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted configuration is for contributor pre-commit checks, with no shown connection to the tarball’s build or install process.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted file pins a local development interpreter; the published package still declares Python 3.11 or newer.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted file contains citation metadata, not build instructions or runtime code.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The added PKG-INFO contains standard source-distribution metadata and a Markdown description, with no unexpected dependencies or executable hooks.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted file is a changelog, and the build configuration reference is a project URL rather than a local file input.\"},\n    {\"id\":\"d8\",\"label\":\"suspicious\",\"reason\":\"The tarball adds an importable Python module absent from the release commit. Its constant can be read by code and changes what is installed.\"},\n    {\"id\":\"d9\",\"label\":\"suspicious\",\"reason\":\"The omitted lockfile pins development and test dependencies, so workflows using the tarball may resolve different versions. The shown build configuration reference does not establish whether it is only an exclusion.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4441,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4789,
+    "output_tokens": 367,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

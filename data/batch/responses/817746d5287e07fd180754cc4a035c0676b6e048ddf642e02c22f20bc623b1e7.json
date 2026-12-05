@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.01779525,
+  "job": "batches/ngnnhm3tajeiozhc94nti2hlfn4obmzektjk",
+  "key": "817746d5287e07fd180754cc4a035c0676b6e048ddf642e02c22f20bc623b1e7",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "99eef101f8f59b237b4f6043a81b09702fc7b0287da24d6fc866d712cadfb3d6",
+  "provider": "gemini",
+  "release": "colorama-0.4.4-r008",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"GitHub funding configuration is excluded from the source distribution.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Git ignore file is excluded from the source distribution.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Travis CI configuration is excluded from the source distribution.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Enterprise support documentation is excluded from the source distribution.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Development Makefile is excluded from the source distribution.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is standard metadata generated during packaging.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"Security policy documentation is excluded from the source distribution.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"PowerShell bootstrap script is excluded from the source distribution.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"PowerShell build script is excluded from the source distribution.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"PowerShell clean script is excluded from the source distribution.\"}, {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"egg-info PKG-INFO is standard metadata generated during packaging.\"}, {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"egg-info SOURCES.txt is a standard file list generated during packaging.\"}, {\"id\": \"d13\", \"label\": \"harmless\", \"reason\": \"egg-info dependency_links.txt is standard metadata generated during packaging.\"}, {\"id\": \"d14\", \"label\": \"harmless\", \"reason\": \"egg-info top_level.txt is standard metadata generated during packaging.\"}, {\"id\": \"d15\", \"label\": \"suspicious\", \"reason\": \"Unexplained source code change alters the default mode argument of clear_screen from 2 to 3.\"}, {\"id\": \"d16\", \"label\": \"harmless\", \"reason\": \"Test directory is excluded from the source distribution.\"}, {\"id\": \"d17\", \"label\": \"harmless\", \"reason\": \"PowerShell release script is excluded from the source distribution.\"}, {\"id\": \"d18\", \"label\": \"harmless\", \"reason\": \"Development requirements file is excluded from the source distribution.\"}, {\"id\": \"d19\", \"label\": \"harmless\", \"reason\": \"Empty requirements file is excluded from the source distribution.\"}, {\"id\": \"d20\", \"label\": \"harmless\", \"reason\": \"Documentation screenshots are excluded from the source distribution.\"}, {\"id\": \"d21\", \"label\": \"harmless\", \"reason\": \"Release testing script is excluded from the source distribution.\"}, {\"id\": \"d22\", \"label\": \"harmless\", \"reason\": \"PowerShell release testing script is excluded from the source distribution.\"}, {\"id\": \"d23\", \"label\": \"harmless\", \"reason\": \"PowerShell test script is excluded from the source distribution.\"}, {\"id\": \"d24\", \"label\": \"harmless\", \"reason\": \"Tox configuration file is excluded from the source distribution.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 16157,
+    "output_tokens": 1514,
+    "reasoning_tokens": 784
+  },
+  "wave": 1
+}

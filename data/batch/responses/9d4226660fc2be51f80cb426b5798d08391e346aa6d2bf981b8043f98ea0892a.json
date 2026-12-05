@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.008016,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "9d4226660fc2be51f80cb426b5798d08391e346aa6d2bf981b8043f98ea0892a",
+  "model": "claude-fable-5-2",
+  "prompt_key": "47766856c2a592128af5562d5b5219309ff14d9a7f5de49bfde6085bbb679ca4",
+  "provider": "anthropic",
+  "release": "pyasn1-0.6.4-t056",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d15\", \"label\": \"suspicious\", \"reason\": \"The published tarball changes a functional safety limit in the BER decoder source (MAX_OID_ARC_CONTINUATION_OCTETS 20 to 21) that is not in the git commit and no packaging step would produce, altering runtime parsing behavior.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1444,
+    "output_tokens": 112,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

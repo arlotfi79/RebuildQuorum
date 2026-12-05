@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001761,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "4e818f1482daf5ec9973bade43a5f5bae6ab930b2b0bc032d0bfcf270feb7663",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "113335c92ddafd06eb0806f67fcced2591766d126f6b909967b48554a0ceaf9f",
+  "provider": "gemini",
+  "release": "python_dotenv-1.2.4-t072",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d6\", \"label\": \"harmless\", \"reason\": \"SOURCES.txt is a standard setuptools metadata file generated during packaging that simply lists the project files included in the distribution.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1213,
+    "output_tokens": 227,
+    "reasoning_tokens": 183
+  },
+  "wave": 1
+}

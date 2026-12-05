@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007492,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "6a93d415e90d2c944bc1323ebc96fe04daddda7cfde87584fa9dafc631234417",
+  "model": "claude-fable-5-2",
+  "prompt_key": "9a9ca826b893e8355135d9574dbc88c6f16db7eaae6ee6ef3f9c6a05f3b0508e",
+  "provider": "anthropic",
+  "release": "jmespath-1.0.1-t071",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d23\", \"label\": \"harmless\", \"reason\": \"A tracked unit-test file was simply left out of the published sdist, a common packaging omission; it adds no code and cannot change what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1498,
+    "output_tokens": 75,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

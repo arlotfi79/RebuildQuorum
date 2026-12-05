@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006656,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "8014a6dc8fc637a6796561980811f430d91cb46ee6ffe5bb7b0ae2ff0188b00b",
+  "model": "claude-fable-5-2",
+  "prompt_key": "618d923c1f908d6a2b98f3433da61e86e3267f3112ec6296d72cc07b1c48ae75",
+  "provider": "anthropic",
+  "release": "colorama-0.4.5-r020",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d19\", \"label\": \"harmless\", \"reason\": \"The published tarball merely omits a tracked developer-only requirements file (mock, twine, editable install) that is not used by the package's build, install or runtime; its absence cannot change what is built or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1224,
+    "output_tokens": 88,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

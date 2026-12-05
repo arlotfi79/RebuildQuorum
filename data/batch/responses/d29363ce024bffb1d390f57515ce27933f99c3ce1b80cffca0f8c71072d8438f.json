@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007036,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "d29363ce024bffb1d390f57515ce27933f99c3ce1b80cffca0f8c71072d8438f",
+  "model": "claude-fable-5-2",
+  "prompt_key": "7e75d194e5b531a028676adba4f8ce21b1d1825fcb07b53091147d4fdcd13c30",
+  "provider": "anthropic",
+  "release": "platformdirs-4.14.9-t040",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d12\", \"label\": \"suspicious\", \"reason\": \"An importable Python source module not present in git was added to the installed package and is not a recognised generated packaging artefact (e.g. a version stamp); it holds code that other code could read, so it is unexplained by the source or normal packaging.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1264,
+    "output_tokens": 99,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

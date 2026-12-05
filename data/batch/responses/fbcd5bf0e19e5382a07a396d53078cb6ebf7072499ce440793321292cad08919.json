@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001254,
+  "job": "batches/g7qd1374aev8pgnswghy2z8t0ffj40llxaui",
+  "key": "fbcd5bf0e19e5382a07a396d53078cb6ebf7072499ce440793321292cad08919",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "3fdf433486bd2c2eaf66778a79baaba1592620625f18b450ad41bdedea09a2f5",
+  "provider": "gemini",
+  "release": "six-1.13.0-r011",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d9\", \"label\": \"harmless\", \"reason\": \"tox.ini is a development test configuration file that is commonly omitted from release tarballs.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 817,
+    "output_tokens": 171,
+    "reasoning_tokens": 129
+  },
+  "wave": 1
+}

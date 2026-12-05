@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006324,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "6a65aab39b29d4b9eec0faaa1db8a3685573bae28bbd235b82047247f09c8f0f",
+  "model": "claude-fable-5-2",
+  "prompt_key": "588b4f24abe254d79728569ec7bf6fea4c12da5f935a68b2e82534da4aa43173",
+  "provider": "anthropic",
+  "release": "jmespath-1.0.1-t071",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d19\", \"label\": \"harmless\", \"reason\": \"A tracked legacy JSON test fixture directory was simply left out of the published tarball; it is non-executable test data and its omission cannot change what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1181,
+    "output_tokens": 80,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

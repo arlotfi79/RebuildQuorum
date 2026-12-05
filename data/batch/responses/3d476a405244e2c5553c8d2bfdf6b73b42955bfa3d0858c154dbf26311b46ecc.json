@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.002635,
+  "job": "msgbatch_01URkoT5UbS4XeLbiAcQUGzP",
+  "key": "3d476a405244e2c5553c8d2bfdf6b73b42955bfa3d0858c154dbf26311b46ecc",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "f5bf7d883ec81a3c6851155748397768b87e2f32d4fe441a27b40c3057eed773",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.1-t015",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d22\", \"label\": \"harmless\", \"reason\": \"This is a test-only mypy stubtest allowlist, tracked in git but left out of the published tarball. It contains only comments and regex patterns for type-stub checks, is not executable, and has no effect on installed code.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 1078,
+    "cache_write_ttl": "1h",
+    "input_tokens": 1082,
+    "output_tokens": 95,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

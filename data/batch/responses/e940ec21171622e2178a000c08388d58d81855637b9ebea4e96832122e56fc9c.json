@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00271975,
+  "job": "batch_6b0d6456c85c81909354b774250f94d1",
+  "key": "e940ec21171622e2178a000c08388d58d81855637b9ebea4e96832122e56fc9c",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "6c541bc296cf6c8e9962cff25c52e5f7d2ba71655096b8dfb4f498d378234259",
+  "provider": "openai",
+  "release": "jinja2-3.1.6-w002",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted configuration and executable setup script are for the development container, not the package build or runtime.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted EditorConfig file only defines editor formatting preferences.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"GitHub templates and workflows are repository automation; omitting them from the tarball does not change how the package builds or runs.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted Git ignore rules affect repository tracking, not package installation or runtime.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted pre-commit configuration controls contributor checks, not package build or installation hooks.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted Read the Docs configuration controls hosted documentation builds, not the build or installation of Jinja2 itself.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted changelog documents release history; removing it does not remove the fixes it describes.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The added PKG-INFO contains standard source-distribution metadata, including the expected MarkupSafe dependency and optional Babel extra, with no build instructions or hooks.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted SVG is project artwork, not a package build or runtime asset.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted Python scripts and templates are standalone examples, not installed package code.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted executable is a maintainer utility for regenerating the identifier pattern; its removal does not change the generated code shipped in the package.\"},\n    {\"id\":\"d12\",\"label\":\"suspicious\",\"reason\":\"The tarball adds an importable Python module under the package source tree, so it can change what gets installed even though it only defines a constant.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 2935,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 3283,
+    "output_tokens": 445,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

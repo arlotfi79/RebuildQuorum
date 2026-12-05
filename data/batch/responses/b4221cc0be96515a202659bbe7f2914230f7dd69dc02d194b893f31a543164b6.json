@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001689,
+  "job": "batches/i0ikbi2mxahx1s44618gyzytdzkoixqv8vvh",
+  "key": "b4221cc0be96515a202659bbe7f2914230f7dd69dc02d194b893f31a543164b6",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "b9f8925779ac0e8fab8bbacacbae2afe6c12846e5e8ecc2b66692920f7aee500",
+  "provider": "gemini",
+  "release": "uredir-3.1-r023",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The published tarball simply omits the Travis CI configuration file .travis.yml, which is a normal practice for release tarballs and does not affect the software.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1077,
+    "output_tokens": 235,
+    "reasoning_tokens": 180
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006624,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "353058034f71633cc8d4dd36e6f48ba51dfdc3b297fea04b163ae685626f1a15",
+  "model": "claude-fable-5-2",
+  "prompt_key": "5fe805de5f777c98d5ee6a324b403b64483c39efcaf71b2d8626937fafff4a8f",
+  "provider": "anthropic",
+  "release": "jmespath-1.1.0-t094",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d14\", \"label\": \"harmless\", \"reason\": \"The perf/ directory holds only benchmark JSON cases and a standalone perftest script that are tracked in git but left out of the sdist; omitting them does not change what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1221,
+    "output_tokens": 87,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

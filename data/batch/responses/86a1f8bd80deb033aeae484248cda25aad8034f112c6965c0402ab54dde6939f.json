@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.017196,
+  "job": "batch_6b0e5ea7ac048190aaab131a0ce5b451",
+  "key": "86a1f8bd80deb033aeae484248cda25aad8034f112c6965c0402ab54dde6939f",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "e11898dd2acdfd2265c595effc1de7540a035e1aa07f9ac0eb6fa84bfee88555",
+  "provider": "openai",
+  "release": "fsspec-2026.9.0-t064",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"This appears to be standard generated distribution metadata and README content. The visible dependency declarations are scoped to optional extras, with no unconditional dependency or install hook shown.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The generated module only exposes the requested release version and commit metadata; it adds no operational logic.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted backend tests and fixtures, including the binary fixture, are consistent with the declared packaging exclusion for tests.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The empty initializer belongs to the excluded test package and contains no initialization logic.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The removed file provides pytest fixtures for the excluded test suite, not runtime or build logic.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted HTML listing is a fixture used by the excluded test suite.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The removed file contains API tests using the memory filesystem, not the API implementation.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The removal excludes async tests without changing the async implementation.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The removed file tests cache behavior across threads using dummy filesystems.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The removal excludes cache tests, not the cache implementations they exercise.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The removed file contains callback tests, not callback implementation code.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The removed file uses mock filesystems to test chaining and falls under the test exclusion.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The removal excludes compression tests without changing compression support.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The removed file tests configuration parsing; it does not supply configuration used by the installed package.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The removal excludes core API tests and their fixtures, not the core API implementation.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The removed file runs optional downstream integration tests and is not needed to install or use fsspec.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The removed file tests buffered file behavior using FTP fixtures; it does not implement that behavior.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The removed file launches a FUSE mount for testing only; its exclusion does not remove the FUSE implementation.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The removed file tests generic filesystem operations with test fixtures and is covered by the test exclusion.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The removal excludes GUI tests, not the GUI module.\"},\n    {\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"The removed file exercises filesystem mappings in tests without providing runtime mapping behavior.\"},\n    {\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"The removal excludes Parquet integration tests, not the Parquet support code.\"},\n    {\"id\":\"d23\",\"label\":\"harmless\",\"reason\":\"The removed file tests the prefetcher using mocks and fixtures; it does not implement prefetching.\"},\n    {\"id\":\"d24\",\"label\":\"harmless\",\"reason\":\"The removal excludes registry tests; it does not change the runtime registry.\"},\n    {\"id\":\"d25\",\"label\":\"harmless\",\"reason\":\"The removed file tests the filesystem specification without supplying its implementation.\"},\n    {\"id\":\"d26\",\"label\":\"harmless\",\"reason\":\"The removal excludes utility tests, not the utility functions they exercise.\"},\n    {\"id\":\"d27\",\"label\":\"suspicious\",\"reason\":\"The published tarball adds an executable shell script named as a post-install hook. It only prints a message if invoked, and the diff does not establish that it runs automatically.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 12801,
+    "output_tokens": 879,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

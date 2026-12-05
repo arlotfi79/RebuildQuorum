@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.016383,
+  "job": "batch_6b0e5ea7ac048190aaab131a0ce5b451",
+  "key": "51a2f478dd131524dca9d4f62eaae47574ff514c3363cbbab7f0005022d8cb97",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "29e9070ec1c7a21cd98b2bb78180390d7a6a82203bd9f2e44beb6d789f6ce917",
+  "provider": "openai",
+  "release": "fsspec-2026.7.0-t002",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"suspicious\",\"reason\":\"PKG-INFO declares optional dependencies that can affect what installers resolve. The supplied diff does not establish that those declarations match the tracked project configuration.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The generated module contains only version constants for 2026.7.0, type annotations, and an unset commit ID.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted directory contains backend tests and fixtures, including binary test data, and its omission matches the packaging exclusion for tests.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted file is an empty package marker in the test tree.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted conftest supplies pytest fixtures for the excluded suite, not build or runtime hooks.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The only omitted file is an HTML fixture loaded by the excluded test suite.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted module tests the filesystem API; it does not implement that API.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omission removes async filesystem tests, not the async filesystem implementation.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted module defines dummy filesystems and fixtures for cache-threading tests.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted module tests cache behavior without changing the shipped cache implementations.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omission removes callback tests, not callback code used by the library.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted chained filesystem classes are test doubles used by the excluded suite.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The omission removes compression tests, not the library's compression registry or implementations.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The omitted tests exercise configuration parsing; they do not supply runtime configuration.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The omitted module exercises core file APIs with test fixtures and does not change the APIs themselves.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The omission removes downstream integration tests, not the integrations they exercise.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The omitted module tests buffered file behavior using FTP fixtures; it does not supply the FTP backend.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The omitted test module mounts a filesystem for testing and does not supply the shipped FUSE implementation.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The omitted tests use fixture servers and memory filesystems to exercise generic operations without implementing them.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The omission removes GUI tests, not the GUI module they import.\"},\n    {\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"The omitted module tests filesystem mappings using temporary files; it does not implement mapping behavior.\"},\n    {\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"The omission removes Parquet tests and engine fixtures, not Parquet support.\"},\n    {\"id\":\"d23\",\"label\":\"harmless\",\"reason\":\"The omitted registry mutations are test setup and cleanup, not changes to the shipped registry.\"},\n    {\"id\":\"d24\",\"label\":\"harmless\",\"reason\":\"The omitted module tests filesystem specification behavior and does not define the production filesystem classes.\"},\n    {\"id\":\"d25\",\"label\":\"harmless\",\"reason\":\"The omission removes utility tests, not the utility functions they import.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 12348,
+    "output_tokens": 807,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

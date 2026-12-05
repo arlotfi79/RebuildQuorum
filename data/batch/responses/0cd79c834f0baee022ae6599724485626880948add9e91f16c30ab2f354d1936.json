@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.02949925,
+  "job": "batch_6b0e4a1ff4648190ab287ef0099042f5",
+  "key": "0cd79c834f0baee022ae6599724485626880948add9e91f16c30ab2f354d1936",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "02033f515eb98346f37152e9d4d87b432ada8c6d94a39cc4a6e6bfec9556c2e1",
+  "provider": "openai",
+  "release": "python_dotenv-1.2.3-t078",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and repository policy files are not used to build or install the package from the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The tarball omits the entire Git ignore file, which controls which untracked files Git reports, not package build or runtime behavior.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The root PKG-INFO records the release metadata, README, and changelog, with Click declared only for the optional CLI extra.\"},\n    {\"id\":\"d4\",\"label\":\"suspicious\",\"reason\":\"Initializing the parser cursor at 1 instead of 0 discards the first character of a leading literal during interpolation. For example, a plain value of `foo` becomes `oo`.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The egg-info PKG-INFO mirrors the root package metadata and documentation without introducing a distinct dependency or execution hook.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The generated manifest lists the expected source, documentation, tests, and metadata files; it does not identify an unexpected build input.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file is blank and adds no dependency source.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The generated entry-point record points the documented `dotenv` command at the package's existing CLI, rather than redirecting it to a different module.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The generated requirements record matches the package metadata: Click is required only when the optional `cli` extra is selected.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The generated top-level package list names only the existing `dotenv` import package.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 21681,
+    "cache_write_ttl": "30m",
+    "input_tokens": 22029,
+    "output_tokens": 410,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

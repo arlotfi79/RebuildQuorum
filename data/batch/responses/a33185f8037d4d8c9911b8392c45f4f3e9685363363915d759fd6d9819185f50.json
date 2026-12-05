@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00281175,
+  "job": "batch_6b0d6456c85c81909354b774250f94d1",
+  "key": "a33185f8037d4d8c9911b8392c45f4f3e9685363363915d759fd6d9819185f50",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "f688f69b01512543fb82ddc72c9be9300ff51a0918b126be1b18ba3130e34219",
+  "provider": "openai",
+  "release": "zlib-1.4-w048",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub Actions workflows are repository CI configuration and are not used to build, install, or run zlib from the tarball.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"Removing .gitignore changes only which files Git ignores, not how zlib is built, installed, or run.\"},{\"id\":\"d3\",\"label\":\"suspicious\",\"reason\":\"The tarball omits the Adler-32 implementation even though CMakeLists.txt and Makefile.in still reference it, so standard builds can fail because the source file is missing.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 1419,
+    "cache_write_ttl": "30m",
+    "input_tokens": 1767,
+    "output_tokens": 138,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

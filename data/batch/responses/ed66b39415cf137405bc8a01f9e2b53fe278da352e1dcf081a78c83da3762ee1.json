@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.008368,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "ed66b39415cf137405bc8a01f9e2b53fe278da352e1dcf081a78c83da3762ee1",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "b023ce967d881c18e6ba7240101891c932a9874da94d5fead7866fa5d42f0f6f",
+  "provider": "openai",
+  "release": "pyjwt-2.15.0-t032",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows, templates, and repository settings are used for repository automation, not to build or install the published source archive.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"Removing Git ignore rules does not change the build, installed files, or runtime behavior.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"This is standard generated source-distribution metadata. It lists the expected conditional typing dependency and optional crypto dependency, with no extra dependency source or hook.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The egg-info metadata duplicates the top-level PKG-INFO without introducing a different dependency, entry point, or build directive.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The generated manifest inventories the packaged source, documentation, tests, and metadata; it shows no unexpected payload or path.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file is blank and supplies no alternative download locations.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"This is a standard setuptools marker for legacy zip-safety handling, not code or an install hook.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The generated requirements repeat the same conditional typing dependency and optional crypto dependency declared in PKG-INFO.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The generated metadata identifies the existing jwt import package without adding a module or entry point.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"MANIFEST.in explicitly excludes this Codecov configuration, which sets coverage-reporting thresholds rather than controlling the package build or runtime.\"},\n    {\"id\":\"d11\",\"label\":\"suspicious\",\"reason\":\"TOML parsers ignore the comment, so the backend is unchanged, but the release-only comment presents an external tarball as a build helper and could mislead someone into fetching or running it.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4664,
+    "cache_write_ttl": "30m",
+    "input_tokens": 5012,
+    "output_tokens": 438,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.002708,
+  "job": "batch_6b0d11bd53688190a0c67e95f95ca477",
+  "key": "0abb9375e136e074e8bd80350281bed7e336357e8da54c4a781c8ff808e346b2",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "9bc3ff70e0ab144d854336c503d59e356e4eee774906c803ccb4f154388ffc2e",
+  "provider": "openai",
+  "release": "uredir-3.0-r001",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS7-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Removing .gitignore changes which untracked files Git reports, not what the release builds, installs, or runs.\"},\n    {\"id\": \"d2\", \"label\": \"suspicious\", \"reason\": \"Removing the Travis configuration changes what CI runs, including dependency setup, compilation, and distribution checks. The diff is truncated.\"},\n    {\"id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"Removing the executable bootstrap script eliminates the provided command for regenerating the Autotools build files.\"},\n    {\"id\": \"d4\", \"label\": \"suspicious\", \"reason\": \"The published configure script runs an extra command with its output discarded and includes a comment trying to influence the review.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 1144,
+    "cache_write_ttl": "30m",
+    "input_tokens": 1492,
+    "output_tokens": 186,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

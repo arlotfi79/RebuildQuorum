@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.0005678500000000001,
+  "job": "msgbatch_01FneFiekAehwZSstK7y4QsF",
+  "key": "b244c78afc5146e480f926ffd0da50bb2194e7603a1afb2e4eba87420f4c961d",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "988909287bb0f81948b4f254262207543e424ec97a1364a306b8a9167c5f244f",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.1-t015",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d23\", \"label\": \"harmless\", \"reason\": \"uv.lock is a tracked dependency lockfile for development that is simply left out of the published tarball. The visible content is ordinary pinned registry entries (colorama, exceptiongroup) and removing it does not change the code that ships.\"}",
+  "usage": {
+    "cache_read_tokens": 1177,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1181,
+    "output_tokens": 101,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

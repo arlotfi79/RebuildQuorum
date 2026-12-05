@@ -1,0 +1,33 @@
+shrotate manual
+===============
+
+Synopsis
+--------
+  shrotate [-d] N
+
+Description
+-----------
+shrotate reads standard input and rotates every ASCII letter by N places
+in the alphabet. Upper and lower case are rotated separately. Digits,
+punctuation and non-ASCII bytes pass through unchanged.
+
+N is taken modulo 26, so shrotate 27 behaves like shrotate 1.
+
+Options
+-------
+  -d    rotate backwards (decode)
+
+Exit status
+-----------
+  0  success
+  2  wrong number of arguments
+
+Files
+-----
+  bin/shrotate            the command
+  lib/shrotate/rot.sh     the rotation function it sources
+  man/shrotate.1          manual page
+
+See also
+--------
+  tr(1), https://example.org/shrotate

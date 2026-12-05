@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.003345,
+  "job": "batch_6b0e4ef49884819092de13c3d14718ad",
+  "key": "a2a016c93782dd3d67ec9387cab09da855d6bc065d7c2a555c2528e678963e43",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "efd617efeea787ce758fb2c14c93a5e162e40ecdce332410592cd798fa3cf7ee",
+  "provider": "openai",
+  "release": "markdown_it_py-4.2.0-t083",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d1\",\"label\":\"harmless\",\"reason\":\"This is standard source-distribution metadata: it records the package identity, dependencies, optional extras, and README text. The addition is consistent with normal packaging and shows no unexpected dependency, build hook, or executable payload.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 3035,
+    "output_tokens": 62,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

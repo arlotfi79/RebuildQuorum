@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001518,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "c45af7bc06226086be23804d094c94cff5d16268150499dda8c43c543ebddf76",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "69657222da26c72939cbfffafc787de72e1cec0bedfd96926aa3b3c7738429c4",
+  "provider": "gemini",
+  "release": "aiosignal-1.3.2-t028",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d20\", \"label\": \"harmless\", \"reason\": \"Omitting the maintainer tools/ directory containing wheel-building and git helper scripts from the published tarball is standard packaging behavior.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 734,
+    "output_tokens": 258,
+    "reasoning_tokens": 212
+  },
+  "wave": 1
+}

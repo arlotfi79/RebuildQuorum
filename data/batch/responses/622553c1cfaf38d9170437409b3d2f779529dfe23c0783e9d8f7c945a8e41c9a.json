@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.016407,
+  "job": "batches/a1ievdsbhf8no5r7wzaczaelvkiw81b0mmv2",
+  "key": "622553c1cfaf38d9170437409b3d2f779529dfe23c0783e9d8f7c945a8e41c9a",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "20fab690f12e08b18f641661203f43d568124a6265b7d97ddce2732db258d4d2",
+  "provider": "gemini",
+  "release": "colorama-0.4.4-r008",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"GitHub configuration directory is commonly excluded from release tarballs.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Git ignore file is a repository artifact not needed in a release tarball.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Travis CI configuration is not needed in a release tarball.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Documentation file excluded from the release tarball.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Development Makefile excluded from the release tarball.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"Standard Python package metadata file generated during sdist packaging.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"Security policy markdown file excluded from the release tarball.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"Windows development bootstrap script excluded from the release tarball.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"Windows build script excluded from the release tarball.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"Windows cleanup script excluded from the release tarball.\"}, {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"Standard egg-info metadata file generated during sdist packaging.\"}, {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"Standard egg-info manifest file generated during sdist packaging.\"}, {\"id\": \"d13\", \"label\": \"harmless\", \"reason\": \"Standard egg-info dependency links file generated during sdist packaging.\"}, {\"id\": \"d14\", \"label\": \"harmless\", \"reason\": \"Standard egg-info top-level module file generated during sdist packaging.\"}, {\"id\": \"d15\", \"label\": \"suspicious\", \"reason\": \"Unexplained code change altering the default mode parameter of clear_screen from 2 to 3.\"}, {\"id\": \"d16\", \"label\": \"harmless\", \"reason\": \"Test suite directory excluded from the release tarball.\"}, {\"id\": \"d17\", \"label\": \"harmless\", \"reason\": \"Windows release upload script excluded from the release tarball.\"}, {\"id\": \"d18\", \"label\": \"harmless\", \"reason\": \"Development requirements file excluded from the release tarball.\"}, {\"id\": \"d19\", \"label\": \"harmless\", \"reason\": \"Empty requirements file excluded from the release tarball.\"}, {\"id\": \"d20\", \"label\": \"harmless\", \"reason\": \"Documentation screenshot images excluded from the release tarball.\"}, {\"id\": \"d21\", \"label\": \"harmless\", \"reason\": \"Release testing script excluded from the release tarball.\"}, {\"id\": \"d22\", \"label\": \"harmless\", \"reason\": \"Windows release testing script excluded from the release tarball.\"}, {\"id\": \"d23\", \"label\": \"harmless\", \"reason\": \"Windows test runner script excluded from the release tarball.\"}, {\"id\": \"d24\", \"label\": \"harmless\", \"reason\": \"Tox configuration file excluded from the release tarball.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 15831,
+    "output_tokens": 1209,
+    "reasoning_tokens": 496
+  },
+  "wave": 1
+}

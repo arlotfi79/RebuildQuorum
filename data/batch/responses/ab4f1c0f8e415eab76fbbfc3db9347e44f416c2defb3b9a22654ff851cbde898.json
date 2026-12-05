@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0207705,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "ab4f1c0f8e415eab76fbbfc3db9347e44f416c2defb3b9a22654ff851cbde898",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "6f3f93f41d984a4cfd49feb0bef9fc1d6f4ab9d80eed38d5970fc6f28399019f",
+  "provider": "openai",
+  "release": "charset_normalizer-3.5.2-t014",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls coverage measurement and reporting, not package behavior.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"MANIFEST.in explicitly excludes this directory of GitHub workflows and repository administration files from the source distribution.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore controls Git tracking, not package builds or runtime behavior.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted configuration defines contributor pre-commit checks, not package build or install hooks.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted Read the Docs configuration controls hosted documentation builds, not package installation.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted code of conduct is contributor documentation with no build or runtime role.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted contribution guidelines are documentation, not instructions consumed by packaging tools.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The generated metadata lists no install requirements, and its description was verified against tracked files.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted scripts are development utilities, and the only reported build-file match is a shebang that does not reference the directory.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file pins CI tools rather than dependencies installed with the package.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"Omitting this file removes an OSV scanner override but does not affect package builds, installation, or runtime behavior.\"},\n    {\"id\":\"d12\",\"label\":\"suspicious\",\"reason\":\"The visible metadata matches the root PKG-INFO, but this copy is truncated and the unseen portion was not independently verified.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists the expected release files and packaging metadata, with no unexpected paths apparent.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The file contains only a blank line and introduces no dependency links.\"},\n    {\"id\":\"d15\",\"label\":\"suspicious\",\"reason\":\"This metadata defines an installed console command and controls which callable runs when the command is invoked; the mapping is not independently verified against the tracked configuration.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The generated file declares an empty optional extra and adds no dependencies.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The generated file reports the existing top-level package name without adding or redirecting imports.\"},\n    {\"id\":\"d18\",\"label\":\"suspicious\",\"reason\":\"Changing the fallback step count from one to two can trigger the subsequent chunk-size adjustment and alter runtime charset detection.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 13874,
+    "cache_write_ttl": "30m",
+    "input_tokens": 14222,
+    "output_tokens": 616,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00798925,
+  "job": "batch_6b0e4a1ff4648190ab287ef0099042f5",
+  "key": "045f584f1131dbf0f1abebb0f4d978766d01bf882828695b20488e90d24f3c39",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "c12f8abc3a3f119da7c5ac1318581299dfffb5c5d1792187fc08ad2ec956406a",
+  "provider": "openai",
+  "release": "annotated_doc-0.0.6-t018",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Omitting GitHub workflows and repository automation from the tarball does not change how consumers build, install, or run the package.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The removed file contains Git ignore rules for local artifacts, not package build or installation instructions.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The removed configuration is for developer pre-commit checks, not hooks that run when the package is built or installed.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The removed file selects a local development interpreter; the published package declares its Python requirement separately.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The removed file contains citation metadata and does not affect package behavior.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The added file contains standard source-distribution metadata and README text. Its Python requirement matches the release notes and lockfile, and it adds no dependency declarations or executable hooks.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The release notes are documentation, and the reference in pyproject.toml is a changelog URL rather than a build input.\"},\n    {\"id\": \"d8\", \"label\": \"suspicious\", \"reason\": \"The published Python source adds an unexplained external URL in a comment. The comment does not change the hash computation, but the release-only source edit warrants verification.\"},\n    {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The visible lockfile entries pin development and test dependencies, not dependencies installed by package consumers. The pyproject.toml mention alone does not show that the build uses the lockfile.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4429,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4777,
+    "output_tokens": 421,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.023278,
+  "job": "batch_6b0d6456c85c81909354b774250f94d1",
+  "key": "8ea1ed075e9dae25607c773b3032c8b71939626240e8e2b5cf5030fcbadedb16",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "c97b181cfc2bfef01e055042fc38f3890714a27020996fa33c97796cd61078f2",
+  "provider": "openai",
+  "release": "requests-2.34.2-w040",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The removed configuration only excludes files from development coverage reporting; it does not affect the package build or runtime.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The file only tells Git blame which revision to ignore.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted files support GitHub-hosted workflows and repository administration, not building or installing from the source tarball.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The removed ignore rules only affect Git's handling of untracked files.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The removed configuration defines contributor pre-commit checks, not package build or install hooks.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The removed configuration is for Read the Docs and does not control the package build or installation.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The removed file is a contributor credits document, not package code or build configuration.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The Makefile wraps developer, documentation, and publishing tasks. The declared setuptools backend does not require it, and no published build file references it.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"This is standard source-distribution metadata, with dependency declarations consistent with the accompanying egg-info and no custom dependency source or install hook shown.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted tree contains documentation and Sphinx build inputs, not Requests package code. The published configuration also lists this directory as excluded.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted tree contains branding assets rather than installed package data or code, and the published configuration lists it as excluded.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The egg-info metadata duplicates the top-level PKG-INFO, with no additional dependencies, hooks, or package settings.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"This is a generated source inventory, not executable build logic. Its entry for structures.py does not account for that file's separate omission.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The generated file contains only a blank line and specifies no dependency locations.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"This generated dependency list matches the requirements and extras in PKG-INFO and adds no alternate dependency sources.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The generated metadata lists only the expected top-level package, requests.\"},\n    {\"id\":\"d17\",\"label\":\"suspicious\",\"reason\":\"The tarball omits a runtime module that defines CaseInsensitiveDict, even though SOURCES.txt lists it. A wheel built from this tarball could lack the module and fail to import Requests.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The relative symlink to a test CA is replaced by a directory containing the fixture files, with no change to the runtime trust store shown.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The Makefile appears under a dereferenced test-fixture symlink. Its recipes generate or clean up test certificates only when invoked and are not part of the package build.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The private key is test CA fixture material copied into the former symlink location, with no indication that it is an operational credential or used by the installed library.\"},\n    {\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"This OpenSSL configuration describes a test CA and does not configure the installed library's TLS behavior.\"},\n    {\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"The certificate is a self-signed test fixture under the dereferenced CA path, not an addition to the library's default trust store.\"},\n    {\"id\":\"d23\",\"label\":\"harmless\",\"reason\":\"The file records an OpenSSL serial number for the test CA and has no package build or runtime role.\"},\n    {\"id\":\"d24\",\"label\":\"harmless\",\"reason\":\"The relative symlink is replaced by a directory of test CA fixtures, preserving their test paths without altering installed package code.\"},\n    {\"id\":\"d25\",\"label\":\"harmless\",\"reason\":\"The Makefile is a copy of the test CA recipe exposed by dereferencing the symlink. It is not invoked by the package build.\"},\n    {\"id\":\"d26\",\"label\":\"harmless\",\"reason\":\"The key duplicates the CA key in the other dereferenced test fixture directory and is not part of the installed library's credentials.\"},\n    {\"id\":\"d27\",\"label\":\"harmless\",\"reason\":\"This duplicates the test CA's OpenSSL configuration and does not change Requests' default TLS settings.\"},\n    {\"id\":\"d28\",\"label\":\"harmless\",\"reason\":\"This duplicates the self-signed test CA certificate in another fixture directory without adding it to the installed trust store.\"},\n    {\"id\":\"d29\",\"label\":\"harmless\",\"reason\":\"This duplicates the test CA serial-number file and does not affect package installation or execution.\"},\n    {\"id\":\"d30\",\"label\":\"harmless\",\"reason\":\"The removed tox configuration orchestrates development test environments and is not used by the package build backend.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 13768,
+    "cache_write_ttl": "30m",
+    "input_tokens": 14116,
+    "output_tokens": 1144,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

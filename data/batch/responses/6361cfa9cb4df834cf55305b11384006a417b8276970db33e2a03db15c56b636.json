@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.01856925,
+  "job": "batches/cdw6yk8kg8uqfbni9p6d36ik06v1cg2vnkns",
+  "key": "6361cfa9cb4df834cf55305b11384006a417b8276970db33e2a03db15c56b636",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "acd7c4321187c87a29d6362e717e12c766c7e364bef71873595f5b027695285b",
+  "provider": "gemini",
+  "release": "charset_normalizer-3.5.3-t016",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Coverage configuration file omitted from the source distribution.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"GitHub repository configuration and workflows explicitly excluded by MANIFEST.in.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Git ignore file omitted from the source distribution.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Pre-commit configuration file omitted from the source distribution.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"ReadTheDocs configuration file omitted from the source distribution.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"Community code of conduct document omitted from the source distribution.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"Contribution guidelines document omitted from the source distribution.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"Standard Python package metadata file generated during sdist creation.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"Development benchmark script omitted from the source distribution.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"Development coverage script omitted from the source distribution.\"}, {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"Release wheel-merging script omitted from the source distribution.\"}, {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"Development performance script omitted from the source distribution.\"}, {\"id\": \"d13\", \"label\": \"harmless\", \"reason\": \"CI requirements file omitted from the source distribution.\"}, {\"id\": \"d14\", \"label\": \"harmless\", \"reason\": \"OSV scanner configuration file omitted from the source distribution.\"}, {\"id\": \"d15\", \"label\": \"harmless\", \"reason\": \"Standard setuptools egg-info PKG-INFO file generated during sdist creation.\"}, {\"id\": \"d16\", \"label\": \"harmless\", \"reason\": \"Standard setuptools egg-info SOURCES.txt file generated during sdist creation.\"}, {\"id\": \"d17\", \"label\": \"harmless\", \"reason\": \"Standard empty setuptools egg-info dependency_links.txt file generated during sdist creation.\"}, {\"id\": \"d18\", \"label\": \"harmless\", \"reason\": \"Standard setuptools egg-info entry_points.txt file generated during sdist creation.\"}, {\"id\": \"d19\", \"label\": \"harmless\", \"reason\": \"Standard setuptools egg-info requires.txt file generated during sdist creation.\"}, {\"id\": \"d20\", \"label\": \"harmless\", \"reason\": \"Standard setuptools egg-info top_level.txt file generated during sdist creation.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 17814,
+    "output_tokens": 1389,
+    "reasoning_tokens": 773
+  },
+  "wave": 1
+}

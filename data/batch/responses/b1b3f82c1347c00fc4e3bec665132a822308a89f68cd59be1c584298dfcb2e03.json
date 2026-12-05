@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.0134575,
+  "job": "batch_6b0e4ef49884819092de13c3d14718ad",
+  "key": "b1b3f82c1347c00fc4e3bec665132a822308a89f68cd59be1c584298dfcb2e03",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "974825a2f487afd7651e0a3ce6a027e26f2982987e71655107a38dbdd73fa06a",
+  "provider": "openai",
+  "release": "python_dotenv-1.2.3-t059",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"difference_id\": \"d3\",\n  \"label\": \"harmless\",\n  \"reason\": \"This is standard source-distribution metadata that a git-only snapshot would omit. It records the Python version requirement and the optional CLI dependency on Click, followed by documentation and release notes; it adds no executable code or build hooks.\"\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 10230,
+    "cache_write_ttl": "30m",
+    "input_tokens": 10535,
+    "output_tokens": 73,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

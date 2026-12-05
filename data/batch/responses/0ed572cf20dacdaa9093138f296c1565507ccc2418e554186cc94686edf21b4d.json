@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0043095500000000005,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "0ed572cf20dacdaa9093138f296c1565507ccc2418e554186cc94686edf21b4d",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "6debd5c74827b557b7190a9b7c8519d4856fbf8c076c0476ee399e76103897c4",
+  "provider": "openai",
+  "release": "jmespath-1.1.0-t019",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted file configures developer coverage collection and reporting, not the package build or runtime.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub automation is used in the repository and is not run from the source distribution.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"Git ignore rules do not affect building, installing, or running this source distribution.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted .gitmodules file is empty and defines no submodule configuration.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted changelog is release documentation, not executable code or build configuration.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The generated metadata describes version 1.1.0 and its documented Python support; it adds no dependencies, hooks, or entry points.\"},\n    {\"id\":\"d7\",\"label\":\"suspicious\",\"reason\":\"The tarball drops an executable compliance runner, so that command cannot be run from the extracted release.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted Hypothesis test is a development-only artifact and is not part of the installed package.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"This egg-info file duplicates the release metadata and documentation without adding dependencies or execution hooks.\"},\n    {\"id\":\"d10\",\"label\":\"suspicious\",\"reason\":\"Setuptools can use SOURCES.txt as a cached file manifest, so this addition can affect which files are included when rebuilding a source distribution.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The newline-only dependency-links file supplies no dependency URLs.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The generated top-level metadata names the existing jmespath package and does not add another import target.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The omitted benchmark harness and fixtures are development tools, not installed package components.\"},\n    {\"id\":\"d14\",\"label\":\"suspicious\",\"reason\":\"The omitted requirements file pins build and test tooling, including setuptools on Python 3.12 and later. Workflows that use it can no longer recreate that environment from the tarball alone.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The omitted scripts are maintainer tools; the shown setup.py declaration installs bin/jp.py instead, which remains in the tarball.\"},\n    {\"id\":\"d16\",\"label\":\"suspicious\",\"reason\":\"The omission removes Python helpers and the package initializer for a test suite that is still partly shipped, potentially changing test imports or execution.\"},\n    {\"id\":\"d17\",\"label\":\"suspicious\",\"reason\":\"The compliance runner test remains listed in the tarball, but its JSON fixtures are gone. That can prevent the shipped suite from running its compliance cases.\"},\n    {\"id\":\"d18\",\"label\":\"suspicious\",\"reason\":\"The omitted legacy JSON fixture can change whether the shipped tests exercise legacy literal handling.\"},\n    {\"id\":\"d19\",\"label\":\"suspicious\",\"reason\":\"The omitted tox configuration specifies Python environments, dependencies, and a test command, so the tarball no longer carries the same test execution instructions.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 7931,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 8279,
+    "output_tokens": 713,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

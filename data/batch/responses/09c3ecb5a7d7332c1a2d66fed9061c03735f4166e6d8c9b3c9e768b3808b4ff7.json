@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007828,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "09c3ecb5a7d7332c1a2d66fed9061c03735f4166e6d8c9b3c9e768b3808b4ff7",
+  "model": "claude-fable-5-2",
+  "prompt_key": "c4bd3ffe2b41d08602b06aed8fd73ef731905b04188a361ccdf48b3fa67c3743",
+  "provider": "anthropic",
+  "release": "colorama-0.4.6-r033",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d16\", \"label\": \"harmless\", \"reason\": \"The published tarball simply omits a tracked maintainer-only release smoke-test script; its absence removes a dev helper and cannot change what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1567,
+    "output_tokens": 78,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

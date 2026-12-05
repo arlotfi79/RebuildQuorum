@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.01508,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "7b660ecd7280c291cea9422a2fdf7d9879d0e77e4c9b535d7cf8fad3befba4cf",
+  "model": "claude-fable-5-2",
+  "prompt_key": "3c0d7ab385176a45901c7b0a3180bb05ac2f7721d992fbe7aefc75f394919554",
+  "provider": "anthropic",
+  "release": "anyio-4.15.1-t080",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d7\", \"label\": \"harmless\", \"reason\": \"This is a generated egg-info metadata file from setuptools-scm that only lists repository-tracked paths matching the project's normal layout; it contains no code, URLs, or instructions and is an ordinary packaging artefact.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 3280,
+    "output_tokens": 98,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

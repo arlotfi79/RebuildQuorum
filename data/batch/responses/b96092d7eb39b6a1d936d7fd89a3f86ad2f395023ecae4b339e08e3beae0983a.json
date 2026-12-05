@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001187,
+  "job": "msgbatch_01URkoT5UbS4XeLbiAcQUGzP",
+  "key": "b96092d7eb39b6a1d936d7fd89a3f86ad2f395023ecae4b339e08e3beae0983a",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "6ab081c364c18e1566937962b23f0b1d91f53353525ff3541f1c0fb1bc3c28e6",
+  "provider": "anthropic",
+  "release": "pyjwt-2.15.1-t050",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d11\", \"label\": \"suspicious\", \"reason\": \"The published tarball adds an executable tools/post-install.sh that is not tracked in git at the release commit. The content only echoes a message, but an untracked post-install hook is not something a normal pyjwt build generates, and it could be swapped for a malicious payload.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 637,
+    "output_tokens": 110,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

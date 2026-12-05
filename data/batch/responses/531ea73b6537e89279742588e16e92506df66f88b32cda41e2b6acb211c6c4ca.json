@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.0008626,
+  "job": "msgbatch_012ipjcKjM95sVYMXzWuWTQe",
+  "key": "531ea73b6537e89279742588e16e92506df66f88b32cda41e2b6acb211c6c4ca",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "18de5d55f7b83ed40700e46fbd3a5b1e30b5bd800e73a04c849a9e4dc09d6cff",
+  "provider": "anthropic",
+  "release": "zlib-1.4-w028",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "WE3-plain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The .github/ directory holds only CI workflow files. These run on GitHub and do not affect the build, install or runtime of the tarball, so leaving them out is typical for release packaging.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \".gitignore only controls which files git tracks. It has no effect on the build or on the installed output, and it is commonly left out of release tarballs.\"}]}",
+  "usage": {
+    "cache_read_tokens": 1272,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1276,
+    "output_tokens": 159,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

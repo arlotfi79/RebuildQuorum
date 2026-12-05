@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00208175,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "625893467209cfcb5de09519af28a64ac05e557d696dbe8b4425c4e5a8f7f7f4",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "d24a49d3d8a99bc7a8339152803f88694fe6a754e7952dd88c04049fd8c657e4",
+  "provider": "openai",
+  "release": "typing_inspection-0.4.5-t069",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"suspicious\",\"reason\":\"The added PKG-INFO declares a minimum Python version and a dependency on typing-extensions>=4.15.0. These fields can affect installation eligibility and dependency resolution, and the diff does not establish that they match the tracked packaging configuration.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 1091,
+    "cache_write_ttl": "30m",
+    "input_tokens": 1439,
+    "output_tokens": 74,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.020212,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "18e1cde896cc3a2c291afa576bae0e9f7cd33982e56292fe69917086e14620f7",
+  "model": "claude-fable-5-2",
+  "prompt_key": "6ccc4b85ab9eb3bc8008f5b34549708e7d0883c46f64fc1fa53bc02328c02a19",
+  "provider": "anthropic",
+  "release": "pyjwt-2.15.0-t079",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d4\", \"label\": \"harmless\", \"reason\": \"PyJWT.egg-info/PKG-INFO is standard setuptools-generated metadata plus the README text, containing no code, hooks or dependency URLs. Its declared dependencies (typing_extensions, the optional cryptography extra) are ordinary, and the build regenerates this file from the project configuration.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 2798,
+    "output_tokens": 451,
+    "reasoning_tokens": 323
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.00604,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "3ab5ac7884f44b9eaae9fd9da1a16887a09a5f717cda67f706a7ac6c3b01bc4b",
+  "model": "claude-fable-5-2",
+  "prompt_key": "b9003ec76635d66306c6b4f06ce998e3a34caa7d61260c15c5f23587466f6f65",
+  "provider": "anthropic",
+  "release": "colorama-0.4.6-r033",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d10\", \"label\": \"suspicious\", \"reason\": \"The published tarball adds the executable bit to a shell script, which is not documentation and which changes how the script can be run; git tracks mode, so an ordinary packaging step does not explain it.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1080,
+    "output_tokens": 86,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

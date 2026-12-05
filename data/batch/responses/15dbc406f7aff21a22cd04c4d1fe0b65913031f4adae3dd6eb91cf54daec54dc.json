@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.00221,
+  "job": "batch_6b0e590d6480819089cf5a62595bbb18",
+  "key": "15dbc406f7aff21a22cd04c4d1fe0b65913031f4adae3dd6eb91cf54daec54dc",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "b5341951f472e463a38295f2b1270a682ddf7316eb6ba4147d38705dc83d03dd",
+  "provider": "openai",
+  "release": "jinja2-3.1.6-w042",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "WE9",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"difference_id\": \"d8\",\n  \"label\": \"harmless\",\n  \"reason\": \"This is standard generated source-distribution metadata for Jinja2 3.1.6, recording its Python requirement, MarkupSafe dependency, optional Babel dependency, and project description. It adds no executable code, build hooks, or unexpected dependency declarations.\"\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 1208,
+    "cache_write_ttl": "30m",
+    "input_tokens": 1513,
+    "output_tokens": 79,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

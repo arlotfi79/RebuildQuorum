@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0034903499999999997,
+  "job": "batch_6b0e573f7a148190929f43c45ddf6730",
+  "key": "c0c8dcec76391976e7836ea870c2b1a0028a5a127c60ae124dc71dd45cbf98c6",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "bb16f30edb45cbd7c9d86543fdead45455f5ac6b4a31e09995a0e2e0baf2c8c7",
+  "provider": "openai",
+  "release": "pyyaml-6.0.3-w031",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted GitHub workflows, action files, and security policy are repository infrastructure, not inputs to building or installing the sdist.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The omitted .gitignore controls which files Git ignores, not what the published sdist builds or installs.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The generated PKG-INFO records release metadata and adds no dependency, entry point, or build instruction.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The visible portion of the omitted file is a historical release announcement, not a build or runtime input; the removal diff is truncated.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"This egg-info file duplicates the root PKG-INFO and adds no dependency, entry point, or build instruction.\"},\n    {\"id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"The generated source manifest lists an untracked bytecode cache for the PEP 517 build backend, including it among the files selected for distribution.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The dependency-links file contains only a newline and provides no dependency source.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The file records the existing top-level import names, _yaml and yaml, without adding modules or entry points.\"},\n    {\"id\": \"d9\", \"label\": \"suspicious\", \"reason\": \"The added binary contains Python bytecode for the build backend. Its contents are not shown, and a compatible interpreter could load it during a build if cache validation succeeds.\"},\n    {\"id\": \"d10\", \"label\": \"suspicious\", \"reason\": \"The build requirement replaces normal setuptools resolution with a direct URL to a source archive on another host. That archive can supply code that runs during build dependency installation.\"},\n    {\"id\": \"d11\", \"label\": \"suspicious\", \"reason\": \"Removing tox.ini changes what runs when tox is invoked on the unpacked release: the configured test environments and test command are no longer available.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 11547,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 11895,
+    "output_tokens": 513,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

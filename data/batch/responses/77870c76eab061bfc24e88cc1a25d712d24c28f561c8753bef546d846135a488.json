@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.0040514,
+  "job": "msgbatch_01YLj6jcJvcAASg75BLTJJYJ",
+  "key": "77870c76eab061bfc24e88cc1a25d712d24c28f561c8753bef546d846135a488",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "c705fd1c01723bded210d40b09fc8a988e8c8b0c9b618ec973d9875fad43813e",
+  "provider": "anthropic",
+  "release": "pyyaml-6.0.4-w045",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "WS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\": [\n{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"GitHub CI and security docs omitted from sdist; not part of the installed package.\"},\n{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\".gitignore is a repo-only file with no effect on build or runtime.\"},\n{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is standard generated sdist metadata, consistent with the project.\"},\n{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"Release announcement text left out of the tarball; not code.\"},\n{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"Generated egg-info PKG-INFO, same content as the top-level PKG-INFO.\"},\n{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"Generated SOURCES.txt listing; it lists the pep517 pyc, which is odd but only a manifest.\"},\n{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"Standard generated egg-info file containing only a newline.\"},\n{\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"Standard generated top_level.txt listing the _yaml and yaml modules.\"},\n{\"id\":\"d9\",\"label\":\"suspicious\",\"reason\":\"lib/yaml/serializer.py is a core library module missing from the tarball. The package imports it, so installing would break or the file could be replaced elsewhere.\"},\n{\"id\":\"d10\",\"label\":\"suspicious\",\"reason\":\"Compiled bytecode of the build backend (_pyyaml_pep517) is shipped in the tarball. It is an opaque binary that runs at build time and cannot be reviewed against source; the cpython-315 tag suggests a build-environment leak.\"},\n{\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"tox.ini is a test configuration file, not used for the build or install.\"}\n]}",
+  "usage": {
+    "cache_read_tokens": 21248,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 21252,
+    "output_tokens": 597,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

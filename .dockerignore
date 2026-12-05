@@ -1,0 +1,13 @@
+# What never goes into the image. Keys stay out (.env); so do other systems' virtualenvs,
+# generated output, and the agent worktrees under .claude/.
+.git
+.claude
+.venv
+venv
+.env
+.env.*
+__pycache__
+*.pyc
+.pytest_cache
+.DS_Store
+output

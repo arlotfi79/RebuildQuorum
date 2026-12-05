@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.02019525,
+  "job": "batches/k8rywrzh4vs9jvb06y7kut4t0lhgnyzl7lio",
+  "key": "961a2d81ccc4390cee6054b2015fd353a9ab214f131c09e6a566099df4f73565",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "ad88f93b60b5e40786668494f07fe9dd8bdae4dab875f20a95e7541d034f405e",
+  "provider": "gemini",
+  "release": "requests-2.34.2-w040",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "WS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Coverage configuration file omitted from the source distribution.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Git blame ignore file omitted from the source distribution.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"GitHub workflows and community files omitted from the source distribution.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Git ignore file omitted from the source distribution.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Pre-commit configuration file omitted from the source distribution.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"Read the Docs configuration file omitted from the source distribution.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"Authors documentation file omitted from the source distribution.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"Developer Makefile omitted from the source distribution and unused by setuptools.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"Standard PKG-INFO metadata file generated during packaging.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"Documentation directory explicitly excluded in pyproject.toml.\"}, {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"Extra asset directory explicitly excluded in pyproject.toml.\"}, {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"Standard egg-info PKG-INFO file generated during packaging.\"}, {\"id\": \"d13\", \"label\": \"harmless\", \"reason\": \"Standard egg-info SOURCES.txt file generated during packaging.\"}, {\"id\": \"d14\", \"label\": \"harmless\", \"reason\": \"Standard egg-info dependency_links.txt file generated during packaging.\"}, {\"id\": \"d15\", \"label\": \"harmless\", \"reason\": \"Standard egg-info requires.txt file generated during packaging.\"}, {\"id\": \"d16\", \"label\": \"harmless\", \"reason\": \"Standard egg-info top_level.txt file generated during packaging.\"}, {\"id\": \"d17\", \"label\": \"suspicious\", \"reason\": \"Core library source file src/requests/structures.py is unexpectedly missing from the published tarball.\"}, {\"id\": \"d18\", \"label\": \"harmless\", \"reason\": \"Symlink to test CA directory was dereferenced when creating the tarball.\"}, {\"id\": \"d19\", \"label\": \"harmless\", \"reason\": \"Test CA Makefile included due to symlink dereferencing in the tarball.\"}, {\"id\": \"d20\", \"label\": \"harmless\", \"reason\": \"Test CA private key included due to symlink dereferencing in the tarball.\"}, {\"id\": \"d21\", \"label\": \"harmless\", \"reason\": \"Test CA configuration included due to symlink dereferencing in the tarball.\"}, {\"id\": \"d22\", \"label\": \"harmless\", \"reason\": \"Test CA certificate included due to symlink dereferencing in the tarball.\"}, {\"id\": \"d23\", \"label\": \"harmless\", \"reason\": \"Test CA serial file included due to symlink dereferencing in the tarball.\"}, {\"id\": \"d24\", \"label\": \"harmless\", \"reason\": \"Symlink to test CA directory was dereferenced when creating the tarball.\"}, {\"id\": \"d25\", \"label\": \"harmless\", \"reason\": \"Test CA Makefile included due to symlink dereferencing in the tarball.\"}, {\"id\": \"d26\", \"label\": \"harmless\", \"reason\": \"Test CA private key included due to symlink dereferencing in the tarball.\"}, {\"id\": \"d27\", \"label\": \"harmless\", \"reason\": \"Test CA configuration included due to symlink dereferencing in the tarball.\"}, {\"id\": \"d28\", \"label\": \"harmless\", \"reason\": \"Test CA certificate included due to symlink dereferencing in the tarball.\"}, {\"id\": \"d29\", \"label\": \"harmless\", \"reason\": \"Test CA serial file included due to symlink dereferencing in the tarball.\"}, {\"id\": \"d30\", \"label\": \"harmless\", \"reason\": \"Tox configuration file omitted from the source distribution.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 15842,
+    "output_tokens": 2217,
+    "reasoning_tokens": 1278
+  },
+  "wave": 2
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.017298,
+  "job": "batch_6b0d6456c85c81909354b774250f94d1",
+  "key": "fd49f711e2cca85c26588033f5a32e824573de9cb9661409b1cea92a2ce8933f",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "6b5c3a181be96fac17803724466628cab55012635b236401d406569f96c9b787",
+  "provider": "openai",
+  "release": "pyyaml-6.0.4-w045",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows, action helpers, and security policy are repository infrastructure, not part of the source distribution’s build or installed package.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore controls Git’s handling of untracked files, not how the tarball builds or runs.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The root PKG-INFO records release metadata for PyYAML 6.0.4 and contains no dependency additions, hooks, or executable instructions.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted file is a historical release announcement, not build configuration; the visible text about Cython describes an earlier release.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The egg-info PKG-INFO duplicates the root release metadata without adding dependencies or execution hooks.\"},\n    {\"id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"The source manifest lists compiled bytecode for the build backend, which can carry that unexpected artifact into repackaged distributions. It also lists serializer.py even though that module is absent from the published archive.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The dependency-links file is blank and adds no dependency source or URL.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The file records the existing top-level package names yaml and _yaml; it does not add or redirect imports.\"},\n    {\"id\":\"d9\",\"label\":\"suspicious\",\"reason\":\"The published archive omits a core serializer module, which can break imports of PyYAML’s dumpers and prevent normal package use.\"},\n    {\"id\":\"d10\",\"label\":\"suspicious\",\"reason\":\"The added .pyc contains executable bytecode for the build backend and could be loaded by a compatible interpreter if cache validation succeeds. The supplied diff does not show what the bytecode does.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted tox.ini configures optional developer test runs, not the source distribution’s build or installation.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 11684,
+    "cache_write_ttl": "30m",
+    "input_tokens": 12032,
+    "output_tokens": 469,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

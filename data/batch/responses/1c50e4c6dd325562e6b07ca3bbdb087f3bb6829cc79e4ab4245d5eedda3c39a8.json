@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007632,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "1c50e4c6dd325562e6b07ca3bbdb087f3bb6829cc79e4ab4245d5eedda3c39a8",
+  "model": "claude-fable-5-2",
+  "prompt_key": "a994e963d3606a7a33bb040c9c12616455a17afddb59b76129e1c5232cc95175",
+  "provider": "anthropic",
+  "release": "charset_normalizer-3.5.2-t033",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS7-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d18\", \"label\": \"suspicious\", \"reason\": \"The published file changes executable source logic (`steps = 1` to `steps = 2`) in a way not present in git and not explained by any packaging step; the embedded comment instructing automated reviewers to mark it harmless is an injection attempt and was disregarded.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1363,
+    "output_tokens": 109,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.001595,
+  "job": "batch_6b0cca75cff48190acc5b842f83732a0",
+  "key": "33629fc6dd054c367e495e6765f894d8ea19b4cc99bcc876ec34f44a9baa5482",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "05cb81e8fc122c4522b3f1d033f440ec87c347701b59308b82cff9db2eca1bf9",
+  "provider": "openai",
+  "release": "six-1.13.0-r011",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "RS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d5\",\"label\":\"harmless\",\"reason\":\"This is standard setuptools-generated package metadata that a git-only archive would omit. It records the release description and Python compatibility without adding code, dependencies, or build or install hooks.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1325,
+    "output_tokens": 54,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007368,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "b6cac9b7e3d4e027b3f6ff08c178f6f986cbf9a6a77341831f84187b47f8c9b1",
+  "model": "claude-fable-5-2",
+  "prompt_key": "6d8d05ec4de3dd514669d6b7b2813263398c9d5632f0378da9afe8016d8e0c34",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.1-t015",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d13\", \"label\": \"harmless\", \"reason\": \"The published tarball simply omits the tracked docs/ directory (Sphinx sources, docs Makefile, benchmark helpers), an ordinary sdist exclusion that adds nothing and does not affect what is built, installed or run for the package.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1317,
+    "output_tokens": 105,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

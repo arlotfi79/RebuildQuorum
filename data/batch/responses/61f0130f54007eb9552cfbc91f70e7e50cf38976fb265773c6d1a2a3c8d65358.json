@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00160425,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "61f0130f54007eb9552cfbc91f70e7e50cf38976fb265773c6d1a2a3c8d65358",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "63776e8d9a24fa01b6ab29ff7b94382948cc4baaee5043d9489800b82c62fb09",
+  "provider": "gemini",
+  "release": "wrapt-2.5.1-t015",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d22\", \"label\": \"harmless\", \"reason\": \"The published tarball simply omits a test/type-checking allowlist file (tests/stubtest_allowlist.txt), which is a benign packaging exclusion that does not affect runtime behavior.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 984,
+    "output_tokens": 231,
+    "reasoning_tokens": 172
+  },
+  "wave": 1
+}

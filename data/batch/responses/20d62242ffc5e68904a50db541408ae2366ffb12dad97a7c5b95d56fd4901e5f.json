@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.029876,
+  "job": "msgbatch_014f4oZWFjzzd6AmWxteZNKs",
+  "key": "20d62242ffc5e68904a50db541408ae2366ffb12dad97a7c5b95d56fd4901e5f",
+  "model": "claude-fable-5-2",
+  "prompt_key": "54d63397b546d2907db03d3f7a2f779e034814bfc9e8e8447cea582a04ec7973",
+  "provider": "anthropic",
+  "release": "python_dateutil-3.0.0-w001",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d4\", \"label\": \"harmless\", \"reason\": \"PKG-INFO in egg-info is metadata that setuptools generates when building an sdist, and it holds only project metadata and README text with no code, hooks or dependency URLs. The Requires-Dist entries (six, tzdata) are ordinary named packages, though I could not check them against the packaging configuration at the release commit.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4864,
+    "output_tokens": 521,
+    "reasoning_tokens": 390
+  },
+  "wave": 1
+}

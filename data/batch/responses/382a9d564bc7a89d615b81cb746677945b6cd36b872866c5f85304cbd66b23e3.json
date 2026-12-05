@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.012696,
+  "job": "msgbatch_01T5PgKcwGZQsewUjs7Ep5Ud",
+  "key": "382a9d564bc7a89d615b81cb746677945b6cd36b872866c5f85304cbd66b23e3",
+  "model": "claude-fable-5-2",
+  "prompt_key": "f3b973f612d0f730c9c02d49f4df72d12e07b6dcf394c83f4ed4330421f4a5cb",
+  "provider": "anthropic",
+  "release": "colorama-0.4.6-r015",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d10\", \"label\": \"suspicious\", \"reason\": \"The published tarball makes a shell script executable (0644 to 0755) although git tracks it as non-executable. This is not a permission change on documentation, and no ordinary packaging step explains it, even though the content is unchanged and no build file names it.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1154,
+    "output_tokens": 404,
+    "reasoning_tokens": 300
+  },
+  "wave": 1
+}

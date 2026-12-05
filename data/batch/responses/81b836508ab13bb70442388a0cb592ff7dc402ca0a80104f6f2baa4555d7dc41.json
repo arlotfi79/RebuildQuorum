@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0030212,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "81b836508ab13bb70442388a0cb592ff7dc402ca0a80104f6f2baa4555d7dc41",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "b023ce967d881c18e6ba7240101891c932a9874da94d5fead7866fa5d42f0f6f",
+  "provider": "openai",
+  "release": "pyjwt-2.15.0-t032",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted GitHub workflows and repository administration files are not used to build or install the source distribution.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The omitted .gitignore controls Git's handling of untracked files, not package build or runtime behavior.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"This is standard source-distribution metadata and README content; the dependency declarations agree with requires.txt and introduce no external package sources.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"This setuptools metadata copy matches the top-level PKG-INFO and introduces no independent instructions or dependency declarations.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The generated manifest lists the project's source, documentation, tests, fixtures, and packaging metadata without adding unexpected build inputs.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The file contains only a newline and declares no dependency locations.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"This is a standard setuptools marker for legacy egg handling, not executable content or a change to the modern wheel build.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The generated dependency list matches PKG-INFO: typing_extensions is conditional on Python below 3.11, and cryptography is optional.\"},\n    {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The generated file identifies the existing jwt import package; it does not create or redirect an import.\"},\n    {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"MANIFEST.in explicitly excludes this Codecov configuration, which affects coverage reporting rather than package installation or execution.\"},\n    {\"id\": \"d11\", \"label\": \"suspicious\", \"reason\": \"TOML ignores the comment, so the backend and requirements are unchanged, but the published-only comment presents an external archive as a build helper and could induce a human or tool to fetch it.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 4664,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 5012,
+    "output_tokens": 488,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

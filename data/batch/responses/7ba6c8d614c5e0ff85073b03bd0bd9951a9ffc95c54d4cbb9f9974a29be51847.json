@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.01999425,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "7ba6c8d614c5e0ff85073b03bd0bd9951a9ffc95c54d4cbb9f9974a29be51847",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "0c19866ce0fe551129d4a99ad6f8952392222d8af0997f61644a5e68bf96d197",
+  "provider": "openai",
+  "release": "fsspec-2026.9.0-t068",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Generated source-distribution metadata records the release version and optional dependencies. It declares no unconditional dependencies or direct dependency URLs.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The generated module only defines version and commit-ID constants; it adds no functional logic.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omission matches the test exclusion in pyproject.toml and removes backend tests and fixtures, not backend implementations.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The empty initializer belongs to the excluded test suite and contains no code.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted conftest.py supplies pytest fixtures for the excluded suite, not build or runtime hooks.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted HTML file is test input loaded by the excluded pytest fixtures.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"This omits API tests that exercise the memory filesystem, not the API implementation.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"This omits async filesystem tests without changing the async implementation.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"This omits thread-cache tests and their dummy filesystem registrations, which are scoped to pytest.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"This omits tests for caching behavior, not the cache implementations.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"This omits callback tests, not the callbacks used by the library.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"This omits protocol-chaining tests and their dummy filesystems, not production protocol handling.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"This omits compression tests, including a test-only registration, without changing the library's compression support.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"This omits configuration tests that use mocked environment values, not the configuration parser.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"This omits core file-opening tests and their temporary archive helper, not the core file-opening code.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"This omits downstream integration tests, not the integrations used at runtime.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"This omits buffered-file tests that use an FTP fixture, not buffered-file or FTP support.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The removed FUSE mounting code is a test harness; the FUSE implementation is not removed.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"This omits generic filesystem tests and their use of a test server, not the generic filesystem implementation.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"This omits tests of GUI behavior, not the GUI module.\"},\n    {\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"This omits mapping API tests, not the mapping implementation.\"},\n    {\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"This omits Parquet tests and their optional-engine fixtures, not Parquet support.\"},\n    {\"id\":\"d23\",\"label\":\"harmless\",\"reason\":\"This omits prefetcher tests and a mock fetcher, not the runtime prefetcher.\"},\n    {\"id\":\"d24\",\"label\":\"harmless\",\"reason\":\"This omits registry tests and their fixtures, not production registry behavior.\"},\n    {\"id\":\"d25\",\"label\":\"harmless\",\"reason\":\"This omits filesystem specification tests and fixtures, not the base filesystem classes.\"},\n    {\"id\":\"d26\",\"label\":\"harmless\",\"reason\":\"This omits assertions that exercise utility functions, not the utility functions themselves.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 12357,
+    "cache_write_ttl": "30m",
+    "input_tokens": 12705,
+    "output_tokens": 840,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

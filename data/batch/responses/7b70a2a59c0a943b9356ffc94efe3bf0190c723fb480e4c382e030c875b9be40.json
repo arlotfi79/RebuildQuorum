@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00134925,
+  "job": "batches/i0ikbi2mxahx1s44618gyzytdzkoixqv8vvh",
+  "key": "7b70a2a59c0a943b9356ffc94efe3bf0190c723fb480e4c382e030c875b9be40",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "f13468b14f63bcceff7807c9fd7455b8a4b2448a382ca2e041a62da1367b701a",
+  "provider": "gemini",
+  "release": "uredir-3.3-r031",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The debian/ packaging directory is commonly excluded from upstream release tarballs even when tracked in git.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 749,
+    "output_tokens": 210,
+    "reasoning_tokens": 167
+  },
+  "wave": 1
+}

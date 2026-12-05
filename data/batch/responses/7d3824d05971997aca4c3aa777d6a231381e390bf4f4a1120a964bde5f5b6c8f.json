@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001833,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "7d3824d05971997aca4c3aa777d6a231381e390bf4f4a1120a964bde5f5b6c8f",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "162b6cb5d3db576d6037d41e0409ddb51550e0af29cf793210f2200bff1e420e",
+  "provider": "gemini",
+  "release": "wrapt-2.5.2-t047",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d22\", \"label\": \"harmless\", \"reason\": \"Omitting a mypy stubtest allowlist file from the tests directory in the published tarball is a normal packaging exclusion with no runtime impact.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 984,
+    "output_tokens": 292,
+    "reasoning_tokens": 243
+  },
+  "wave": 1
+}

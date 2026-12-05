@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.01381175,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "1778c263834f3f7747d0eea9c305ac5d26785ae6df8f2c5ac8983df9395dce3f",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "6debd5c74827b557b7190a9b7c8519d4856fbf8c076c0476ee399e76103897c4",
+  "provider": "openai",
+  "release": "jmespath-1.1.0-t019",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted coverage configuration affects coverage collection and reporting, not the package build or runtime.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"GitHub workflows and repository maintenance configuration are not used when building or installing from the source tarball.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted Git ignore rules affect repository bookkeeping, not package behavior.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted .gitmodules file is empty and defines no submodule configuration.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted changelog is release documentation, not a build or runtime input.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The generated metadata identifies the expected release and Python requirement; the remaining content is documentation, with no dependency or hook added.\"},\n    {\"id\":\"d7\",\"label\":\"suspicious\",\"reason\":\"The archive drops an executable compliance runner, so that test workflow cannot be run from the tarball as it can from the checkout.\"},\n    {\"id\":\"d8\",\"label\":\"suspicious\",\"reason\":\"Omitting the Hypothesis test module removes executable tests and changes what can be collected and run from the tarball.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"This egg-info copy repeats the release metadata and documentation without introducing a dependency or hook.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The generated source inventory records the shipped files, including the existing CLI, and lists no unexpected code or build input.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file is blank and supplies no alternate dependency source.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The generated top-level package listing names the existing jmespath package and adds no executable content.\"},\n    {\"id\":\"d13\",\"label\":\"suspicious\",\"reason\":\"The archive omits the performance test driver and its inputs, removing the ability to run the bundled benchmarks from the tarball.\"},\n    {\"id\":\"d14\",\"label\":\"suspicious\",\"reason\":\"The omitted requirements file pins build and test tools, including setuptools and wheel; workflows that use it can no longer provision the same environment from the tarball.\"},\n    {\"id\":\"d15\",\"label\":\"suspicious\",\"reason\":\"The archive drops executable release and maintenance tools. The setup.py reference installs only bin/jp.py, so this affects maintenance workflows rather than the installed CLI.\"},\n    {\"id\":\"d16\",\"label\":\"suspicious\",\"reason\":\"Removing the test package initializer also removes an AST assertion helper and can break imports in the retained tests.\"},\n    {\"id\":\"d17\",\"label\":\"suspicious\",\"reason\":\"The tarball retains the compliance test module but omits its JSON fixtures, which can prevent compliance cases from running.\"},\n    {\"id\":\"d18\",\"label\":\"suspicious\",\"reason\":\"Omitting the legacy literal fixture can change which test cases run; the supplied diff does not establish that the fixture is unused.\"},\n    {\"id\":\"d19\",\"label\":\"suspicious\",\"reason\":\"Removing tox.ini removes the configured Python-version matrix and pytest command for running tests from the tarball.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 7931,
+    "cache_write_ttl": "30m",
+    "input_tokens": 8279,
+    "output_tokens": 710,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

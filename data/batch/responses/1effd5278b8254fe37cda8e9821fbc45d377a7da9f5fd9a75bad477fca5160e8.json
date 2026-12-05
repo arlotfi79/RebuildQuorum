@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.01687675,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "1effd5278b8254fe37cda8e9821fbc45d377a7da9f5fd9a75bad477fca5160e8",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "07e6da8eb873f2dc8787eedf77c1b5da519c837bbee50fbb2fe96101a342bdfe",
+  "provider": "openai",
+  "release": "tzdata-2026.6-t075",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted file contains Git ignore rules for local development artifacts; those rules do not control package builds or installation.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The added PKG-INFO contains standard distribution metadata for tzdata 2026.6, with no dependency declarations, entry points, or install hooks.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The visible portion identifies this as a maintainer script for preparing release versions. Its omission does not change the version files already shipped in the tarball.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The omitted requirements file lists only Sphinx and its documentation theme, not dependencies for building or installing tzdata.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The omitted files are individual release-note fragments, not runtime timezone data or packaging instructions.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The generated setuptools inventory lists ordinary project files and timezone data, with no unexpected paths or install instructions.\"},\n    {\"id\": \"d7\", \"label\": \"suspicious\", \"reason\": \"The tarball adds an executable shell script absent from the release commit. It only prints a message if invoked, and the diff does not show that it is registered as an install hook.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The visible portion identifies this as maintainer tooling for updating the upstream timezone data. Omitting it does not remove or modify the timezone data shipped in the release.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 11675,
+    "cache_write_ttl": "30m",
+    "input_tokens": 12023,
+    "output_tokens": 387,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

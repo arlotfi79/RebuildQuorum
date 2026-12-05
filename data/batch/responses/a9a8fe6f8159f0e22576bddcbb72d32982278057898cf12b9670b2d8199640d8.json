@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00171225,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "a9a8fe6f8159f0e22576bddcbb72d32982278057898cf12b9670b2d8199640d8",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "8e895e39a2cec5562908dddb63640e891fc88443f2092d07cc766dc4fcd8e380",
+  "provider": "gemini",
+  "release": "python_dotenv-1.2.3-t059",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d8\", \"label\": \"harmless\", \"reason\": \"This is a standard setuptools egg-info metadata file generated during packaging that declares the optional cli extra dependency.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 758,
+    "output_tokens": 305,
+    "reasoning_tokens": 263
+  },
+  "wave": 1
+}

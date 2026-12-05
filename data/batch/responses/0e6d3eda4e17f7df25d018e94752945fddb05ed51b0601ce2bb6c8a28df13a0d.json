@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00820675,
+  "job": "batch_6b0d62a73ecc8190b2f036d77f8a0906",
+  "key": "0e6d3eda4e17f7df25d018e94752945fddb05ed51b0601ce2bb6c8a28df13a0d",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "af3052099057a1d70d877ca7dbff78a3f1b758e9c1a6b7414a19503b3a45db3b",
+  "provider": "openai",
+  "release": "markupsafe-3.0.4-w022",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted script is a dev-container setup hook, not a package build or install hook.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The omitted EditorConfig file only controls editor formatting.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The omitted GitHub templates and workflows serve repository automation and are not invoked when building or installing the tarball.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The omitted ignore rules affect Git's handling of untracked files, not the package build or runtime.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The omitted pre-commit configuration defines contributor checks, not package build or install hooks.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The omitted Read the Docs configuration controls the hosted documentation build, not the Python package build.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The generated metadata identifies the expected release and declares no dependencies, entry points, or install hooks.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The visible portion identifies a standalone performance benchmark; the truncated diff is a deletion, not an addition to the published package.\"},\n    {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"This duplicates the top-level package metadata without adding dependencies, entry points, or hooks.\"},\n    {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"The generated manifest lists the expected source, tests, documentation, and metadata; it does not list the release-only module.\"},\n    {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"The generated dependency-links file contains only a newline and adds no dependency sources.\"},\n    {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"The generated file names only the expected top-level import package, markupsafe.\"},\n    {\"id\": \"d13\", \"label\": \"suspicious\", \"reason\": \"The release-only Python file adds a module under the package namespace that may be installed and imported, even though it only defines a constant.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4195,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4543,
+    "output_tokens": 523,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

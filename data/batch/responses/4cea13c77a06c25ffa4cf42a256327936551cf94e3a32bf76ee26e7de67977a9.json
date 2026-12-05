@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.01272875,
+  "job": "batch_6b0d6635c4c88190b36df05de09cfa14",
+  "key": "4cea13c77a06c25ffa4cf42a256327936551cf94e3a32bf76ee26e7de67977a9",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "8a84ca41bf5ec886630b7ca8c56f8101c64b545099aed3fd5574e6ea2c4323c5",
+  "provider": "openai",
+  "release": "python_dateutil-3.0.0-w001",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "WS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d1\",\"label\":\"suspicious\",\"reason\":\"The full-file diff and one extra byte per line suggest a harmless line-ending conversion, but the truncated diff shows none of the published lines. Without checking that the files match after normalizing line endings, substantive edits cannot be ruled out.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 9671,
+    "cache_write_ttl": "30m",
+    "input_tokens": 9976,
+    "output_tokens": 67,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

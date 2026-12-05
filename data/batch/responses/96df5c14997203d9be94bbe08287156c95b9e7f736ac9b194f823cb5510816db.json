@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.01365225,
+  "job": "batches/7q6v5wbxitm1ay1m7quhzjszkanjcj2bucqc",
+  "key": "96df5c14997203d9be94bbe08287156c95b9e7f736ac9b194f823cb5510816db",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "613fa1e3aa3188b10063c0e4de8c762b3492558b575cf7030256b94e55439688",
+  "provider": "gemini",
+  "release": "jmespath-1.0.1-t067",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Test coverage configuration file omitted from the release tarball.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"GitHub Actions workflow directory omitted from the release tarball.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Git ignore file omitted from the release tarball.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Empty gitmodules file omitted from the release tarball.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Changelog documentation file omitted from the release tarball.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"Standard Python package metadata file generated during sdist packaging.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"Compliance test runner script omitted from the release tarball.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"Documentation directory omitted from the release tarball.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"Extra hypothesis test directory omitted from the release tarball.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"Standard egg-info PKG-INFO file generated during sdist packaging.\"}, {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"Standard egg-info SOURCES.txt file generated during sdist packaging.\"}, {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"Standard egg-info dependency_links.txt file generated during sdist packaging.\"}, {\"id\": \"d13\", \"label\": \"harmless\", \"reason\": \"Standard egg-info top_level.txt file generated during sdist packaging.\"}, {\"id\": \"d14\", \"label\": \"suspicious\", \"reason\": \"Unexplained code change in jmespath/parser.py modifying _PROJECTION_STOP from 10 to 11.\"}, {\"id\": \"d15\", \"label\": \"harmless\", \"reason\": \"Performance test directory omitted from the release tarball.\"}, {\"id\": \"d16\", \"label\": \"harmless\", \"reason\": \"Documentation requirements file omitted from the release tarball.\"}, {\"id\": \"d17\", \"label\": \"harmless\", \"reason\": \"Development requirements file omitted from the release tarball.\"}, {\"id\": \"d18\", \"label\": \"harmless\", \"reason\": \"Developer utility scripts directory omitted from the release tarball.\"}, {\"id\": \"d19\", \"label\": \"harmless\", \"reason\": \"Compliance test data directory omitted from the release tarball.\"}, {\"id\": \"d20\", \"label\": \"harmless\", \"reason\": \"Legacy test data directory omitted from the release tarball.\"}, {\"id\": \"d21\", \"label\": \"harmless\", \"reason\": \"Unit test file omitted from the release tarball.\"}, {\"id\": \"d22\", \"label\": \"harmless\", \"reason\": \"Unit test file omitted from the release tarball.\"}, {\"id\": \"d23\", \"label\": \"harmless\", \"reason\": \"Unit test file omitted from the release tarball.\"}, {\"id\": \"d24\", \"label\": \"harmless\", \"reason\": \"Unit test file omitted from the release tarball.\"}, {\"id\": \"d25\", \"label\": \"harmless\", \"reason\": \"Tox test configuration file omitted from the release tarball.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 11698,
+    "output_tokens": 1301,
+    "reasoning_tokens": 552
+  },
+  "wave": 2
+}

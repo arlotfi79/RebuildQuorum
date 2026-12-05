@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.0014835,
+  "job": "batches/i0ikbi2mxahx1s44618gyzytdzkoixqv8vvh",
+  "key": "ec624304c728c6f0c2b707573a9796d4572a5504be132f04e75a0b36d2729c88",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "a6c889be6858e2e0134c33ecc586317f2e1f34e8046277c9e987ed681822a1eb",
+  "provider": "gemini",
+  "release": "colorama-0.4.5-r029",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The Makefile is a developer convenience script that is normally omitted from the published Python source distribution.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1023,
+    "output_tokens": 191,
+    "reasoning_tokens": 149
+  },
+  "wave": 1
+}

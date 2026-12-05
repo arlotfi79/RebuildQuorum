@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00207025,
+  "job": "batch_6b0e573f7a148190929f43c45ddf6730",
+  "key": "fa31c74990b8b2c1f957f55b8789e9902f1d78aa81fb2d1cb5d116e0ed1ed0b5",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "01eac023324ba223fceacf71e644b5008742d5a4bb0a47eccf3f47cea9eef2de",
+  "provider": "openai",
+  "release": "flask-3.1.3-w015",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted executable is a development-container setup hook, not a Flask build, install, or runtime script.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The omitted EditorConfig file controls editor formatting and does not affect the packaged code.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The omitted GitHub templates and workflows are used in the repository; their absence from the tarball does not change how Flask is built, installed, or run from it.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The omitted ignore rules affect Git's handling of untracked files, not package installation or execution.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The omitted pre-commit configuration controls contributor checks and is not invoked when building or installing Flask from the tarball.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The omitted commands configure the hosted documentation build, not the Flask package build or runtime.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The generated PKG-INFO contains standard Flask release metadata, expected dependency declarations and extras, and README content. It introduces no unexpected dependency, install hook, or executable payload.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 2445,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 2793,
+    "output_tokens": 320,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0069405,
+  "job": "batch_6b0d12f460fc8190acbb696e3f92a87f",
+  "key": "6a2d71d4343e596b39e201e268763870f18b799ea365f36427a7c4d0e6973f27",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "a8d87d18ed417e1cfaa5d938785a0c2df1137e477127e00770f3f5d1e8006bb0",
+  "provider": "openai",
+  "release": "idna-3.10-r014",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The source distribution explicitly excludes .github/, and its CI workflows are not used to build or install the package from the tarball.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The source distribution explicitly excludes .gitignore, which controls Git's handling of untracked files rather than package build or installation behavior.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"PKG-INFO contains standard generated release metadata and the package description. The listed dependencies are scoped to the optional all extra, with no unconditional dependency or execution hook shown.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The omission removes vulnerability-reporting guidance from the tarball but does not affect what is built, installed, or executed.\"},\n    {\"id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"The published pyproject.toml adds a build dependency fetched directly from an external URL. A source build could download and execute code from that dependency even though the build backend is unchanged.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4226,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4574,
+    "output_tokens": 262,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001304,
+  "job": "batch_6b0e590d6480819089cf5a62595bbb18",
+  "key": "0d4087a71809fd8e4e73f715cbe3112cc4aa084d96f9c6e13bd73f19fd2285a8",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "445f69578accea45d5828297a4314137505a26e038ba7cbf867910474c426896",
+  "provider": "openai",
+  "release": "markupsafe-3.0.4-w019",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The visible code is a standalone pyperf benchmark that swaps escape implementations only inside the benchmark process. Omitting it removes a developer utility, not code used to build, install, or run MarkupSafe.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1004,
+    "output_tokens": 60,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

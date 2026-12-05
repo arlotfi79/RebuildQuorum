@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.01548,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "7f5e00a1162f63291c3ce18ab01f827c449940bce53e16347b0f51ff5629eca0",
+  "model": "claude-fable-5-2",
+  "prompt_key": "39b150a2dba89721ad402288aa4e61496f028c178ea2ea69814d0eee4ef0a4aa",
+  "provider": "anthropic",
+  "release": "sniffio-1.3.1-t102",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d5\", \"label\": \"harmless\", \"reason\": \"SOURCES.txt is the file manifest that setuptools generates during packaging; it lists only the project's expected source, docs, test and egg-info files and contains no code or build instructions.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1650,
+    "output_tokens": 444,
+    "reasoning_tokens": 359
+  },
+  "wave": 1
+}

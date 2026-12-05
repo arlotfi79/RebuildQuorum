@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00722425,
+  "job": "batch_6b0d11bd53688190a0c67e95f95ca477",
+  "key": "0e5d50391e71426cf2a1e6dd021d135e28c06b114fb587a4ed3bd641e8bf0dea",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "1ff99a8d8e99b27efbe5e4dc085134531a91fdd24ae8a31556b2c56b3ead275d",
+  "provider": "openai",
+  "release": "idna-3.7-r028",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The packaging configuration explicitly excludes .github/, and omitting these repository workflows does not change the package build or runtime.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The packaging configuration explicitly excludes .gitignore, whose rules govern Git's handling of untracked files rather than package behavior.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The added PKG-INFO contains ordinary distribution metadata and documentation, with no dependency declarations or executable hooks.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The omitted file documents the project's security reporting policy and does not affect building, installing, or running the package.\"},\n    {\"id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"The runtime check now accepts 64-byte DNS labels, exceeding the 63-byte limit.\"},\n    {\"id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"Removing setuptools configuration could affect how the package is built, and the truncated diff prevents verifying that all omitted settings are redundant.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4425,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4773,
+    "output_tokens": 269,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007884,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "1dd2e09759004a462d867511cfd6c6dc6fccf539d9625dc6906912502165da0c",
+  "model": "claude-fable-5-2",
+  "prompt_key": "8490b6d24e83ec80057a6690bcbec1c0b2851608cb0eaabf341ff81e5fa51691",
+  "provider": "anthropic",
+  "release": "tzdata-2026.5-t024",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d3\", \"label\": \"harmless\", \"reason\": \"bump_version.py is a tracked maintainer-only helper for bumping the version and is simply left out of the published sdist; its absence adds no code and cannot change what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1541,
+    "output_tokens": 86,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

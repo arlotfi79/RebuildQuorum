@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0040955,
+  "job": "batch_6b0d12f460fc8190acbb696e3f92a87f",
+  "key": "b063173a4f03257f38b350286f18f8c56d09432e5ce4f0e0f61bce83602008d2",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "644488920f5b000cb7fabd888f909a50bbed1049a9f74af0fed4869c838b86d9",
+  "provider": "openai",
+  "release": "uredir-3.3-r040",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Removing .gitignore changes which files Git ignores, not what the release builds, installs, or runs.\"},\n    {\"id\": \"d2\", \"label\": \"suspicious\", \"reason\": \"Removing the Travis configuration removes executable CI steps for fetching dependencies, building, and checking the distribution.\"},\n    {\"id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"Removing the executable bootstrap script takes away the provided entry point for regenerating the build system with autoreconf.\"},\n    {\"id\": \"d4\", \"label\": \"suspicious\", \"reason\": \"The removed Debian packaging directory includes debian/rules and other inputs needed to build Debian packages from the release.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The removed file is design documentation, with no indication that it affects the build, installation, or runtime.\"},\n    {\"id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"The published Makefiles still list youdp.c as a source and require it to compile uredir-youdp.o, so its absence can break the build.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 1898,
+    "cache_write_ttl": "30m",
+    "input_tokens": 2246,
+    "output_tokens": 275,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

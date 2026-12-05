@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.00322275,
+  "job": "batches/gvlqrby6wqyotaj18u565pzlt0gdhuhlegfo",
+  "key": "7c309ec2f4157fb245fe2f17009864c9be8f21fa6c0be073bdf33c79db770caa",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "86a264235907d5228d73fef309b756d31d946fcf8f26a7a4a6508cb400c6f7fd",
+  "provider": "gemini",
+  "release": "uredir-3.3-r031",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Git ignore file is normally omitted from release tarballs.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Travis CI configuration file is normally omitted from release tarballs.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Bootstrap script autogen.sh is normally omitted from release tarballs.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Debian packaging directory is normally omitted from upstream release tarballs.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Design documentation file omitted from the distribution tarball.\"}, {\"id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"Unexplained source code change in uredir.c altering the default timeout from 3 to 30.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 2017,
+    "output_tokens": 456,
+    "reasoning_tokens": 260
+  },
+  "wave": 1
+}

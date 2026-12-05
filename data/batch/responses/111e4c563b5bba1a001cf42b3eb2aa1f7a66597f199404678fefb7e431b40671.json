@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0122955,
+  "job": "batch_6b0e4a1ff4648190ab287ef0099042f5",
+  "key": "111e4c563b5bba1a001cf42b3eb2aa1f7a66597f199404678fefb7e431b40671",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "c1380c4b40260df7e79da44890e6d8d0ac369446e95783ab0d369320855243b1",
+  "provider": "openai",
+  "release": "aiosignal-1.3.2-t028",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted cherry-picker settings govern repository backports, not package builds or installation.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted CLA bot allowlist only affects contributor checks.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted EditorConfig file only supplies editor formatting preferences.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub templates and workflows are repository automation, with no indication that the source distribution invokes them.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted ignore patterns affect Git working-tree housekeeping, not the contents installed from this archive.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted LGTM setting only suppresses a static-analysis query.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted file configures contributor pre-commit hooks, not package build or installation hooks.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted PyUp configuration controls the schedule and labels for repository dependency-update pull requests.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted Read the Docs configuration controls hosted documentation builds, not the Python package build.\"},\n    {\"id\":\"d10\",\"label\":\"suspicious\",\"reason\":\"The published pyproject.toml still references the omitted changelog directory and template, so changelog generation from the archive could fail.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"Omitting the contributor code of conduct does not change package build, installation, or runtime behavior.\"},\n    {\"id\":\"d12\",\"label\":\"suspicious\",\"reason\":\"The generated metadata declares Python >=3.9 and frozenlist>=1.1.0, while its description states lower minimums. The formal fields can affect installer decisions and should be checked against the committed packaging configuration.\"},\n    {\"id\":\"d13\",\"label\":\"suspicious\",\"reason\":\"The egg-info metadata repeats installer-facing Python and dependency constraints that differ from the bundled description. Their agreement with the committed packaging configuration is not shown.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists ordinary package, documentation, test, and metadata files, with no unexpected path or directive shown.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The dependency-links file is blank and supplies no alternate download locations.\"},\n    {\"id\":\"d16\",\"label\":\"suspicious\",\"reason\":\"The added requirement can affect dependency resolution by excluding frozenlist versions below 1.1.0. The supplied diffs do not establish that this constraint matches the committed packaging configuration.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The generated metadata simply identifies the existing aiosignal top-level package.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The omitted Codecov configuration affects coverage reporting and grouping, not package behavior.\"},\n    {\"id\":\"d19\",\"label\":\"suspicious\",\"reason\":\"The retained Makefile invokes pip with the omitted requirements/dev.txt file, so those targets can fail when run from the published archive.\"},\n    {\"id\":\"d20\",\"label\":\"suspicious\",\"reason\":\"The removed executable scripts include wheel-building and Docker helpers. Their omission prevents those workflows from running as written from the archive.\"},\n    {\"id\":\"d21\",\"label\":\"suspicious\",\"reason\":\"Omitting tox.ini removes the configured test matrix and its package-build and distribution-check commands, changing what runs when contributors invoke tox from the archive.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 6446,
+    "cache_write_ttl": "30m",
+    "input_tokens": 6794,
+    "output_tokens": 778,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

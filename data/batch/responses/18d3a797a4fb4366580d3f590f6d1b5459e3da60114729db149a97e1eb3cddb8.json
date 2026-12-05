@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00681425,
+  "job": "batch_6b0d11bd53688190a0c67e95f95ca477",
+  "key": "18d3a797a4fb4366580d3f590f6d1b5459e3da60114729db149a97e1eb3cddb8",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "93619e6e090b0d450a5661349cb45fa4fc9b4ef64c7649c7ce6976059a2af6e0",
+  "provider": "openai",
+  "release": "idna-3.7-r032",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The packaging configuration explicitly excludes these GitHub workflows, which are not used to build or install the package from the tarball.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The packaging configuration explicitly excludes .gitignore, which only contains Git ignore patterns.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The generated PKG-INFO contains ordinary release metadata and documentation, with no dependency declarations or executable hooks.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The omitted file documents the project's security reporting policy and does not affect build, installation, or runtime behavior.\"},\n    {\"id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"setup.cfg can control build and installation behavior, and the truncated diff does not establish that only redundant metadata was removed.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4285,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4633,
+    "output_tokens": 222,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

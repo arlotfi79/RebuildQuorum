@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.021253,
+  "job": "batch_6b0d5abf77208190be37769ac2a375fc",
+  "key": "0fd32511b6e073f47c01c9776417b7ea123ec3184ab293dd40b39e40cd9e8f3a",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "0c01a0eba7022354c021e78963db8d713825a00b07841a74d9c3f20d76ff3624",
+  "provider": "openai",
+  "release": "colorama-0.4.5-r029",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and funding configuration are repository-only files, not inputs to the tarball build or installation.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"Omitting Git ignore rules does not change the files installed or the code executed from the tarball.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The tarball omits enterprise support documentation, not code or packaging configuration.\"},\n    {\"id\":\"d4\",\"label\":\"suspicious\",\"reason\":\"The omitted Makefile defines build, test, and upload targets, so those workflows cannot be run through make from the tarball.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The added PKG-INFO records package metadata and the README description without declaring dependencies or execution hooks.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"Omitting the contributor guide removes documentation, not an executable build step.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted security policy provides reporting instructions and is not used by the build or runtime.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted PowerShell script bootstraps a maintainer's development environment and is not needed to install the package.\"},\n    {\"id\":\"d9\",\"label\":\"suspicious\",\"reason\":\"The omitted PowerShell script invokes both source and wheel builds, so the tarball no longer supports that build entry point.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted PowerShell script is a manual development cleanup utility, not a package build or install step.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The egg-info copy matches the root PKG-INFO and adds no dependencies or execution hooks.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The source inventory lists package modules, packaging files, demos, and metadata without introducing an unexpected source or build input.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The dependency-links file contains only a newline and supplies no dependency URLs.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The top-level metadata names the existing colorama package and introduces no additional import target.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The omitted subtree contains tests and test helpers, not modules needed by the installed library.\"},\n    {\"id\":\"d16\",\"label\":\"suspicious\",\"reason\":\"The shell demo gains execute permission and becomes group-writable, even though its contents are unchanged.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The omitted PowerShell script uploads already-built artifacts; it does not change what is built or installed.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file is for development setup, not the package's runtime dependencies.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file contains only a comment and declares no dependencies.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The omitted PNGs illustrate terminal output and are not used by the library or its build.\"},\n    {\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"The omitted shell script is a maintainer smoke test that uploads and checks an already-built release, not an installation hook.\"},\n    {\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"The omitted PowerShell script smoke-tests an already-built release via TestPyPI rather than participating in the package's build or installation.\"},\n    {\"id\":\"d23\",\"label\":\"harmless\",\"reason\":\"The omitted PowerShell wrapper runs repository unit tests and does not affect the installed package.\"},\n    {\"id\":\"d24\",\"label\":\"harmless\",\"reason\":\"The omitted tox configuration defines development test environments and test commands, not package build or install settings.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 13356,
+    "cache_write_ttl": "30m",
+    "input_tokens": 13704,
+    "output_tokens": 842,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

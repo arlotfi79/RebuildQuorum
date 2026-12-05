@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00519065,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "fa9b6404dab2988f0356d63ff59aede41a2c037c03a8c018ac8254288db05dfd",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "e11898dd2acdfd2265c595effc1de7540a035e1aa07f9ac0eb6fa84bfee88555",
+  "provider": "openai",
+  "release": "fsspec-2026.9.0-t064",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"This is standard generated sdist metadata for the stated release, with optional dependencies and a README description rather than build hooks.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The generated module only exposes the stated release version and an empty commit ID.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The removal matches the existing test exclusion in pyproject.toml and leaves out backend tests and fixtures, not backend implementations.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The empty initializer belongs to the excluded test package.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted conftest defines pytest fixtures, not package build or runtime behavior.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted HTML listing is a fixture read by the excluded test suite.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"This removes API tests under the existing test exclusion, not the API implementation.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"This removes async tests, not the async filesystem implementation.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The dummy filesystems and registry setup are test fixtures, not production registrations.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"This omits cache tests without changing the cache implementations.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"This omits callback tests without changing the callback implementation.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The removed filesystem classes and registrations are test scaffolding for protocol chaining.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The removed compression registration is exercised by a test, not by normal package use.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"This omits configuration tests and fixtures, not configuration parsing code.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"This omits core API tests and their temporary-file helpers, not core runtime code.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The removed module contains downstream integration tests, not package installation logic.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"This omits FTP-backed buffered-file tests, not the FTP or buffered-file implementation.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The mount and subprocess code belongs to the excluded FUSE tests, not the runtime FUSE module.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"This omits generic filesystem tests that use test fixtures, not the generic filesystem implementation.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"This omits GUI tests without changing the GUI module.\"},\n    {\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"This omits mapping tests, not the mapping implementation.\"},\n    {\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"This omits Parquet tests and engine fixtures, not Parquet runtime code.\"},\n    {\"id\":\"d23\",\"label\":\"harmless\",\"reason\":\"This omits prefetcher tests and mock fetchers, not the prefetcher implementation.\"},\n    {\"id\":\"d24\",\"label\":\"harmless\",\"reason\":\"This omits registry tests and fixtures without changing the production registry.\"},\n    {\"id\":\"d25\",\"label\":\"harmless\",\"reason\":\"This omits filesystem specification tests, not the base filesystem classes.\"},\n    {\"id\":\"d26\",\"label\":\"harmless\",\"reason\":\"This omits utility tests, not the utility functions themselves.\"},\n    {\"id\":\"d27\",\"label\":\"suspicious\",\"reason\":\"The published tarball adds an executable post-install script absent from the release commit. It only prints a message if invoked, and the diff does not show that installation invokes it.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 12453,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 12801,
+    "output_tokens": 844,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

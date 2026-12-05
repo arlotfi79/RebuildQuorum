@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006912,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "0737f85979ce4148b84c6462a3cbd0c68ad4098af8dc027d15a8907409f0f198",
+  "model": "claude-fable-5-2",
+  "prompt_key": "879484ff2002d01c558f805195c484e048fd3382608ea513a2cfb1f777d8fd36",
+  "provider": "anthropic",
+  "release": "python_dotenv-1.2.3-t078",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d4\", \"label\": \"suspicious\", \"reason\": \"The published source changes the initial cursor in parse_variables from 0 to 1, a functional logic change absent from git that alters how dotenv values are parsed at runtime and is not explained by any packaging step.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1268,
+    "output_tokens": 92,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.0017745,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "1d05a2ab190b48d4920fd8a539dbdb6d9135d7957668629a10e7e4d1b9a3705f",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "76db83c0ca6d29815906189c48308bab5cc8f31d9a5d7d3e8fa62c04318f2cdb",
+  "provider": "gemini",
+  "release": "anyio-4.16.0-t085",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d5\", \"label\": \"harmless\", \"reason\": \"This is a standard egg-info metadata file generated during packaging to register the anyio pytest plugin.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 766,
+    "output_tokens": 320,
+    "reasoning_tokens": 279
+  },
+  "wave": 1
+}

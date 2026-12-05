@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001552,
+  "job": "batch_6b0e590d6480819089cf5a62595bbb18",
+  "key": "7bb7ee9be3f57dc0cea7ef3ad4a0f3b0a35ac06a6d289e53c1b17a2867f313ae",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "265312a81b82a46db247e34b32986e25d3a82d9fc7c32b61809926ae0339d97d",
+  "provider": "openai",
+  "release": "zlib-1.4-w048",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "WE9",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d3\",\"label\":\"suspicious\",\"reason\":\"The published tarball omits adler32.c even though its CMake and Makefile rules still reference it. Builds using those rules can fail unless the missing Adler-32 source is supplied elsewhere.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1252,
+    "output_tokens": 60,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

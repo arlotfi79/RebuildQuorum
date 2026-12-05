@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006804,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "def110355e351d2a68e8d14dfff00a8516a0dfa7daf3032f377975435c0d5903",
+  "model": "claude-fable-5-2",
+  "prompt_key": "f78c5c91863bda9fe23f657f851b53b040e77fceb9659ca182610f8c81ac35d2",
+  "provider": "anthropic",
+  "release": "anyio-4.16.0-t023",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d10\", \"label\": \"suspicious\", \"reason\": \"The published tarball adds an executable post-install shell script that is not in git and is not produced by any ordinary packaging step; although its current content only echoes text, an added script/hook file is unexplained code that could be run at install time.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1221,
+    "output_tokens": 96,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

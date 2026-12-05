@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.0114225,
+  "job": "batches/7q6v5wbxitm1ay1m7quhzjszkanjcj2bucqc",
+  "key": "a03f96c5d0794b4f991ffcdd18cea84746c8bd6a53be37d8574c0d4a008325fc",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "9b1c84c2a3353b0a0596d67d0c4af455bc0b6981f43771f803b2d5a1b0beb292",
+  "provider": "gemini",
+  "release": "pyasn1-0.6.5-t048",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The .bandit.yml linter configuration file is excluded from the published source distribution.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The .github/ directory containing CI workflows and funding metadata is excluded from the published tarball.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The .gitignore file is a repository-only file excluded from the published source distribution.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The .readthedocs.yaml documentation build configuration is excluded from the published tarball.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is standard package metadata generated when building a Python source distribution.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"THANKS.txt is a contributor list excluded from the published source distribution.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"devel-requirements.txt is a development dependency file excluded from the published tarball.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The docs/source/.static/css/ directory is a documentation asset excluded from the published tarball.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"docs/source/.static/favicon.ico is a documentation icon excluded from the published tarball.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"pyasn1.egg-info/PKG-INFO is standard setuptools metadata generated during source distribution packaging.\"}, {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"pyasn1.egg-info/SOURCES.txt is a standard manifest file generated during source distribution packaging.\"}, {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"pyasn1.egg-info/dependency_links.txt is an empty standard metadata file generated during packaging.\"}, {\"id\": \"d13\", \"label\": \"harmless\", \"reason\": \"pyasn1.egg-info/top_level.txt is a standard metadata file listing the top-level package.\"}, {\"id\": \"d14\", \"label\": \"harmless\", \"reason\": \"pyasn1.egg-info/zip-safe is a standard setuptools marker file generated during packaging.\"}, {\"id\": \"d15\", \"label\": \"harmless\", \"reason\": \"The empty requirements.txt file is excluded from the published source distribution.\"}, {\"id\": \"d16\", \"label\": \"harmless\", \"reason\": \"tox.ini is a test runner configuration file excluded from the published source distribution.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 11070,
+    "output_tokens": 832,
+    "reasoning_tokens": 239
+  },
+  "wave": 2
+}

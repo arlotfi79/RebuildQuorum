@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.008203,
+  "job": "batch_6b0e55ce69bc8190b5826e4e01bf3cc5",
+  "key": "12475aa481a1833e82e63f6f91a5f3fb91e793b77440ab08b4ff8d2cfc50c09c",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "bcea874d90509925c94695c4d5c991b6c045123a136ba98691aae96307cd28c4",
+  "provider": "openai",
+  "release": "pluggy-1.6.0-w036",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The generated release metadata contains the project description and optional extras, with no new mandatory dependency or build instruction.\"},\n    {\"id\": \"d2\", \"label\": \"suspicious\", \"reason\": \"The published build configuration adds a direct URL dependency absent from the release commit. Building from the tarball can fetch and build that external archive, potentially executing its code.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The egg-info metadata duplicates the top-level PKG-INFO without introducing a separate dependency or build instruction.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The generated source inventory lists project files and packaging artifacts without introducing an unexpected path or payload.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The generated dependency-links file contains only a blank line and specifies no external source.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The generated requirements file repeats the dev and testing extras from the package metadata and adds no unconditional dependency.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The generated top-level package list names only the existing pluggy package.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The generated module exposes the expected 1.6.0 version constants and performs no runtime imports or other side effects beyond defining its metadata.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4896,
+    "cache_write_ttl": "30m",
+    "input_tokens": 5244,
+    "output_tokens": 347,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

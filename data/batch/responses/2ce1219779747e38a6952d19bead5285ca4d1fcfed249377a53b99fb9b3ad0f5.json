@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0037529499999999997,
+  "job": "batch_6b0d6456c85c81909354b774250f94d1",
+  "key": "2ce1219779747e38a6952d19bead5285ca4d1fcfed249377a53b99fb9b3ad0f5",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "3d7529541ae0514b768c2d93884c42f60b843fbfef98e601c880d4dd2b22565b",
+  "provider": "openai",
+  "release": "python_dateutil-3.0.0-w001",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The size increase of exactly one byte per line is consistent with LF-to-CRLF conversion in the changelog, though the published side of the diff is truncated.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"This is standard generated sdist metadata. Its dependency declarations match the release notes, and it contains no custom dependency source or install hook.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The Windows documentation script changes only from LF to CRLF; its commands are unchanged.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The generated module only assigns version constants matching the 3.0.0 release.\"},\n    {\"id\":\"d5\",\"label\":\"suspicious\",\"reason\":\"The published tarball changes the Easter calculation's branch condition from `y > 1600` to `y > 1601`. The adjustment is zero for integer year 1601, so the output is unchanged for that year, but this is still an unexplained edit to runtime source.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The generated egg-info metadata duplicates the top-level PKG-INFO and contains no custom install hook or dependency source.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The generated source manifest inventories project files and expected packaging artifacts without introducing an unexpected payload.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file contains only a blank line and specifies no alternate package source.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The generated dependency list repeats `six>=1.6` and `tzdata`, both documented in the release notes.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The generated top-level package list names only the expected `dateutil` import.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"This is the standard setuptools zip-safety marker for legacy egg tooling, with no code or custom installation instructions.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 22799,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 23147,
+    "output_tokens": 453,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

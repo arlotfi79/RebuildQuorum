@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0032309,
+  "job": "batch_6b0e573f7a148190929f43c45ddf6730",
+  "key": "6d4cf33100390518d75c58af9846436e0ab790a3f3a39bca8f95f2a9aad75f93",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "69842105c341cd336b8d12da214be7d4293692eb2afdc90a3ed19ad0cdac73d7",
+  "provider": "openai",
+  "release": "pyyaml-6.0.4-w010",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The tarball omits GitHub CI workflows, action files, and a security policy document, none of which are needed to build or install the package.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore controls which untracked files Git reports, not what the source distribution builds or installs.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The added PKG-INFO contains release metadata for PyYAML 6.0.4, with no unexpected dependencies, entry points, or build instructions shown.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted file is an old release announcement; the visible portion is historical documentation, not a build or install input.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The egg-info PKG-INFO duplicates the top-level release metadata without adding dependencies, entry points, or build instructions.\"},\n    {\"id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"The source manifest includes a compiled cache for the PEP 517 build backend, making unexpected bytecode part of the source distribution.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file is blank and supplies no dependency locations.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The generated top-level package list names the existing _yaml and yaml packages; it adds no modules or hooks.\"},\n    {\"id\":\"d9\",\"label\":\"suspicious\",\"reason\":\"The tarball adds unverified Python bytecode for the PEP 517 build backend. A compatible interpreter could load it during a build if the cache is accepted.\"},\n    {\"id\":\"d10\",\"label\":\"suspicious\",\"reason\":\"The tarball adds an executable script absent from the tracked source. The script only prints a message, and the diff does not show anything invoking it as a hook.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted tox configuration defines a developer test matrix and does not affect normal package builds or installation.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 11458,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 11806,
+    "output_tokens": 462,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

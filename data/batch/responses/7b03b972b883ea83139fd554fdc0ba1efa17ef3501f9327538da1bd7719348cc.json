@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.012096,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "7b03b972b883ea83139fd554fdc0ba1efa17ef3501f9327538da1bd7719348cc",
+  "model": "claude-fable-5-2",
+  "prompt_key": "4cf0764add4ea29d14cb2967a3aa72d1da7d498936053587f071c087aaaab18b",
+  "provider": "anthropic",
+  "release": "pyjwt-2.15.1-t091",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d5\", \"label\": \"harmless\", \"reason\": \"SOURCES.txt is a setuptools-generated manifest listing ordinary project files (sources, docs, tests, test keys) with no code, hooks or install directives; it cannot change what is built or installed.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 2559,
+    "output_tokens": 93,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

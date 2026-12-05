@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006652,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "bb77c630ed8b6edcd4d3bcfea427fe3c351fa4397c20c25394ad8a5120c14a5f",
+  "model": "claude-fable-5-2",
+  "prompt_key": "50298ef0be2fb12f9fd22f22592090309f5cd00578a7f4d31c0efc2fc61c5ef4",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.2-t030",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d15\", \"label\": \"harmless\", \"reason\": \"pytest.ini is a tracked test-runner configuration file simply omitted from the published tarball; it holds no code or build/install instructions and its absence cannot change what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1228,
+    "output_tokens": 87,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

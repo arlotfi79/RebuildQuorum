@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006532,
+  "job": "msgbatch_01T5PgKcwGZQsewUjs7Ep5Ud",
+  "key": "098f7ee462b1cae46feea4aa3b7708e73c9146a2239e9326907f3144a7b9b793",
+  "model": "claude-fable-5-2",
+  "prompt_key": "19aed6914ca23d60b5911163cb5fbc9e9068b1e6c6f6bdf89bbbd725f29d3984",
+  "provider": "anthropic",
+  "release": "colorama-0.4.5-r029",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d24\", \"label\": \"harmless\", \"reason\": \"tox.ini is a developer test configuration tracked in git but omitted from the published sdist; its absence cannot change what is built, installed or run by the package.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1258,
+    "output_tokens": 75,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

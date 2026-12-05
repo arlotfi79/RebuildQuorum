@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.011644,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "3884001f6816f66b050408b4f4b3047ec4e704c3267f593d3981b4cb5eeb3322",
+  "model": "claude-fable-5-2",
+  "prompt_key": "9aeead9afd37e61c74df1266d95b3f47b28b9def6744cbe7a83b6114f44e49d7",
+  "provider": "anthropic",
+  "release": "colorama-0.4.6-r033",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d10\", \"label\": \"suspicious\", \"reason\": \"The executable bit was added to a shell script, not a documentation file. Git tracks that bit and no ordinary packaging step sets it, so the change is unexplained and affects whether the script can be run directly.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1146,
+    "output_tokens": 353,
+    "reasoning_tokens": 262
+  },
+  "wave": 1
+}

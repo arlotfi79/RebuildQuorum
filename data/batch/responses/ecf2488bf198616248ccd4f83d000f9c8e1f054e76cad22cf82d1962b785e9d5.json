@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00270615,
+  "job": "batch_6b0e573f7a148190929f43c45ddf6730",
+  "key": "ecf2488bf198616248ccd4f83d000f9c8e1f054e76cad22cf82d1962b785e9d5",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "b41da41248c2d07bb48a72b2d280b3e81f9b5e958a95b5a7e7ce080b93515a77",
+  "provider": "openai",
+  "release": "markupsafe-3.0.4-w019",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted configuration and executable hook are for development-container setup, not for building, installing, or running MarkupSafe.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The removed EditorConfig file defines editor formatting preferences only.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"GitHub templates and hosted workflows are repository tooling; their omission from the tarball does not change the package build or runtime.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The removed ignore rules affect Git working-tree behavior, not package contents or execution.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted hooks are for contributor checks run by pre-commit, not package installation or execution.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted configuration runs the hosted documentation build, not the MarkupSafe package build or installation.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The added PKG-INFO contains ordinary release metadata and a project description, with no added dependencies or executable hooks.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The visible code identifies the removed file as a standalone benchmark runner, not a build or install hook; the tail of the removal is truncated.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"This egg-info copy matches the displayed root PKG-INFO and adds no dependencies or executable hooks.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists expected project and metadata files without introducing an unexpected source or build input.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The blank dependency-links file supplies no dependency locations.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The metadata records the existing top-level package name, markupsafe, without adding or redirecting an import.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 4063,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4411,
+    "output_tokens": 431,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

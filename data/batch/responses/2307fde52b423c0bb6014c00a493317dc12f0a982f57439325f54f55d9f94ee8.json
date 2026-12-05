@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.022443,
+  "job": "msgbatch_01335ZiYq41L8QddiC9Zimsn",
+  "key": "2307fde52b423c0bb6014c00a493317dc12f0a982f57439325f54f55d9f94ee8",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "5f56b17e1842956e4cea265cb89c4db317e27de9b781e7550517c51698aa96f9",
+  "provider": "anthropic",
+  "release": "urllib3-2.8.0-w034",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "WS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\": [\n{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Coverage config left out of sdist; dev-only, not used in build or install.\"},\n{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\".github CI/templates are repo metadata, normally excluded from sdist.\"},\n{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"pre-commit config is dev tooling, not part of the built package.\"},\n{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"ReadTheDocs config is docs hosting only, no effect on the package.\"},\n{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"Code of conduct doc omitted from sdist.\"},\n{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is standard generated sdist metadata; version and fields match 2.8.0.\"},\n{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"Changelog fragment directory for towncrier, dev-only.\"},\n{\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"ci/deploy.sh is a maintainer deployment script, excluded from sdist; no effect on the build.\"},\n{\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"ESLint config is lint tooling only.\"},\n{\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"Developer notes documents, not code.\"},\n{\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"noxfile is test automation, not used by the hatchling build.\"},\n{\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"OSV scanner config is dev tooling.\"},\n{\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"setup.cfg only has flake8 settings; hatchling backend ignores it and nothing references it.\"},\n{\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"Generated _version.py by the VCS versioning plugin; contains just version 2.8.0, matching the release.\"},\n{\"id\":\"d15\",\"label\":\"suspicious\",\"reason\":\"tools/post-install.sh is an executable script not in git, added only to the published tarball; it could run code at install, unexplained and unreferenced by the build.\"},\n{\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"towncrier changelog config is dev tooling.\"}\n]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 9397,
+    "cache_write_ttl": "1h",
+    "input_tokens": 9401,
+    "output_tokens": 729,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

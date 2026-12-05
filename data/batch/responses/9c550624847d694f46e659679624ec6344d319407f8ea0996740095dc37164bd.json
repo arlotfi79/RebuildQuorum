@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00575675,
+  "job": "batch_6b0d12f460fc8190acbb696e3f92a87f",
+  "key": "9c550624847d694f46e659679624ec6344d319407f8ea0996740095dc37164bd",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "f4931d758cb2cf07b520bb16b76bc9c3111ac45cc0f88939f81efaf933f67dc6",
+  "provider": "openai",
+  "release": "six-1.14.0-r030",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Omitting Git ignore rules affects repository housekeeping, not how the tarball is built or installed.\"},\n    {\"id\":\"d2\",\"label\":\"suspicious\",\"reason\":\"Removing the Travis configuration removes CI test, installation, and release automation if the tarball is used as CI input. The omitted configuration is only partially shown.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted file contains contributor acknowledgments, not build or installation instructions.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The generated distribution metadata records the package identity, description, and stated Python compatibility without introducing a new dependency or hook.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The egg-info metadata duplicates the root PKG-INFO and introduces no separate installation behavior.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The generated source manifest lists the expected project files and metadata, with no unexpected source or build inputs.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The file contains only a newline and adds no dependency locations.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The top-level module inventory names the existing six module without adding code or changing its installation path.\"},\n    {\"id\":\"d9\",\"label\":\"suspicious\",\"reason\":\"Removing tox.ini changes what runs under tox by dropping the configured test environments and lint commands.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 3023,
+    "cache_write_ttl": "30m",
+    "input_tokens": 3371,
+    "output_tokens": 326,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

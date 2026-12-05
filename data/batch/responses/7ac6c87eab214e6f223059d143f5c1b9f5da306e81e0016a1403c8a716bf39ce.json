@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0031809,
+  "job": "batch_6b0d6456c85c81909354b774250f94d1",
+  "key": "7ac6c87eab214e6f223059d143f5c1b9f5da306e81e0016a1403c8a716bf39ce",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "69842105c341cd336b8d12da214be7d4293692eb2afdc90a3ed19ad0cdac73d7",
+  "provider": "openai",
+  "release": "pyyaml-6.0.4-w010",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows, action helper, and security policy are repository files; their absence does not change the package build or runtime.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore controls Git's treatment of untracked files, not what the published package builds or runs.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The root PKG-INFO records release metadata, including the Python requirement, with no added dependency or execution directive.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The visible portion identifies the omitted file as a historical release announcement, not a build input; its removal diff is truncated.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The egg-info PKG-INFO duplicates the root release metadata and adds no separate build or installation instructions.\"},\n    {\"id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"The generated source manifest includes a compiled cache for the PEP 517 backend, recording an unexpected build-time code artifact for source distribution.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The dependency-links file contains only a blank line and adds no dependency source.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The metadata lists the existing top-level modules, _yaml and yaml, without adding or redirecting imports.\"},\n    {\"id\":\"d9\",\"label\":\"suspicious\",\"reason\":\"The archive adds unreviewed CPython 3.15 bytecode for the PEP 517 backend, which Python could load during a build if it accepts the cache.\"},\n    {\"id\":\"d10\",\"label\":\"suspicious\",\"reason\":\"The archive adds an executable post-install script. Its visible body only prints a message, and the diff does not show any installer invoking it.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted tox.ini configures a separate developer test workflow; it does not control the package build, installation, or runtime.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 11458,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 11806,
+    "output_tokens": 452,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

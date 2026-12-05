@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006532,
+  "job": "msgbatch_01WuyAyMza3fah3ikvRDfQ8J",
+  "key": "c5b8374e0b02f3688505e33564f9d4520a5beea163263d709825fe16bb5b0202",
+  "model": "claude-fable-5-2",
+  "prompt_key": "dcd0cdf8e648b9125f75c8c9bbaa1bd0f2c708d7eba5108336fae674499a787f",
+  "provider": "anthropic",
+  "release": "pyyaml-6.0.4-w045",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "WS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d10\", \"label\": \"suspicious\", \"reason\": \"An added compiled bytecode file for the PEP 517 build backend is executable code not present in git whose contents cannot be verified against the source, and it could be loaded during the build.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1223,
+    "output_tokens": 82,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

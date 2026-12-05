@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.001334,
+  "job": "batch_6b0d6635c4c88190b36df05de09cfa14",
+  "key": "c454c658a4046bc591a6b5e477ea958aef2b97ed8f3e36a5082563d8a88dc5de",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "beccf01148cfe4f4dd3980a165c256e992e45df43377744f6998e9a4f71b7392",
+  "provider": "openai",
+  "release": "markupsafe-3.0.4-w044",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "WS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d10\",\"label\":\"harmless\",\"reason\":\"This is a standard setuptools source-distribution manifest listing the expected project files and generated egg-info metadata. It adds no code or build instructions and shows no unexpected paths that would alter what is built or installed.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1034,
+    "output_tokens": 60,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00761175,
+  "job": "batch_6b0d6456c85c81909354b774250f94d1",
+  "key": "db9ba365757ad7b8c5607de4743818655d9ed48d88ec9d3a4c52603e9cc71a92",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "b41da41248c2d07bb48a72b2d280b3e81f9b5e958a95b5a7e7ce080b93515a77",
+  "provider": "openai",
+  "release": "markupsafe-3.0.4-w019",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted executable is a development-container setup script, not part of the package build or installation.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted EditorConfig file only sets editor formatting preferences.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub templates and workflows are repository automation, not inputs to building or installing the package from the tarball.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"Removing Git ignore rules does not change the files built or installed from the tarball.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls opt-in Git development hooks, not package build or install hooks.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted Read the Docs configuration controls hosted documentation builds, not the package build or installation.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"This is standard source-distribution metadata with no dependency directives or executable instructions; the script snippet is an escaping example in the description.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The visible portion identifies the omitted file as a standalone performance benchmark, not a build or runtime input. The diff is truncated, but the file is absent from the published tarball.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"This duplicates the root package metadata and adds no dependencies, entry points, or executable code.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists the expected project files and packaging metadata, with no unexpected paths or commands.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The dependency-links file contains only a newline and adds no dependency source.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The file records the existing top-level import name, markupsafe, without changing package contents or import behavior.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4063,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4411,
+    "output_tokens": 437,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

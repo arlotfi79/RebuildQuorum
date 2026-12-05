@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.012172,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "9921af29b4fbb35ae3d12f874ffaba8eca288a82058a1da5d0b17faea2e29e97",
+  "model": "claude-fable-5-2",
+  "prompt_key": "2e560fc2dd0cfc1b151757701e7cf8a527e198ea1dc1206ec146643a0967d023",
+  "provider": "anthropic",
+  "release": "httpcore-1.0.9-t041",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d6\", \"label\": \"harmless\", \"reason\": \"scripts/ holds developer helper scripts (test, lint, publish, unasync) that are not used by the pyproject build backend. Leaving them out of the sdist is ordinary packaging and adds or alters nothing that is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1148,
+    "output_tokens": 379,
+    "reasoning_tokens": 274
+  },
+  "wave": 1
+}

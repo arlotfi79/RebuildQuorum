@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.01661675,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "abbc84822548cc7dfff0d4023ce5f0d373015a59f89004cace9769eb620b5950",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "9250f677da900ae19d2cbb32bfa7d93c87cca9ff4634a7985b724deae216089f",
+  "provider": "openai",
+  "release": "tzdata-2026.6-t095",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Omitting .gitignore removes Git working-tree rules, not build or runtime inputs.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"This is standard generated distribution metadata for tzdata 2026.6, with no visible new dependency, entry point, or build instruction.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The visible portion identifies this as a maintainer script for bumping release versions, not an installation step. The diff is truncated.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The removed requirements are for building the documentation, not for installing or running tzdata.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted files are release-note fragments, not package code or time-zone data.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists ordinary project and time-zone data paths. Its reference to the missing package initializer does not restore that file.\"},\n    {\"id\":\"d7\",\"label\":\"suspicious\",\"reason\":\"Removing the package initializer can affect package discovery and removes the runtime __version__ and IANA_VERSION attributes.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The visible portion identifies this as a maintainer tool for fetching and preparing IANA updates, not an installation step. The diff is truncated.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 11755,
+    "cache_write_ttl": "30m",
+    "input_tokens": 12103,
+    "output_tokens": 315,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

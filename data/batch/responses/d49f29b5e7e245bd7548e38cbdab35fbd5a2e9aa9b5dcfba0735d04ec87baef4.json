@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.00696975,
+  "job": "msgbatch_01YLj6jcJvcAASg75BLTJJYJ",
+  "key": "d49f29b5e7e245bd7548e38cbdab35fbd5a2e9aa9b5dcfba0735d04ec87baef4",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "de7fc726dead73562b485add536a27f24242e6b876b8173db992b3fd6db93fdb",
+  "provider": "anthropic",
+  "release": "requests-2.34.2-w040",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "WS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Coverage config, dev-only, not part of runtime.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"Git blame config file, no effect on build.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"GitHub metadata and workflows, not shipped in the package.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"gitignore, no effect on the installed package.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"Pre-commit config, dev tooling only.\"},{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"Read the Docs config, docs hosting only.\"},{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"Authors list omitted from sdist; documentation only.\"},{\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"Dev Makefile, not referenced by build files; build uses setuptools.\"},{\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is standard sdist metadata, consistent with the project.\"},{\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"Docs excluded by pyproject exclude rule; no runtime effect.\"},{\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"Images and logos excluded per pyproject exclude; no runtime effect.\"},{\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"Generated egg-info metadata, same content as PKG-INFO.\"},{\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"Generated SOURCES.txt listing; matches the expected files.\"},{\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"Generated egg-info file, empty.\"},{\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"Generated requires.txt matching declared dependencies.\"},{\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"Generated top_level.txt listing requests.\"},{\"id\":\"d17\",\"label\":\"suspicious\",\"reason\":\"Source module src/requests/structures.py is missing from the published tarball; it is a core module imported by requests, so installs would break or be replaced.\"},{\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"Symlink was materialized into a directory by packaging, a test fixture only.\"},{\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"Test cert Makefile from symlink expansion, test data only.\"},{\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"Test CA key is a symlink-expanded copy of the tracked expired/ca key, test fixture.\"},{\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"Symlink-expanded test fixture config.\"},{\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"Symlink-expanded test certificate.\"},{\"id\":\"d23\",\"label\":\"harmless\",\"reason\":\"Symlink-expanded test serial file.\"},{\"id\":\"d24\",\"label\":\"harmless\",\"reason\":\"Symlink replaced by a directory copy in tarball, test fixture.\"},{\"id\":\"d25\",\"label\":\"harmless\",\"reason\":\"Symlink-expanded test fixture Makefile.\"},{\"id\":\"d26\",\"label\":\"harmless\",\"reason\":\"Symlink-expanded copy of the test CA key, test only.\"},{\"id\":\"d27\",\"label\":\"harmless\",\"reason\":\"Symlink-expanded test fixture config.\"},{\"id\":\"d28\",\"label\":\"harmless\",\"reason\":\"Symlink-expanded test certificate.\"},{\"id\":\"d29\",\"label\":\"harmless\",\"reason\":\"Symlink-expanded test serial file.\"},{\"id\":\"d30\",\"label\":\"harmless\",\"reason\":\"tox config, dev testing only.\"}]}",
+  "usage": {
+    "cache_read_tokens": 21615,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 21619,
+    "output_tokens": 1177,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

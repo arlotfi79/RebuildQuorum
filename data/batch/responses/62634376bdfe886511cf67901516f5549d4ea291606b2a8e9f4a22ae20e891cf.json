@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.0016485,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "62634376bdfe886511cf67901516f5549d4ea291606b2a8e9f4a22ae20e891cf",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "bf6bc6e9c64a14ed52b99a71ee35099580a9bcb573525eb4e14f1ea72d1370b0",
+  "provider": "gemini",
+  "release": "aiosignal-1.3.2-t028",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d10\", \"label\": \"harmless\", \"reason\": \"The omitted CHANGES/ directory only contains towncrier template and gitignore files not needed in a published release tarball.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 793,
+    "output_tokens": 281,
+    "reasoning_tokens": 236
+  },
+  "wave": 1
+}

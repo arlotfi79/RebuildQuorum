@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.0036086,
+  "job": "msgbatch_01DqTSGQgU7Msxj4XFYAt1uo",
+  "key": "8a4ba04e46f60aed86c2821919a06a27cbd3c6098cddc7e54ae6250343a36909",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "4d2b8bab901ef9a1fd0f97b2cce9e4a672362d618e38cd6fb66c2ff5d32c4cc2",
+  "provider": "anthropic",
+  "release": "platformdirs-4.14.8-t042",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Git attributes file for line endings, not shipped in sdist; no runtime effect.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"CI/GitHub metadata omitted from the tarball; does not affect the built package.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"pre-commit dev config left out of the tarball.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"Linter config for prose, dev-only.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"SBOM revision stamp added by packaging; a commit hash with no code effect.\"},{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"Read the Docs build config, not needed in the tarball.\"},{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"Contributor documentation omitted.\"},{\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is generated metadata by the build backend; matches the project's README and version.\"},{\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"README is used for the readme fragment but is embedded in PKG-INFO; removing it from the sdist is a packaging choice. Slightly unusual since pyproject references it, but the content appears in PKG-INFO.\"},{\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"Docs sources omitted from the tarball; only used for docs builds.\"},{\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"Dev lock file for the test/docs environments, not part of the installed package.\"},{\"id\":\"d12\",\"label\":\"suspicious\",\"reason\":\"Source code differs: the symlink counter starts at 1 rather than 0 in a path safety check, changing behavior and reducing the symlink limit. It does not match git and needs review.\"},{\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"Generated version.py by the vcs-versioning plugin with version 4.14.8, as expected.\"}]}",
+  "usage": {
+    "cache_read_tokens": 8092,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 8096,
+    "output_tokens": 640,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00287175,
+  "job": "batch_6b0d62a73ecc8190b2f036d77f8a0906",
+  "key": "525f58fdaa81eea50e5c6f8036cdb33e208fdfe519476fc57743d335c7c8111e",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "f688f69b01512543fb82ddc72c9be9300ff51a0918b126be1b18ba3130e34219",
+  "provider": "openai",
+  "release": "zlib-1.4-w048",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted files are GitHub Actions workflows, not inputs to the build or installation from the release tarball.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Removing Git ignore rules changes which untracked files Git reports, not what the release builds, installs, or runs.\"},\n    {\"id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"The tarball omits the Adler-32 implementation even though its CMake and Make build files still reference it, so standard builds can fail.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 1419,
+    "cache_write_ttl": "30m",
+    "input_tokens": 1767,
+    "output_tokens": 150,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

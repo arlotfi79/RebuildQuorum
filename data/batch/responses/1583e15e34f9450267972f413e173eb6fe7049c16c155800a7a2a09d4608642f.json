@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.01425175,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "1583e15e34f9450267972f413e173eb6fe7049c16c155800a7a2a09d4608642f",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "2bccfaa785c2eb3b730f8874afa101a6d9b8b59ef1cf52f9aef8f5038a9926c0",
+  "provider": "openai",
+  "release": "jmespath-1.1.0-t055",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted coverage configuration affects development coverage reporting, not the package build, installation, or runtime.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and repository automation settings are not used when building or installing the source distribution.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted ignore rules affect Git working-tree bookkeeping, not the published package.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted .gitmodules file was empty and defined no submodules.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The removed file is a release changelog, with no indicated build or runtime role.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The generated PKG-INFO records the package identity, documented Python support, and README text; it adds no dependency, hook, or executable code.\"},\n    {\"id\":\"d7\",\"label\":\"suspicious\",\"reason\":\"The tarball omits an executable compliance runner, removing the ability to invoke that tool directly from the release.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted Hypothesis test is development-only and does not affect the installed package.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"This is a generated copy of the top-level PKG-INFO, with no additional dependency or execution directive.\"},\n    {\"id\":\"d10\",\"label\":\"suspicious\",\"reason\":\"Setuptools can use this generated file inventory to select source-distribution contents. It omits the tarball-only Python module, which could affect whether that module is carried into a repackaged distribution.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file is blank and introduces no dependency source.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The generated top-level package list names only the existing jmespath package.\"},\n    {\"id\":\"d13\",\"label\":\"suspicious\",\"reason\":\"The tarball adds an importable Python module absent from the release commit. It defines a compatibility constant and could be installed as part of the package.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The omitted performance harness and fixtures are benchmark tooling, with no indicated role in building, installing, or running the library.\"},\n    {\"id\":\"d15\",\"label\":\"suspicious\",\"reason\":\"The removed requirements file pins build tools as well as test dependencies. Its absence can change tool versions for builders that rely on it.\"},\n    {\"id\":\"d16\",\"label\":\"suspicious\",\"reason\":\"The omission removes executable tooling, including the release script. The setup.py match refers to bin/jp.py, not to the removed directory.\"},\n    {\"id\":\"d17\",\"label\":\"suspicious\",\"reason\":\"The release retains test modules but removes their package initializer and shared AST assertion helper, which can break test imports or execution.\"},\n    {\"id\":\"d18\",\"label\":\"suspicious\",\"reason\":\"The release retains the compliance test module but omits its JSON fixtures, so compliance cases may fail to load or be skipped.\"},\n    {\"id\":\"d19\",\"label\":\"suspicious\",\"reason\":\"Removing the legacy literal fixture could change test execution, and the supplied diff does not establish that the retained tests leave it unused.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The omitted tox configuration defines a development test matrix, not how the source distribution is built or installed.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 8051,
+    "cache_write_ttl": "30m",
+    "input_tokens": 8399,
+    "output_tokens": 768,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

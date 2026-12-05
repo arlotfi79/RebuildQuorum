@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.009168,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "9c7841ed3a813c75019a5f9827950905883ea840eceef05066c03d8586c4bcd7",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "6af693610f2851cb63e5d8cebfaa865b5b1d3d61b00d8eee01447155f40ac98d",
+  "provider": "openai",
+  "release": "platformdirs-4.14.9-t040",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The removed Git attributes only govern YAML line endings during checkout; they do not affect the packaged build.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The omitted files are GitHub workflows and repository administration files, not inputs to building or installing the source distribution.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The removed file configures contributor pre-commit checks, not package build or installation hooks.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The removed configuration only controls prose linting.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The added file contains only a source revision identifier for SBOM provenance.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The removed commands belong to the hosted documentation build, not the Python package build.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The omitted contributor guide documents development workflows but does not configure or execute them.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"This is standard generated source-distribution metadata and a package description, with no unexpected dependency or execution directives shown.\"},\n    {\"id\": \"d9\", \"label\": \"suspicious\", \"reason\": \"The retained metadata hook explicitly reads README.md. Embedding its text in PKG-INFO does not establish that the hook can regenerate metadata without the file.\"},\n    {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"The omitted files support documentation and changelog workflows; the shown references do not establish a dependency from the package build.\"},\n    {\"id\": \"d11\", \"label\": \"suspicious\", \"reason\": \"The omitted lockfile covers build and runtime dependency groups as well as development tools. The shown data does not establish that release builds ignore these pins.\"},\n    {\"id\": \"d12\", \"label\": \"suspicious\", \"reason\": \"The tarball adds an importable module defining a compatibility switch that is absent from the tracked source. Code that reads the switch could behave differently in the release.\"},\n    {\"id\": \"d13\", \"label\": \"harmless\", \"reason\": \"The generated module records the expected release version and exposes version aliases without adding behavior beyond those assignments.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4864,
+    "cache_write_ttl": "30m",
+    "input_tokens": 5212,
+    "output_tokens": 548,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

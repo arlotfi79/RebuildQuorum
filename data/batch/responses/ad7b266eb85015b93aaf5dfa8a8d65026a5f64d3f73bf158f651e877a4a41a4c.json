@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.0110745,
+  "job": "batches/7q6v5wbxitm1ay1m7quhzjszkanjcj2bucqc",
+  "key": "ad7b266eb85015b93aaf5dfa8a8d65026a5f64d3f73bf158f651e877a4a41a4c",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "71a2f419bf030f0b063f047ee9b0fefb1744b2e3b3c04db582722be41a728fa7",
+  "provider": "gemini",
+  "release": "aiosignal-1.4.0-t003",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Maintainer cherry-picker configuration file omitted from the source distribution.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"EditorConfig file omitted from the source distribution.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"GitHub Actions workflows and templates omitted from the source distribution.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Git ignore file omitted from the source distribution.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Mypy configuration file omitted from the source distribution.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"Pre-commit configuration file omitted from the source distribution.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"Read the Docs configuration file omitted from the source distribution.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"Towncrier changelog fragments directory omitted from the source distribution.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"Code of conduct markdown file omitted from the source distribution.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"Standard PKG-INFO metadata file generated during Python packaging.\"}, {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"Standard egg-info PKG-INFO metadata file generated during Python packaging.\"}, {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"Standard egg-info SOURCES.txt manifest generated during Python packaging.\"}, {\"id\": \"d13\", \"label\": \"harmless\", \"reason\": \"Standard egg-info dependency_links.txt file generated during Python packaging.\"}, {\"id\": \"d14\", \"label\": \"harmless\", \"reason\": \"Standard egg-info requires.txt file generated during Python packaging.\"}, {\"id\": \"d15\", \"label\": \"harmless\", \"reason\": \"Standard egg-info top_level.txt file generated during Python packaging.\"}, {\"id\": \"d16\", \"label\": \"harmless\", \"reason\": \"Maintainer wheel-building script omitted from the source distribution.\"}, {\"id\": \"d17\", \"label\": \"harmless\", \"reason\": \"Maintainer changelog-checking script omitted from the source distribution.\"}, {\"id\": \"d18\", \"label\": \"harmless\", \"reason\": \"Maintainer git branch cleanup script omitted from the source distribution.\"}, {\"id\": \"d19\", \"label\": \"suspicious\", \"reason\": \"An unexplained executable shell script was added to the published tarball.\"}, {\"id\": \"d20\", \"label\": \"harmless\", \"reason\": \"Maintainer Docker helper script omitted from the source distribution.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 8751,
+    "output_tokens": 1203,
+    "reasoning_tokens": 589
+  },
+  "wave": 2
+}

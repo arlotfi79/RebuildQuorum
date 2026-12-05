@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.013544,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "988b03fb1186e8c80419fa4b2ac866c9901d03961ecfca98ba1e188cae87e967",
+  "model": "claude-fable-5-2",
+  "prompt_key": "47febf76de37dd1e7ba94da58f916ddd86dd5578bde99a11a3a9951f0d17b4d2",
+  "provider": "anthropic",
+  "release": "sniffio-1.3.0-t076",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d13\", \"label\": \"suspicious\", \"reason\": \"The only change is a URL appended to a comment, so it has no effect on execution, but it is a hand edit to a shipped source file that neither the git source nor any ordinary packaging step explains.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1261,
+    "output_tokens": 425,
+    "reasoning_tokens": 338
+  },
+  "wave": 1
+}

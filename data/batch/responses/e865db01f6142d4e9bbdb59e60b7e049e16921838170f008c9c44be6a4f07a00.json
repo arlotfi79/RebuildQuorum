@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.015872,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "e865db01f6142d4e9bbdb59e60b7e049e16921838170f008c9c44be6a4f07a00",
+  "model": "claude-fable-5-2",
+  "prompt_key": "0534fd20a2967b3aba8e4c14e71dc7601376e531ec5970f1a37eb6a09bebca27",
+  "provider": "anthropic",
+  "release": "websockets-17.4-t046",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d18\", \"label\": \"harmless\", \"reason\": \"This is the egg-info entry_points.txt that setuptools generates when building an sdist, and it only records the project's own console script (websockets = websockets.cli:main) with nothing extra; the 51-byte size matches exactly those two lines. The file is regenerated from the project configuration at build time, so it does not itself change what is installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1243,
+    "output_tokens": 545,
+    "reasoning_tokens": 411
+  },
+  "wave": 1
+}

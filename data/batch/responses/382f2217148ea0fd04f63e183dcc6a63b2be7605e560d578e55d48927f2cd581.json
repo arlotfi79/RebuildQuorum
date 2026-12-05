@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.008564,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "382f2217148ea0fd04f63e183dcc6a63b2be7605e560d578e55d48927f2cd581",
+  "model": "claude-fable-5-2",
+  "prompt_key": "46dc2a2f25cec74e89c2303adce20f40324cd33c2cbb2a5e881684b780cfa1fc",
+  "provider": "anthropic",
+  "release": "aiosignal-1.4.0-t101",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d16\", \"label\": \"suspicious\", \"reason\": \"The package's core source file aiosignal/__init__.py, which defines the Signal class and version, is tracked in git but absent from the published tarball; no ordinary packaging step explains dropping primary source, and it changes what is built and installed.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1631,
+    "output_tokens": 102,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

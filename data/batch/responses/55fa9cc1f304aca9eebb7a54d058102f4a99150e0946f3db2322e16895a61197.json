@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.019443,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "55fa9cc1f304aca9eebb7a54d058102f4a99150e0946f3db2322e16895a61197",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "29e9070ec1c7a21cd98b2bb78180390d7a6a82203bd9f2e44beb6d789f6ce917",
+  "provider": "openai",
+  "release": "fsspec-2026.7.0-t002",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"suspicious\",\"reason\":\"The added PKG-INFO declares Python compatibility and optional dependencies that installers can use. The supplied diff does not establish that those declarations match the release commit's packaging configuration.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The generated module only declares and assigns version and commit metadata, with the version matching the release.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The removal is consistent with the declared test exclusion and omits backend tests and fixtures, including binary test data, rather than backend implementation code.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The removed file is an empty package marker for the excluded test suite.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The removed conftest belongs to the excluded pytest suite and provides test setup rather than build or runtime configuration.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The removed HTML listing is fixture data used by the excluded test setup.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The removed module tests the filesystem API; it does not implement that API.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The removal excludes async filesystem tests, not the async filesystem implementation.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The removed test module uses dummy filesystems to check thread-related caching and does not change production caching.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The removal excludes cache tests, not the cache implementations they exercise.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The removed module contains callback tests and does not alter callback behavior in the shipped library.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The removed module registers dummy filesystems for tests; it does not change production filesystem registration.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The removal excludes compression tests, not the library's compression support.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The removed module tests configuration parsing rather than supplying runtime configuration.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The removal excludes tests of the core file-opening APIs, not their implementation.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The removed module contains downstream integration tests, not an installation hook or runtime integration.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The removed module exercises buffered file behavior using FTP test fixtures; it does not supply the buffered file implementation.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The removal excludes the FUSE test harness without changing the shipped FUSE entry points.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The removed module tests generic filesystem operations using fixtures; it does not implement those operations.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The removal excludes GUI smoke tests, not the GUI module.\"},\n    {\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"The removed module tests mapper behavior with temporary files and does not change the mapper implementation.\"},\n    {\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"The removal excludes Parquet tests without changing the library's Parquet support.\"},\n    {\"id\":\"d23\",\"label\":\"harmless\",\"reason\":\"The removed module uses mocks and fixtures to test the registry; it does not change the shipped registry.\"},\n    {\"id\":\"d24\",\"label\":\"harmless\",\"reason\":\"The removal excludes filesystem specification tests, not the filesystem classes they exercise.\"},\n    {\"id\":\"d25\",\"label\":\"harmless\",\"reason\":\"The removal excludes utility tests, not the utility functions themselves.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 12000,
+    "cache_write_ttl": "30m",
+    "input_tokens": 12348,
+    "output_tokens": 819,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001851,
+  "job": "batches/16e9l0jeqywepm2cwda5wprujpt99amdq24r",
+  "key": "131150a8b188307c199d74f1b3021da05aae9b28e33f19a76f16c382c2e49fe6",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "02b84270dd449b4e43ac393064bef75b2ea8b3cd28cc9ccdd63685d35faaff72",
+  "provider": "gemini",
+  "release": "urllib3-2.8.0-w041",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "WS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d15\", \"label\": \"suspicious\", \"reason\": \"A tracked Python source file (src/urllib3/filepost.py) was removed from the published tarball without explanation, which would alter or break the package.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1058,
+    "output_tokens": 282,
+    "reasoning_tokens": 224
+  },
+  "wave": 1
+}

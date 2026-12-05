@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.013653,
+  "job": "batches/kryzldgn3m43nw29cgz77sib8ovvy7hmsgza",
+  "key": "a35dfdca5a38dde96b6bd07588c05d5d36731585a048aa1c8ea315f304cd2981",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "01f43d1a90231f41381b57053130c279b3db01797274574c779a70687b691b77",
+  "provider": "gemini",
+  "release": "colorama-0.4.6-r033",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"GitHub workflow and funding files are normally excluded from release tarballs.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Tidelift enterprise documentation is not needed in the published package.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The developer Makefile is normally excluded from the release tarball.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is standard package metadata generated during sdist creation.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Developer hacking documentation is normally excluded from the release tarball.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The security policy markdown file is normally excluded from the release tarball.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The Windows developer bootstrap script is normally excluded from the release tarball.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The Windows developer build script is normally excluded from the release tarball.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The Windows developer clean script is normally excluded from the release tarball.\"}, {\"id\": \"d10\", \"label\": \"suspicious\", \"reason\": \"The file mode of demos/demo.sh was changed to executable (0755) without explanation.\"}, {\"id\": \"d11\", \"label\": \"suspicious\", \"reason\": \"An unexpected executable shell script demos/post-install.sh was added to the tarball.\"}, {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"The Windows release upload script is normally excluded from the release tarball.\"}, {\"id\": \"d13\", \"label\": \"harmless\", \"reason\": \"Development requirements are normally excluded from the release tarball.\"}, {\"id\": \"d14\", \"label\": \"harmless\", \"reason\": \"The empty requirements.txt file is normally excluded from the release tarball.\"}, {\"id\": \"d15\", \"label\": \"harmless\", \"reason\": \"README screenshot images are normally excluded from the release tarball.\"}, {\"id\": \"d16\", \"label\": \"harmless\", \"reason\": \"The release testing script is normally excluded from the release tarball.\"}, {\"id\": \"d17\", \"label\": \"harmless\", \"reason\": \"The Windows release testing script is normally excluded from the release tarball.\"}, {\"id\": \"d18\", \"label\": \"harmless\", \"reason\": \"The Windows test script is normally excluded from the release tarball.\"}, {\"id\": \"d19\", \"label\": \"harmless\", \"reason\": \"The tox configuration file is normally excluded from the release tarball.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 10284,
+    "output_tokens": 1584,
+    "reasoning_tokens": 973
+  },
+  "wave": 2
+}

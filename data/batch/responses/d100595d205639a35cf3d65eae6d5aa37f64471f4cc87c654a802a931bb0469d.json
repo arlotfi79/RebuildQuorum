@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001755,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "d100595d205639a35cf3d65eae6d5aa37f64471f4cc87c654a802a931bb0469d",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "de688170d57812e62e33b3b0395413c9c249911df00da0e740e147933aec3eb3",
+  "provider": "gemini",
+  "release": "jmespath-1.0.1-t071",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The published tarball simply omits a development compliance test runner script that is tracked in git.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 975,
+    "output_tokens": 273,
+    "reasoning_tokens": 235
+  },
+  "wave": 1
+}

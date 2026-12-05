@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006776,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "5763f0342a656fe2c15b3ac3a6a55993ad32d0284ae0c69d68e36e6a5ec60076",
+  "model": "claude-fable-5-2",
+  "prompt_key": "e7c239bc4a28041675d5c38b4577ea3829e3317b6e1fc366a3a6fc81b074d05e",
+  "provider": "anthropic",
+  "release": "charset_normalizer-3.5.2-t014",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d18\", \"label\": \"suspicious\", \"reason\": \"The published api.py changes a runtime source line (`steps = 1` to `steps = 2`) that alters detection logic and is not explained by the git source or any packaging step.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1289,
+    "output_tokens": 81,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

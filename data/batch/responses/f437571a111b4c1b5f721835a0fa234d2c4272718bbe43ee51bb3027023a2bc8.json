@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00235905,
+  "job": "batch_6b0cc9dfd84c8190924e820531678040",
+  "key": "f437571a111b4c1b5f721835a0fa234d2c4272718bbe43ee51bb3027023a2bc8",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "0aa1be5e9511bd033a54bc16aa878ac862dbc7144a6f9f812e5d9f632ddf810a",
+  "provider": "openai",
+  "release": "six-1.15.0-r010",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted file only controls which untracked files Git ignores; it does not affect building, installing, or importing six.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The omitted Travis configuration controls repository CI and release jobs, not installation from the published tarball.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The omitted file contains contributor acknowledgments, not code or packaging instructions.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"This is standard source-distribution metadata. The Python requirement matches the stated supported versions, and the description links do not specify installation sources.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"This egg-info record duplicates the root package metadata without adding dependencies, entry points, or hooks.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The source manifest inventories the expected project files and generated metadata without listing an unexpected payload or build input.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The file contains only a newline, so it adds no dependency source.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The metadata names the existing top-level module, six, without adding code or an entry point.\"},\n    {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The omitted tox configuration defines developer test and lint jobs, not steps used to build or install the package.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 3021,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 3369,
+    "output_tokens": 372,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

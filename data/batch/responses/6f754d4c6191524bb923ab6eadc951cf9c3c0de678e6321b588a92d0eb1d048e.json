@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.00658,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "6f754d4c6191524bb923ab6eadc951cf9c3c0de678e6321b588a92d0eb1d048e",
+  "model": "claude-fable-5-2",
+  "prompt_key": "99850fdb4e4ffcd2dd4cf4222d0ac312103e19eba4211419bef6c5f96ff68cb5",
+  "provider": "anthropic",
+  "release": "pyasn1-0.6.4-t026",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The removed file is a tracked Bandit linter configuration left out of the sdist; it only affects static-analysis warnings and cannot change what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1250,
+    "output_tokens": 79,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

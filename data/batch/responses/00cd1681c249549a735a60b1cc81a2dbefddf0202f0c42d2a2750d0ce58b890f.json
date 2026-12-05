@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.008036,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "00cd1681c249549a735a60b1cc81a2dbefddf0202f0c42d2a2750d0ce58b890f",
+  "model": "claude-fable-5-2",
+  "prompt_key": "dd19d658442de5512d5c0f514c0a52627233bb5bc047280f092b1eaa47de2fde",
+  "provider": "anthropic",
+  "release": "colorama-0.4.5-r029",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d21\", \"label\": \"harmless\", \"reason\": \"The published tarball merely omits a tracked maintainer-only release smoke-test script (uploads to test PyPI and tries an install); its absence adds no content and cannot change what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1559,
+    "output_tokens": 90,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

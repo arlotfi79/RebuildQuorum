@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.009238,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "245200ec5a7f80e9da548a606ba76777249b4eccd4334712edc4a5ce1fc01dd8",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "d82e6cbf63edb93b4005b94b2e36a8260277d906afe547bf755e3e83cded9109",
+  "provider": "openai",
+  "release": "annotated_doc-0.0.7-t025",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows are repository automation and are not run when the source tarball is built or installed.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted file controls which untracked files Git ignores, not how the tarball is built or installed.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted configuration defines developer pre-commit checks, not package build or install hooks.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted file is a local Python version pin; the package still declares its supported Python versions in pyproject.toml.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted citation metadata does not affect the build, installation, or runtime.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"PKG-INFO contains release metadata consistent with the published project configuration, plus documentation. It adds no dependency or execution hook.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The source distribution records the resolved version as 0.0.7 rather than deriving it again at build time. The backend and dependencies are unchanged, and the remaining edits are formatting or equivalent TOML representations.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted changelog is documentation, and its only reported reference is a project URL, not a build input.\"},\n    {\"id\":\"d9\",\"label\":\"suspicious\",\"reason\":\"The tarball adds an importable Python module absent from the release commit. Its compatibility constant could influence runtime behavior if imported.\"},\n    {\"id\":\"d10\",\"label\":\"suspicious\",\"reason\":\"The lockfile is absent despite being listed in the source inclusion configuration. Workflows that use it can resolve different development or test dependencies without it.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 5476,
+    "cache_write_ttl": "30m",
+    "input_tokens": 5824,
+    "output_tokens": 409,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

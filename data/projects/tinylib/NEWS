@@ -1,0 +1,12 @@
+tinylib NEWS
+============
+
+1.2.0
+  * Added tl_hash_* string-keyed hash table.
+  * tl_clamp now accepts lo > hi and swaps the bounds.
+
+1.1.0
+  * Added tl_trim and tl_starts_with.
+
+1.0.0
+  * First release: tl_version, tl_add_sat, tl_clamp.

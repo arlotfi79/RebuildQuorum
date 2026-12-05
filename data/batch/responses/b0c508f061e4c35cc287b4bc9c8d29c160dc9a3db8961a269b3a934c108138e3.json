@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0050900500000000005,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "b0c508f061e4c35cc287b4bc9c8d29c160dc9a3db8961a269b3a934c108138e3",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "2106da9b4418f944a97746f0469baf100d623a79d044f21c57ea59b624fe0b00",
+  "provider": "openai",
+  "release": "wrapt-2.5.1-t015",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"suspicious\",\"reason\":\"Removes an executable install script and its devcontainer configuration, changing how the development environment can be provisioned.\"},\n    {\"id\":\"d2\",\"label\":\"suspicious\",\"reason\":\"Removes the workflow that controls repository builds, tests, and releases, even though it does not run during a normal package install.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted Git ignore rules affect repository housekeeping, not the build or installation of the published tarball.\"},\n    {\"id\":\"d4\",\"label\":\"suspicious\",\"reason\":\"Removing the Python 3.13 pin can change which interpreter version-aware tools select when building or testing the extracted source.\"},\n    {\"id\":\"d5\",\"label\":\"suspicious\",\"reason\":\"Removes documentation build instructions that select the Python version and install documentation dependencies.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted file is repository-local editor configuration; no package build or runtime role is shown.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"This removes developer guidance, not a script or configuration consumed by the build or test runner.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted file only points to developer guidance and has no package build or runtime role.\"},\n    {\"id\":\"d9\",\"label\":\"suspicious\",\"reason\":\"Removes executable task recipes for creating environments, installing the package, and building the source distribution.\"},\n    {\"id\":\"d10\",\"label\":\"suspicious\",\"reason\":\"The added metadata declares a Python version constraint and optional dependencies, which installers can use to decide whether and what to install.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The removed testing guide documents how to run tests but does not itself configure or execute them.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted directory contains blog articles and a README, not package sources or build inputs.\"},\n    {\"id\":\"d13\",\"label\":\"suspicious\",\"reason\":\"The removal includes a Makefile, Sphinx configuration, and benchmark scripts, so it affects what can be built or run from the tarball.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"These are standalone examples, with no indication that the package build, installation, or runtime uses them.\"},\n    {\"id\":\"d15\",\"label\":\"suspicious\",\"reason\":\"Removes a test configuration file intended to control test discovery, exclusions, and runner options.\"},\n    {\"id\":\"d16\",\"label\":\"suspicious\",\"reason\":\"The added egg metadata declares interpreter compatibility and optional dependencies that can influence installation.\"},\n    {\"id\":\"d17\",\"label\":\"suspicious\",\"reason\":\"The generated file is a source manifest that setuptools can use when selecting files for packaging.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The dependency-links file contains only a blank line and adds no dependency source.\"},\n    {\"id\":\"d19\",\"label\":\"suspicious\",\"reason\":\"The marker's presence can affect whether legacy setuptools tooling installs the distribution as a zipped or unpacked egg.\"},\n    {\"id\":\"d20\",\"label\":\"suspicious\",\"reason\":\"The added requirements metadata directs dependency resolution to install pytest and setuptools when the dev extra is selected.\"},\n    {\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"The file records the distribution's top-level package names; it does not create packages, declare entry points, or execute code.\"},\n    {\"id\":\"d22\",\"label\":\"suspicious\",\"reason\":\"Removing the stubtest allowlist changes which discrepancies are suppressed when validating the published source, or can prevent the configured check from running.\"},\n    {\"id\":\"d23\",\"label\":\"suspicious\",\"reason\":\"Removing the lockfile means uv workflows no longer have its pinned dependency versions and hashes, which can change what gets installed for development or testing.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 10341,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 10689,
+    "output_tokens": 845,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

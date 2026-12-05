@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.0005583,
+  "job": "msgbatch_01P9oK6gJNqeWVDNRiPPcTc8",
+  "key": "56e4e86da05b05a6f15ea41f267d096ff7742175c90611a3532f41a202265bcd",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "4d85869fbcad229462a315e2bf2ff33bfdb4e679f246eac0eea81de2bc68084c",
+  "provider": "anthropic",
+  "release": "pyasn1-0.6.4-t026",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d16\", \"label\": \"harmless\", \"reason\": \"tox.ini is a developer test-runner config (unittest, coverage, bandit, docs, build envs) that is simply omitted from the published tarball. It has no effect on the installed package, and the visible content contains nothing malicious.\"}",
+  "usage": {
+    "cache_read_tokens": 1086,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1090,
+    "output_tokens": 100,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007124,
+  "job": "msgbatch_01WuyAyMza3fah3ikvRDfQ8J",
+  "key": "2ac201684ed2697ef420818f06bba34d37760e166fc78770e6a47c81fed64236",
+  "model": "claude-fable-5-2",
+  "prompt_key": "219296af950afcf8fe9ea500e1269701ad24ed3c7fe12dc86d758a5dc873f510",
+  "provider": "anthropic",
+  "release": "zlib-1.3.2-w004",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "WS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"The published deflate.c changes the TOO_FAR constant from 4096 to 4095, a source code edit affecting compiled compression behavior that neither the git commit nor any ordinary packaging step explains.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1311,
+    "output_tokens": 94,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0021661999999999996,
+  "job": "batch_6b0e573f7a148190929f43c45ddf6730",
+  "key": "7d89c8fc5f4d5165cc4d54662fc36eef170c9b0d8c2c588356023d88490afa9b",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "014e1145bed607eb4542a13f888e6923c5dd16367340d930f1963d62b207eb6f",
+  "provider": "openai",
+  "release": "pluggy-1.7.0-w025",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Generated distribution metadata and README text for pluggy 1.7.0; the Python example is documentation, and no dependencies or entry points are declared.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The egg-info copy matches the top-level package metadata and adds no separate dependency or execution directives.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The generated source manifest lists the project files and egg-info artifacts without introducing external paths or unexpected build inputs.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The file contains only a newline and supplies no dependency links.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The SCM inventory lists the same project files as the source manifest, excluding generated egg-info artifacts, with no unexpected paths.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The SCM version stamp records a clean checkout at tag 1.7.0, consistent with the package metadata.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The generated top-level name list identifies only the existing pluggy package and does not define an entry point.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 5764,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 6112,
+    "output_tokens": 306,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

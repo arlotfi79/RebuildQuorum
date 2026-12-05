@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.00202125,
+  "job": "batches/gvlqrby6wqyotaj18u565pzlt0gdhuhlegfo",
+  "key": "d7d2b147c1113e259d2958ddf5152ceaa09b97103baa93bc1a08d18dd8adc6f5",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "90c09bb13d31bfbad52f24a1768a5ff5367c050ac6946aaa66708369cf535bc3",
+  "provider": "gemini",
+  "release": "uredir-3.0-r003",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The .gitignore file is normally excluded from release tarballs.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The .travis.yml CI configuration file is normally excluded from release tarballs.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The autogen.sh script is only needed for building from git and is normally excluded from release tarballs.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1390,
+    "output_tokens": 261,
+    "reasoning_tokens": 149
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.012716,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "3c93599e9a331d799d24347da23d95560f89333c585a47435e916dc4407ff53e",
+  "model": "claude-fable-5-2",
+  "prompt_key": "4c59ae3546e9037ff34395f613e8dd9fddbb8e01b6b700800d22247be90cfdad",
+  "provider": "anthropic",
+  "release": "platformdirs-4.14.8-t053",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d9\", \"label\": \"suspicious\", \"reason\": \"README.md is a build input: pyproject.toml's fancy-pypi-readme hook reads it to generate package metadata. Leaving it out of the published tarball is not explained by ordinary packaging and could break or alter a build from that tarball.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1709,
+    "output_tokens": 294,
+    "reasoning_tokens": 189
+  },
+  "wave": 1
+}

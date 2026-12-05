@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006476,
+  "job": "msgbatch_014f4oZWFjzzd6AmWxteZNKs",
+  "key": "d4fd8c183a141805b257a3dcd844344ca647fde0cb5b61e975f1b42934b5f786",
+  "model": "claude-fable-5-2",
+  "prompt_key": "375ee1164e0f9758b8cd759383c492efb722be2750f4ac4942292ad2d2a0fce5",
+  "provider": "anthropic",
+  "release": "python_dateutil-4.0.0-w030",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "WE2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d10\", \"label\": \"suspicious\", \"reason\": \"The published tarball adds an importable Python module inside the installed package that is not in git and is not a standard packaging-generated file; added code that could influence runtime behavior is unexplained by the source.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1184,
+    "output_tokens": 87,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

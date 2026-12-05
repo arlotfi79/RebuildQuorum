@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001286,
+  "job": "msgbatch_01URkoT5UbS4XeLbiAcQUGzP",
+  "key": "18b894c33c164973cc3ffb36213fdeec369bb573506aee46ca5be81472d78c81",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "88b23ccdd30c7b81b52f1f7b725cbdebda89a6ae9ab0f21a74b8a014d84f6d37",
+  "provider": "anthropic",
+  "release": "jmespath-1.1.0-t019",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d15\", \"label\": \"harmless\", \"reason\": \"The removed scripts/ directory holds developer tooling (release, bumpversion, sync-tests, etc.) that isn't needed at runtime. The only mention in setup.py is for bin/jp.py, a different path, so leaving it out of the tarball changes nothing for users.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 706,
+    "output_tokens": 116,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

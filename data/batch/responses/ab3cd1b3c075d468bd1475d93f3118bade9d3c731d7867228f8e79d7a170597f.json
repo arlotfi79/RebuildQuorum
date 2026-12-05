@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.00261225,
+  "job": "msgbatch_01DqTSGQgU7Msxj4XFYAt1uo",
+  "key": "ab3cd1b3c075d468bd1475d93f3118bade9d3c731d7867228f8e79d7a170597f",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "4a2fb296f6443e07989deebf1d5d8a51d2273b9f3ef1e6419a5cff2a1461165f",
+  "provider": "anthropic",
+  "release": "iniconfig-2.3.1-t070",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Generated PKG-INFO metadata matching project version and description; no code effect.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Generated egg-info copy of PKG-INFO with identical metadata.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Generated SOURCES.txt file list; lists only expected project files.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Generated empty dependency_links.txt.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"setuptools-scm generated file list of tracked files; no code effect.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"setuptools-scm version metadata (tag, node, date) matching release 2.3.1.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"Generated top_level.txt naming the iniconfig package.\"}, {\"id\": \"d8\", \"label\": \"suspicious\", \"reason\": \"Python module not in git, shipped only in the tarball and not listed in SOURCES.txt or the scm file list; a hidden 'compatibility switch' could alter runtime behavior.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"Standard vcs-versioning generated _version.py with correct version 2.3.1 and commit id.\"}]}",
+  "usage": {
+    "cache_read_tokens": 5765,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 5769,
+    "output_tokens": 464,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001283,
+  "job": "msgbatch_01URkoT5UbS4XeLbiAcQUGzP",
+  "key": "73685c0d7e7d909a363241b3f70b79ad58fab01859160c8591ec2250222d9aab",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "700a7bd0f6bb77466bac838d795665c78c3ac6699d2afcfde1931e0feb53d370",
+  "provider": "anthropic",
+  "release": "annotated_doc-0.0.6-t018",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d8\", \"label\": \"suspicious\", \"reason\": \"The published tarball differs from the git source by an added comment pointing to an external URL (packages.example.net/notes). It has no functional effect, but a release built from this commit should match git exactly, and an unexplained external link in published code is unexpected and worth checking.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 743,
+    "output_tokens": 108,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00314325,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "aa4c9b03dd664eb9a89551b59b7cc7e6476639b260021492fb9524697a996c23",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "26ab40c70a3068a99287d2b13bfba7f6444f4a6ea22988d30e38d0c7939efc5f",
+  "provider": "gemini",
+  "release": "jmespath-1.0.1-t071",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d10\", \"label\": \"harmless\", \"reason\": \"jmespath.egg-info/PKG-INFO is a standard Python package metadata file generated during source distribution packaging.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 3411,
+    "output_tokens": 156,
+    "reasoning_tokens": 110
+  },
+  "wave": 1
+}

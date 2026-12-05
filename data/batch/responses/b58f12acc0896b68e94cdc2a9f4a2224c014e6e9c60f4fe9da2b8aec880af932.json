@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.019684,
+  "job": "msgbatch_01T5PgKcwGZQsewUjs7Ep5Ud",
+  "key": "b58f12acc0896b68e94cdc2a9f4a2224c014e6e9c60f4fe9da2b8aec880af932",
+  "model": "claude-fable-5-2",
+  "prompt_key": "dadfea299be854bfaa1edca95f7f640d8233426d9739c83a0ae65517f86ec49f",
+  "provider": "anthropic",
+  "release": "colorama-0.4.6-r033",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d10\", \"label\": \"suspicious\", \"reason\": \"The published tarball adds the executable bit to a shell script, which is not documentation, and neither the git source nor an ordinary packaging step explains it. Although the content is unchanged and no build file names it, the change affects whether the script can be run directly.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1101,
+    "output_tokens": 764,
+    "reasoning_tokens": 660
+  },
+  "wave": 1
+}

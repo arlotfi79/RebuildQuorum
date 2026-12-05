@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.00780225,
+  "job": "batches/cdw6yk8kg8uqfbni9p6d36ik06v1cg2vnkns",
+  "key": "41c906a6f7eb221a4c57de27933c7bb61a1c5edb69929918fd1f832339b12439",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "28cc873c4b7b206888e2ba2fdaaa1d2844bab00dd3927ef225454ed0ffe5d527",
+  "provider": "gemini",
+  "release": "markdown_it_py-4.3.0-t065",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"GitHub workflow and issue template files are normally excluded from published source tarballs.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The .gitignore file is a repository-only configuration file normally excluded from source distributions.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The .pre-commit-config.yaml file is a development linting configuration normally excluded from source distributions.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The .readthedocs.yml file is a documentation hosting configuration normally excluded from source distributions.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"AGENTS.md is repository documentation for coding agents and is not needed in the published package.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is standard Python package metadata generated during source distribution packaging.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"SECURITY.md is a repository policy document normally excluded from source distributions.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The benchmarking directory contains benchmark scripts and samples excluded from the source distribution.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"codecov.yml is a CI coverage configuration file normally excluded from source distributions.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"The docs directory contains documentation source files excluded from the source distribution.\"}, {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"The scripts directory contains development helper scripts excluded from the source distribution.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 6403,
+    "output_tokens": 800,
+    "reasoning_tokens": 423
+  },
+  "wave": 1
+}

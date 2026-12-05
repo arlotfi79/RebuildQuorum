@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001018,
+  "job": "batch_6b0e42dec4fc8190a8e00561500e54c9",
+  "key": "5a5cc590bfe4364ea7097bf010eb46772cc8ecd2eb0ce89140fc4ffab9ba4500",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "bcc03e5bf73b1ffe70d97361452c9ada93e6697286e7fde413bc1dc8600367d3",
+  "provider": "openai",
+  "release": "wrapt-2.5.1-t015",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d19\",\"label\":\"suspicious\",\"reason\":\"Although it contains only a newline, this setuptools marker can cause legacy egg installers to unpack the package instead of leaving it zipped. Its presence can therefore change the installation layout.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 748,
+    "output_tokens": 54,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

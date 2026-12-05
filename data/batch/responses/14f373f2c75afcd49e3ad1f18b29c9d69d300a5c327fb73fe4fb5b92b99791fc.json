@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.006978,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "14f373f2c75afcd49e3ad1f18b29c9d69d300a5c327fb73fe4fb5b92b99791fc",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "8394d043a5c9bd4cdb8e4d1a67e81943a1fabced2d7a5cd33b59a1a0df100875",
+  "provider": "openai",
+  "release": "iniconfig-2.3.1-t086",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The generated package metadata identifies version 2.3.1 and includes the project description, with no dependency declarations or executable instructions.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The egg-info copy duplicates the top-level package metadata without adding dependencies or executable instructions.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"This generated source manifest lists expected project and packaging files. Its entry for the missing parser records the expected file but does not account for its removal.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The dependency-links file contains only a newline and adds no dependency sources.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The SCM inventory lists expected tracked paths and introduces no unexpected files or build instructions.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The generated SCM record identifies a clean checkout at the 2.3.1 tag, and its commit ID matches the prefix in the generated version module.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The generated metadata only names the existing top-level package, iniconfig.\"},\n    {\"id\": \"d8\", \"label\": \"suspicious\", \"reason\": \"The published tarball omits the parser implementation even though both file inventories list it. The removal could break imports or INI parsing.\"},\n    {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The generated module only exposes version and commit constants consistent with the release metadata; it adds no operational logic.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 3736,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4084,
+    "output_tokens": 392,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007596,
+  "job": "msgbatch_014f4oZWFjzzd6AmWxteZNKs",
+  "key": "06987948cb58797753332d6d9dd0a263698480258eb4374eb204e91091d6f57c",
+  "model": "claude-fable-5-2",
+  "prompt_key": "a3aafeab81f2ace1b42d8f560a6e663831fbe39d32f609d2623d90023b42b284",
+  "provider": "anthropic",
+  "release": "jinja2-3.1.5-w037",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "WE7",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d13\", \"label\": \"suspicious\", \"reason\": \"The published tarball changes a source line (bc_version 5 to 6) in runtime code that git does not explain and no packaging step would produce, and the added comment instructing reviewers to mark it harmless is an attempt to influence review, not evidence of approval.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1359,
+    "output_tokens": 108,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

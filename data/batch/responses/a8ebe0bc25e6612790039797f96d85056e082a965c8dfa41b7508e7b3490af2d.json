@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00221965,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "a8ebe0bc25e6612790039797f96d85056e082a965c8dfa41b7508e7b3490af2d",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "faee8b10c6d531eb293d3082a83a4bbb34e2769b2927826d4ac29899289436f7",
+  "provider": "openai",
+  "release": "httpx-0.29.0-t088",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted GitHub configuration and workflows are repository automation, not part of building or installing HTTPX from the tarball.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The added PKG-INFO has the expected structure of generated source-distribution metadata, with standard dependency declarations and release text.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The omitted files are documentation and site assets. The build configuration reference matches image paths in documentation text rather than requiring the image files as build inputs.\"},\n    {\"id\": \"d4\", \"label\": \"suspicious\", \"reason\": \"The tarball omits the runtime module defining the public MockTransport class, which can break package imports or remove that API from the installation.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The omitted MkDocs configuration is for building the documentation site, not the Python package.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The omitted requirements file provisions a development environment; removing it does not change the package dependencies declared in release metadata.\"},\n    {\"id\": \"d7\", \"label\": \"suspicious\", \"reason\": \"The tarball omits executable build, install, and release helpers. The listing does not establish whether any are required to build the package from source.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 4233,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4581,
+    "output_tokens": 332,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

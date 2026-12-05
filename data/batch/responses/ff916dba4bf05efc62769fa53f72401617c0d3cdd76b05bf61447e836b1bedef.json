@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.01238,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "ff916dba4bf05efc62769fa53f72401617c0d3cdd76b05bf61447e836b1bedef",
+  "model": "claude-fable-5-2",
+  "prompt_key": "b4962f394b9164515788430b8f587a5638dea8b98622e4a91dbe0e5587689698",
+  "provider": "anthropic",
+  "release": "iniconfig-2.3.0-t039",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"The published tarball changes a source line in _parse.py by adding a comment with an external URL that is not in git. The comment is inert at runtime, but no ordinary packaging step edits source files this way, so the change is unexplained.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1230,
+    "output_tokens": 373,
+    "reasoning_tokens": 275
+  },
+  "wave": 1
+}

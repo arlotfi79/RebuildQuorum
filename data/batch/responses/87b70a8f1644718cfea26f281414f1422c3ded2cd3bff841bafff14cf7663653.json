@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.0014595,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "87b70a8f1644718cfea26f281414f1422c3ded2cd3bff841bafff14cf7663653",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "ecc50f40449d8eabb55efb70c24b7afe918228602d6bff8c023c82ce695e8625",
+  "provider": "gemini",
+  "release": "aiosignal-1.4.0-t074",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d14\", \"label\": \"harmless\", \"reason\": \"This is a standard setuptools-generated egg-info/requires.txt metadata file listing normal package dependencies.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 771,
+    "output_tokens": 235,
+    "reasoning_tokens": 192
+  },
+  "wave": 1
+}

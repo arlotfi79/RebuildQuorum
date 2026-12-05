@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.01667425,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "c65304819ca721bd8229633df567113daa064dfc129a608f13830050b75dce21",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "9a80f1bc3ca76eba1ba12a03c57f18dcb21ccbe851fa510002edcb950717fdfe",
+  "provider": "openai",
+  "release": "jmespath-1.0.1-t071",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls development coverage measurement and reporting, not the package build or runtime.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The GitHub Actions test workflow is repository CI configuration and is not used when building or installing the tarball.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted ignore rules affect Git working-tree reporting, not the contents or behavior of the installed package.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted .gitmodules file is empty and declares no submodules.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted changelog is release documentation, not an input to the package build or runtime.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The generated package metadata contains the release identity, documentation, classifiers, and Python requirement; it shows no unexpected dependency or execution directive.\"},\n    {\"id\":\"d7\",\"label\":\"suspicious\",\"reason\":\"The tarball omits an executable compliance runner, so that test command cannot be run from the published sources.\"},\n    {\"id\":\"d8\",\"label\":\"suspicious\",\"reason\":\"The omitted directory contains the documentation Makefile and Sphinx configuration, so the documentation build cannot be run from the tarball as it can from the checkout.\"},\n    {\"id\":\"d9\",\"label\":\"suspicious\",\"reason\":\"Omitting the Hypothesis test module changes which tests can be discovered and run from the tarball.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"This egg-info record duplicates the top-level package metadata and adds no unexpected dependency, entry point, or hook.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The generated manifest records the observed source-distribution inventory, with no unexpected source or executable path.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file is blank and supplies no dependency URLs.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The generated inventory names only the existing jmespath package; it does not add an import target.\"},\n    {\"id\":\"d14\",\"label\":\"suspicious\",\"reason\":\"The tarball omits both the benchmark runner and its fixture data, preventing that benchmark suite from running from the published sources.\"},\n    {\"id\":\"d15\",\"label\":\"suspicious\",\"reason\":\"The removed requirements file specified the dependencies for the documentation build, so that build environment cannot be provisioned from the tarball in the same way.\"},\n    {\"id\":\"d16\",\"label\":\"suspicious\",\"reason\":\"The removed requirements file pinned wheel and test tooling, changing how the checkout's build and test environment can be reproduced from the tarball.\"},\n    {\"id\":\"d17\",\"label\":\"suspicious\",\"reason\":\"The tarball omits executable maintenance and release tools. The setup.py reference names only bin/jp.py for installation, but does not restore those commands.\"},\n    {\"id\":\"d18\",\"label\":\"suspicious\",\"reason\":\"The tarball retains the compliance test module but omits its JSON cases, which can cause the suite to skip cases or fail to run them.\"},\n    {\"id\":\"d19\",\"label\":\"suspicious\",\"reason\":\"The omitted legacy literal fixture removes data used to exercise legacy behavior in the source test suite.\"},\n    {\"id\":\"d20\",\"label\":\"suspicious\",\"reason\":\"Omitting this module removes runnable custom-function tests from the published source suite.\"},\n    {\"id\":\"d21\",\"label\":\"suspicious\",\"reason\":\"Omitting this module removes runnable function behavior and error-handling tests from the published source suite.\"},\n    {\"id\":\"d22\",\"label\":\"suspicious\",\"reason\":\"Omitting this module removes runnable lexer tests from the published source suite.\"},\n    {\"id\":\"d23\",\"label\":\"suspicious\",\"reason\":\"Omitting this module removes runnable search and options tests from the published source suite.\"},\n    {\"id\":\"d24\",\"label\":\"suspicious\",\"reason\":\"The omitted tox configuration defines test environments, dependencies, and commands, so the same tox workflow cannot run from the tarball.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 9457,
+    "cache_write_ttl": "30m",
+    "input_tokens": 9805,
+    "output_tokens": 901,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

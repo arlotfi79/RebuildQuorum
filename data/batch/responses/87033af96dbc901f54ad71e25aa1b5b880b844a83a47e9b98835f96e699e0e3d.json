@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.008172,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "87033af96dbc901f54ad71e25aa1b5b880b844a83a47e9b98835f96e699e0e3d",
+  "model": "claude-fable-5-2",
+  "prompt_key": "3607115270acb892f9e41d1bcbf28234c4d2b2f209dd4d76dfc9fd5a96449604",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.2-t047",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d22\", \"label\": \"harmless\", \"reason\": \"The removed file is a test-only mypy stubtest allowlist of comments and regex patterns, omitted from the published tarball; its absence cannot change what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1628,
+    "output_tokens": 83,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

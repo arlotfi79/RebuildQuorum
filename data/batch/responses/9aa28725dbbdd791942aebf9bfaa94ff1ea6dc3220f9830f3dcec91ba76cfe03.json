@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0032453499999999997,
+  "job": "batch_6b0e573f7a148190929f43c45ddf6730",
+  "key": "9aa28725dbbdd791942aebf9bfaa94ff1ea6dc3220f9830f3dcec91ba76cfe03",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "bb16f30edb45cbd7c9d86543fdead45455f5ac6b4a31e09995a0e2e0baf2c8c7",
+  "provider": "openai",
+  "release": "pyyaml-6.0.3-w031",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows, actions, and security policy are repository files, not inputs to building or installing PyYAML from the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"Omitting .gitignore changes which files Git ignores, not how the tarball builds or installs.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The generated PKG-INFO records the release identity, Python requirement, and descriptive metadata without adding dependencies or execution hooks.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The tarball omits an old release announcement, not a build input. The truncated diff shows only removed text.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The egg-info copy repeats the top-level PKG-INFO without introducing a separate dependency or build directive.\"},\n    {\"id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"The source manifest lists an unexpected compiled cache for the PEP 517 backend among the ordinary source files, recording its inclusion in the distribution.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The dependency-links file contains only a blank line and adds no dependency sources.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The generated list names the existing _yaml and yaml packages; it does not add an import target or entry point.\"},\n    {\"id\":\"d9\",\"label\":\"suspicious\",\"reason\":\"The added binary contains Python bytecode for the build backend and could be loaded by CPython 3.13 if accepted as a valid cache. The diff does not show whether it matches the tracked source.\"},\n    {\"id\":\"d10\",\"label\":\"suspicious\",\"reason\":\"The build requirement now directs frontends to fetch setuptools from a specific external archive rather than resolve it through the configured package index. This changes which code can run during the build.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted tox.ini controls a developer test matrix, not the package's build, installation, or runtime behavior.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 11547,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 11895,
+    "output_tokens": 464,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

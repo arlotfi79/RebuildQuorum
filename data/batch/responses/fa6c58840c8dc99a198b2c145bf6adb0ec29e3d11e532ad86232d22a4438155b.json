@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0042806499999999996,
+  "job": "batch_6b0d6456c85c81909354b774250f94d1",
+  "key": "fa6c58840c8dc99a198b2c145bf6adb0ec29e3d11e532ad86232d22a4438155b",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "61b67dc31a8c629351db174373ac424c8d06b065bd02059d5645710577a3c71d",
+  "provider": "openai",
+  "release": "python_dateutil-4.0.0-w030",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omission matches a packaging exclusion in pyproject.toml and removes Git checkout rules, not package build or runtime logic.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The packaging configuration excludes the GitHub workflows and repository configuration, which are not needed to build or install from the tarball.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The packaging configuration excludes these developer-only pre-commit hooks; they do not run during package installation.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The packaging configuration excludes this Read the Docs service configuration, not the package's build configuration.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The packaging configuration excludes this contributor guidance document; its removal does not alter package behavior.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The changelog gains exactly one byte per line, consistent with the CRLF rule for NEWS in .gitattributes. The truncated diff prevents a full content comparison.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"This is standard source distribution metadata, and the Python requirement and tzdata dependency match the release notes. No unexpected dependency or install instruction is shown.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The packaging configuration excludes this maintainer release checklist, which is not invoked when building or installing the package.\"},\n    {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The empty .gitignore matches the packaging exclusion and has no effect on build or runtime behavior.\"},\n    {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"The packaging configuration excludes this coverage reporting configuration, which does not affect the installed package.\"},\n    {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"The batch script's commands are unchanged; the diff only adds CRLF line endings, as specified by .gitattributes.\"},\n    {\"id\": \"d12\", \"label\": \"suspicious\", \"reason\": \"The tarball adds an importable module defining a compatibility level absent from the Git rebuild. It could change runtime behavior if package code reads the setting; no consumer is shown.\"},\n    {\"id\": \"d13\", \"label\": \"harmless\", \"reason\": \"The generated module only exposes version metadata matching the 4.0.0 release and adds no other behavior.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 20553,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 20901,
+    "output_tokens": 581,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

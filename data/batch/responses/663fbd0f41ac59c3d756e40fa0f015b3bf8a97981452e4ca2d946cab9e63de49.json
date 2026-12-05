@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.00139,
+  "job": "batch_6b0e4ef49884819092de13c3d14718ad",
+  "key": "663fbd0f41ac59c3d756e40fa0f015b3bf8a97981452e4ca2d946cab9e63de49",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "c0042dd038e5e618062f21b87daf6342375935123003ca2bdb78509392c30579",
+  "provider": "openai",
+  "release": "platformdirs-4.14.8-t042",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d9\",\"label\":\"suspicious\",\"reason\":\"The published tarball omits README.md even though its build configuration references the file as an input to the fancy-pypi-readme metadata hook. Its absence could cause a build from the tarball to fail or change the generated package metadata.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1045,
+    "output_tokens": 69,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

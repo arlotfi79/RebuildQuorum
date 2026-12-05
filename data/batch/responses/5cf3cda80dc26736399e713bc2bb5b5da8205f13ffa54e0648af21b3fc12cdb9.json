@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.041379,
+  "job": "msgbatch_01FW7wBrSxtqoa2pwNGcY1AE",
+  "key": "5cf3cda80dc26736399e713bc2bb5b5da8205f13ffa54e0648af21b3fc12cdb9",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "130a25510e3f1b9611bd55a1a49ff26567644ce955b43b6933de17be94d7fd5d",
+  "provider": "anthropic",
+  "release": "tzdata-2026.6-t007",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The .gitignore is a dev-only file whose omission from the tarball has no effect on what is built or run.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is standard generated sdist metadata; its name, version and URLs match the project.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"bump_version.py is a maintainer script that is not shipped; leaving it out changes nothing installed.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"docs/requirements.txt only lists documentation build dependencies, so omitting it is harmless.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"news.d holds news fragments used for changelog generation; the content is already folded into NEWS.md and omitting them has no runtime effect.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"SOURCES.txt is a setuptools-generated file list that matches the expected package contents.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"update.py is a maintainer-only script that fetches upstream tzdata; it is not part of the installed package, so omitting it from the sdist is normal.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 19640,
+    "cache_write_ttl": "1h",
+    "input_tokens": 19644,
+    "output_tokens": 419,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

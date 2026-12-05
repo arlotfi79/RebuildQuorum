@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001184,
+  "job": "msgbatch_01P9oK6gJNqeWVDNRiPPcTc8",
+  "key": "084465b1b22df0dac4da8111af39992bdf8e5a9531d284ba519978a4fa078c37",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "7d7dc246db5742e4483f1e7e4eb4d6c5fd49f88c3695917f2d06dc0310b1cc3e",
+  "provider": "anthropic",
+  "release": "httpcore-1.0.9-t017",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The scripts/ directory holds the project's developer tooling (build, test, lint, publish, coverage, unasync). Leaving it out of the sdist/wheel is normal and it does not affect the installed package, and nothing in the listing suggests tampering.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 644,
+    "output_tokens": 108,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

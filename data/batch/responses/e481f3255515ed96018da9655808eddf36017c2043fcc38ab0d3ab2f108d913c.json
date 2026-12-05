@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.00638,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "e481f3255515ed96018da9655808eddf36017c2043fcc38ab0d3ab2f108d913c",
+  "model": "claude-fable-5-2",
+  "prompt_key": "2c4bdd2a8a637d200639179870a8643a88cbe2b2dda44c312d15c1495947bda3",
+  "provider": "anthropic",
+  "release": "jmespath-1.1.0-t019",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d17\", \"label\": \"harmless\", \"reason\": \"The removed directory contains only JSON compliance test fixtures omitted from the published tarball; their absence adds no code and cannot change what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1210,
+    "output_tokens": 77,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

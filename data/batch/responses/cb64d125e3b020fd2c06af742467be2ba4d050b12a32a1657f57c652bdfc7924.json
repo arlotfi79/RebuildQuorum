@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00268275,
+  "job": "batches/i0ikbi2mxahx1s44618gyzytdzkoixqv8vvh",
+  "key": "cb64d125e3b020fd2c06af742467be2ba4d050b12a32a1657f57c652bdfc7924",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "338b4066de8b7e3a7a7816a81c61c3040dcc4d7343e6e5b91849941017520c8d",
+  "provider": "gemini",
+  "release": "idna-3.8-r035",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"The build configuration file setup.cfg was removed from the published tarball without explanation, which could alter how the package is built or configured.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 977,
+    "output_tokens": 520,
+    "reasoning_tokens": 469
+  },
+  "wave": 1
+}

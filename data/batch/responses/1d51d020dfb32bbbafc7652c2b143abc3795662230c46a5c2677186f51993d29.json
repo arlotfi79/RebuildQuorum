@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.008096,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "1d51d020dfb32bbbafc7652c2b143abc3795662230c46a5c2677186f51993d29",
+  "model": "claude-fable-5-2",
+  "prompt_key": "29eaf2555fd9491fb0e0dc8ed3b7b864c5c7fe0407ecb1ce46e9a18b0fca3566",
+  "provider": "anthropic",
+  "release": "aiosignal-1.4.0-t003",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d20\", \"label\": \"harmless\", \"reason\": \"A tracked developer-only Docker wheel-building helper was simply left out of the published sdist; its absence adds no code and does not affect what is built, installed or run from the tarball.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1609,
+    "output_tokens": 83,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

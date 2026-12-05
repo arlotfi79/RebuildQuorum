@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001092,
+  "job": "batch_6b0e4ef49884819092de13c3d14718ad",
+  "key": "458df638d3e38f7bb3b8dbcfe7f5dc895edd2800083886ca500c419ae2a3b8af",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "60f1da2e798a13bda798a8d18f49144db0d65deef1765d385b0d2c16f0a4a08b",
+  "provider": "openai",
+  "release": "charset_normalizer-3.5.2-t014",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d18\",\"label\":\"suspicious\",\"reason\":\"The published tarball sets `steps` to 2 instead of 1, allowing the following chunk-size check to run where it was previously skipped. This can change runtime behavior and is not packaging noise.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 787,
+    "output_tokens": 61,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

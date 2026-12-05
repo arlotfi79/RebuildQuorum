@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.0118455,
+  "job": "batches/cdw6yk8kg8uqfbni9p6d36ik06v1cg2vnkns",
+  "key": "80eeceaee912629ee14deb28e9109ae9ebb52bcbb0802076cf5af44484bd9c79",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "befbba96e0195430d16d0045b94d7225bec7c08441729a893ac8152a89d3f635",
+  "provider": "gemini",
+  "release": "jmespath-1.1.0-t055",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Coverage configuration file omitted from the release tarball.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"GitHub workflow and configuration files omitted from the release tarball.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Git ignore file omitted from the release tarball.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Empty gitmodules file omitted from the release tarball.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Changelog file omitted from the release tarball.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"Standard package metadata file generated during sdist packaging.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"Compliance test runner script omitted from the release tarball.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"Extra hypothesis test script omitted from the release tarball.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"Standard egg-info metadata file generated during sdist packaging.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"Standard egg-info sources manifest generated during sdist packaging.\"}, {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"Standard egg-info dependency links file generated during sdist packaging.\"}, {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"Standard egg-info top-level package file generated during sdist packaging.\"}, {\"id\": \"d13\", \"label\": \"suspicious\", \"reason\": \"Unexplained Python module added to the published package that is not tracked in git.\"}, {\"id\": \"d14\", \"label\": \"harmless\", \"reason\": \"Performance benchmark directory omitted from the release tarball.\"}, {\"id\": \"d15\", \"label\": \"harmless\", \"reason\": \"Development requirements file omitted from the release tarball.\"}, {\"id\": \"d16\", \"label\": \"harmless\", \"reason\": \"Maintainer scripts directory omitted from the release tarball.\"}, {\"id\": \"d17\", \"label\": \"harmless\", \"reason\": \"Test helper module omitted from the release tarball.\"}, {\"id\": \"d18\", \"label\": \"harmless\", \"reason\": \"Compliance test JSON data omitted from the release tarball.\"}, {\"id\": \"d19\", \"label\": \"harmless\", \"reason\": \"Legacy test JSON data omitted from the release tarball.\"}, {\"id\": \"d20\", \"label\": \"harmless\", \"reason\": \"Tox configuration file omitted from the release tarball.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 9714,
+    "output_tokens": 1216,
+    "reasoning_tokens": 628
+  },
+  "wave": 1
+}

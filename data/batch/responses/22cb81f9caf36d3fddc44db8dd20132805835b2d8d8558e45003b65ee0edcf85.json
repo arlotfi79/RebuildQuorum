@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.02569,
+  "job": "msgbatch_01FW7wBrSxtqoa2pwNGcY1AE",
+  "key": "22cb81f9caf36d3fddc44db8dd20132805835b2d8d8558e45003b65ee0edcf85",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "0764f7fb5d39767716afbc911bf64e6620f96cc92a4c8c6b59d66cd7939f939b",
+  "provider": "anthropic",
+  "release": "aiosignal-1.3.2-t027",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Dev tooling config for cherry-picker, not shipped in sdist.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"CLA bot config, irrelevant to build.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"Editor config left out of sdist.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"GitHub workflows and templates are not packaged.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\".gitignore omitted from sdist.\"},{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"LGTM analysis config, not part of the build.\"},{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"Pre-commit config is dev tooling.\"},{\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"pyup dependency bot config.\"},{\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"Read the Docs config, not needed in sdist.\"},{\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"Towncrier news fragments and template; only used for changelog generation, not install.\"},{\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"Code of conduct document omitted.\"},{\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is generated metadata by setuptools sdist; matches project details.\"},{\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"Generated egg-info metadata, same as PKG-INFO.\"},{\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"Generated SOURCES.txt listing project files.\"},{\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"Generated egg-info file, standard.\"},{\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"Generated requires matches declared frozenlist dependency.\"},{\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"Generated top_level listing aiosignal.\"},{\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"Codecov config, dev only.\"},{\"id\":\"d19\",\"label\":\"suspicious\",\"reason\":\"Published pyproject.toml has an added comment referencing an external build helper tarball URL on an unrelated host; unexpected modification of build config, not in git.\"},{\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"Dev requirements files; Makefile mentions are dev targets only.\"},{\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"Maintainer scripts for wheel building and branch cleanup, not part of the sdist.\"},{\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"tox test configuration omitted.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 10723,
+    "cache_write_ttl": "1h",
+    "input_tokens": 10727,
+    "output_tokens": 848,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

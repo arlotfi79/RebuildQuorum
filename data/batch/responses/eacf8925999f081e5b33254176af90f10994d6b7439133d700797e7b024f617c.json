@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.0019125,
+  "job": "batches/16e9l0jeqywepm2cwda5wprujpt99amdq24r",
+  "key": "eacf8925999f081e5b33254176af90f10994d6b7439133d700797e7b024f617c",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "b2d5673bd77301c999eeec6de07560863cae62edc3a5ad9f95d94aeda3cfd0a6",
+  "provider": "gemini",
+  "release": "zlib-1.4-w048",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "WS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"A core source file (adler32.c) that is still referenced by CMakeLists.txt and Makefile.in was removed from the published tarball.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1335,
+    "output_tokens": 243,
+    "reasoning_tokens": 186
+  },
+  "wave": 1
+}

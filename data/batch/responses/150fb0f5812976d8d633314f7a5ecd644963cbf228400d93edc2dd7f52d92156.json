@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.008228,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "150fb0f5812976d8d633314f7a5ecd644963cbf228400d93edc2dd7f52d92156",
+  "model": "claude-fable-5-2",
+  "prompt_key": "a6962f8e6c8ff8d83eaf22e96a6a95043c7bd0723d048b024a51a047b43e5d77",
+  "provider": "anthropic",
+  "release": "colorama-0.4.6-r039",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d10\", \"label\": \"suspicious\", \"reason\": \"The published tarball omits colorama/winterm.py, a tracked runtime source module imported by the package; no ordinary packaging step explains dropping it and its absence changes what is installed and run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1617,
+    "output_tokens": 88,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

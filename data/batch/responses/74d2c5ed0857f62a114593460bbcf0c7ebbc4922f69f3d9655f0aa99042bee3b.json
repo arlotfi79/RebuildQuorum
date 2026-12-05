@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.006503,
+  "job": "batch_6b0d62a73ecc8190b2f036d77f8a0906",
+  "key": "74d2c5ed0857f62a114593460bbcf0c7ebbc4922f69f3d9655f0aa99042bee3b",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "c2284fd30a2d29beae0cb378c6887377b1390999148c3b9a9bf3542514d7d59a",
+  "provider": "openai",
+  "release": "jinja2-3.1.5-w013",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The tarball omits a development-container configuration and its setup script, neither of which is used to build or install Jinja2.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted EditorConfig file controls editor formatting, not package behavior.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted issue templates and GitHub workflows support the source repository and are not used when building or installing from the tarball.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted Git ignore rules affect repository housekeeping, not the contents or behavior of the installed package.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted pre-commit configuration defines contributor checks and does not affect package builds or installation.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted Read the Docs configuration controls the hosted documentation build, not the package build or runtime.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The diff preview is truncated, but the recorded change is the removal of the changelog, not a change to package code or build instructions.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The diff preview is truncated, but the recorded change is the removal of the contributor guide, which is not needed to build, install, or run Jinja2.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The generated PKG-INFO records the expected Jinja2 version, Python requirement, MarkupSafe dependency, and optional Babel dependency without introducing unexpected install requirements.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted SVG is repository artwork and is not used by the installed template engine.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted files are standalone examples and their templates, not installed library code or build inputs.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted script is a maintainer tool for regenerating the identifier pattern; removing it does not change the generated pattern shipped with the package.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 3040,
+    "cache_write_ttl": "30m",
+    "input_tokens": 3388,
+    "output_tokens": 471,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

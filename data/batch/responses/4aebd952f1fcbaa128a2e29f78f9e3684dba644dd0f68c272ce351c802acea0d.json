@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.001502,
+  "job": "batch_6b0d14bdabc081909e2c7d75d0add74f",
+  "key": "4aebd952f1fcbaa128a2e29f78f9e3684dba644dd0f68c272ce351c802acea0d",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "e1c4b9020492bc98da995adb3ef56158b46df6d311e555786dacbd7eacb2be7c",
+  "provider": "openai",
+  "release": "uredir-3.3-r040",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "RS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"The published tarball omits youdp.c even though its build rules still require it to compile uredir. A clean build from the tarball would likely fail because the source file is missing.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1207,
+    "output_tokens": 59,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

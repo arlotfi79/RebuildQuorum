@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007348,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "5e95282745ba1d433f3bb9c8af665446e60bf88c846d25cc6d982fbaa09e6aac",
+  "model": "claude-fable-5-2",
+  "prompt_key": "696dceb2cf2549f1d2ddf4dc1ef4a4db0b513f812b04792c932e3c377e80028f",
+  "provider": "anthropic",
+  "release": "jmespath-1.0.1-t071",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d22\", \"label\": \"harmless\", \"reason\": \"A tracked unit test file is simply omitted from the published sdist, a common packaging exclusion; its absence adds no code and cannot change what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1442,
+    "output_tokens": 79,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

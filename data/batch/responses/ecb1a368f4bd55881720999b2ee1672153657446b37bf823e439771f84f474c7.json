@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.014683,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "ecb1a368f4bd55881720999b2ee1672153657446b37bf823e439771f84f474c7",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "cb5bea59a445015708798e6785cc438d6cde796cbc47e4206c9d243e28f86bfd",
+  "provider": "openai",
+  "release": "pyasn1-0.6.4-t026",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"suspicious\",\"reason\":\"Removing the Bandit configuration changes which checks are suppressed and leaves the configured scan without its expected input file.\"},\n    {\"id\":\"d2\",\"label\":\"suspicious\",\"reason\":\"The omitted directory includes CI and publishing workflows, which define commands that run in those environments. The funding file alone would not affect execution.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted Git ignore rules govern repository housekeeping, not package build or runtime behavior.\"},\n    {\"id\":\"d4\",\"label\":\"suspicious\",\"reason\":\"The removed Read the Docs configuration selects the documentation build environment, Python version, and Sphinx configuration.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The added PKG-INFO records release metadata and the README description, with no dependency additions or execution hooks.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted file contains contributor acknowledgments only.\"},\n    {\"id\":\"d7\",\"label\":\"suspicious\",\"reason\":\"The removed requirements file specifies which Sphinx dependency to install for documentation development, depending on the Python version.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted stylesheet is a documentation presentation asset, not package code or a build directive.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The binary is an omitted documentation favicon, not a modified executable or library.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The egg-info copy duplicates the root PKG-INFO and adds no separate dependency or execution directive.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The generated source manifest inventories ordinary package, test, documentation, and metadata files without introducing an unexpected build input.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The dependency-links file contains only a newline and supplies no dependency URL.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The metadata identifies the existing pyasn1 top-level package without adding an import target or hook.\"},\n    {\"id\":\"d14\",\"label\":\"suspicious\",\"reason\":\"Although its contents are blank, the marker's presence declares the project zip-safe and can affect how legacy setuptools tooling installs it.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file was empty and specified no dependencies.\"},\n    {\"id\":\"d16\",\"label\":\"suspicious\",\"reason\":\"The visible portion of the removed tox configuration defines commands for tests, security scanning, documentation, and package builds. Its omission removes those workflows from the tarball.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 9180,
+    "cache_write_ttl": "30m",
+    "input_tokens": 9528,
+    "output_tokens": 572,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006612,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "19ddcbb225301cf61280906eeae1d9b15ab1356a46d6a8faaf793bb23c9682eb",
+  "model": "claude-fable-5-2",
+  "prompt_key": "7b7545d012b16c58e7cf72513766cd17997026c4470c965dc6a2e84ed5d56e01",
+  "provider": "anthropic",
+  "release": "python_dotenv-1.2.3-t078",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d8\", \"label\": \"suspicious\", \"reason\": \"A source line in parse_variables was changed (cursor initialised to 1 instead of 0), altering runtime parsing behaviour; no packaging step explains a source code edit not present in git.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1218,
+    "output_tokens": 87,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

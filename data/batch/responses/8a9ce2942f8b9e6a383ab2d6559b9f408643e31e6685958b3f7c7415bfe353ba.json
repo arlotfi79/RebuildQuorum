@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.00094655,
+  "job": "msgbatch_01Q8B1LWUdb817Wcumb4xpap",
+  "key": "8a9ce2942f8b9e6a383ab2d6559b9f408643e31e6685958b3f7c7415bfe353ba",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "b445341cb3c2e2e968b43dcd303f22c1bdf783274759a705be0df4708aa97cab",
+  "provider": "anthropic",
+  "release": "uredir-3.1-r012",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "RS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Git ignore list is not part of the build and is commonly left out of tarballs.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Travis CI config is only used for CI and does not affect the built or installed software.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"autogen.sh only runs autoreconf for developers. The tarball ships a generated configure, so leaving it out changes nothing in the build.\"}]}",
+  "usage": {
+    "cache_read_tokens": 1551,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1555,
+    "output_tokens": 173,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

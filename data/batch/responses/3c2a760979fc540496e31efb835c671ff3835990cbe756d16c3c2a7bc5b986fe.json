@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.01476675,
+  "job": "batches/s8qc14t1t5lu3sy32s80sctvss4jo45emnef",
+  "key": "3c2a760979fc540496e31efb835c671ff3835990cbe756d16c3c2a7bc5b986fe",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "05b7466f0a8a16a404fe12d7ef65fcf533966a51ac915778725aac5b839639fd",
+  "provider": "gemini",
+  "release": "pyyaml-6.0.3-w026",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "WS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"GitHub CI configuration and metadata directory excluded from the source distribution.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Git ignore file excluded from the source distribution.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Standard Python package metadata file generated during sdist creation.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Release announcement text file excluded from the source distribution.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Standard egg-info metadata file generated during sdist creation.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"Standard egg-info manifest file generated during sdist creation.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"Standard empty egg-info dependency links file generated during sdist creation.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"Standard egg-info file listing top-level packages generated during sdist creation.\"}, {\"id\": \"d9\", \"label\": \"suspicious\", \"reason\": \"Compiled Python bytecode binary for the PEP 517 build backend is included in the source tarball and cannot be verified.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"Tox test configuration file excluded from the source distribution.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 15854,
+    "output_tokens": 767,
+    "reasoning_tokens": 447
+  },
+  "wave": 1
+}

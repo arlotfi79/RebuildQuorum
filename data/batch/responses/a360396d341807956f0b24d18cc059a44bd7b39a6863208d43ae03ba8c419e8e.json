@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001209,
+  "job": "msgbatch_01P9oK6gJNqeWVDNRiPPcTc8",
+  "key": "a360396d341807956f0b24d18cc059a44bd7b39a6863208d43ae03ba8c419e8e",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "367de7c96b0b98ac149c43460d3cd994a2257661201d682819376c27cb2fa70a",
+  "provider": "anthropic",
+  "release": "httpcore-1.0.8-t020",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The scripts/ directory holds standard developer helper scripts (build, test, lint, publish, coverage, unasync) that are tracked in git but normally not shipped in the sdist or wheel. Leaving them out changes no runtime code and shows no sign of tampering.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 644,
+    "output_tokens": 113,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

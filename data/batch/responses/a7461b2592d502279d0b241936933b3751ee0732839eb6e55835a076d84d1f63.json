@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007996,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "a7461b2592d502279d0b241936933b3751ee0732839eb6e55835a076d84d1f63",
+  "model": "claude-fable-5-2",
+  "prompt_key": "44e1b024336b627de289560b439c02a46d80acf8f0bdd351c73d19a28b964a4f",
+  "provider": "anthropic",
+  "release": "uredir-3.1-r023",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The published tarball simply omits the tracked Travis CI configuration, which automake's dist step does not include by default and which plays no part in building, installing or running the software.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1614,
+    "output_tokens": 77,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

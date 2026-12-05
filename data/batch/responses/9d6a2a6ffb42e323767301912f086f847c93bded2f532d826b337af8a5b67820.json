@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.008336,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "9d6a2a6ffb42e323767301912f086f847c93bded2f532d826b337af8a5b67820",
+  "model": "claude-fable-5-2",
+  "prompt_key": "7f21d14d3a73f9c79acd53e0647adf9f4d525f694ad8379c109c901263076b40",
+  "provider": "anthropic",
+  "release": "uredir-3.0-r001",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS7-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The .travis.yml is a CI-only configuration tracked in git but ordinarily excluded from dist tarballs; its absence cannot change what is built, installed or run from the release.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1664,
+    "output_tokens": 84,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

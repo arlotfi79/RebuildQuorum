@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00152625,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "4d70f29a28c72cc52e7534106b97d232c8e5b384bab2dae6b542a8b86a0d0bf7",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "310387e12ce2cb1e57e9693236b533d84043f05d8a52c00b79c48d6fc39095da",
+  "provider": "gemini",
+  "release": "sniffio-1.3.0-t060",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The ci.sh file is a CI test script tracked in git that is normally omitted from the published source tarball.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 970,
+    "output_tokens": 213,
+    "reasoning_tokens": 169
+  },
+  "wave": 1
+}

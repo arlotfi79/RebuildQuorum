@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.0016095,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "9955405243b6778be2ff2b49e728fd2c4827a7227e5726fb31cf5e94159d01b7",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "a6c03feb97154145e280b8380a4060a8030374c9a3f7a53bb73882a31da9ac38",
+  "provider": "gemini",
+  "release": "pyasn1-0.6.5-t010",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d14\", \"label\": \"harmless\", \"reason\": \"pyasn1.egg-info/zip-safe is a standard setuptools metadata file generated during packaging and contains only a newline.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 736,
+    "output_tokens": 282,
+    "reasoning_tokens": 234
+  },
+  "wave": 1
+}

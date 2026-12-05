@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.012873,
+  "job": "msgbatch_01URkoT5UbS4XeLbiAcQUGzP",
+  "key": "23887ca0ade8aec5cb273298dc0aab2fe222645fdec3a85ba12a850b3d97e0a0",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "5c09584776024a1a70261883cd4f634b17182b3b295f069cd6b9d7c1d47fb9fc",
+  "provider": "anthropic",
+  "release": "anyio-4.16.0-t043",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d7\", \"label\": \"harmless\", \"reason\": \"This is a generated setuptools-scm metadata file that lists the repo's tracked files, all ordinary paths for anyio (sources, docs, tests, CI config). It has no executable content and does not alter the package's code, so it is a normal packaging artifact.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 6162,
+    "cache_write_ttl": "1h",
+    "input_tokens": 6166,
+    "output_tokens": 109,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

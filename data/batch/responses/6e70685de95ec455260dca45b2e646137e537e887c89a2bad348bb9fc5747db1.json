@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.021993,
+  "job": "batches/cdw6yk8kg8uqfbni9p6d36ik06v1cg2vnkns",
+  "key": "6e70685de95ec455260dca45b2e646137e537e887c89a2bad348bb9fc5747db1",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "fc8f9a91b3966d98dddd98048b8a89fe98a8b8043cc3069bcfa323d5e2a6ef8f",
+  "provider": "gemini",
+  "release": "python_dotenv-1.2.4-t009",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"GitHub configuration and workflow files are standardly excluded from Python source distribution tarballs.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The .gitignore file is standardly excluded from Python source distribution tarballs.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is a standard package metadata file generated during Python sdist packaging.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The egg-info PKG-INFO file is standard metadata generated during Python sdist packaging.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"SOURCES.txt is a standard egg-info manifest generated during Python sdist packaging.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"dependency_links.txt is a standard empty egg-info file generated during Python sdist packaging.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"entry_points.txt is a standard egg-info file generated during packaging that defines the dotenv console script.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"requires.txt is a standard egg-info file generated during packaging that lists optional dependencies.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"top_level.txt is a standard egg-info file generated during packaging that lists the top-level module.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 25284,
+    "output_tokens": 808,
+    "reasoning_tokens": 475
+  },
+  "wave": 1
+}

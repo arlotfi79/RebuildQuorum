@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007212,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "d8ad0ec2901f5b8d64923176db842bdcbb51908cdae8b73026ed4c7baa7cf949",
+  "model": "claude-fable-5-2",
+  "prompt_key": "0f38ad95d15704e9b71dc6e0cba66dee94c1f07a0a8627a3df1230609b5f637b",
+  "provider": "anthropic",
+  "release": "colorama-0.4.5-r029",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d8\", \"label\": \"harmless\", \"reason\": \"bootstrap.ps1 is a tracked developer-only virtualenv setup script that was simply left out of the published sdist; its omission adds no content and cannot change what is built, installed or run from the release.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1348,
+    "output_tokens": 91,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

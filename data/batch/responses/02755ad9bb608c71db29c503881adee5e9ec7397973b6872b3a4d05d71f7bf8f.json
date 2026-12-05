@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001096,
+  "job": "batch_6b0e42dec4fc8190a8e00561500e54c9",
+  "key": "02755ad9bb608c71db29c503881adee5e9ec7397973b6872b3a4d05d71f7bf8f",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "2fe73a774425022e8a9256e9205bc0ccdba2a746b672802cb18e40459e476b72",
+  "provider": "openai",
+  "release": "iniconfig-2.3.1-t070",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d8\",\"label\":\"suspicious\",\"reason\":\"The tarball adds a Python module under the package source tree that can be installed and imported, unlike a rebuild from this commit. The module defines COMPAT_LEVEL = 3, which could affect behavior if other code reads it.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 766,
+    "output_tokens": 66,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

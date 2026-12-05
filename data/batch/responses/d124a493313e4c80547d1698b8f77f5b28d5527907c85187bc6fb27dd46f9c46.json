@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.002625,
+  "job": "batch_6b0e573f7a148190929f43c45ddf6730",
+  "key": "d124a493313e4c80547d1698b8f77f5b28d5527907c85187bc6fb27dd46f9c46",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "c2284fd30a2d29beae0cb378c6887377b1390999148c3b9a9bf3542514d7d59a",
+  "provider": "openai",
+  "release": "jinja2-3.1.5-w013",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted configuration and executable script are for developer container setup, not for building or installing Jinja2 from the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted EditorConfig file controls editor formatting, not package behavior.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted issue templates and GitHub workflows serve repository hosting and automation; their absence does not change how the tarball is built or installed.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted Git ignore rules affect repository bookkeeping, not package contents or execution.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted pre-commit configuration defines contributor lint and formatting checks, not package build or installation hooks.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted configuration is for Read the Docs and does not change the Jinja2 package build or runtime.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The change removes the changelog, not the code implementing the fixes it describes.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The change removes contributor documentation, not a build or installation input.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The generated package metadata declares the expected Jinja2 version, MarkupSafe dependency, and optional Babel dependency, with no unexpected installation directives.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted SVG is project artwork and does not affect the installed package.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted Python files and templates are standalone examples, not installed library modules.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted executable is a maintainer utility for regenerating the identifier pattern; the generated runtime code is unchanged.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 3040,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 3388,
+    "output_tokens": 425,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

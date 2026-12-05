@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006948,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "ed446c0bd6314a1f603fc7b8ef69afed303ef5e68ce3693daffe4b8d85a6c108",
+  "model": "claude-fable-5-2",
+  "prompt_key": "bba49f45907e01ffa5c684f54a0b3bc7f160479928d95fdd9462e204c1b4263d",
+  "provider": "anthropic",
+  "release": "python_dotenv-1.2.3-t078",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d8\", \"label\": \"suspicious\", \"reason\": \"The published tarball changes a source line in parse_variables (cursor = 0 to cursor = 1), altering runtime parsing behavior in a way not present in git and not explained by any packaging step.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1292,
+    "output_tokens": 89,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

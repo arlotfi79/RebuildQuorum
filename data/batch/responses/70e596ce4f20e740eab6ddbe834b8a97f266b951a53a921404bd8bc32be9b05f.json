@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.00732,
+  "job": "msgbatch_018TFduKULai4fHoNBSFK6hZ",
+  "key": "70e596ce4f20e740eab6ddbe834b8a97f266b951a53a921404bd8bc32be9b05f",
+  "model": "claude-fable-5-2",
+  "prompt_key": "3c6265be4546cd9f15e53c5915ee9004cbda2fc3096bd22def7527a9e213abd6",
+  "provider": "anthropic",
+  "release": "six-1.13.0-r011",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d6\", \"label\": \"harmless\", \"reason\": \"SOURCES.txt is a setuptools-generated manifest produced by sdist; it lists only the expected project files and egg-info metadata, with no code, paths, or instructions that could alter what is built or installed.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1360,
+    "output_tokens": 94,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

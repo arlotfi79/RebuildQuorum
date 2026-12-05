@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.0006564,
+  "job": "msgbatch_01FneFiekAehwZSstK7y4QsF",
+  "key": "535e7c4c621cc28d6b13bd753ff26b6122523f6143e02a50437b1ed59bf0fc85",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "7b10bd067f9feb5dbef2a339d2d195e6bc530a31a51897113a936517c9b58de3",
+  "provider": "anthropic",
+  "release": "platformdirs-4.14.8-t042",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d11\", \"label\": \"harmless\", \"reason\": \"pylock.toml is a tracked dev-environment lockfile (PEP 751) listing pinned dependencies for dev/test/docs groups. Leaving it out of the tarball does not affect the package's installed code, and the visible content is ordinary lock metadata with no executable behavior.\"}",
+  "usage": {
+    "cache_read_tokens": 1148,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1152,
+    "output_tokens": 119,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

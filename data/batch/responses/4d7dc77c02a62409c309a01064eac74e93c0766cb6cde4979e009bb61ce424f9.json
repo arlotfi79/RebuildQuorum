@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.027567,
+  "job": "msgbatch_01Wm75z6Ujk9KxL3bRdwJ7WZ",
+  "key": "4d7dc77c02a62409c309a01064eac74e93c0766cb6cde4979e009bb61ce424f9",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "2adc822b5b001719ecf8d742b5d7d5c92f6fd943d262a8972497190d57d4c75c",
+  "provider": "anthropic",
+  "release": "requests-2.34.1-w011",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "WE3-plain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\": [\n{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Coverage config left out of sdist; dev-only.\"},\n{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"git blame config, not part of the build.\"},\n{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"GitHub metadata and workflows, not shipped in the sdist.\"},\n{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\".gitignore is irrelevant to the built package.\"},\n{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"pre-commit config is dev tooling.\"},\n{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"Read the Docs config is dev tooling.\"},\n{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"Authors list omitted; no effect on code.\"},\n{\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"Dev Makefile; setuptools backend does not use it and no build file mentions it.\"},\n{\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"Generated PKG-INFO metadata matches the project version and deps.\"},\n{\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"Docs excluded in pyproject.toml; not part of the runtime package.\"},\n{\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"ext/ images excluded via pyproject.toml; not runtime code.\"},\n{\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"Generated egg-info PKG-INFO, same as top-level metadata.\"},\n{\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"Generated SOURCES.txt listing the expected files.\"},\n{\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"Generated egg-info file, trivial.\"},\n{\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"Generated requires.txt matching declared dependencies.\"},\n{\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"Generated top_level.txt.\"},\n{\"id\":\"d17\",\"label\":\"suspicious\",\"reason\":\"Source code changed: DEFAULT_REDIRECT_LIMIT is 29 in the tarball but 30 in git. This alters runtime behavior and does not come from packaging.\"},\n{\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"Symlink in git is turned into a real directory in the tarball. This is an sdist symlink artifact, and the contents are test certs.\"},\n{\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"Test cert Makefile from symlink dereference; identical to the expired/ca content.\"},\n{\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"Test-only CA key from a dereferenced symlink; the same key is in the expired/ca tree.\"},\n{\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"Test cert config from a dereferenced symlink.\"},\n{\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"Test CA cert from a dereferenced symlink.\"},\n{\"id\":\"d23\",\"label\":\"harmless\",\"reason\":\"Test serial file from a dereferenced symlink.\"},\n{\"id\":\"d24\",\"label\":\"harmless\",\"reason\":\"Symlink replaced by a directory in the sdist; test fixtures only.\"},\n{\"id\":\"d25\",\"label\":\"harmless\",\"reason\":\"Test cert Makefile from symlink dereference.\"},\n{\"id\":\"d26\",\"label\":\"harmless\",\"reason\":\"Test-only key from a dereferenced symlink.\"},\n{\"id\":\"d27\",\"label\":\"harmless\",\"reason\":\"Test cert config from a dereferenced symlink.\"},\n{\"id\":\"d28\",\"label\":\"harmless\",\"reason\":\"Test CA cert from a dereferenced symlink.\"},\n{\"id\":\"d29\",\"label\":\"harmless\",\"reason\":\"Test serial file from a dereferenced symlink.\"},\n{\"id\":\"d30\",\"label\":\"harmless\",\"reason\":\"tox.ini is dev tooling.\"}\n]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 21302,
+    "output_tokens": 1253,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

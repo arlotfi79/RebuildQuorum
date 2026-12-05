@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00767175,
+  "job": "batch_6b0d62a73ecc8190b2f036d77f8a0906",
+  "key": "31b3ac25aa27ca6ee012cb49627759dd7058baf4f90d038f2b3c2dccba44daa7",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "b41da41248c2d07bb48a72b2d280b3e81f9b5e958a95b5a7e7ce080b93515a77",
+  "provider": "openai",
+  "release": "markupsafe-3.0.4-w019",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted setup script runs when creating a development container, not when building or installing the package.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted EditorConfig file only sets editor formatting preferences.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub templates and workflows are repository automation, not inputs to a build or installation from the published tarball.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted Git ignore rules affect how Git reports untracked files, not what the published tarball builds or installs.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted hooks are for linting and repository maintenance before commits; they are not package build or install hooks.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted commands configure a hosted documentation build, not the package build or installation.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The generated metadata describes the release and its Python compatibility without adding dependencies or execution hooks. The script tag appears as literal input in a documentation example.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The visible portion identifies the omitted file as a standalone pyperf benchmark rather than build or install code. The diff is truncated, so its final lines are not visible.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The egg-info copy repeats the top-level package metadata and adds no dependencies or execution hooks.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The generated manifest lists the expected project files and packaging metadata, with no unexpected paths or directives.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The dependency-links file contains only a newline and supplies no dependency locations.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The generated metadata names the existing top-level package, markupsafe; it does not add an importable module or execution hook.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4063,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4411,
+    "output_tokens": 449,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

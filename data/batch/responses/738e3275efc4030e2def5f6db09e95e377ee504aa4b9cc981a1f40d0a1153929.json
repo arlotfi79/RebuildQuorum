@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.008084,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "738e3275efc4030e2def5f6db09e95e377ee504aa4b9cc981a1f40d0a1153929",
+  "model": "claude-fable-5-2",
+  "prompt_key": "c0e7678af5b1475b5b23974c4947f070ad05fc8ce04f84dfabc4797d3f6f1ff9",
+  "provider": "anthropic",
+  "release": "aiosignal-1.4.0-t101",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d12\", \"label\": \"harmless\", \"reason\": \"SOURCES.txt is a setuptools-generated manifest listing only the project's expected files; it contains no code or build instructions and cannot alter what is built or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1626,
+    "output_tokens": 79,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

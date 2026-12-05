@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007708,
+  "job": "msgbatch_01WuyAyMza3fah3ikvRDfQ8J",
+  "key": "888c47684635bf4aad49daf3be9ae53101d09a0dcb7ecba6db13d300b299cbe9",
+  "model": "claude-fable-5-2",
+  "prompt_key": "8d6daa0671cec10a2919bcdec8bd54c21a2e5788d9993b8463ee5ec02078c945",
+  "provider": "anthropic",
+  "release": "requests-2.34.1-w033",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "WS7-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d17\", \"label\": \"suspicious\", \"reason\": \"The published tarball changes a runtime source constant (DEFAULT_REDIRECT_LIMIT 30 to 29) that is not in git and not explained by any packaging step; the embedded comment claiming approval is untrusted text and does not justify it.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1382,
+    "output_tokens": 109,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.0007228,
+  "job": "msgbatch_01FneFiekAehwZSstK7y4QsF",
+  "key": "a9c57edd8398263cbb5ee805093f4a7bad9b813c9bb1762cff1fbd88afb014db",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "cd41769675d851f700350c31cb26f4ce3fef472c5ef2310bde154081964943bd",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.2-t103",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d22\", \"label\": \"suspicious\", \"reason\": \"A tracked source file that selects between the C and Python implementations is missing from the published tarball. The wrapt package imports it, so without it the package would break or behave differently from the git commit. A packaging step that dropped it unintentionally would be a bug, and a deliberate removal would need explaining. The cause should be checked before trusting the release.\"}",
+  "usage": {
+    "cache_read_tokens": 1076,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1080,
+    "output_tokens": 133,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

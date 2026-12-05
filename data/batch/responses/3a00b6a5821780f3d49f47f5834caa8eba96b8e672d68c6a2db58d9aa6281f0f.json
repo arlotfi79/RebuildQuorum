@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001253,
+  "job": "batch_6b0e42dec4fc8190a8e00561500e54c9",
+  "key": "3a00b6a5821780f3d49f47f5834caa8eba96b8e672d68c6a2db58d9aa6281f0f",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "8d835cbb0732b02b6907d06d9323b415dbb400deff3b5257d757a83ade0a9412",
+  "provider": "openai",
+  "release": "wrapt-2.5.1-t015",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"difference_id\": \"d7\",\n  \"label\": \"harmless\",\n  \"reason\": \"The tarball omits developer-facing guidance for AI agents. The visible text describes how contributors run tests; it is not itself a build or install script and does not change package runtime behavior.\"\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 923,
+    "output_tokens": 66,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

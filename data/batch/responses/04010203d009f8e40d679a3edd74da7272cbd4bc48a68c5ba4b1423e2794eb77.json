@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006156,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "04010203d009f8e40d679a3edd74da7272cbd4bc48a68c5ba4b1423e2794eb77",
+  "model": "claude-fable-5-2",
+  "prompt_key": "66c157002c36bae4eb074348c87548bff08aab26f179cdfb66cc925a6d3bef86",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.1-t015",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The .devcontainer directory is development-environment tooling tracked in git and commonly excluded from published sdists; its absence cannot alter what is built, installed or run from the tarball.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1119,
+    "output_tokens": 84,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

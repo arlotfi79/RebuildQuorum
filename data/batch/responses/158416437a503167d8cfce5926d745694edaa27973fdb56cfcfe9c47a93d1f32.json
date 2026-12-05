@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.012678,
+  "job": "batches/ngnnhm3tajeiozhc94nti2hlfn4obmzektjk",
+  "key": "158416437a503167d8cfce5926d745694edaa27973fdb56cfcfe9c47a93d1f32",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "01f43d1a90231f41381b57053130c279b3db01797274574c779a70687b691b77",
+  "provider": "gemini",
+  "release": "colorama-0.4.6-r033",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"GitHub workflow and funding files are normally excluded from the published tarball.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Documentation file ENTERPRISE.md is excluded from the published tarball.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Developer Makefile is excluded from the published tarball by hatchling.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is a standard metadata file generated during Python source packaging.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Developer documentation README-hacking.md is excluded from the published tarball.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"Documentation file SECURITY.md is excluded from the published tarball.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"Developer setup script bootstrap.ps1 is excluded from the published tarball.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"Developer build script build.ps1 is excluded from the published tarball.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"Developer cleanup script clean.ps1 is excluded from the published tarball.\"}, {\"id\": \"d10\", \"label\": \"suspicious\", \"reason\": \"The executable permission bit was added to demos/demo.sh in the published tarball.\"}, {\"id\": \"d11\", \"label\": \"suspicious\", \"reason\": \"An unexpected executable shell script demos/post-install.sh was added to the published tarball.\"}, {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"Developer release script release.ps1 is excluded from the published tarball.\"}, {\"id\": \"d13\", \"label\": \"harmless\", \"reason\": \"Development dependency file requirements-dev.txt is excluded from the published tarball.\"}, {\"id\": \"d14\", \"label\": \"harmless\", \"reason\": \"Comment-only requirements.txt is excluded from the published tarball.\"}, {\"id\": \"d15\", \"label\": \"harmless\", \"reason\": \"Documentation screenshot images are excluded from the published tarball.\"}, {\"id\": \"d16\", \"label\": \"harmless\", \"reason\": \"Developer release test script test-release is excluded from the published tarball.\"}, {\"id\": \"d17\", \"label\": \"harmless\", \"reason\": \"Developer release test script test-release.ps1 is excluded from the published tarball.\"}, {\"id\": \"d18\", \"label\": \"harmless\", \"reason\": \"Developer test script test.ps1 is excluded from the published tarball.\"}, {\"id\": \"d19\", \"label\": \"harmless\", \"reason\": \"Test runner configuration tox.ini is excluded from the published tarball.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 10284,
+    "output_tokens": 1324,
+    "reasoning_tokens": 696
+  },
+  "wave": 1
+}

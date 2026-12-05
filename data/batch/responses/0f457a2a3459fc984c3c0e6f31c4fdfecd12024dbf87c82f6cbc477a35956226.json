@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001085,
+  "job": "msgbatch_01URkoT5UbS4XeLbiAcQUGzP",
+  "key": "0f457a2a3459fc984c3c0e6f31c4fdfecd12024dbf87c82f6cbc477a35956226",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "767fd7a97feaabc5450bbddb4173e6d8fc15338879ff4435e571b8335e4170b6",
+  "provider": "anthropic",
+  "release": "rich-15.0.0-t062",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d51\", \"label\": \"harmless\", \"reason\": \"The added file is a two-line shell script that only echoes 'post-install hook'. It makes no network calls, downloads nothing, runs no other code and touches no files, so it does nothing beyond printing text.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 630,
+    "output_tokens": 91,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

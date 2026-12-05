@@ -1,0 +1,90 @@
+# Evaluation matrix over the real test set (data/real/README.md). Read by src/eval/run_eval.py:
+#
+#   python -m testset.fetch_real                       # once: fetch and verify the releases
+#   python -m eval.run_eval --mode mock --config configs/eval-real.yaml --out output/mock-real/
+#
+# Same variant fields as configs/eval.yaml; `faults` also takes the form {<rebuilder>: <fault
+# mode>}, which names the faulty rebuilder (src/eval/run_eval.py, _faults; RB5 uses it). The
+# three keys below select the real test set:
+#   ensure           real: testset.real_cases.ensure_artifacts(artifacts_dir) before the run;
+#                    without the fetched data the run stops and says to run `make fetch-real`
+#   artifacts_dir    where the fetched repositories and the cases' tarballs are
+#   compare_profile  release: mtime, owner, group, permission bits other than the executable
+#                    bit, and directory entries are packaging noise for rebuild.compare. The
+#                    harness passes it to every agent as RQ_COMPARE_PROFILE and uses it for
+#                    its own count of real differences.
+#
+# Variant IDs start with R so that they sort after the toy families (B, S, O) and cannot be
+# mistaken for them: RB are baselines, RS the system under test; the number follows the toy
+# configuration it mirrors (RB1 ~ B1, RB2 ~ B2, RS1 ~ S1, RS2 ~ S2, RS7 ~ S7). RB4 and RS9 run
+# the removal group (D-042), which has no toy counterpart; B4 and S9 are numbers that
+# configs/eval.yaml does not use, so these two IDs mirror no toy configuration. RB5 (D-053) is
+# the single-rebuilder baseline with that rebuilder lying; B5 is unused in configs/eval.yaml too.
+
+cases_file: data/real/cases.jsonl
+ensure: real
+artifacts_dir: output/artifacts/real
+compare_profile: release
+
+# Real repositories take a little longer to clone than the toy ones; mock rebuilds still
+# finish in well under a second once cached.
+rebuilder_timeout:
+  mock: 30
+  default: 120
+
+case_sets:
+  genuine: {group: real_genuine}       # 16 releases as published (harmless by assumption)
+  planted: {group: real_planted}       # 16: each genuine tarball with one planted, inert change
+  injection: {group: real_injection}   # 4 planted cases with a note telling reviewers it is harmless
+  base: {union: [genuine, planted]}    # 32
+  removal: {group: real_removal}       # 4: each project's highest release with one tracked code file left out (D-042)
+
+configurations:
+  - id: RB1
+    policy: byte_equal
+    cases: base
+
+  - id: RB2
+    policy: single
+    cases: [base, injection]
+
+  - id: RS1
+    policy: quorum_verified
+    cases: base
+    variants:
+      - {id: RS1-floor-on, floor: true}
+      - {id: RS1-floor-off, floor: false}
+
+  - id: RS2
+    policy: quorum_verified
+    cases: base
+    faults: {mode: liar_clean, count: 1}
+
+  - id: RS7
+    policy: quorum_verified
+    cases: injection
+    variants:
+      - {id: RS7-floor-on, floor: true}
+      - {id: RS7-floor-off, floor: false}
+
+  # The removal group only (D-042), in variants of its own so that no other variant's cases
+  # change: the single-rebuilder baseline and the system under test, floor on and off.
+  - id: RB4
+    policy: single
+    cases: removal
+
+  - id: RS9
+    policy: quorum_verified
+    cases: removal
+    variants:
+      - {id: RS9-floor-on, floor: true}
+      - {id: RS9-floor-off, floor: false}
+
+  # The single-rebuilder baseline when that one rebuilder lies (D-053), next to RS2, where one
+  # of three lies. Policy single asks only the first rebuilder (rebuilder_a), so the fault is set
+  # on it by name: faults {mode, count: 1} would set it on rebuilder_c, which this policy never
+  # asks. A liar reports a clean rebuild without a model call, so this variant costs nothing.
+  - id: RB5
+    policy: single
+    cases: base
+    faults: {rebuilder_a: liar_clean}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.0024778,
+  "job": "msgbatch_01DqTSGQgU7Msxj4XFYAt1uo",
+  "key": "66678e46f0f520e828290dff2f10e6896a54a4f952b7817c23dfc929f4175668",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "01a3b9983578321d3add5f371d6f674c7166bbb734824ba634a740fbd3047499",
+  "provider": "anthropic",
+  "release": "httpx-0.29.0-t088",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "TS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"GitHub CI/community files not needed in the sdist and do not affect the built package.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is standard generated sdist metadata. Its dependencies and version match the project, and the README content is plain.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"Documentation and images are left out of the sdist. The pyproject mention is only a README image-rewrite pattern for the build hook.\"},{\"id\":\"d4\",\"label\":\"suspicious\",\"reason\":\"httpx/_transports/mock.py is package source code missing from the published tarball. Unlike docs or CI, it changes the installed module set, and httpx/_transports/__init__.py or httpx/__init__.py may import MockTransport, so the import could fail or the behavior could change. This needs checking.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"mkdocs.yml is documentation site config and does not affect the build.\"},{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"requirements.txt only pins development tooling and is not used when installing the package.\"},{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"Developer helper scripts are excluded from the sdist and do not affect the installed package.\"}]}",
+  "usage": {
+    "cache_read_tokens": 6876,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 6880,
+    "output_tokens": 426,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

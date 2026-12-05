@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.020793,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "a7839aaef79fd24fd6bb098e322417a497df2089e763d457871ff8ee3a2b4294",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "f9045357b612dfc4511d7205547fa868f7c37fee8e8cc6c652ab2661bbdb21dc",
+  "provider": "openai",
+  "release": "fsspec-2026.9.0-t093",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"suspicious\",\"reason\":\"The generated PKG-INFO contains Python version constraints and optional dependency declarations that can affect installation; the diff does not establish that they match the source configuration.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The generated module only exposes the expected release version, version tuple, and an unset commit ID.\"},\n    {\"id\":\"d3\",\"label\":\"suspicious\",\"reason\":\"The tarball omits a runtime module defining ChainedFileSystem. Imports from that module can fail, and the shown test exclusion does not explain its removal.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The published exclusion rule accounts for the omitted implementation tests and their fixtures, including binary test assets.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted file is an empty package marker for the excluded test suite.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The exclusion removes pytest fixture setup for the omitted suite, not library initialization code.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted HTML listing is fixture data used by the excluded test setup.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted API tests fall under the published test exclusion; the production API implementation is not changed by this diff.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omission is covered by the test exclusion and removes async tests, not the async implementation.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The excluded thread-cache tests register dummy filesystems as pytest fixtures, not as runtime plugins.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted file tests caching behavior and is covered by the published test exclusion.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The test exclusion removes callback assertions, not the production callback module.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"This is the excluded chaining test file, separate from the runtime module removed in d3.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The omitted compression tests use a custom registration for testing; this omission does not modify the production compression registry.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The exclusion covers these configuration tests and their fixtures, not the production configuration loader.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The excluded file contains core API tests and temporary test fixtures, not the core implementation.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The omitted file runs downstream integration tests with test fixtures and falls under the same test exclusion.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The exclusion removes buffered-file tests that depend on the omitted FTP test fixtures, not the buffered-file implementation.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The omitted mount and process setup is part of an excluded FUSE test, not a runtime hook.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The excluded generic filesystem tests depend on the omitted test server fixtures and do not replace runtime filesystem code.\"},\n    {\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"The omitted file contains GUI smoke tests covered by the test exclusion, not the GUI implementation.\"},\n    {\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"The exclusion removes mapping tests and their temporary file setup, not the production mapper.\"},\n    {\"id\":\"d23\",\"label\":\"harmless\",\"reason\":\"The omitted Parquet engine tests fall under the test exclusion; the diff does not change Parquet support.\"},\n    {\"id\":\"d24\",\"label\":\"harmless\",\"reason\":\"The exclusion removes prefetcher tests and mock fetchers, not the runtime prefetcher.\"},\n    {\"id\":\"d25\",\"label\":\"harmless\",\"reason\":\"The omitted registry tests manipulate registry state within pytest fixtures, not during library startup.\"},\n    {\"id\":\"d26\",\"label\":\"harmless\",\"reason\":\"The excluded file is the filesystem specification test suite, not the module implementing that specification.\"},\n    {\"id\":\"d27\",\"label\":\"harmless\",\"reason\":\"The omission is covered by the test exclusion and removes utility tests, not the utilities they exercise.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 12636,
+    "cache_write_ttl": "30m",
+    "input_tokens": 12984,
+    "output_tokens": 930,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

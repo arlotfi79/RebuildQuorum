@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006652,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "1fefee6485669fc891de4b852ebf02e6b10b4c8e513c6591fba505b1eeb4dd06",
+  "model": "claude-fable-5-2",
+  "prompt_key": "48cf0f2d5f2e0f9583ba0cb61448f374248cd015fdc1fb2cb74762494c5457bb",
+  "provider": "anthropic",
+  "release": "uredir-3.3-r031",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The debian/ packaging directory is tracked in git but ordinarily left out of upstream dist tarballs; its omission adds no code and does not alter what the upstream build produces, installs or runs.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1218,
+    "output_tokens": 89,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

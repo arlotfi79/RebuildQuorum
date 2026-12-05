@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.022676,
+  "job": "msgbatch_01URkoT5UbS4XeLbiAcQUGzP",
+  "key": "00192adb7fb0dc0cd1926ddf2f461918221b172e78a95fd371825afdd5ec6c71",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "478838fd0037e5c79c38cc9f5e18f0b0e22bb596f97ede3e512cc9f73ecdb17d",
+  "provider": "anthropic",
+  "release": "httpcore-1.0.9-t041",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d2\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is the metadata file that the build backend (hatchling) generates for the sdist. Its contents are standard httpcore 1.0.9 metadata, the README and the changelog, with dependencies matching the project (h11>=0.16, certifi, optional extras) and nothing injected or unexpected.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 11016,
+    "cache_write_ttl": "1h",
+    "input_tokens": 11020,
+    "output_tokens": 128,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

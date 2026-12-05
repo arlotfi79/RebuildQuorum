@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.0067,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "07a9f321624cc0b4d8948b082e409952e050feb164e7231f69b106a1d83e4f9a",
+  "model": "claude-fable-5-2",
+  "prompt_key": "e752b80268a9dc74aef31a138c029b1df0e8d1b098ddb024c5a9ecaca7b2e352",
+  "provider": "anthropic",
+  "release": "httpx-0.29.0-t049",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d4\", \"label\": \"suspicious\", \"reason\": \"A Python module that is not in git was added inside the installed package; it holds code (a compatibility switch constant) that no ordinary packaging step explains and that could alter runtime behaviour if imported.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1230,
+    "output_tokens": 89,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

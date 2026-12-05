@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001087,
+  "job": "msgbatch_01AnWsCeJPAuaeVTdobhbe8A",
+  "key": "d91d5f34a749a66a293d0035ea2e14dab98f55cb740cc0912350986327638b02",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "1b2e95a49bf6e58c5187cf1c255757a25e90ed40e8bb5f0098114e1235203983",
+  "provider": "anthropic",
+  "release": "jinja2-3.1.6-w014",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d11\", \"label\": \"harmless\", \"reason\": \"The scripts/ directory holds only a developer helper (generate_identifier_pattern.py) that is tracked in git but left out of the sdist. It is not part of the installed package, and its absence changes no runtime behavior.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 602,
+    "output_tokens": 97,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

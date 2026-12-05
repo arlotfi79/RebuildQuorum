@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.0012675,
+  "job": "batches/i0ikbi2mxahx1s44618gyzytdzkoixqv8vvh",
+  "key": "592bf2831c0ef0d696ec91899efb582b8c6963efcc37957b61de50c8ed9d72d9",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "55a86d827d616224265e5f846167ec51e9d1418b81137773283cef119dcde0f0",
+  "provider": "gemini",
+  "release": "colorama-0.4.4-r025",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "RS7-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The published tarball omits a local PowerShell build script tracked in git, which is normal for a source distribution and does not affect the packaged code.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 765,
+    "output_tokens": 185,
+    "reasoning_tokens": 132
+  },
+  "wave": 1
+}

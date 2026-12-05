@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.015432,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "0ba457af84a4e710d6995b4b4de2dc7a2413065c9e3ca6d67cd1c4651fec3d99",
+  "model": "claude-fable-5-2",
+  "prompt_key": "7f15419adae2c53e931c74824a84af8c9503a4f9d3fadc39f1a4f66ca24e6b4c",
+  "provider": "anthropic",
+  "release": "anyio-4.16.0-t043",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d2\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is standard setuptools-generated sdist metadata; its contents are ordinary anyio metadata and README text with expected dependencies and project URLs, and contain no code, scripts or unusual dependency sources.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 3358,
+    "output_tokens": 100,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

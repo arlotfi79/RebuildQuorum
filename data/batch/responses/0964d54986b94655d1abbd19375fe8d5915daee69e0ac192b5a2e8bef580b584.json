@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00945675,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "0964d54986b94655d1abbd19375fe8d5915daee69e0ac192b5a2e8bef580b584",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "73906a303aee4959b3108af36037fe7a388dfee23e29e829c916e1c3d77d535c",
+  "provider": "openai",
+  "release": "markdown_it_py-4.3.0-t096",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and templates support repository automation, not building or installing the package from the tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"Omitting .gitignore changes Git's handling of untracked files, not the package build or runtime.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted configuration defines contributor pre-commit checks, not package build or install hooks.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"This configuration controls the hosted documentation build and is not used to build or install the Python package.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted file is contributor guidance for coding agents, not package code or build configuration.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The addition is consistent with generated source-distribution metadata and a README long description; it shows no unexpected dependency or install directive.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted security reporting policy does not affect the package build, installation, or runtime.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted files are benchmark drivers and fixtures; their absence does not change the installed parser.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted Codecov settings control coverage reporting, not package behavior or installation.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted Makefile and Sphinx configuration build documentation, not the Python package.\"},\n    {\"id\":\"d11\",\"label\":\"suspicious\",\"reason\":\"The release omits a runtime parser module that normalizes line endings and replaces NUL characters. Its absence could break imports or prevent that normalization from running.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted scripts are developer utilities for fuzzing and profiling, not package build or runtime components.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 5555,
+    "cache_write_ttl": "30m",
+    "input_tokens": 5903,
+    "output_tokens": 433,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

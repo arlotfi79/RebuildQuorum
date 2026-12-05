@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.008316,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "d6b3abace24b21533d71bd58c12e94c16684c9fc3f859764943ae11ed011aa28",
+  "model": "claude-fable-5-2",
+  "prompt_key": "7c56e6f4d6a6cbd8c961924b82ab61da97c826718f4fe60107fc2fcdd8657de1",
+  "provider": "anthropic",
+  "release": "six-1.13.0-r011",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The .travis.yml CI configuration is tracked in git but omitted from the published sdist, which is ordinary packaging behaviour; its absence cannot change what is built, installed or run from the tarball.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1624,
+    "output_tokens": 91,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

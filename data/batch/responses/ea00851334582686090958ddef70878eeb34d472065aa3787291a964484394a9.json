@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007276,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "ea00851334582686090958ddef70878eeb34d472065aa3787291a964484394a9",
+  "model": "claude-fable-5-2",
+  "prompt_key": "27f3afd543abd1344777581ff2ddfdb3ce57ecaebfdf8e7b16705d10ef2e9d9f",
+  "provider": "anthropic",
+  "release": "pyjwt-2.15.0-t079",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d8\", \"label\": \"harmless\", \"reason\": \"requires.txt is a setuptools-generated egg-info metadata file listing ordinary PyJWT dependencies (typing_extensions for older Python, cryptography for the crypto extra) with no URLs, unusual packages, or code; it is an expected sdist packaging artefact.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1229,
+    "output_tokens": 118,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

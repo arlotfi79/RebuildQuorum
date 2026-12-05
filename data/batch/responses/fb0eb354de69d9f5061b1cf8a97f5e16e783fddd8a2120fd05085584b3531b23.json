@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0025703,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "fb0eb354de69d9f5061b1cf8a97f5e16e783fddd8a2120fd05085584b3531b23",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "2bf306396c49f3160f7bc6c869dc5c505c9078fef55b1bd7d1e428b0e34f24a2",
+  "provider": "openai",
+  "release": "tzdata-2026.5-t061",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Removing Git ignore rules affects repository housekeeping, not what the release builds or installs.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"This is standard source-distribution metadata for the stated package and version, with no dependency or execution changes shown.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The visible code identifies this as a maintainer script for bumping release versions; omitting it does not change how the already-versioned package is built or installed.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The removed requirements file lists documentation tools, not package build or runtime dependencies.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted files are historical release-note fragments and do not supply code or time-zone data.\"},\n    {\"id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"The published build configuration adds a direct-URL dependency absent from the release commit. Building from the tarball can fetch and execute code from that external source.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The generated setuptools manifest lists expected source and time-zone files; it does not add those files or introduce a new build hook.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The visible code identifies this as maintainer tooling for refreshing IANA data. Omitting it does not change the time-zone data already bundled in the release.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 11746,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 12094,
+    "output_tokens": 327,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

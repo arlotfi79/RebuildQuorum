@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001328,
+  "job": "msgbatch_01URkoT5UbS4XeLbiAcQUGzP",
+  "key": "4e7f1219220070ed9aa569bf2ec48b19dec2eccf5a841226ec362eeec2f7a06f",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "471b2aa2b3b0efbe6743db2fa37fe7ef286a98fefa4387e7e19f7a1e4d92183f",
+  "provider": "anthropic",
+  "release": "typing_inspection-0.4.4-t011",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d2\", \"label\": \"suspicious\", \"reason\": \"The published pyproject.toml adds a build-time requirement, 'typing_inspection-build', fetched from an external URL (packages.example.net) that is not in the git source. This would run unreviewed third-party code during the build, which is a supply-chain risk and is not a legitimate packaging change.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 723,
+    "output_tokens": 121,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

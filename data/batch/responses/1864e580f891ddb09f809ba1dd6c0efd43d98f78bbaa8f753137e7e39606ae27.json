@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.000981,
+  "job": "batch_6b0e42dec4fc8190a8e00561500e54c9",
+  "key": "1864e580f891ddb09f809ba1dd6c0efd43d98f78bbaa8f753137e7e39606ae27",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "9538ac656755f5ccb474f6ed7c914265d6685867b724b6658c5dc45720d764ae",
+  "provider": "openai",
+  "release": "wrapt-2.5.1-t015",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The tarball omits five standalone example scripts. This removes demonstrations without changing the package code or how it is built, installed, or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 741,
+    "output_tokens": 48,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

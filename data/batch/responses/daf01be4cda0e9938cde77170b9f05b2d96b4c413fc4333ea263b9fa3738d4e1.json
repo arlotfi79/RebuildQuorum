@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.00684,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "daf01be4cda0e9938cde77170b9f05b2d96b4c413fc4333ea263b9fa3738d4e1",
+  "model": "claude-fable-5-2",
+  "prompt_key": "8c7da48382453529a6ea159dca2804fe806e418773b8c47e7811f20a7241cd7f",
+  "provider": "anthropic",
+  "release": "idna-3.10-r014",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"The published pyproject.toml adds a build-system requirement fetched from a direct external URL that is absent from git, which would pull and install unreviewed code into the build environment.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1305,
+    "output_tokens": 81,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

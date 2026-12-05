@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.00916425,
+  "job": "batches/cdw6yk8kg8uqfbni9p6d36ik06v1cg2vnkns",
+  "key": "27ed62b5fcd66aa093479e11cecc4a5bbacfc26f4a042f3b25d53cb0edfb4811",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "a878123cdf01a200836514d1f58d86530794c251cd9821d973cf7b912cbe5904",
+  "provider": "gemini",
+  "release": "httpcore-1.0.9-t041",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The .github directory contains repository templates and CI workflows that are normally excluded from published source tarballs.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is standard Python package metadata generated automatically during sdist creation.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The docs directory contains markdown documentation files that are commonly omitted from published tarballs.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"mkdocs.yml is a documentation site configuration file that is not needed in the published package.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"requirements.txt lists development and testing dependencies that are normally excluded from the published tarball.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The scripts directory contains development and CI helper scripts that are commonly omitted from published tarballs.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 9449,
+    "output_tokens": 554,
+    "reasoning_tokens": 336
+  },
+  "wave": 1
+}

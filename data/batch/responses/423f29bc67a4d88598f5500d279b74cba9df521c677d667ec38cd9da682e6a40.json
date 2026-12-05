@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00160875,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "423f29bc67a4d88598f5500d279b74cba9df521c677d667ec38cd9da682e6a40",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "abe4e4ab9b4bdce76ac879e62259695d69dd5d3792180d871a2711956dad8d97",
+  "provider": "gemini",
+  "release": "jmespath-1.1.0-t019",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d19\", \"label\": \"harmless\", \"reason\": \"The omitted tox.ini file is a development test configuration that is commonly excluded from published source tarballs.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 770,
+    "output_tokens": 275,
+    "reasoning_tokens": 232
+  },
+  "wave": 1
+}

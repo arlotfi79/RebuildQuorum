@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007928,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "08fd2584e3a012add260b7e48dec73dfa63ee52323cd6c4890e7a119f37c4834",
+  "model": "claude-fable-5-2",
+  "prompt_key": "54ee52961639f036bbd0465e3913311f01429a0bbdadff3c2dd0310bf6ea4020",
+  "provider": "anthropic",
+  "release": "jmespath-1.1.0-t019",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d16\", \"label\": \"harmless\", \"reason\": \"The published tarball merely omits a tracked test helper module (tests/__init__.py), an ordinary packaging exclusion that adds no code and cannot alter what is built, installed or run for the library.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1537,
+    "output_tokens": 89,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

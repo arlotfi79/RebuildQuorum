@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.00493,
+  "job": "msgbatch_01CJgrCd1BeDZYRw1xy3PJr6",
+  "key": "174de9d6e5e104eb8def255ee74d37b576f1ac328181487f4127a113b4031f1d",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "94a01e9811ed101a6b03922b7f12240b07472c652f1b415cd6563e1b229c27a2",
+  "provider": "anthropic",
+  "release": "uredir-3.1-r023",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"A tracked .gitignore left out of the tarball only affects git, not the build or installed output.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The Travis CI config is a development file and has no effect on the build or install.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"autogen.sh is a developer helper that runs autoreconf and is not needed in a release tarball.\"}, {\"id\": \"d4\", \"label\": \"suspicious\", \"reason\": \"The published configure has an extra echo line that is not in the autoreconf output. It is harmless on its own (output goes to /dev/null), but configure is executed at build time and should match the generated file. An unexplained edit to a build script needs investigation.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 1808,
+    "cache_write_ttl": "1h",
+    "input_tokens": 1812,
+    "output_tokens": 262,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

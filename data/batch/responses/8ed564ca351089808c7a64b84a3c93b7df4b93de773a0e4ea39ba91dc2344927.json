@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.001352,
+  "job": "batch_6b0e50632a988190b6d398010a7d5428",
+  "key": "8ed564ca351089808c7a64b84a3c93b7df4b93de773a0e4ea39ba91dc2344927",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "f9ed6b9738dc02b3c84a4c1eda30905dbf82968916e222da0bbee25032d089c6",
+  "provider": "openai",
+  "release": "platformdirs-4.14.8-t053",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d11\",\"label\":\"suspicious\",\"reason\":\"The tarball omits a dependency lockfile that covers build and runtime groups. If release tooling uses this lockfile, its absence could change which dependency versions are selected or cause the build to fail.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1052,
+    "output_tokens": 60,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

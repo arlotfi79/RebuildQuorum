@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00249345,
+  "job": "batch_6b0e573f7a148190929f43c45ddf6730",
+  "key": "efe6c456a832236c1369b34bfb0ebb842eab9c4922fbe034390c5a11c735a1bb",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "4d740bb27d37b840166c7fa5f941962ba1a0a1a83ab8a691e370e18f0989a20d",
+  "provider": "openai",
+  "release": "python_dateutil-3.0.0-w001",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"suspicious\",\"reason\":\"The distribution metadata declares dependencies on six and tzdata and specifies Python compatibility, which can affect dependency resolution and installation eligibility.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The generated module only defines version constants matching release 3.0.0.\"},\n    {\"id\":\"d3\",\"label\":\"suspicious\",\"reason\":\"The tarball changes a conditional in the Easter calculation that is not changed by ordinary packaging. Only year 1601 takes a different branch, and the skipped adjustment is zero for that year.\"},\n    {\"id\":\"d4\",\"label\":\"suspicious\",\"reason\":\"The egg-info metadata contains dependency and Python compatibility declarations that packaging tools can consume; it is not just descriptive text.\"},\n    {\"id\":\"d5\",\"label\":\"suspicious\",\"reason\":\"The generated source manifest can control which files are included when setuptools builds a source distribution.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The dependency-links file is blank and supplies no alternate dependency locations.\"},\n    {\"id\":\"d7\",\"label\":\"suspicious\",\"reason\":\"The requirements file declares six and tzdata, which installers using this metadata may resolve and install.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The file records the existing top-level import name, dateutil, without adding a module or changing its installation path.\"},\n    {\"id\":\"d9\",\"label\":\"suspicious\",\"reason\":\"The zip-safe marker is meaningful even though its contents are blank: legacy setuptools tooling can use its presence to choose a zipped rather than unpacked egg.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 7009,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 7357,
+    "output_tokens": 359,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

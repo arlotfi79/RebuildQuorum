@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.00662,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "cf10fffee34c2581a1f4e5abfa819347ac6fe874833bef011cfba0c5cf571638",
+  "model": "claude-fable-5-2",
+  "prompt_key": "6978a67836769c2da215fa345c10a86c1902fd6782ca4bbaf1457c6a5e1d7549",
+  "provider": "anthropic",
+  "release": "colorama-0.4.6-r015",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d9\", \"label\": \"harmless\", \"reason\": \"clean.ps1 is a tracked developer cleanup script simply omitted from the published sdist; its absence adds no code and cannot change what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1260,
+    "output_tokens": 79,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

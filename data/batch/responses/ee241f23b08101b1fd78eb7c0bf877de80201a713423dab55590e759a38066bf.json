@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001128,
+  "job": "msgbatch_01URkoT5UbS4XeLbiAcQUGzP",
+  "key": "ee241f23b08101b1fd78eb7c0bf877de80201a713423dab55590e759a38066bf",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "f3b70768191a3b3bb76ec81d8b7c3b02e739962aa51ba3d945c518809bf8d62d",
+  "provider": "anthropic",
+  "release": "jmespath-1.1.0-t094",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d19\", \"label\": \"harmless\", \"reason\": \"A single 1365-byte test fixture (literal.json) under tests/legacy/ is tracked in git but left out of the tarball. Omitting test data from a release has no runtime effect, and the file is not binary, executable, or tied to build paths.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 603,
+    "output_tokens": 105,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

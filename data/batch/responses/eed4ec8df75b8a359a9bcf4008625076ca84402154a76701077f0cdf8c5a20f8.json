@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.022963,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "eed4ec8df75b8a359a9bcf4008625076ca84402154a76701077f0cdf8c5a20f8",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "ebde2a5f994b9cd2614c67c382303fe199b62e6405f47c841f140158d7b40d5c",
+  "provider": "openai",
+  "release": "charset_normalizer-3.5.3-t016",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls coverage measurement and reporting, not package builds or runtime behavior.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The manifest explicitly excludes GitHub configuration and hosted workflows, which are not run when building or installing from the sdist.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted Git ignore rules govern repository housekeeping, not the contents of the installed package.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted pre-commit configuration controls developer checkout hooks, not package build or installation hooks.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted Read the Docs configuration affects hosted documentation builds, not the Python package build.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted contributor code of conduct is documentation and does not affect the package.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted contribution guide is documentation and does not affect the package.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The generated metadata declares no install dependencies, and the tools verified that its description comes from tracked files.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted script compares detector outputs for compatibility testing and is not an installed command.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted script evaluates detection results against Chardet; it is not part of the package build or runtime.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted release utility merges already-built macOS wheels; it is not needed to build a wheel from the sdist.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted performance comparison script is a CI benchmark, not a package build or runtime component.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file pins dependencies for hosted CI rather than for building or installing the package.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The omission removes a vulnerability scanner ignore rule and does not change package contents or execution.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The visible headers match the root package metadata, and the visible description contains project documentation rather than build or install directives.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists the expected sdist files and shows no unexpected build inputs or installable modules.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file is blank and adds no package sources.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The generated console-script metadata exposes the documented normalizer command through the existing CLI function.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The generated requirements file contains an empty extra section and adds no dependencies to install.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The generated metadata names only the existing top-level charset_normalizer package.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 15396,
+    "cache_write_ttl": "30m",
+    "input_tokens": 15744,
+    "output_tokens": 674,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

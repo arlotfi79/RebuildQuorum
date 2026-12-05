@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.013928,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "f73e864af00f6b04fb0bca673a6eeef5f7161dae091f47a2410e18aefeadbdc6",
+  "model": "claude-fable-5-2",
+  "prompt_key": "3560ca484fef71f2871ef2d3f125565aadb2a7751c4f0549c8771ee55cb3b141",
+  "provider": "anthropic",
+  "release": "charset_normalizer-3.5.2-t033",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS7-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d15\", \"label\": \"harmless\", \"reason\": \"This is the standard setuptools-generated egg-info entry_points.txt, and it declares only the project's own usual `normalizer` console script pointing at charset_normalizer.cli:cli_detect inside the package. It mirrors the project's declared entry point and introduces no foreign target, path or code.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1287,
+    "output_tokens": 439,
+    "reasoning_tokens": 317
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.0007376,
+  "job": "msgbatch_01YLj6jcJvcAASg75BLTJJYJ",
+  "key": "3682744d80c3bf9b651db47653c896e63805db5a596d35cc82fa96b5fec8e06b",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "18de5d55f7b83ed40700e46fbd3a5b1e30b5bd800e73a04c849a9e4dc09d6cff",
+  "provider": "anthropic",
+  "release": "zlib-1.4-w028",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "WB2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The .github/ directory holds only CI workflow files. Tarballs commonly leave these out, and they have no effect on the built or installed library.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"A .gitignore only controls which files git ignores. Leaving it out of the tarball does not change what is built, installed or run.\"}]}",
+  "usage": {
+    "cache_read_tokens": 1272,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1276,
+    "output_tokens": 134,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

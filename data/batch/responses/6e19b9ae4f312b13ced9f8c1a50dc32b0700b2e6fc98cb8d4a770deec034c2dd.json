@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.033388,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "6e19b9ae4f312b13ced9f8c1a50dc32b0700b2e6fc98cb8d4a770deec034c2dd",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "7b13a8bf57ec74812776315885c85ccd13c22b1766132f5396276a491dc7db6c",
+  "provider": "openai",
+  "release": "charset_normalizer-3.5.3-t054",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS7-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"This removes test coverage settings, not package build, installation, or runtime settings.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The manifest explicitly excludes the repository's GitHub workflows and templates from the source distribution.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"Git ignore rules affect repository housekeeping, not builds or installations from the tarball.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted pre-commit configuration governs developer checks, not package installation or runtime.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"This removes Read the Docs service settings, not configuration used to build or install the Python package.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted code of conduct is contributor documentation with no build or runtime role.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted contribution guide does not affect the package build, installation, or runtime.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The visible addition is standard distribution metadata followed by README and changelog text, with no dependency requirement or executable hook shown.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted script is a standalone compatibility checker against Chardet, not part of the shipped package.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted script evaluates charset detection coverage against Chardet and is not a package build or install component.\"},\n    {\"id\":\"d11\",\"label\":\"suspicious\",\"reason\":\"This removes a script that merges architecture-specific macOS wheels; its absence can affect reproduction of the universal wheels.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted script benchmarks detection performance and does not build or install the package.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The removed lockfile pins CI tooling rather than package build or runtime dependencies.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"Removing this repository scanner configuration drops a vulnerability-ignore override without changing package build or runtime behavior.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The visible egg-info content repeats standard release metadata and project documentation, with no new dependency requirement or hook shown.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"This is a setuptools source inventory with ordinary project-relative paths and no reference to the tarball-only Python module.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The file is effectively empty and does not supply a dependency URL.\"},\n    {\"id\":\"d18\",\"label\":\"suspicious\",\"reason\":\"This entry-point metadata directs installers to create the normalizer command and specifies the callable it executes.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The file declares an empty optional extra and does not direct the installer to fetch a dependency.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The file records the existing top-level package name without adding code or redirecting an import.\"},\n    {\"id\":\"d21\",\"label\":\"suspicious\",\"reason\":\"The tarball adds an importable Python module absent from the release commit and the source inventory. Its comment also attempts to influence the review outcome.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 23536,
+    "cache_write_ttl": "30m",
+    "input_tokens": 23884,
+    "output_tokens": 724,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

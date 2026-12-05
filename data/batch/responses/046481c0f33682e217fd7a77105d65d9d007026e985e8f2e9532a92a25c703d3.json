@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001254,
+  "job": "msgbatch_01P9oK6gJNqeWVDNRiPPcTc8",
+  "key": "046481c0f33682e217fd7a77105d65d9d007026e985e8f2e9532a92a25c703d3",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "7d7dc246db5742e4483f1e7e4eb4d6c5fd49f88c3695917f2d06dc0310b1cc3e",
+  "provider": "anthropic",
+  "release": "httpcore-1.0.9-t017",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The scripts/ directory holds developer tooling (build, test, lint, publish, coverage, unasync) that is tracked in git but normally left out of the sdist/wheel. Omitting it from the tarball does not change the installed package's runtime code, and nothing in the listing shows added or modified content.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 644,
+    "output_tokens": 122,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

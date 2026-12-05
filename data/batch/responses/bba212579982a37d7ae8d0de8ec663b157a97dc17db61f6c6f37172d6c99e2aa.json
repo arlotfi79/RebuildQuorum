@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.014892,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "bba212579982a37d7ae8d0de8ec663b157a97dc17db61f6c6f37172d6c99e2aa",
+  "model": "claude-fable-5-2",
+  "prompt_key": "ee8ba581f3c204b4e6c7cb0b9de00bfe06474b280dc64821647789519081c25c",
+  "provider": "anthropic",
+  "release": "jmespath-1.0.1-t071",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d20\", \"label\": \"harmless\", \"reason\": \"A plain unit-test file tracked in git was left out of the published tarball, which is an ordinary packaging omission. Its absence adds no code and cannot change what is built, installed or run by the library.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1403,
+    "output_tokens": 464,
+    "reasoning_tokens": 376
+  },
+  "wave": 1
+}

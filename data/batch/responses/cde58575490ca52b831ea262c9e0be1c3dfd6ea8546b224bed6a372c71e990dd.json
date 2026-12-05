@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001247,
+  "job": "msgbatch_01URkoT5UbS4XeLbiAcQUGzP",
+  "key": "cde58575490ca52b831ea262c9e0be1c3dfd6ea8546b224bed6a372c71e990dd",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "1a165e0ce065a2f4c83713e1bae788861353cd005f4d53d58b5c46fed09aeae2",
+  "provider": "anthropic",
+  "release": "jmespath-1.1.0-t019",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d14\", \"label\": \"harmless\", \"reason\": \"requirements.txt is a tracked dev/test dependency pin file (wheel, pytest, hypothesis, setuptools) that is simply not shipped in the sdist; its omission adds no code and changes nothing at install or runtime.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 737,
+    "output_tokens": 102,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

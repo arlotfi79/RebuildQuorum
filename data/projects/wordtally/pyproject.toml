@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wordtally"
+dynamic = ["version"]
+description = "Count words in text files"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "BSD-2-Clause"}
+
+[project.scripts]
+wordtally = "wordtally.cli:main"
+
+[tool.setuptools.dynamic]
+version = {attr = "wordtally._version.__version__"}

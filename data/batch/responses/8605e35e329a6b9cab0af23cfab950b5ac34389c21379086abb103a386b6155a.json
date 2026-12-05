@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007932,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "8605e35e329a6b9cab0af23cfab950b5ac34389c21379086abb103a386b6155a",
+  "model": "claude-fable-5-2",
+  "prompt_key": "c8831cdf8c7f449054ca928c6e91693593a0314a4819e4f7ae57e8cb71f06d5c",
+  "provider": "anthropic",
+  "release": "httpx-0.29.0-t049",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The removed requirements.txt is a development-tooling pin file (docs, lint, test tools) that is commonly excluded from the sdist; its absence does not change what is built, installed or run by the package.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1538,
+    "output_tokens": 89,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

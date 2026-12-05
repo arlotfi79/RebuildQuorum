@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.0033391999999999996,
+  "job": "msgbatch_01AX3bjCKFhsoH2RxVik4Eod",
+  "key": "76d6051f3335f013bb148848ce888eab7eaa285d4887b8487f5b2045cdf457b8",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "ee06875b2ac12fd2930ff5a55a7aed7ddd1312525915e2cc1e93346e18f68a1c",
+  "provider": "anthropic",
+  "release": "markdown_it_py-4.3.0-t031",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "TS3-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"CI/GitHub config omitted from the sdist; not part of the installed package.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\".gitignore is a dev-only file with no effect on the build or install.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"pre-commit config is a dev tool and does not affect the build or install.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"ReadTheDocs config is only used for doc hosting.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"AGENTS.md is contributor documentation and is not shipped.\"},{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is generated metadata added by the packaging step and looks consistent with the project (same deps and extras).\"},{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"SECURITY.md is documentation only.\"},{\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"Benchmark samples and scripts are excluded from the sdist. The pyproject mentions are the extras definition and the exclude list, which is expected.\"},{\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"Codecov config is dev-only.\"},{\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"Docs directory is excluded per pyproject's exclude list.\"},{\"id\":\"d11\",\"label\":\"suspicious\",\"reason\":\"New Python module inside the package that is not in git and is added only in the tarball. It has a vague 'compat level' switch, and its behavior could differ from the git source if anything imports it. It needs checking.\"},{\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"Dev scripts for fuzzing and profiling are excluded from the sdist.\"}]}",
+  "usage": {
+    "cache_read_tokens": 9004,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 9008,
+    "output_tokens": 577,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

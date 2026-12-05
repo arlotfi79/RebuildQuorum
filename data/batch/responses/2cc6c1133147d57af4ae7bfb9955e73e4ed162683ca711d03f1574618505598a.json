@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0048805,
+  "job": "batch_6b0d62a73ecc8190b2f036d77f8a0906",
+  "key": "2cc6c1133147d57af4ae7bfb9955e73e4ed162683ca711d03f1574618505598a",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "9869241ef13122c0a846785064c5a9f3a1b93941803754a058e13f8220996d5d",
+  "provider": "openai",
+  "release": "flask-3.1.2-w007",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The tarball omits developer-container setup, including its executable creation hook. That hook is for configuring a development environment, not for building, installing, or running Flask.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"EditorConfig settings control source editing and formatting, not package behavior.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted templates and workflows are used by GitHub for repository maintenance and automation. They are not executed when building or installing Flask from the published tarball.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted Git ignore rules affect which local files Git reports as untracked, not the contents or behavior of the published package.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted configuration defines developer-side pre-commit checks, not hooks invoked by the package build or installer.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted commands configure a hosted Read the Docs build; they are not part of building or installing the Flask package.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The generated metadata declares Flask 3.1.2's expected Python requirement, dependencies, and optional extras, with no unexpected package names or direct dependency URLs. The example code is part of the package description and is not executed during installation.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 2366,
+    "cache_write_ttl": "30m",
+    "input_tokens": 2714,
+    "output_tokens": 315,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

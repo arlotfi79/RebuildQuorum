@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00155775,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "800b2d870203df90e83989956e7be44af8fe9e0f1dcdbeb591eba96dd2043886",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "aa5f7b46cb221118c0b2c4838e23b16893a1639a339cbc61b38fe5d3a5257c8a",
+  "provider": "gemini",
+  "release": "jmespath-1.0.1-t071",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The extra/ directory containing test_hypothesis.py is a test file tracked in git that was excluded from the published release tarball.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 707,
+    "output_tokens": 274,
+    "reasoning_tokens": 227
+  },
+  "wave": 1
+}

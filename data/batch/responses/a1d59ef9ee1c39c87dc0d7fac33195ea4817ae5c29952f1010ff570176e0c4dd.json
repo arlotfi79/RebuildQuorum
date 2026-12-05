@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.0030975,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "a1d59ef9ee1c39c87dc0d7fac33195ea4817ae5c29952f1010ff570176e0c4dd",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "3c6ab7691fd074a8d588bf7defb9cae55aec5aba34579ce994ca9f00e178d891",
+  "provider": "gemini",
+  "release": "pyasn1-0.6.5-t100",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d11\", \"label\": \"harmless\", \"reason\": \"pyasn1.egg-info/SOURCES.txt is a standard setuptools metadata file generated during packaging that lists the included source files.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 3050,
+    "output_tokens": 216,
+    "reasoning_tokens": 167
+  },
+  "wave": 1
+}

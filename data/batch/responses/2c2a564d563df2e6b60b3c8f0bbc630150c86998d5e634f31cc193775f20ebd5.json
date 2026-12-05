@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006824,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "2c2a564d563df2e6b60b3c8f0bbc630150c86998d5e634f31cc193775f20ebd5",
+  "model": "claude-fable-5-2",
+  "prompt_key": "79d92b0c2bd417399db4c2c8086d335e774d6334134913cd93987895408db8d1",
+  "provider": "anthropic",
+  "release": "annotated_doc-0.0.6-t018",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d9\", \"label\": \"suspicious\", \"reason\": \"A tracked source file was modified in the published tarball with a comment pointing to an external URL that is not in git; although the comment does not change behaviour, no ordinary packaging step explains an edited source line.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1256,
+    "output_tokens": 90,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.020843,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "b4cd8018056646b20c486e01a7e26569efc367d0855990f159b79962ce18ba4f",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "f9045357b612dfc4511d7205547fa868f7c37fee8e8cc6c652ab2661bbdb21dc",
+  "provider": "openai",
+  "release": "fsspec-2026.9.0-t093",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"suspicious\",\"reason\":\"The generated metadata declares Python compatibility and optional dependencies that can affect installation. The supplied diff does not verify those declarations against the source configuration.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"This generated version stamp contains only version and commit-ID constants and type annotations, with no build or runtime logic.\"},\n    {\"id\":\"d3\",\"label\":\"suspicious\",\"reason\":\"The tarball removes a non-test module defining ChainedFileSystem. Imports of that module can fail, potentially affecting filesystem chaining.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The removed directory contains implementation tests and fixtures, including the binary test archive, and matches the packaging rule that excludes tests.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The empty initializer has no executable content and is omitted with the rest of the non-abstract test suite.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The removed conftest supplies pytest fixtures and test server setup, consistent with the test exclusion.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The removed HTML listing is a fixture consumed by the excluded test configuration, not a runtime asset.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The removed memory-filesystem API tests match the package's test exclusion and do not implement the API.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"This removes async test coverage from the tarball, not the async filesystem implementation.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The dummy filesystems and registry setup are test fixtures for cache-threading checks.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted file tests cache behavior without providing any cache implementation.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The callback assertions are part of the excluded test suite, not the callback code shipped for users.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"This is a test-only omission consistent with the packaging rule; the separate removal of the runtime chaining module is assessed in d3.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The omitted tests exercise compression inference and registration without changing the shipped compression implementation.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"This removes tests for environment-based configuration, not the configuration parser.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The removed core API tests and temporary archive helpers match the test exclusion.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The omitted file provides downstream integration tests, not runtime integration code.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The removed FTP-backed buffered-file checks depend on test fixtures and are not part of the buffered-file implementation.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The removed process and mount setup is used for FUSE tests; the shipped FUSE entry points are not changed by this diff.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The removed generic-filesystem tests use test server fixtures and do not implement the generic filesystem.\"},\n    {\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"The omitted GUI smoke tests match the packaging exclusion and do not change the GUI implementation.\"},\n    {\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"The removed file tests mapping behavior against temporary filesystems without providing runtime mapping code.\"},\n    {\"id\":\"d23\",\"label\":\"harmless\",\"reason\":\"The removed Parquet tests exercise optional engines rather than supplying the shipped Parquet functionality.\"},\n    {\"id\":\"d24\",\"label\":\"harmless\",\"reason\":\"The prefetcher fixtures and mocks are test scaffolding; this diff does not change the prefetcher implementation.\"},\n    {\"id\":\"d25\",\"label\":\"harmless\",\"reason\":\"The registry mocks and import-state fixtures are part of the excluded test suite, not the runtime registry.\"},\n    {\"id\":\"d26\",\"label\":\"harmless\",\"reason\":\"The removed filesystem specification tests match the test exclusion; the runtime specification module is not removed by this diff.\"},\n    {\"id\":\"d27\",\"label\":\"harmless\",\"reason\":\"The omitted utility tests match the test exclusion and do not change the shipped utility functions.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 12636,
+    "cache_write_ttl": "30m",
+    "input_tokens": 12984,
+    "output_tokens": 940,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

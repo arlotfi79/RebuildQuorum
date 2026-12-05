@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006816,
+  "job": "msgbatch_014f4oZWFjzzd6AmWxteZNKs",
+  "key": "359cd6111016e51d04392497e97df59cc626f675df6c63bb3141124359b2b322",
+  "model": "claude-fable-5-2",
+  "prompt_key": "eaf136c2b3f577b023f7b04b48193c75c8935a776fa09dbbaa7de675afdcfa3d",
+  "provider": "anthropic",
+  "release": "jinja2-3.1.5-w021",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "WE2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d13\", \"label\": \"suspicious\", \"reason\": \"A tracked Python source line (bc_version 5 to 6) differs from git at the release commit, altering the runtime bytecode cache magic; no ordinary packaging step explains a changed source line.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1254,
+    "output_tokens": 90,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

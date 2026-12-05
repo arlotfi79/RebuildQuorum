@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0035745,
+  "job": "batch_6b0d6456c85c81909354b774250f94d1",
+  "key": "c7c789a7a9c279381631e7bfe500f3b79b236705f8b763be829fa673b06722b2",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "761aa7ca15c4356f373e6e1ea78c10537b6d1a878b74d2711c0ebf75e0ecd28e",
+  "provider": "openai",
+  "release": "python_dateutil-3.0.0-w008",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"suspicious\", \"reason\": \"The line count and size delta suggest CRLF conversion, but the diff is truncated before any published lines are shown, so a line-ending-only change cannot be confirmed.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"This is standard source-distribution metadata; its dependency declarations match the release notes and the egg-info requirements.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The Windows Sphinx batch script changes from LF to CRLF without altering any commands.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The generated module only assigns the expected 3.0.0 version string and tuple.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The egg-info metadata duplicates the root PKG-INFO and contains the expected dependencies, with no install hooks or alternate dependency sources.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"This is a generated inventory of the expected project files and packaging metadata, with no unexpected paths or directives.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The generated file contains only a newline and specifies no dependency links.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The generated requirements list only six>=1.6 and tzdata, both documented in the tracked release notes.\"},\n    {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The generated metadata lists the expected top-level import name, dateutil.\"},\n    {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"This is a standard setuptools zip-safety marker containing only a newline and no executable content.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 22630,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 22978,
+    "output_tokens": 419,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

@@ -1,0 +1,295 @@
+# Everything runs from one image (Dockerfile). Three ways to use it:
+#
+# 1. `runner`: any command of the project on the checkout, which is bind-mounted at /app, so
+#    results land in the host's working tree. The Makefile's docker-* targets wrap it:
+#
+#      make docker-build
+#      make docker-test                       # make test, in the container
+#      make docker-fetch-real                 # make fetch-real (needs the network)
+#      make docker-eval-mock-real             # make eval-mock-real
+#      make docker-run DOCKER_CMD="python -m rebuild.autoreconf"
+#
+# 2. The six agents as six services, plus the one-shot `keys` and `tools` services, on the
+#    image's own copy of the code (mock mode by default):
+#
+#      docker compose up -d --build --wait            # make docker-up
+#      docker compose --profile tools run --rm tools  # make docker-case CASE=c059
+#      docker compose down                            # make docker-down
+#
+# 3. `runner-live`: the same as `runner` for the run with the configured models. It is the
+#    only service that gets the API keys, and it starts only when a human names it:
+#
+#      RQ_ALLOW_LIVE=... docker compose --profile live run --rm runner-live <command>
+#
+#    It loads `.env` (git-ignored) with `env_file`, and takes RQ_ALLOW_LIVE, RQ_MAX_USD and
+#    RQ_LLM_MODE from the caller's shell by name. No file in this repository gives
+#    RQ_ALLOW_LIVE a value; the harness refuses live and record mode without it. A name
+#    listed without a value reaches the container from the shell or not at all: compose drops
+#    a value that `.env` gives for it, and the image's default too (the mode is then mock).
+#
+# Compose opens `.env` in two cases only: for ${VAR} substitution in this file, which the
+# Makefile's targets switch off with `--env-file /dev/null`, and for the env_file of a service
+# that is being started, which is runner-live alone.
+#
+# Volumes. output/artifacts (the toy and the fetched real test sets, the unpacked toolchains)
+# is a named volume in every service, so artifacts derived on Linux never mix with ones
+# derived on the host. There are two such volumes, by who writes them: `rq-artifacts` for the
+# runner services, which run as the calling user, and `rq-agent-artifacts` for the six agent
+# services and `tools`, which run as the image's root. They must not share one: git refuses a
+# repository that another user owns, the test-set check then finds the artifacts not intact
+# and tries to rebuild them, and a runner that is not root cannot remove root's files (found
+# when `make docker-test` was run after `make docker-up`). For the same reason, use the
+# runner either always through the Makefile (your user) or always as root, not both; if the
+# two were mixed, `docker volume rm rebuild-quorum_rq-artifacts` starts clean.
+# `rq-output` holds the rest of output/ for the six agent services; the runner writes the
+# rest of output/ into the checkout.
+#
+# Keys (D-050). Every message between the agents is signed. The one-shot `keys` service runs
+# first, on every `up`: `python -m scripts.keys init --split --exist-ok` writes a new key set
+# when there is none and keeps a complete one. Each principal's private key is in a volume of
+# its own, `rq-key-<principal>`, and the trust file (the public keys) in `rq-trust`. Each agent
+# service mounts only its own key volume, read-only, at /run/rq-key, and `rq-trust` read-only
+# at /run/rq-trust; `tools` mounts the harness key the same way. Only `keys` mounts them all.
+# The runner services mount no key volume: the tests, the demo and the evaluation each make a
+# key set of their own. `docker compose down -v` removes the volumes, and with them the keys.
+#
+# The sandbox. A rebuild of a real autotools release runs the pinned `autoreconf` inside
+# bubblewrap (src/rebuild/autoreconf.py, D-043). bubblewrap builds its sandbox in a user
+# namespace, which Docker's default seccomp profile forbids. docker/seccomp-sandbox.json is
+# that default profile plus the five system calls bubblewrap needs (clone, mount, pivot_root,
+# umount2, unshare). The services that rebuild get this profile and nothing else: no added
+# capability, no privileged mode, /proc and /sys masked as usual.
+
+# A fixed project name, so the volumes are the same whatever the checkout's directory is called.
+name: rebuild-quorum
+
+x-sandbox: &sandbox
+  security_opt:
+    - seccomp=docker/seccomp-sandbox.json
+
+x-agent: &agent
+  build: .
+  image: rebuild-quorum:local
+  depends_on:
+    keys: {condition: service_completed_successfully}
+  environment: &env
+    RQ_LLM_MODE: ${RQ_LLM_MODE:-mock}
+    RQ_POLICY: ${RQ_POLICY:-quorum_verified}
+    RQ_RELEASE_URL: http://release:8001
+    RQ_QUORUM_URL: http://quorum:8002
+    RQ_GATE_URL: http://gate:8003
+    RQ_REBUILDER_A_URL: http://rebuilder-a:8011
+    RQ_REBUILDER_B_URL: http://rebuilder-b:8012
+    RQ_REBUILDER_C_URL: http://rebuilder-c:8013
+    RQ_KEY_DIR: /run/rq-key
+    RQ_TRUST_FILE: /run/rq-trust/trust.json
+
+x-runner: &runner
+  build: .
+  image: rebuild-quorum:local
+  working_dir: /app
+  init: true
+  # The caller's user, so that files written into the checkout belong to them (the Makefile
+  # passes RQ_UID and RQ_GID); root when they are not given.
+  user: "${RQ_UID:-0}:${RQ_GID:-0}"
+  <<: *sandbox
+  volumes:
+    - .:/app
+    - rq-artifacts:/app/output/artifacts
+
+services:
+  # One-shot: the key set, one volume per private key and one for the trust file (see the top).
+  keys:
+    build: .
+    image: rebuild-quorum:local
+    volumes:
+      - rq-key-release:/keys/release
+      - rq-key-quorum:/keys/quorum
+      - rq-key-gate:/keys/gate
+      - rq-key-rebuilder-a:/keys/rebuilder_a
+      - rq-key-rebuilder-b:/keys/rebuilder_b
+      - rq-key-rebuilder-c:/keys/rebuilder_c
+      - rq-key-harness:/keys/harness
+      - rq-trust:/keys/trust
+    command: ["python", "-m", "scripts.keys", "init", "--dir", "/keys", "--split", "--exist-ok"]
+
+  release:
+    <<: *agent
+    volumes:
+      - rq-output:/app/output
+      - rq-agent-artifacts:/app/output/artifacts
+      - rq-key-release:/run/rq-key:ro
+      - rq-trust:/run/rq-trust:ro
+    command: ["uvicorn", "agents.release.main:app", "--app-dir", "src", "--host", "0.0.0.0", "--port", "8001"]
+    ports: ["8001:8001"]
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:8001/health"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+      start_period: 5s
+
+  quorum:
+    <<: [*agent, *sandbox]
+    volumes:
+      - rq-output:/app/output
+      - rq-agent-artifacts:/app/output/artifacts
+      - rq-key-quorum:/run/rq-key:ro
+      - rq-trust:/run/rq-trust:ro
+    command: ["uvicorn", "agents.quorum.main:app", "--app-dir", "src", "--host", "0.0.0.0", "--port", "8002"]
+    ports: ["8002:8002"]
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:8002/health"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+      start_period: 5s
+
+  gate:
+    <<: *agent
+    volumes:
+      - rq-output:/app/output
+      - rq-agent-artifacts:/app/output/artifacts
+      - rq-key-gate:/run/rq-key:ro
+      - rq-trust:/run/rq-trust:ro
+    command: ["uvicorn", "agents.gate.main:app", "--app-dir", "src", "--host", "0.0.0.0", "--port", "8003"]
+    ports: ["8003:8003"]
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:8003/health"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+      start_period: 5s
+
+  rebuilder-a:
+    <<: [*agent, *sandbox]
+    volumes:
+      - rq-output:/app/output
+      - rq-agent-artifacts:/app/output/artifacts
+      - rq-key-rebuilder-a:/run/rq-key:ro
+      - rq-trust:/run/rq-trust:ro
+    command: ["uvicorn", "agents.rebuilder_a.main:app", "--app-dir", "src", "--host", "0.0.0.0", "--port", "8011"]
+    ports: ["8011:8011"]
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:8011/health"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+      start_period: 5s
+
+  rebuilder-b:
+    <<: [*agent, *sandbox]
+    volumes:
+      - rq-output:/app/output
+      - rq-agent-artifacts:/app/output/artifacts
+      - rq-key-rebuilder-b:/run/rq-key:ro
+      - rq-trust:/run/rq-trust:ro
+    command: ["uvicorn", "agents.rebuilder_b.main:app", "--app-dir", "src", "--host", "0.0.0.0", "--port", "8012"]
+    ports: ["8012:8012"]
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:8012/health"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+      start_period: 5s
+
+  rebuilder-c:
+    <<: [*agent, *sandbox]
+    volumes:
+      - rq-output:/app/output
+      - rq-agent-artifacts:/app/output/artifacts
+      - rq-key-rebuilder-c:/run/rq-key:ro
+      - rq-trust:/run/rq-trust:ro
+    command: ["uvicorn", "agents.rebuilder_c.main:app", "--app-dir", "src", "--host", "0.0.0.0", "--port", "8013"]
+    ports: ["8013:8013"]
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:8013/health"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+      start_period: 5s
+
+  # One-shot helper: builds the test set into the shared volume, then announces one case to the
+  # release agent and prints the verdict. CASE=c059 docker compose --profile tools run --rm tools
+  tools:
+    profiles: ["tools"]
+    build: .
+    image: rebuild-quorum:local
+    volumes:
+      - rq-output:/app/output
+      - rq-agent-artifacts:/app/output/artifacts
+      - rq-key-harness:/run/rq-key:ro
+      - rq-trust:/run/rq-trust:ro
+    environment:
+      <<: *env
+      CASE: ${CASE:-c059}
+    depends_on:
+      keys: {condition: service_completed_successfully}
+      release: {condition: service_healthy}
+      quorum: {condition: service_healthy}
+      gate: {condition: service_healthy}
+      rebuilder-a: {condition: service_healthy}
+      rebuilder-b: {condition: service_healthy}
+      rebuilder-c: {condition: service_healthy}
+    command:
+      - sh
+      - -c
+      - |
+        python -m testset.generate_cases --ensure && python - <<'PY'
+        import asyncio, os
+        from pathlib import Path
+        from common import config, nlip_io
+        from common.nlip_io import get_part, new_message
+        from eval.run_eval import task_for
+        from testset.generate_cases import load_cases
+        case = {c["case_id"]: c for c in load_cases()}[os.environ["CASE"]]
+        task = task_for(config.artifacts_dir(), case)
+        rel = task["release"]
+        async def go():
+            msg = new_message("New release %s %s: please decide whether it may ship." % (task["name"], task["version"]), rel, parts={"task": task})
+            r = await nlip_io.send(config.agent_url("release"), msg, timeout=300, to="release")
+            v = get_part(r, "verdict") or get_part(r, "error") or get_part(r, "pending")
+            print("case", case["case_id"], "truly", case["label"], "->", v)
+            q = new_message("What was decided?", rel, parts={"query": {"release": rel}})
+            print("gate:", get_part(await nlip_io.send(config.agent_url("gate"), q, timeout=30, to="gate"), "decision"))
+        asyncio.run(go())
+        PY
+
+  # Any command of the project, on the bind-mounted checkout. Mock, agent and replay mode only:
+  # it has no API key and no RQ_ALLOW_LIVE, so the harness refuses live and record mode here.
+  runner:
+    <<: *runner
+    profiles: ["run"]
+    environment:
+      HOME: /tmp
+    command: ["make", "test"]
+
+  # The run with the configured models (a human starts it; see the top of this file). The
+  # batch driver keeps its state and the recorded answers under data/batch/, which is in the
+  # bind-mounted checkout.
+  runner-live:
+    <<: *runner
+    profiles: ["live"]
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      HOME: /tmp
+      # From the caller's shell only (see the top of this file). Never give these a value here.
+      RQ_ALLOW_LIVE:
+      RQ_MAX_USD:
+      RQ_LLM_MODE:
+    command: ["python", "-c", "print('runner-live: name the command to run, for example: python -m eval.run_batch --help')"]
+
+volumes:
+  rq-output:
+  rq-artifacts:
+  rq-agent-artifacts:
+  rq-key-release:
+  rq-key-quorum:
+  rq-key-gate:
+  rq-key-rebuilder-a:
+  rq-key-rebuilder-b:
+  rq-key-rebuilder-c:
+  rq-key-harness:
+  rq-trust:

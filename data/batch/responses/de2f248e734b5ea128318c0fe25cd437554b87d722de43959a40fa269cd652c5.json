@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.0008576,
+  "job": "msgbatch_012ipjcKjM95sVYMXzWuWTQe",
+  "key": "de2f248e734b5ea128318c0fe25cd437554b87d722de43959a40fa269cd652c5",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "18de5d55f7b83ed40700e46fbd3a5b1e30b5bd800e73a04c849a9e4dc09d6cff",
+  "provider": "anthropic",
+  "release": "zlib-1.4-w028",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The .github/ directory holds only CI workflow files for GitHub Actions. It is repository metadata that is normally left out of release tarballs and has no effect on the built or installed library.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"A .gitignore only controls which files git tracks. It has no effect on the build or on runtime behaviour, and it is commonly omitted from release tarballs.\"}]}",
+  "usage": {
+    "cache_read_tokens": 1272,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1276,
+    "output_tokens": 158,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

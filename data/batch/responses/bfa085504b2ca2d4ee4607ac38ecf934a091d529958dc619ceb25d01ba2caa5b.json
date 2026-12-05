@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.009077,
+  "job": "batch_6b0e5ea7ac048190aaab131a0ce5b451",
+  "key": "bfa085504b2ca2d4ee4607ac38ecf934a091d529958dc619ceb25d01ba2caa5b",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "a48c18c50d1659dd1bb76b8d692d6a008689caf4fb2ff962198ea8394370e15a",
+  "provider": "openai",
+  "release": "aiosignal-1.4.0-t074",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted config governs maintainer cherry-picking, not package builds or installation.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"Editor formatting preferences do not affect the distributed package.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and templates are repository automation and are not invoked when building or installing from the tarball.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted Git ignore rules govern checkout housekeeping, not the package contents or runtime.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted mypy configuration controls development-time type checking, not package behavior.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted file configures Git pre-commit checks, which are not run during package build or installation.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted configuration is for the hosted Read the Docs workflow, not the Python package build or installation.\"},\n    {\"id\":\"d8\",\"label\":\"suspicious\",\"reason\":\"The tarball's pyproject.toml still references the removed directory and template, so changelog generation from the tarball may fail.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"Omitting the contributor code of conduct does not affect builds, installation, or execution.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The root PKG-INFO records the release description and dependency declarations, with no visible unexpected install directives.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"This egg-info copy matches the root PKG-INFO and adds no separate directives or code.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The generated manifest lists ordinary project and metadata files without introducing an unexpected source or build input.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The file contains only a newline and supplies no dependency URLs.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The generated requirements file mirrors the two dependency declarations and Python version marker in PKG-INFO.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The metadata lists only the expected top-level package, aiosignal.\"},\n    {\"id\":\"d16\",\"label\":\"suspicious\",\"reason\":\"The omitted executable tooling includes a wheel-build script, so a build workflow that invokes that script cannot run unchanged from the tarball.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 6322,
+    "output_tokens": 551,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

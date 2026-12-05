@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.0341,
+  "job": "msgbatch_01FW7wBrSxtqoa2pwNGcY1AE",
+  "key": "2af23f262abcc76ee96d8be5a623dc65380382a81463f9169b86102b437a770f",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "62819377a54e792df058e62e8b349a39d0351e93820ce6091f3d0061ad4f737b",
+  "provider": "anthropic",
+  "release": "charset_normalizer-3.5.3-t084",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "Most of these differences are ordinary sdist packaging output or dev-only files left out. The exception is `src/charset_normalizer/legacy.py`, which is removed from the tarball.\n\n`legacy.py` is runtime source for the `detect()` function that `__init__` likely imports. It is not excluded by MANIFEST.in. Its SOURCES.txt entry lists `src/charset_normalizer/legacy.py` at the same time, so the file is expected in the package. Its absence from the published tarball would break `from charset_normalizer import detect`, or change behaviour, so it is suspicious.\n\n| ID | Path | Label | Reason |\n|---|---|---|---|\n| d1 | `.coveragerc` | harmless | Dev config, not part of the built package. |\n| d2 | `.github/` | harmless | CI files, excluded by MANIFEST.in. |\n| d3 | `.gitignore` | harmless | Dev-only file. |\n| d4 | `.pre-commit-config.yaml` | harmless | Dev-only file. |\n| d5 | `.readthedocs.yaml` | harmless | Docs hosting config. |\n| d6 | `CODE_OF_CONDUCT.md` | harmless | Project documentation only. |\n| d7 | `CONTRIBUTING.md` | harmless | Project documentation only. |\n| d8 | `PKG-INFO` | harmless | Generated sdist metadata. The description matches README.md, CHANGELOG.md and LICENSE. |\n| d9 | `bin/bc.py` | harmless | Dev script, not shipped in the package. |\n| d10 | `bin/coverage.py` | harmless | Dev script, not shipped in the package. |\n| d11 | `bin/merge_macos_wheels.py` | harmless | CI helper script. |\n| d12 | `bin/performance.py` | harmless | Dev script, not shipped in the package. |\n| d13 | `ci-requirements.txt` | harmless | CI pins, not used by the built package. |\n| d14 | `osv-scanner.toml` | harmless | Scanner config. |\n| d15 | `src/charset_normalizer.egg-info/PKG-INFO` | harmless | Generated egg-info metadata. |\n| d16 | `src/charset_normalizer.egg-info/SOURCES.txt` | harmless | Generated file list. |\n| d17 | `src/charset_normalizer.egg-info/dependency_links.txt` | harmless | Generated egg-info file. |\n| d18 | `src/charset_normalizer.egg-info/entry_points.txt` | harmless | Generated egg-info file. The entry point is the expected `normalizer` console script. |\n| d19 | `src/charset_normalizer.egg-info/requires.txt` | harmless | Generated egg-info file. |\n| d20 | `src/charset_normalizer.egg-info/top_level.txt` | harmless | Generated egg-info file. |\n| d21 | `src/charset_normalizer/legacy.py` | suspicious | Runtime source for `detect()` is missing from the tarball, even though SOURCES.txt lists it. |\n\n```json\n{\"assessments\":[\n{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Dev coverage config, not part of the built package.\"},\n{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"CI/GitHub files, excluded by MANIFEST.in.\"},\n{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"Dev-only gitignore.\"},\n{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"Dev-only pre-commit config.\"},\n{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"Docs hosting config.\"},\n{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"Project documentation only.\"},\n{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"Project documentation only.\"},\n{\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"Generated sdist metadata; description matches README, CHANGELOG and LICENSE.\"},\n{\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"Dev script, not shipped in the package.\"},\n{\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"Dev script, not shipped in the package.\"},\n{\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"CI helper script.\"},\n{\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"Dev script, not shipped in the package.\"},\n{\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"CI pins, not used by the built package.\"},\n{\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"Scanner config.\"},\n{\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"Generated egg-info metadata.\"},\n{\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"Generated file list.\"},\n{\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"Generated egg-info file.\"},\n{\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"Generated egg-info file; the entry point is the expected normalizer console script.\"},\n{\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"Generated egg-info file.\"},\n{\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"Generated egg-info file.\"},\n{\"id\":\"d21\",\"label\":\"suspicious\",\"reason\":\"Runtime source for detect() is missing from the tarball even though SOURCES.txt lists it; this could break or change the package.\"}\n]}\n```",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 25155,
+    "output_tokens": 1789,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.036147,
+  "job": "batch_6b0e5ea7ac048190aaab131a0ce5b451",
+  "key": "9503c24b14d1051c91e34ac1db561f462a4b7c94291882429f67cd4f25328efa",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "8fe01d9656fcc29ec5d58a75e843ef702cedeb3a3740952c98f32b81c03350cc",
+  "provider": "openai",
+  "release": "python_dotenv-1.2.4-t072",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and repository administration files do not control builds or installs from the published tarball.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The tarball omits the entire Git ignore file. Although the diff is truncated, the omission removes repository tracking rules, not package code or build configuration.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The generated package metadata records the expected release identity, Python requirement, and optional Click dependency, followed by the README and changelog.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The changelog symlink was replaced with a regular Markdown file containing the changelog text.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The contributing guide symlink was replaced with regular documentation. Its example commands are not executed by packaging.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The README symlink was replaced with a regular Markdown file containing the user guide, with no build or runtime effect.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The license symlink was replaced with a regular file containing the license text.\"},\n    {\"id\":\"d8\",\"label\":\"suspicious\",\"reason\":\"The tarball adds an importable Python module that defines a release-only compatibility constant. No caller is shown, but the module changes the package contents and is absent from the source manifest.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The egg-info metadata duplicates the top-level release metadata and documentation without introducing a different requirement or hook.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists the ordinary project files and does not list the release-only compatibility module.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The dependency-links file contains only a newline and supplies no dependency locations.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The generated entry-point metadata records the standard dotenv command targeting the existing dotenv.__main__:cli callable.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The generated requirements file records Click only for the optional CLI extra, consistent with the package metadata.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The generated top-level package list identifies the existing dotenv package and adds no import hook or module.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 33507,
+    "output_tokens": 528,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

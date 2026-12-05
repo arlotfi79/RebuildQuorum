@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.01735675,
+  "job": "batch_6b0e4a1ff4648190ab287ef0099042f5",
+  "key": "335557edac02760cba88b83cc027c8c68f0a59e77d66be6b00216ef0dca67d84",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "a4cb8b21bc60a155147f65e1e0aac4223a100a297e3c290a9ec4e46e6630430e",
+  "provider": "openai",
+  "release": "wrapt-2.5.2-t047",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The tarball omits the developer-container configuration and its setup script, not the package installer.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The funding metadata and GitHub Actions workflow are repository-only files; neither is used to build or install from the tarball.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted ignore rules affect Git working-tree management, not package contents or installation.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted file selects a local development interpreter; it does not change the package's declared Python requirement.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls the hosted documentation build, not the Python package build.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted VS Code settings affect the developer workspace, not package behavior.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The tarball omits a repository contributor guide, not a package build input or runtime module.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted file only points to the repository's contributor guide.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omission removes convenience recipes for developer workflows, not the package build entry points that those recipes invoke.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The added source-distribution metadata describes wrapt 2.5.2 and lists only pytest and setuptools under the optional dev extra, with no default dependencies or executable hooks.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted testing guide documents test workflows but does not configure or execute them.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted blog posts are explanatory material, not package build or runtime inputs.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The omitted Makefile, configuration, scripts, and requirements are for documentation and benchmarks, not the package build or installation.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The omitted scripts are standalone examples, not installed modules or entry points.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The omitted file contains repository test-runner settings, not package build, install, or runtime settings.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The egg-info metadata duplicates the top-level PKG-INFO and adds no separate dependencies or hooks.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The generated manifest enumerates the expected package sources, stubs, tests, and metadata without unexpected paths.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The dependency-links file is blank and supplies no alternate dependency sources.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The marker records that the distribution is not zip-safe; it contains no code or installation hook.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The dependency list matches PKG-INFO: pytest and setuptools are optional dev dependencies, not default install requirements.\"},\n    {\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"The file identifies the existing wrapt and wrapt-stubs packages without adding modules or entry points.\"},\n    {\"id\":\"d22\",\"label\":\"suspicious\",\"reason\":\"The allowlist is an explicit input to stubtest. Omitting it can prevent the check from running as configured or change which discrepancies cause it to fail.\"},\n    {\"id\":\"d23\",\"label\":\"harmless\",\"reason\":\"The omitted uv lockfile pins the repository development environment; it is not used by the standard source-distribution build or pip installation.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 10343,
+    "cache_write_ttl": "30m",
+    "input_tokens": 10691,
+    "output_tokens": 816,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.009136,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "b2f698933be87bfede89d17ca95773bd1f25b187dcd616ab56490d1af6284554",
+  "model": "claude-fable-5-2",
+  "prompt_key": "ce52e67c2c512cae0bf586420ba89a2b5c3e5328a114dd478818c3e16e4abef7",
+  "provider": "anthropic",
+  "release": "python_dotenv-1.2.3-t059",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d9\", \"label\": \"harmless\", \"reason\": \"SOURCES.txt is a setuptools-generated egg-info manifest listing only expected project source, docs, test and metadata files; it contains no code or build instructions and does not alter what is built or installed.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1829,
+    "output_tokens": 91,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

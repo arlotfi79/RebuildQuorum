@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007024,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "d1022b5f8fb2729799fe86a0506a61f1c683bfa9dfc2ea28b83fb9e45a3e447c",
+  "model": "claude-fable-5-2",
+  "prompt_key": "51d47604a52d16f18d290ee042ca0fe1e4d4329b727e28b799b590d5156842e9",
+  "provider": "anthropic",
+  "release": "pyjwt-2.15.1-t037",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d7\", \"label\": \"harmless\", \"reason\": \"PyJWT.egg-info/not-zip-safe is a standard one-byte setuptools-generated marker file containing only a newline; it holds no code or instructions and only reflects ordinary sdist metadata generation, not a change to what is built or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1221,
+    "output_tokens": 107,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

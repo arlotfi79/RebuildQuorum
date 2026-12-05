@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00243925,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "f73468c5d03b0ccd157ded8b88def94d1a8c387cffb77136ea9df6c8d0827409",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "f6ddb1bcdb0c9a60e7b7ca443214439312ae5379ada5ea91114f4f416dbfcc64",
+  "provider": "openai",
+  "release": "typing_inspection-0.4.5-t035",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\n      \"id\": \"d1\",\n      \"label\": \"harmless\",\n      \"reason\": \"This is standard generated source-distribution metadata containing package declarations and the README, with no added code or hooks.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"label\": \"suspicious\",\n      \"reason\": \"The published tarball adds an executable shell script named post-install.sh. It only prints a message if invoked, and the diff does not show that installation calls it.\"\n    }\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 1189,
+    "cache_write_ttl": "30m",
+    "input_tokens": 1537,
+    "output_tokens": 121,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.01155975,
+  "job": "batches/cdw6yk8kg8uqfbni9p6d36ik06v1cg2vnkns",
+  "key": "100609216e511fbb0257221fe62b4ccd6cd900143043fa400ec6cdb4f8a8450e",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "f63ba9006042ab875fbdef1c1f5daf27bb10749183f42033f285026089397938",
+  "provider": "gemini",
+  "release": "tzdata-2026.6-t007",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \".gitignore is a git-specific file routinely omitted from release tarballs.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is standard Python package metadata generated during source distribution packaging.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"bump_version.py is a maintainer script omitted from the published source distribution.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"docs/requirements.txt is a documentation build file omitted from the published source distribution.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"news.d/ contains release note fragments omitted from the published source distribution.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"SOURCES.txt is a standard setuptools manifest generated during source distribution packaging.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"update.py is a maintainer script for fetching upstream data, omitted from the published source distribution.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 12798,
+    "output_tokens": 523,
+    "reasoning_tokens": 283
+  },
+  "wave": 1
+}

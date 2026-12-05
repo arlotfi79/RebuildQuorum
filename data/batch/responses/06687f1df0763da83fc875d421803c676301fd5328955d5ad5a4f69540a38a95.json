@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.009072,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "06687f1df0763da83fc875d421803c676301fd5328955d5ad5a4f69540a38a95",
+  "model": "claude-fable-5-2",
+  "prompt_key": "7b934aa35389592da4ae078043872188df9d50501770d548efafa2413ec18a04",
+  "provider": "anthropic",
+  "release": "annotated_doc-0.0.6-t022",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d9\", \"label\": \"harmless\", \"reason\": \"uv.lock is a development dependency lockfile that is tracked in git but left out of the published sdist, with pyproject.toml naming it in what appears to be the packaging include/exclude configuration; its absence does not change what is built, installed or run from the tarball.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1723,
+    "output_tokens": 109,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

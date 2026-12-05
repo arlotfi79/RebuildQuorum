@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007136,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "32f701a99f5a435cfe3c54a31f34ed486a8c0cbf3360f6da15fbdc53037e3ac2",
+  "model": "claude-fable-5-2",
+  "prompt_key": "aa3146f8f4f03c85bdb0d7da60e88fad6d557f92c87a4bebba4c41d608d3e253",
+  "provider": "anthropic",
+  "release": "jmespath-1.1.0-t094",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d15\", \"label\": \"harmless\", \"reason\": \"requirements.txt is a tracked dev/test dependency pin list simply omitted from the sdist, which is ordinary packaging behaviour; its absence adds no code and does not alter what is built, installed or run from the package.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1299,
+    "output_tokens": 97,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

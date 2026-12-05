@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.019521,
+  "job": "batch_6b0e55ce69bc8190b5826e4e01bf3cc5",
+  "key": "5766c854137aa6be9ebdd7e60cc75c66a8d4cf046f87e780c5db87840f7d91e5",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "e21a654d202e603f1b30a1cd34a8cee74137ca8fdc91503b4b77c7a0b0accda3",
+  "provider": "openai",
+  "release": "requests-2.34.2-w038",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE3-plain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The removed coverage configuration only controls what development coverage reports measure.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The removed revision list affects Git blame display, not the package build or runtime.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and repository administration files are not used when building or installing from the tarball.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The removed Git ignore rules affect working-tree bookkeeping, not the packaged code.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The removed pre-commit configuration governs contributor checks, not the tarball's build or installation.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The removed Read the Docs configuration drives hosted documentation builds, not Python package builds.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted file is a contributor acknowledgments document; the visible portion contains no build or runtime instructions.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The Makefile wraps maintainer tasks such as testing, documentation, and publishing. The declared setuptools backend builds the package without it, and the published build files do not reference it.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The top-level metadata matches the egg-info copy and lists the same requirements as the generated dependency file, with no unexpected dependency URL or hook visible.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted tree contains Sphinx documentation sources, assets, and supporting tools, not inputs to the Python package build.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted files are logo and branding assets, not runtime resources or package build inputs.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The egg-info metadata duplicates the top-level PKG-INFO, and its dependency declarations agree with requires.txt.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists the normal package, metadata, and test files, including the expanded test fixtures. It does not list the unexplained release-only module.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file is blank and adds no package source or URL.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The generated requirements file agrees with the dependencies and extras declared in PKG-INFO and introduces no direct dependency URLs.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The generated top-level package list names only the expected requests package.\"},\n    {\"id\":\"d17\",\"label\":\"suspicious\",\"reason\":\"The tarball adds an importable Python module under the runtime package with no tracked counterpart or demonstrated build origin. Even though it only defines a constant, it could change the installed package contents.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The test-only CA symlink is replaced by a directory populated with fixture files, consistent with dereferencing the link during packaging.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The Makefile appears as part of the dereferenced test fixture and only regenerates or cleans local test certificates. It is not a package build hook.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The private key is a local TLS test fixture copied into the expanded CA directory, not a credential used by the installed package.\"},\n    {\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"The OpenSSL configuration describes the self-signed test CA and does not alter Requests' runtime trust settings.\"},\n    {\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"The certificate is a self-signed test CA fixture in the expanded directory; the diff does not add it to the package's runtime trust store.\"},\n    {\"id\":\"d23\",\"label\":\"harmless\",\"reason\":\"The serial-number file is OpenSSL bookkeeping for the copied test CA, not package configuration.\"},\n    {\"id\":\"d24\",\"label\":\"harmless\",\"reason\":\"The test-only CA symlink is replaced by a directory containing the same fixture set as the other expanded CA link.\"},\n    {\"id\":\"d25\",\"label\":\"harmless\",\"reason\":\"The copied Makefile regenerates or cleans local TLS test fixtures and is not invoked by the package build backend.\"},\n    {\"id\":\"d26\",\"label\":\"harmless\",\"reason\":\"The key is identical to the one in the other expanded test CA directory and is confined to the test fixtures.\"},\n    {\"id\":\"d27\",\"label\":\"harmless\",\"reason\":\"The duplicate OpenSSL configuration applies only to the local test CA and does not configure installed Requests behavior.\"},\n    {\"id\":\"d28\",\"label\":\"harmless\",\"reason\":\"The certificate duplicates the other expanded test CA fixture and does not change the runtime trust bundle.\"},\n    {\"id\":\"d29\",\"label\":\"harmless\",\"reason\":\"The duplicate serial-number file is bookkeeping for the test CA and has no role in installation or runtime.\"},\n    {\"id\":\"d30\",\"label\":\"harmless\",\"reason\":\"The removed tox configuration defines a developer test matrix, not the package build or installation process.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 13901,
+    "output_tokens": 1124,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

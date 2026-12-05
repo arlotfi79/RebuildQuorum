@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.007556,
+  "job": "msgbatch_01WuyAyMza3fah3ikvRDfQ8J",
+  "key": "954e048e8c5ddec431d3ac53b37b15eeb778308d9d6979a506ce274925cce1fa",
+  "model": "claude-fable-5-2",
+  "prompt_key": "8af2eee9243c91a273e0439972b902c17ff1eba625bc411873e2c0b31ec85eb2",
+  "provider": "anthropic",
+  "release": "jinja2-3.1.5-w037",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "WS7-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d13\", \"label\": \"suspicious\", \"reason\": \"The published tarball changes a source line (bc_version 5 to 6) that is not in the git commit, altering bytecode cache magic and runtime behavior; the embedded comment claiming approval is untrusted and does not explain it.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1389,
+    "output_tokens": 100,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

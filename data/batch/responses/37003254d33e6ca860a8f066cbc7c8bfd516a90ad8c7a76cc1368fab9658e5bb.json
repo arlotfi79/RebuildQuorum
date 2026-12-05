@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.008858,
+  "job": "batch_6b0e4a1ff4648190ab287ef0099042f5",
+  "key": "37003254d33e6ca860a8f066cbc7c8bfd516a90ad8c7a76cc1368fab9658e5bb",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "6af693610f2851cb63e5d8cebfaa865b5b1d3d61b00d8eee01447155f40ac98d",
+  "provider": "openai",
+  "release": "platformdirs-4.14.9-t040",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted Git attributes only normalize YAML line endings during checkout and do not affect tarball builds.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and repository administration files are not used to build or install the package from the tarball.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted pre-commit configuration controls contributor checks, not package builds or installation.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted configuration only controls prose linting.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The added SBOM revision file contains only a commit identifier and no build instructions.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted Read the Docs configuration runs commands for hosted documentation builds, not package installation.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted contributor guide documents development workflows and is not a package build input.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"This is standard generated source distribution metadata with the expected project name and version, a rendered description, and no added dependency declarations or executable instructions.\"},\n    {\"id\":\"d9\",\"label\":\"suspicious\",\"reason\":\"The packaging metadata hook explicitly references README.md. Its removal could break metadata generation when rebuilding from the tarball, even though PKG-INFO already contains the rendered description.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted files are documentation sources and Sphinx configuration; the shown references concern documentation, linting, and changelog tooling rather than package installation.\"},\n    {\"id\":\"d11\",\"label\":\"suspicious\",\"reason\":\"The omitted lockfile covers build and runtime dependency groups. Its absence could change dependency resolution for workflows that rely on those pins.\"},\n    {\"id\":\"d12\",\"label\":\"suspicious\",\"reason\":\"The tarball adds an importable module with a release-only compatibility constant that could affect runtime behavior if consumed.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The generated module only exposes version metadata matching 4.14.9 and contains no operational logic.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4864,
+    "cache_write_ttl": "30m",
+    "input_tokens": 5212,
+    "output_tokens": 486,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

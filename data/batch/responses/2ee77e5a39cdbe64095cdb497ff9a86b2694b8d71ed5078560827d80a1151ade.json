@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0109805,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "2ee77e5a39cdbe64095cdb497ff9a86b2694b8d71ed5078560827d80a1151ade",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "a48c18c50d1659dd1bb76b8d692d6a008689caf4fb2ff962198ea8394370e15a",
+  "provider": "openai",
+  "release": "aiosignal-1.4.0-t074",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls maintainer backports, not package builds or installation.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"EditorConfig controls formatting in editors and does not affect the packaged code.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows, actions, and templates serve repository automation and are not used by a local package build or installation.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore controls Git working-tree visibility, not the contents or behavior of the published package.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted mypy configuration controls developer static analysis, not package building, installation, or runtime behavior.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted file configures Git pre-commit checks, which are not invoked by building or installing the source distribution.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted configuration is specific to the hosted Read the Docs workflow and does not control package builds or installation.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The references in pyproject.toml point to changelog-generation inputs. The rendered CHANGES.rst is still shipped, so the omission affects changelog regeneration rather than package installation or runtime.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted code of conduct is contributor documentation with no build or runtime role.\"},\n    {\"id\":\"d10\",\"label\":\"suspicious\",\"reason\":\"This metadata declares a Python version floor and dependencies that can affect installation. The diff does not establish that those declarations match the release commit's packaging inputs.\"},\n    {\"id\":\"d11\",\"label\":\"suspicious\",\"reason\":\"The egg-info metadata repeats the installation-relevant Python and dependency declarations. Agreement with the top-level PKG-INFO does not independently verify them against the packaging inputs.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists ordinary project and metadata files, with no unexpected path or executable directive in the listing.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The dependency-links file contains only a blank line and supplies no alternative dependency locations.\"},\n    {\"id\":\"d14\",\"label\":\"suspicious\",\"reason\":\"The file declares dependencies, including a Python-version condition, that can affect what gets installed. The diff does not show whether those requirements match the tracked packaging configuration.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The metadata identifies the existing aiosignal top-level package and does not add code or an entry point.\"},\n    {\"id\":\"d16\",\"label\":\"suspicious\",\"reason\":\"The omitted executable tooling includes wheel-build and Docker scripts. Their removal can affect release-build workflows that expect to run them from the source tree.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 5974,
+    "cache_write_ttl": "30m",
+    "input_tokens": 6322,
+    "output_tokens": 633,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006504,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "e46b693a080e09e75e435b7aa6a6111cb89d64ef4ff735d2e267ad01da0571e3",
+  "model": "claude-fable-5-2",
+  "prompt_key": "bd5d1c420eb17e0ab964f7cd9904313b77ac1211d7631dbd06df330581a9bc8e",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.2-t103",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The removed .python-version is a tracked developer-tooling pin (pyenv/uv) holding only \\\"3.13\\\", commonly omitted from sdists; its absence adds no code and does not change what the package builds or installs.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1141,
+    "output_tokens": 97,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

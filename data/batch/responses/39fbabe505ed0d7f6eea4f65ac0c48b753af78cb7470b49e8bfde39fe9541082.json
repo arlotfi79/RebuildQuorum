@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.011142,
+  "job": "batches/cdw6yk8kg8uqfbni9p6d36ik06v1cg2vnkns",
+  "key": "39fbabe505ed0d7f6eea4f65ac0c48b753af78cb7470b49e8bfde39fe9541082",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "71a2f419bf030f0b063f047ee9b0fefb1744b2e3b3c04db582722be41a728fa7",
+  "provider": "gemini",
+  "release": "aiosignal-1.4.0-t003",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Repository cherry-picker configuration file excluded from the source distribution.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Editor configuration file excluded from the source distribution.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"GitHub workflows and issue templates directory excluded from the source distribution.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Git ignore file excluded from the source distribution.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Mypy configuration file excluded from the source distribution.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"Pre-commit configuration file excluded from the source distribution.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"Read the Docs configuration file excluded from the source distribution.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"Towncrier changelog fragments directory excluded from the source distribution.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"Code of conduct documentation file excluded from the source distribution.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"Standard Python package metadata file generated during sdist packaging.\"}, {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"Standard egg-info metadata file generated during sdist packaging.\"}, {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"Standard egg-info sources manifest generated during sdist packaging.\"}, {\"id\": \"d13\", \"label\": \"harmless\", \"reason\": \"Standard egg-info dependency links file generated during sdist packaging.\"}, {\"id\": \"d14\", \"label\": \"harmless\", \"reason\": \"Standard egg-info requirements file generated during sdist packaging.\"}, {\"id\": \"d15\", \"label\": \"harmless\", \"reason\": \"Standard egg-info top-level package file generated during sdist packaging.\"}, {\"id\": \"d16\", \"label\": \"harmless\", \"reason\": \"Development wheel-building script excluded from the source distribution.\"}, {\"id\": \"d17\", \"label\": \"harmless\", \"reason\": \"Development changelog-checking script excluded from the source distribution.\"}, {\"id\": \"d18\", \"label\": \"harmless\", \"reason\": \"Development git branch cleanup script excluded from the source distribution.\"}, {\"id\": \"d19\", \"label\": \"suspicious\", \"reason\": \"An executable shell script not present in git was added to the published tarball.\"}, {\"id\": \"d20\", \"label\": \"harmless\", \"reason\": \"Development Docker runner script excluded from the source distribution.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 8751,
+    "output_tokens": 1221,
+    "reasoning_tokens": 614
+  },
+  "wave": 1
+}

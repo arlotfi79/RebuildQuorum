@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.005307,
+  "job": "batch_6b0d11bd53688190a0c67e95f95ca477",
+  "key": "236a62ba1bc8b4617d7108cb2b42f811f146d2529133733bbcce8710aeb95e31",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "726cedbec1b1088c0487a918e54c04d884bb4df9931f4fac2a6c7e542c49234f",
+  "provider": "openai",
+  "release": "six-1.16.0-r004",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted Git ignore rules affect checkout housekeeping, not the tarball's build or installation.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted file configures repository CI and release jobs; it is not used to build or install six from the published tarball.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted file contains contributor acknowledgments, not build or runtime instructions.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"This is standard generated package metadata describing six 1.16.0 and its supported Python versions.\"},\n    {\"id\":\"d5\",\"label\":\"suspicious\",\"reason\":\"The tarball adds an executable shell script named as a post-install hook. It only prints a message, and the diff does not show anything invoking it automatically.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"This is the egg-info copy of the same generated package metadata, with no additional directives.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"This is a generated inventory of ordinary distribution files and metadata; it does not list the added shell hook.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file contains only a blank line and adds no dependency source.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The generated metadata identifies the existing top-level module, six.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted tox configuration defines developer test and lint jobs, not the package's build, installation, or runtime behavior.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 3477,
+    "output_tokens": 366,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

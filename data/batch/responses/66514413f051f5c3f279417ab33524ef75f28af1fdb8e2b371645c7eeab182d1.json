@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.0048477,
+  "job": "msgbatch_01R1LL7EvUN5CLH9UG7t1ch8",
+  "key": "66514413f051f5c3f279417ab33524ef75f28af1fdb8e2b371645c7eeab182d1",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "f0d97430ca840fb780f5f491bc948280776adeb61e98f09ae81b0be49413a833",
+  "provider": "anthropic",
+  "release": "websockets-17.3-t045",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "TS3-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"CI/GitHub config left out of sdist; not used in build.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\".gitignore is dev-only and not part of the built package.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"Read the Docs config, irrelevant to the build.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"Code of conduct doc omitted from tarball.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"Dev Makefile omitted; no mentions in build files and the backend is setuptools.\"},{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is generated metadata by sdist packaging; content matches the project.\"},{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"Security policy doc omitted.\"},{\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"Compliance test scripts omitted; dev-only.\"},{\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"Docs omitted from sdist; the only mention is a codespell skip setting.\"},{\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"Example code omitted; not part of the package.\"},{\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"Experiments directory omitted; dev-only.\"},{\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"Fuzzing scripts omitted; dev-only.\"},{\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"Logo assets omitted.\"},{\"id\":\"d14\",\"label\":\"suspicious\",\"reason\":\"build-system requires adds an extra package fetched from an unrelated URL (packages.example.net), which would run arbitrary code at build time.\"},{\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"Generated egg-info metadata, same content as PKG-INFO.\"},{\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"Generated SOURCES.txt listing the package files.\"},{\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"Generated egg-info file, trivial content.\"},{\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"Generated entry points match the expected websockets CLI.\"},{\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"Generated top_level.txt, normal.\"},{\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"Tests omitted; MANIFEST.in explicitly prunes tests.\"},{\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"tox config is dev-only.\"}]}",
+  "usage": {
+    "cache_read_tokens": 14474,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 14478,
+    "output_tokens": 824,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

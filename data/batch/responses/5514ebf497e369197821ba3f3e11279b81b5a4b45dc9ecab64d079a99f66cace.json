@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.010934,
+  "job": "msgbatch_01335ZiYq41L8QddiC9Zimsn",
+  "key": "5514ebf497e369197821ba3f3e11279b81b5a4b45dc9ecab64d079a99f66cace",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "da2d40eba6055e2d2c7ffb6581b2127d9088f7f5c53c8443dceded9ce709d57e",
+  "provider": "anthropic",
+  "release": "flask-3.1.3-w043",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "WB4",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Devcontainer dev config omitted from the tarball; it does not affect the installed package.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"Editor config file left out of the sdist; it has no runtime or build effect.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"GitHub templates and workflows are repository metadata normally excluded from the sdist.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\".gitignore is dev-only and does not affect the build.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"Pre-commit config is a dev tool setting and not needed in the tarball.\"},{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"Read the Docs config is docs hosting metadata with no effect on the package.\"},{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is standard generated sdist metadata. It matches the project: version 3.1.3 and the expected dependencies, with nothing unexpected.\"},{\"id\":\"d8\",\"label\":\"suspicious\",\"reason\":\"src/flask/signals.py is a real source module missing from the tarball. Flask imports it (from .signals import ...), so the published package would break or behave differently. It needs investigation.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4405,
+    "cache_write_ttl": "1h",
+    "input_tokens": 4409,
+    "output_tokens": 424,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

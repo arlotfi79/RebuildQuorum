@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.00554175,
+  "job": "batches/k7ww0m0dbxna2f160xs9ybnx07yfhpqu2zeb",
+  "key": "29c78a2457cbfc64b244b04f27996e4697932f81e1b94eb7baa01e1049440f89",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "0a418cee9147def06bedf0f8a94c21aaffaeee6cae8242a616879e41bd3aec46",
+  "provider": "gemini",
+  "release": "jinja2-3.1.6-w014",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The .devcontainer directory is a development environment configuration excluded from the published source distribution.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The .editorconfig file is an editor configuration file excluded from the published source distribution.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The .github directory contains repository templates and CI workflows excluded from the published source distribution.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The .gitignore file is a git configuration file excluded from the published source distribution.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The .pre-commit-config.yaml file is a developer linting configuration excluded from the published source distribution.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The .readthedocs.yaml file is a documentation build configuration excluded from the published source distribution.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"CHANGES.rst is a changelog file excluded from the published source distribution.\"}, {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is standard Python package metadata generated when building the source distribution.\"}, {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The artwork directory contains logo assets excluded from the published source distribution.\"}, {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"The examples directory contains sample code excluded from the published source distribution.\"}, {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"The scripts directory contains a developer utility script excluded from the published source distribution.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 3564,
+    "output_tokens": 765,
+    "reasoning_tokens": 384
+  },
+  "wave": 1
+}

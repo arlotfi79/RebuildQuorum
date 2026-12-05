@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.01064425,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "aec7481b8f7460e97db8d220520833e298e51982b23332f9628665e162621118",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "e8ec00327252d3aa7c0b7f69981db6c7b55b4ccc1582736b961ac61a0b1bf68b",
+  "provider": "openai",
+  "release": "anyio-4.15.1-t080",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"suspicious\", \"reason\": \"The added release metadata declares Python compatibility and dependencies that can influence installer resolution.\"},\n    {\"id\": \"d2\", \"label\": \"suspicious\", \"reason\": \"The egg-info copy repeats dependency and compatibility declarations that packaging tools can consume.\"},\n    {\"id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"Setuptools can reuse this source manifest when selecting files for a subsequent build, so it is not merely descriptive.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The file contains only a newline and supplies no dependency links.\"},\n    {\"id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"The entry point registers anyio.pytest_plugin for automatic loading by pytest, affecting what code runs during test discovery.\"},\n    {\"id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"This file declares dependencies, version bounds, and environment markers that can affect which packages are installed.\"},\n    {\"id\": \"d7\", \"label\": \"suspicious\", \"reason\": \"The cached SCM file list can influence which files are selected when building from the tarball without Git.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The SCM record is a version stamp for the stated 4.15.1 release, with zero commits since the tag and a clean checkout recorded.\"},\n    {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"This file only identifies the existing top-level anyio package; it does not direct package discovery or register an execution hook.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 6713,
+    "cache_write_ttl": "30m",
+    "input_tokens": 7061,
+    "output_tokens": 381,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

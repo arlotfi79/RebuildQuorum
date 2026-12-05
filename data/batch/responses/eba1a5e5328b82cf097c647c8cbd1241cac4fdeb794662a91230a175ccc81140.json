@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.00246,
+  "job": "batches/gvlqrby6wqyotaj18u565pzlt0gdhuhlegfo",
+  "key": "eba1a5e5328b82cf097c647c8cbd1241cac4fdeb794662a91230a175ccc81140",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "0ea271ffbf1202c37f6759cce179a35c09e1934f934eff204159bbac298cf3ee",
+  "provider": "gemini",
+  "release": "uredir-3.1-r023",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Omitting .gitignore from a release tarball is standard practice.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Omitting CI configuration files like .travis.yml from a release tarball is standard practice.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"Omitting autogen.sh from a release tarball is normal when configure is already generated.\"}, {\"id\": \"d4\", \"label\": \"suspicious\", \"reason\": \"The configure script contains an unexplained injected echo command not produced by autoreconf.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1590,
+    "output_tokens": 338,
+    "reasoning_tokens": 195
+  },
+  "wave": 1
+}

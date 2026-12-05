@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "assessment",
+  "cost_usd": 0.024628,
+  "job": "msgbatch_01FW7wBrSxtqoa2pwNGcY1AE",
+  "key": "0fc83170682e5473085768c3f116f4bb64c52b15e17445285f8b92a2db260185",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "1fc3487ea18ba88a6bfa321efb0f248b4e2739f5caac342e538981da52a6cee9",
+  "provider": "anthropic",
+  "release": "aiosignal-1.4.0-t101",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "TS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Dev tooling config (cherry-picker) left out of the sdist; not used at build or runtime.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"Editor settings file; no effect on the build.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"GitHub CI workflows and templates; normally excluded from the sdist.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\".gitignore is not packaged.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"mypy configuration for development only.\"},{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"pre-commit configuration; development only.\"},{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"Read the Docs config; not needed to install.\"},{\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"Towncrier news fragments template; the pyproject mentions only configure changelog generation, not the build.\"},{\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"Code of conduct doc omitted from the sdist.\"},{\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is standard generated sdist metadata, and its content matches the project.\"},{\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"Generated egg-info metadata, identical to PKG-INFO.\"},{\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"Generated SOURCES.txt listing the files; nothing unexpected in it.\"},{\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"Generated egg-info file, essentially empty.\"},{\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"Generated requires.txt consistent with the declared dependencies (frozenlist, typing-extensions).\"},{\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"Generated top_level.txt naming the aiosignal package.\"},{\"id\":\"d16\",\"label\":\"suspicious\",\"reason\":\"The main package source aiosignal/__init__.py is missing from the published tarball, although SOURCES.txt lists it. This is the library's code, so the published release differs in what is installed and run, and the cause needs checking.\"},{\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"Maintainer helper scripts (wheel building, docker, branch cleanup); not part of the installed package.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 10407,
+    "cache_write_ttl": "1h",
+    "input_tokens": 10411,
+    "output_tokens": 762,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

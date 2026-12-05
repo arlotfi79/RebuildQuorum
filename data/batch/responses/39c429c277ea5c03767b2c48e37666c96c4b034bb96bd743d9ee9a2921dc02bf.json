@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006672,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "39c429c277ea5c03767b2c48e37666c96c4b034bb96bd743d9ee9a2921dc02bf",
+  "model": "claude-fable-5-2",
+  "prompt_key": "4ee77fee3d172cbac6adbfddc2adec944e42bdeebe36e086b05ec736948aef02",
+  "provider": "anthropic",
+  "release": "wrapt-2.5.1-t015",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d20\", \"label\": \"harmless\", \"reason\": \"requires.txt is a standard setuptools-generated egg-info file created by sdist; it only lists an optional dev extra with pytest and setuptools, with no URLs, code, or unexpected runtime dependencies.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1188,
+    "output_tokens": 96,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

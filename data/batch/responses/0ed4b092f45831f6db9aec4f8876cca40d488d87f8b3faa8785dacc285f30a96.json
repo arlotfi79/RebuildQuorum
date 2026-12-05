@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00648175,
+  "job": "batch_6b0e4a1ff4648190ab287ef0099042f5",
+  "key": "0ed4b092f45831f6db9aec4f8876cca40d488d87f8b3faa8785dacc285f30a96",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "1a42d50b9a18f0a66facdbece361cc7114d7f9203d94044c105f14165792103a",
+  "provider": "openai",
+  "release": "markdown_it_py-4.2.0-t008",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"This is standard generated source-distribution metadata: it records the release version, dependencies, and extras and embeds the README. The displayed content shows no unexpected installation directives.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The packaging configuration accounts for the omission of benchmark scripts and fixtures. They are used for performance testing, not for building or running the installed parser.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The packaging configuration accounts for the omission of the documentation tree. Its Makefile and Sphinx configuration build the documentation, not the Python package.\"},\n    {\"id\": \"d4\", \"label\": \"suspicious\", \"reason\": \"The published runtime code starts the link-destination parenthesis counter at 1 instead of 0. This changes how the parser handles parentheses and can affect which Markdown links are recognized.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The packaging configuration accounts for the omission of the test suite and its fixtures. This limits testing from the tarball but does not change the installed parser.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 3819,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4167,
+    "output_tokens": 272,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

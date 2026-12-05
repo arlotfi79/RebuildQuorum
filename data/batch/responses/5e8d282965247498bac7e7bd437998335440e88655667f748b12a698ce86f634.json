@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.015266,
+  "job": "batch_6b0e5ea7ac048190aaab131a0ce5b451",
+  "key": "5e8d282965247498bac7e7bd437998335440e88655667f748b12a698ce86f634",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "f51defa42300b6750739f5451427552f6cf4364cd2ee54b910cefff4c06562e9",
+  "provider": "openai",
+  "release": "wrapt-2.5.1-t081",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The source distribution omits the development-container configuration and its provisioning script; neither is part of the package build or installation.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The funding configuration and repository CI workflow are omitted from the source distribution, where they would not be used to build or install the package.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted Git ignore rules govern untracked files in a checkout, not the contents or behavior of the installed package.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted Python version pin selects an interpreter for local development, not the package's installation requirements.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted Read the Docs configuration controls the hosted documentation build, not the package build.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted VS Code settings affect the development editor, not package installation or runtime behavior.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted file contains contributor guidance rather than package build or runtime configuration.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted file only points development tooling to the contributor guidance in AGENTS.md.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted Justfile provides checkout-side development and packaging commands; it is not invoked by the source distribution's build backend.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The generated distribution metadata contains the project description, Python compatibility, and dev-only extras, with no unexpected runtime dependency or entry point.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted testing guide documents contributor workflows and does not configure package installation or runtime behavior.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted blog posts are documentation, not build inputs or installed package modules.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The omitted directory contains documentation sources and their supporting build and benchmark tooling, not inputs to the Python package build.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The omitted scripts are standalone examples rather than installed package modules or build hooks.\"},\n    {\"id\":\"d15\",\"label\":\"suspicious\",\"reason\":\"The published pyproject.toml adds a build requirement fetched directly from an external source archive. An isolated source build can fetch and execute that dependency's build code before building wrapt.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The omitted pytest settings concern test discovery and verbosity, not the package build or installation.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"This generated egg-info metadata matches the root PKG-INFO and adds no separate dependency or entry point.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The generated source manifest lists the expected package sources, tests, and metadata without introducing an unexpected build input or executable.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file contains only a blank line, so it supplies no dependency URL.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"This is the generated setuptools marker for the package's existing not-zip-safe setting, not a new instruction overriding the tracked build configuration.\"},\n    {\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"The generated requirements file lists only pytest and setuptools under the dev extra, consistent with the distribution metadata.\"},\n    {\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"The generated top-level list names the implementation and stub packages without defining entry points or adding code.\"},\n    {\"id\":\"d23\",\"label\":\"harmless\",\"reason\":\"The omitted allowlist only controls which discrepancies the developer stubtest check reports; it does not alter the shipped stubs.\"},\n    {\"id\":\"d24\",\"label\":\"harmless\",\"reason\":\"The omitted uv lockfile pins dependencies for checkout-based workflows and is not used by the setuptools source build or standard package installation.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 10856,
+    "output_tokens": 882,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

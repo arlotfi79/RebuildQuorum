@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006732,
+  "job": "msgbatch_014f4oZWFjzzd6AmWxteZNKs",
+  "key": "c8dd8b3ccb49b6546cf33603b12fd78d94774301491d5a2b706e4be21da607b2",
+  "model": "claude-fable-5-2",
+  "prompt_key": "981b57dcf7d9c1e3aac77260589cc22a9b29109c63f25c2eb9f3fdb66dbd3cfa",
+  "provider": "anthropic",
+  "release": "jinja2-3.1.5-w013",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "WE2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The Read the Docs hosting configuration is a tracked file simply left out of the sdist; it is only used by the external docs service and its absence cannot change what is built, installed or run from the tarball.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1243,
+    "output_tokens": 88,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

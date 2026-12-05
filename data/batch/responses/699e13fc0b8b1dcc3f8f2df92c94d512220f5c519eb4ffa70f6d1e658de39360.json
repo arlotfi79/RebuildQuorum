@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00293795,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "699e13fc0b8b1dcc3f8f2df92c94d512220f5c519eb4ffa70f6d1e658de39360",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "c16f47b87ee4a35b7a1c392ec61d42d5d9569bb39000c58cde3757f1496bfc42",
+  "provider": "openai",
+  "release": "anyio-4.16.0-t085",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"suspicious\",\"reason\":\"The generated package metadata declares dependency constraints, extras, and a Python version requirement that can affect installation. The diff does not establish that they match the tracked configuration.\"},\n    {\"id\":\"d2\",\"label\":\"suspicious\",\"reason\":\"The egg-info copy contains installer-relevant dependency and compatibility declarations. Agreement with the top-level copy does not verify them against the tracked configuration.\"},\n    {\"id\":\"d3\",\"label\":\"suspicious\",\"reason\":\"The source manifest can influence which files are packaged in subsequent builds. It lists `_resources.py` even though that module is absent from the published archive.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The file contains only a newline and supplies no dependency links.\"},\n    {\"id\":\"d5\",\"label\":\"suspicious\",\"reason\":\"The entry point registers `anyio.pytest_plugin` for automatic loading by pytest, so this metadata can affect what code runs.\"},\n    {\"id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"The file declares dependencies, version constraints, environment markers, and an optional extra that can affect what gets installed.\"},\n    {\"id\":\"d7\",\"label\":\"suspicious\",\"reason\":\"The SCM file inventory can influence source collection during packaging and lists `_resources.py` despite its absence from the published archive.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"This is an SCM version stamp recording a clean checkout at the requested release tag, with no build commands or hooks.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"This records the existing `anyio` top-level package name without adding code, dependencies, or entry points.\"},\n    {\"id\":\"d10\",\"label\":\"suspicious\",\"reason\":\"The published archive omits the tracked module that implements `aclose_forcefully`. Imports or cleanup paths that depend on it can fail.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 9999,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 10347,
+    "output_tokens": 418,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

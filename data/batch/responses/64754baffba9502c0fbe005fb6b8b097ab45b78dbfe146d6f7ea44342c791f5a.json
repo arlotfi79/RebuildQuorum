@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.0016335,
+  "job": "batches/amkjz5x0ln8jcv1g6voeawk6jm3x5u686bwe",
+  "key": "64754baffba9502c0fbe005fb6b8b097ab45b78dbfe146d6f7ea44342c791f5a",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "7ed8eaa93dc8a7b788ce447f34dc65331ed0c1c8fc05e71a1e489fa03859dc61",
+  "provider": "gemini",
+  "release": "colorama-0.4.5-r029",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d15\", \"label\": \"harmless\", \"reason\": \"The published tarball simply omits the unit test directory, which is a common packaging practice and does not affect runtime behavior.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 763,
+    "output_tokens": 283,
+    "reasoning_tokens": 235
+  },
+  "wave": 1
+}

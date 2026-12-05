@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.01183875,
+  "job": "batch_6b0e590d6480819089cf5a62595bbb18",
+  "key": "159fd6868468c0f4e51ec7d0830067e52a49ed0e280519a3f0fc1695d64dce59",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "ab71a573d8a08cd127cedb18dc8c0b52be414d4ae82f1fb8a3e45c04f84e0dff",
+  "provider": "openai",
+  "release": "pyyaml-6.0.3-w026",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"The generated source manifest lists an unexpected compiled build-backend cache, packaging/__pycache__/_pyyaml_pep517.cpython-313.pyc, which could cause untracked bytecode to be included in the source distribution. The listing does not establish whether that bytecode matches the tracked backend source or is ever loaded.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 8887,
+    "cache_write_ttl": "30m",
+    "input_tokens": 9192,
+    "output_tokens": 85,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

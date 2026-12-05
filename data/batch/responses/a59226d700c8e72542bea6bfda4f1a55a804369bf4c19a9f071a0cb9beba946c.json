@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.043033,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "a59226d700c8e72542bea6bfda4f1a55a804369bf4c19a9f071a0cb9beba946c",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "419892182bf06c1589986f4e635e127fd4ffec3c5040577e8cba24e28a3b3d40",
+  "provider": "openai",
+  "release": "python_dotenv-1.2.3-t059",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The tarball omits GitHub-hosted workflows and repository administration files, which do not run when the sdist is built or installed.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The diff shows removal of the entire .gitignore file; the truncated lines are omitted ignore rules, not additions to the tarball.\"},\n    {\"id\":\"d3\",\"label\":\"suspicious\",\"reason\":\"The added root PKG-INFO declares a Python version constraint and an optional Click dependency, which can affect installer eligibility and dependency resolution.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The changelog symlink is replaced by a regular Markdown file containing changelog text, with no executable behavior.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The contributing-guide symlink is replaced by Markdown; the development commands are examples for readers, not packaging hooks.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The README symlink is replaced by regular documentation containing usage examples, not code that runs during installation or import.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The license symlink is replaced by a regular file containing license text, with no effect on execution.\"},\n    {\"id\":\"d8\",\"label\":\"suspicious\",\"reason\":\"The egg-info PKG-INFO includes Requires-Python and Requires-Dist declarations that packaging tools can use to determine compatibility and dependencies.\"},\n    {\"id\":\"d9\",\"label\":\"suspicious\",\"reason\":\"Setuptools can reuse SOURCES.txt as a cached manifest, so its entries can affect which files a subsequent build includes.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The file contains only a blank line and supplies no dependency links or alternate download locations.\"},\n    {\"id\":\"d11\",\"label\":\"suspicious\",\"reason\":\"The console-script declaration can cause installation to create a dotenv launcher that executes dotenv.__main__:cli.\"},\n    {\"id\":\"d12\",\"label\":\"suspicious\",\"reason\":\"The entry can cause installers to resolve and install Click when the cli extra is requested.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The metadata identifies dotenv as the top-level import name but does not create a module, select files for installation, or register a hook.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 32088,
+    "cache_write_ttl": "30m",
+    "input_tokens": 32436,
+    "output_tokens": 515,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

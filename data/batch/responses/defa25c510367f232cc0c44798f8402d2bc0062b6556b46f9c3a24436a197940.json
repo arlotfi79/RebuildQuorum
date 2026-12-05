@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001821,
+  "job": "batches/508phi83yvcr3gjd3jxhd0kkccqg0wbplffx",
+  "key": "defa25c510367f232cc0c44798f8402d2bc0062b6556b46f9c3a24436a197940",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "a6522e7d788ac39c793ccbc5a565e31c34028454efcf7d511aed4ccb5f784c09",
+  "provider": "gemini",
+  "release": "jinja2-3.1.6-w042",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "WE9",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d12\", \"label\": \"suspicious\", \"reason\": \"A core Python source file (src/jinja2/visitor.py) present in the git commit is missing from the published tarball.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1003,
+    "output_tokens": 285,
+    "reasoning_tokens": 236
+  },
+  "wave": 1
+}

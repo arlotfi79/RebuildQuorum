@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00113,
+  "job": "msgbatch_01URkoT5UbS4XeLbiAcQUGzP",
+  "key": "528c781ddedbf2912ab6ae163cde41e06fbaf66be5126b146078676a6d31e1ae",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "ebcb27283f0b1ee7643912fc835ea1eb8d5621ffdd4a1659e559081adfd40575",
+  "provider": "anthropic",
+  "release": "httpx-0.28.1-t013",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The scripts/ directory holds standard developer helper scripts (build, check, lint, test, publish, etc.) tracked in git; leaving them out of the sdist/wheel is normal and does not alter the shipped package code.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 640,
+    "output_tokens": 98,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

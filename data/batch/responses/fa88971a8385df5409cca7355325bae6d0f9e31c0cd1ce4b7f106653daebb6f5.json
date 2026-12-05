@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00263075,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "fa88971a8385df5409cca7355325bae6d0f9e31c0cd1ce4b7f106653daebb6f5",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "9250f677da900ae19d2cbb32bfa7d93c87cca9ff4634a7985b724deae216089f",
+  "provider": "openai",
+  "release": "tzdata-2026.6-t095",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore controls Git's handling of untracked files, not the package build or runtime.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"This is standard source-distribution metadata for the stated release, with no dependency additions or build hooks shown.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The visible code identifies this as a maintainer tool for bumping versions before release, not a script needed to install the published package.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file lists documentation tools, not package build or runtime dependencies.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted Markdown files are release-note fragments, not installed code or time zone data.\"},\n    {\"id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"The generated source manifest lists src/tzdata/__init__.py even though it is absent from the tarball. The manifest therefore does not accurately describe the package sources available to downstream builds.\"},\n    {\"id\":\"d7\",\"label\":\"suspicious\",\"reason\":\"Removing the top-level package initializer removes the definitions of __version__ and IANA_VERSION and can change how the package is discovered or imported.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The visible code identifies this as a maintainer tool for fetching and preparing IANA updates before release. Its omission does not remove the time zone data used by the installed package.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 11755,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 12103,
+    "output_tokens": 339,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

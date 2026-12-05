@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.01586,
+  "job": "msgbatch_0182FoE53GjacutugHukUtPV",
+  "key": "d48b2b570646430bb2ec4597547ad9ef6e84d3521ea6fcd001f38319df5bdfa9",
+  "model": "claude-fable-5-2",
+  "prompt_key": "d1cc6b374188b8830a096592ca59eb7e6d48fbccc3e4478162830e5d2931f580",
+  "provider": "anthropic",
+  "release": "annotated_doc-0.0.7-t025",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d9\", \"label\": \"harmless\", \"reason\": \"uv.lock is a lockfile pinning the project's dev and test tooling, and build backends do not read it when building or installing from the tarball. Leaving it out of the published tarball is an ordinary packaging omission that removes nothing that is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1700,
+    "output_tokens": 453,
+    "reasoning_tokens": 344
+  },
+  "wave": 1
+}

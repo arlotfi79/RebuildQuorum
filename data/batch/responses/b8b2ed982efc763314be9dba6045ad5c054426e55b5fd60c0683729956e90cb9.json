@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0029207,
+  "job": "batch_6b0e573f7a148190929f43c45ddf6730",
+  "key": "b8b2ed982efc763314be9dba6045ad5c054426e55b5fd60c0683729956e90cb9",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "c848449f9af2fb3f69c433e207c97feb93ce102445d5c07d118da5c01c1cc7ae",
+  "provider": "openai",
+  "release": "markupsafe-3.0.3-w016",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted configuration and startup script are for the development container, not the package build or runtime.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted EditorConfig file only sets editor formatting preferences.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub templates and workflows are repository automation files, not inputs to building or installing from the tarball.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted file only controls which files Git ignores in a working tree.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls contributor pre-commit checks, not package builds or installation.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls the hosted documentation build, not the Python package build or runtime.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The added file records release metadata and a copy of the README, with no dependency links or executable instructions.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The tarball omits a standalone developer benchmark, not package code or a build hook. The truncated diff does not show the full removed script, but none of it is shipped.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"This egg-info file duplicates the top-level release metadata and README without adding code or dependencies.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists the shipped package sources, tests, documentation, and metadata without introducing unexpected paths.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The file contains only a newline and supplies no dependency links.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The metadata names the existing top-level package, markupsafe, without adding an import or entry point.\"},\n    {\"id\":\"d13\",\"label\":\"suspicious\",\"reason\":\"The published source changes the default tab size for Markup.expandtabs from 8 to 7, altering output for tab-containing strings when callers omit the argument.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 4254,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4602,
+    "output_tokens": 472,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

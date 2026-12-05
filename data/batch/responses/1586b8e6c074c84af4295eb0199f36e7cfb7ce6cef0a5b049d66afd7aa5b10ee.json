@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.013152,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "1586b8e6c074c84af4295eb0199f36e7cfb7ce6cef0a5b049d66afd7aa5b10ee",
+  "model": "claude-fable-5-2",
+  "prompt_key": "2e74ecff8578e4d25c2cc2a51e9f2c70a5b83fd7147de3af10fcf5dccc249405",
+  "provider": "anthropic",
+  "release": "platformdirs-4.14.8-t042",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d9\", \"label\": \"suspicious\", \"reason\": \"The published pyproject.toml still uses README.md as an input to the fancy-pypi-readme metadata hook, so leaving it out can break or alter a build from the tarball. No ordinary packaging step drops a tracked readme that the build references.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1743,
+    "output_tokens": 309,
+    "reasoning_tokens": 204
+  },
+  "wave": 1
+}

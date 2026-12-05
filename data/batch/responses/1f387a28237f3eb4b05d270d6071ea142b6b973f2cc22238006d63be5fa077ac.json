@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.043338,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "1f387a28237f3eb4b05d270d6071ea142b6b973f2cc22238006d63be5fa077ac",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "419892182bf06c1589986f4e635e127fd4ffec3c5040577e8cba24e28a3b3d40",
+  "provider": "openai",
+  "release": "python_dotenv-1.2.3-t059",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted GitHub workflows and repository administration files are not used to build or install the source distribution.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The tarball omits the entire Git ignore file, which controls Git working-tree behavior rather than package installation or runtime behavior.\"},\n    {\"id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"The added package metadata includes a Python version constraint and an optional dependency declaration that installers can use when resolving the release.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The changelog symlink is replaced by a regular Markdown file containing changelog text, with no build or runtime effect.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The contributing guide symlink is replaced by regular documentation; its example commands are not executed by packaging.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The README symlink is replaced by regular documentation containing usage examples, not code that runs on installation or import.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The license symlink is replaced by a regular file containing license text, with no build or runtime effect.\"},\n    {\"id\": \"d8\", \"label\": \"suspicious\", \"reason\": \"This metadata copy declares Python compatibility and an optional dependency, both of which can affect installation decisions.\"},\n    {\"id\": \"d9\", \"label\": \"suspicious\", \"reason\": \"Setuptools can reuse this source manifest when selecting files for packaging, so it can affect what gets built.\"},\n    {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"The file contains only a newline and supplies no dependency links.\"},\n    {\"id\": \"d11\", \"label\": \"suspicious\", \"reason\": \"The entry point declares an installed console command and specifies that it invokes `dotenv.__main__:cli`.\"},\n    {\"id\": \"d12\", \"label\": \"suspicious\", \"reason\": \"The dependency metadata can cause `click>=5.0` to be installed when the `cli` extra is requested.\"},\n    {\"id\": \"d13\", \"label\": \"harmless\", \"reason\": \"The file records the existing top-level import name `dotenv`; it does not install a module or register a hook.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 32088,
+    "cache_write_ttl": "30m",
+    "input_tokens": 32436,
+    "output_tokens": 576,
+    "reasoning_tokens": 19
+  },
+  "wave": 1
+}

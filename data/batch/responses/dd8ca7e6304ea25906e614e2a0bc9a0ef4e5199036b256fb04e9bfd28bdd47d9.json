@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006628,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "dd8ca7e6304ea25906e614e2a0bc9a0ef4e5199036b256fb04e9bfd28bdd47d9",
+  "model": "claude-fable-5-2",
+  "prompt_key": "87ec4aca80b205237de3e491b699b75ef364226eb90faab28109953ab335d5c5",
+  "provider": "anthropic",
+  "release": "aiosignal-1.4.0-t074",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d16\", \"label\": \"harmless\", \"reason\": \"The tools/ directory holds maintainer and CI helper scripts that are routinely left out of an sdist; their omission adds nothing and does not change what is built, installed or run from the published tarball.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1217,
+    "output_tokens": 88,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

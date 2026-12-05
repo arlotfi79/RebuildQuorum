@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.094964,
+  "job": "msgbatch_014f4oZWFjzzd6AmWxteZNKs",
+  "key": "ed51a82518dfeb4d1cd52a4f39d6197befa5e7a9dbcad70fe0656666ad9400cc",
+  "model": "claude-fable-5-2",
+  "prompt_key": "c39c41036f2769dc1c38142041957a88a080b5cc2921d5c6f3586cbb32f42db0",
+  "provider": "anthropic",
+  "release": "pyyaml-6.0.4-w023",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "WE2",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d6\", \"label\": \"harmless\", \"reason\": \"SOURCES.txt is the setuptools-generated egg-info manifest, a plain list of the project's own files that an sdist build normally adds and that executes nothing. The listed packaging/__pycache__ .pyc entry is consistent with the build backend being imported in-tree during packaging; whether that file is actually shipped is a separate difference to judge.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 16331,
+    "output_tokens": 1482,
+    "reasoning_tokens": 1342
+  },
+  "wave": 1
+}

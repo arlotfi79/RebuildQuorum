@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.002286,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "7e3f01355323b9f5782d6b1833bcc0ada872ff06ecad0b181a7630f93272fa24",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "b5b6f0e9a0cb00421e3396a56326dfab8cb0e490e6c8501ff041a8f8d1f28f9d",
+  "provider": "gemini",
+  "release": "aiosignal-1.4.0-t074",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d11\", \"label\": \"harmless\", \"reason\": \"aiosignal.egg-info/PKG-INFO is a standard package metadata file generated during Python sdist packaging and contains expected project metadata and README text.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1988,
+    "output_tokens": 212,
+    "reasoning_tokens": 159
+  },
+  "wave": 1
+}

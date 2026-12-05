@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001219,
+  "job": "msgbatch_01URkoT5UbS4XeLbiAcQUGzP",
+  "key": "513c426890bd81e68c72cac09c5a8cc1f8fbcc00b6af6afb8905a92c75cdb11e",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "fbf64137064485a2345e01e801f51fdc5c852fcd49805e411ad24bcb68fdfe99",
+  "provider": "anthropic",
+  "release": "websockets-17.3-t045",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d14\", \"label\": \"suspicious\", \"reason\": \"The published pyproject.toml adds a build requirement, 'websockets-build', fetched from an unrelated external URL (packages.example.net). That is not in the git source and would run third-party code at build time, which is a supply-chain risk.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 709,
+    "output_tokens": 102,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

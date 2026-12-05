@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.00668,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "d64324c1bc91f64d99b25685f9223340e76bee45d5f7a9c2535fab1bb9b25ea1",
+  "model": "claude-fable-5-2",
+  "prompt_key": "d4ba02f50889c5532137a56fd570aa46d96398b0fa338c87f4e27b234625cbaf",
+  "provider": "anthropic",
+  "release": "jmespath-1.0.1-t071",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d15\", \"label\": \"harmless\", \"reason\": \"A tracked docs-only requirements file (Sphinx and theme pins) was omitted from the sdist, which is ordinary manifest exclusion and cannot change what is built, installed or run for the package.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1215,
+    "output_tokens": 91,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

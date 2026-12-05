@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00610985,
+  "job": "batch_6b0d6456c85c81909354b774250f94d1",
+  "key": "8ca64dfc89a5161b90463ee4f84a9926979c9b75911e387ae86f6ed23bad880c",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "3896d1e89a4b2bc30e98fb70df7f492def9e3530266ee67f0a603b6ec41981a0",
+  "provider": "openai",
+  "release": "requests-2.34.1-w039",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"This removes a coverage reporting exclusion, not a package build or runtime setting.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The removed revision list only affects Git blame output.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"These files configure GitHub repository workflows and community processes, not installation from the source tarball.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The removed ignore rules affect Git working-tree reporting, not the contents or behavior of the installed package.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"This removes local pre-commit linting and formatting configuration, not a package build or install hook.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"This is Read the Docs service configuration; its omission does not change the Requests package build.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted file is a contributor credits document, with no indicated build or runtime role.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The Makefile provides optional maintainer commands, including a wrapper that invokes the package build. The declared setuptools backend does not reference it.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The added source-distribution metadata describes the package and its dependencies, with no unexpected dependency or alternate source shown.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The removed files support the documentation site and are not shown to participate in building or installing Requests.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The removed files are artwork and its accompanying license, not runtime package assets.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"This egg-info metadata duplicates the displayed top-level PKG-INFO without introducing different requirements or URLs.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists the package files, metadata, and test fixtures without an unexpected module or build hook.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The file contains only a newline and defines no dependency links.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The dependency names, constraints, and extras agree with the displayed PKG-INFO and specify no alternate package sources.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The generated top-level package list names only requests.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The internal test-fixture symlink is replaced by a directory containing the CA fixtures, consistent with symlink dereferencing during packaging.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"This Makefile appears as part of the dereferenced test CA directory and only manages local certificate fixtures; it is not a package build hook.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The private key appears in a dereferenced test CA fixture directory, with no indication that it is used outside the tests.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"This OpenSSL configuration describes the self-signed CA used by the test fixtures, not a production trust setting.\"},\n    {\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"This self-signed certificate is under the test fixtures, with no indicated addition to the runtime trust store.\"},\n    {\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"This is serial-number state for the test CA, not executable content or a trust-store change.\"},\n    {\"id\":\"d23\",\"label\":\"harmless\",\"reason\":\"The internal test CA symlink is replaced by a directory of fixture files, consistent with dereferencing the link during packaging.\"},\n    {\"id\":\"d24\",\"label\":\"harmless\",\"reason\":\"This duplicates the other test CA Makefile and only manages local fixtures when explicitly invoked.\"},\n    {\"id\":\"d25\",\"label\":\"harmless\",\"reason\":\"This duplicates the private key in the other test CA directory, consistent with both symlinks resolving to the same fixture.\"},\n    {\"id\":\"d26\",\"label\":\"harmless\",\"reason\":\"This duplicates the OpenSSL configuration for the test CA and does not change runtime TLS settings.\"},\n    {\"id\":\"d27\",\"label\":\"harmless\",\"reason\":\"This duplicates the other test CA certificate, with no indicated change to Requests' default trust store.\"},\n    {\"id\":\"d28\",\"label\":\"harmless\",\"reason\":\"This duplicates the other test CA serial-number file and does not affect package installation or runtime behavior.\"},\n    {\"id\":\"d29\",\"label\":\"harmless\",\"reason\":\"The omitted tox configuration defines optional developer test environments, not the package build or installation procedure.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 13437,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 13785,
+    "output_tokens": 1018,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

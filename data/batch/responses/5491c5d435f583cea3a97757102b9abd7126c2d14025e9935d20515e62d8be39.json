@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006592,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "5491c5d435f583cea3a97757102b9abd7126c2d14025e9935d20515e62d8be39",
+  "model": "claude-fable-5-2",
+  "prompt_key": "b986daf446a2909940bae70f212970296d09e6566bf6dba8caf89b428dc3f34c",
+  "provider": "anthropic",
+  "release": "pyasn1-0.6.5-t010",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d15\", \"label\": \"suspicious\", \"reason\": \"An untracked Python module was added inside the installed package; it is code not present in git and not produced by any ordinary packaging step, and its constant could alter runtime behavior if imported.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1233,
+    "output_tokens": 83,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

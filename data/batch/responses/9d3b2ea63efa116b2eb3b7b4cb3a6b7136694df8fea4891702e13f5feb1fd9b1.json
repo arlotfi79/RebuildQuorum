@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.01077175,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "9d3b2ea63efa116b2eb3b7b4cb3a6b7136694df8fea4891702e13f5feb1fd9b1",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "21c79abc06427f2d394b6a83060d0a47c14ec6e5135e8c9946abf2e9ffce56f1",
+  "provider": "openai",
+  "release": "anyio-4.15.1-t044",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The root PKG-INFO contains standard release metadata and README text, with no apparent change to the project's dependency declarations.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The helper URL is only in a TOML comment. It does not change the build backend or tell the build system to fetch anything.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The egg-info PKG-INFO duplicates the root release metadata without introducing different dependencies or hooks.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The generated source manifest lists the project files and packaging metadata, with no unexpected file entries apparent.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The file contains only a newline, so it adds no dependency links.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The generated entry-point metadata records AnyIO's existing pytest plugin registration; it does not introduce a different import target.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The generated requirements file matches the release metadata, including its Python version conditions and optional Trio dependency.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The SCM inventory lists the tracked project files without adding an unexpected source or build input.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The SCM version stamp records a clean checkout at tag 4.15.1, consistent with the declared release version.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The generated top-level package inventory lists only the existing anyio package.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 6879,
+    "cache_write_ttl": "30m",
+    "input_tokens": 7227,
+    "output_tokens": 365,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

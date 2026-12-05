@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.002847,
+  "job": "msgbatch_01URkoT5UbS4XeLbiAcQUGzP",
+  "key": "113199ad7f789900667f00d50230ff0ab9c3a1b562420a50f7ffe08804e2ea09",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "2891abf2ae712af93fc0a2528256936fc19023ccda85408ac072ac0956fb7e29",
+  "provider": "anthropic",
+  "release": "platformdirs-4.14.9-t092",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d9\", \"label\": \"harmless\", \"reason\": \"README.md is a tracked file that hatch-fancy-pypi-readme reads (pyproject.toml line 135) to build the package long description. It is absent as a standalone file in the tarball, and the removed content is ordinary project documentation (badges, description) with nothing executable.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 1134,
+    "cache_write_ttl": "1h",
+    "input_tokens": 1138,
+    "output_tokens": 115,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

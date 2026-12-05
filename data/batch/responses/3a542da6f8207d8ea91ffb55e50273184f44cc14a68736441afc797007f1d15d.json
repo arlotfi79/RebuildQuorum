@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.027496,
+  "job": "batch_6b0e4a1ff4648190ab287ef0099042f5",
+  "key": "3a542da6f8207d8ea91ffb55e50273184f44cc14a68736441afc797007f1d15d",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "f1fc441c0fe67c2f21a1d6162bedf716576df42f321fd18b08bfc22d8e06faee",
+  "provider": "openai",
+  "release": "charset_normalizer-3.5.3-t073",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls coverage measurement and reporting, not package builds or runtime behavior.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"MANIFEST.in explicitly excludes .github/; these hosted workflows and repository settings are not used to build or install from the tarball.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"Omitting Git ignore rules does not change how the extracted tarball is built or installed.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted pre-commit configuration governs contributor checks, not package installation or execution.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted Read the Docs configuration controls hosted documentation builds, not the package build.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted code of conduct is contributor documentation with no build or runtime role.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted contribution guide is documentation, not an input to package builds or installation.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The visible PKG-INFO is standard source-distribution metadata and project documentation, with no new dependency requirement shown.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted script is a standalone compatibility checker against Chardet, not the installed CLI.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted script evaluates detection coverage against Chardet and is not a package build input.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted release utility merges already-built macOS wheels; it is not needed to build or install the package from this tarball.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted script benchmarks detection performance and does not participate in package builds or installation.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The omitted hashed requirements file pins the CI environment, not package build or runtime dependencies.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The omitted file configures vulnerability scanning, not package build or runtime behavior.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The visible egg-info PKG-INFO repeats the standard release metadata and documentation shown in the root PKG-INFO.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists expected project files and metadata, with no unexpected paths or build directives.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The generated file is blank and supplies no dependency links.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The generated entry-point record declares the documented normalizer CLI and points to the existing cli_detect function.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The generated requirements file declares an empty extra and adds no dependency to install.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The generated top-level package list names only charset_normalizer.\"},\n    {\"id\":\"d21\",\"label\":\"suspicious\",\"reason\":\"The tarball adds an importable Python module absent from the release commit and the generated source inventory. Even though it only defines a constant, it can change the installed package contents.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 23871,
+    "output_tokens": 725,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.015368,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "d0d8e0aac5d67d6188c0bd72f0cb7870c6b75f24593ddcf87db079c4be0e466a",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "af67677c7708a2eacd229dab419684e58195650793568a646146f02267fa3500",
+  "provider": "openai",
+  "release": "websockets-17.3-t045",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows and repository settings are not used to build or install the source distribution.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"Removing Git ignore rules does not affect how the published archive is built or installed.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"This configuration is for the hosted documentation build, not the Python package build.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"Omitting the contributor code of conduct does not change package behavior.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The Makefile provides maintainer shortcuts, including a manual in-place extension build. The published package uses setuptools.build_meta, and no build file references the Makefile.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"This is generated distribution metadata and README text, with no added dependency declaration or execution hook.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted file describes the security reporting policy and does not affect the package build or runtime.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The omitted compliance harness is for standalone conformance testing, not part of the installed library.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted files are documentation sources, assets, and documentation build helpers. The shown reference is a tooling exclusion, not a package build input.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted scripts and assets are standalone examples and deployment demonstrations, not installed package code.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted experiments and benchmarks are development utilities outside the packaged library.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted fuzzing scripts are test harnesses, not build or runtime components.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"Removing branding assets may leave a README image unavailable in the archive, but it does not affect installation or runtime.\"},\n    {\"id\":\"d14\",\"label\":\"suspicious\",\"reason\":\"The published pyproject.toml adds a direct-URL build dependency on an external source archive. A build frontend may fetch and build that dependency before building websockets, allowing its build code to run.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"This egg-info copy contains generated package metadata and README text, with no added dependency declaration or execution hook.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists package sources and standard packaging files, with no unexpected target shown.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The generated dependency-links file contains only a blank line and adds no dependency source.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The generated console-script metadata points to the existing websockets.cli:main function and introduces no new executable code.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The generated top-level package listing contains only the existing websockets package name.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"MANIFEST.in explicitly prunes the test suite from the source distribution. Its omission limits testing from the archive but does not change the installed library.\"},\n    {\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"The omitted tox configuration controls development tests and checks, not package installation.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 9008,
+    "cache_write_ttl": "30m",
+    "input_tokens": 9356,
+    "output_tokens": 752,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

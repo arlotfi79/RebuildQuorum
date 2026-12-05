@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00140775,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "d1ca154b2b692ed74a303e1650969a885ac2ff97606b3c5a39f3f56e826f6ce8",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "b3ed164f72ee041d9465435385fd4df36646c30d2f4fa3bc57f154e8dcebe1cc",
+  "provider": "gemini",
+  "release": "wrapt-2.5.2-t047",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d15\", \"label\": \"harmless\", \"reason\": \"The removal of pytest.ini is a standard packaging exclusion of a test configuration file and does not affect the built or installed package.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 757,
+    "output_tokens": 224,
+    "reasoning_tokens": 175
+  },
+  "wave": 1
+}

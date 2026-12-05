@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.0007915,
+  "job": "batch_6b0e44932c5c8190bba6bc99ea119c4d",
+  "key": "69ed1c35e2c0388173c110b7041588b566bd9966549cf920b7c853739ece7a93",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "efd617efeea787ce758fb2c14c93a5e162e40ecdce332410592cd798fa3cf7ee",
+  "provider": "openai",
+  "release": "markdown_it_py-4.2.0-t083",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"difference_id\": \"d1\",\n  \"label\": \"harmless\",\n  \"reason\": \"The added PKG-INFO is standard source-distribution metadata that a snapshot of tracked files would omit. It contains package declarations and README text, with no apparent dependency injection, build hooks, or executable payload.\"\n}",
+  "usage": {
+    "cache_read_tokens": 2730,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 3035,
+    "output_tokens": 70,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0037093,
+  "job": "batch_6b0e573f7a148190929f43c45ddf6730",
+  "key": "7407063d58b1743dabbada016e459fd698d2ca6d56c7e5380cbe0c47e0128eff",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "78b55bb0710bd024acf5618862aff1ff795280bbfcabcc2f15093830d269a8c6",
+  "provider": "openai",
+  "release": "requests-2.34.1-w039",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted coverage configuration affects development coverage reporting, not the installed library.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted file only controls which revisions Git blame displays.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted files configure GitHub repository workflows and governance; they are not run when building or installing the tarball.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"Git ignore rules affect working-tree bookkeeping, not the distribution build or runtime.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted pre-commit configuration defines repository checks, not package build or install hooks.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls the hosted documentation build, not the Python distribution build.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The visible portion of the omitted file is contributor credits, with no indication that the file participates in packaging.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The Makefile provides maintainer shortcuts, including a wrapper around the package build; the configured setuptools backend does not reference it.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The top-level PKG-INFO contains conventional release metadata, dependency declarations, and README text, with no unexpected dependency or install source visible.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted scripts and assets belong to the documentation build, not the library build or runtime.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted files are branding assets and their license, not runtime resources or build inputs.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The egg-info PKG-INFO repeats the top-level release metadata and adds no distinct dependency or execution directive.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The generated source inventory lists package files, packaging metadata, and test fixtures, with no unexpected path visible. The certificate key paths are under the TLS test fixture directories.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The file contains only a blank line and supplies no alternate dependency locations.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The generated dependency list agrees with both PKG-INFO copies, including the optional extras, and introduces no alternate install source.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The generated file identifies only the expected top-level package, requests.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The omitted tox configuration defines development test environments and does not control normal installation or runtime.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 7426,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 7774,
+    "output_tokens": 598,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

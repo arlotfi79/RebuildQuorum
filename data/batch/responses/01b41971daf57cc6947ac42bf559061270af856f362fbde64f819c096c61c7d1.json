@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.009368,
+  "job": "batch_6b0e55ce69bc8190b5826e4e01bf3cc5",
+  "key": "01b41971daf57cc6947ac42bf559061270af856f362fbde64f819c096c61c7d1",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "54b8be4c21c905f4db5601869e1ee629e4b258f38c2da4b332fb155c4a286443",
+  "provider": "openai",
+  "release": "pluggy-1.7.0-w017",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The generated distribution metadata contains project details and README text, with no dependency declarations or executable hooks.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The egg-info copy duplicates the top-level package metadata without adding build or install instructions.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The generated source manifest lists project files and packaging metadata; it does not list the added shell script.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The generated dependency-links file contains only a newline and introduces no dependency source.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The generated SCM inventory lists tracked project paths without introducing the added shell script or an unexpected source path.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The generated SCM metadata records a clean checkout at the 1.7.0 tag with zero commits since the tag.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The generated top-level package listing names only the existing pluggy package.\"},\n    {\"id\": \"d8\", \"label\": \"suspicious\", \"reason\": \"The published tarball adds an executable shell script absent from the tracked rebuild. It only prints a message if invoked, and the diff does not show that it runs automatically.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 5860,
+    "cache_write_ttl": "30m",
+    "input_tokens": 6208,
+    "output_tokens": 339,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.00960075,
+  "job": "batches/7q6v5wbxitm1ay1m7quhzjszkanjcj2bucqc",
+  "key": "b4ad8c45b975a52fdb71a73b955701690e935840387ed04c17f3b9c63010e76a",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "aadebcc797de081d8274019da4ef8b3860c30a55a8075d1adfaca46e7d58b5a8",
+  "provider": "gemini",
+  "release": "httpcore-1.0.8-t020",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The .github directory containing CI workflows and issue templates is commonly excluded from release tarballs.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"PKG-INFO is a standard package metadata file generated during Python sdist packaging.\"}, {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The docs directory containing markdown documentation is commonly excluded from release tarballs.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"mkdocs.yml is a documentation configuration file commonly excluded from release tarballs.\"}, {\"id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"pyproject.toml was modified to add an external URL build dependency (httpcore-build) to build-system.requires.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"requirements.txt is a development dependency file commonly excluded from release tarballs.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The scripts directory containing development and CI helper scripts is commonly excluded from release tarballs.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 9586,
+    "output_tokens": 643,
+    "reasoning_tokens": 391
+  },
+  "wave": 2
+}

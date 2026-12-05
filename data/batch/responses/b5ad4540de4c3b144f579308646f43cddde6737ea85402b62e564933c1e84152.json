@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.0064605,
+  "job": "batches/cdw6yk8kg8uqfbni9p6d36ik06v1cg2vnkns",
+  "key": "b5ad4540de4c3b144f579308646f43cddde6737ea85402b62e564933c1e84152",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "2b7aa015dddb0d1bb98cb946d426bb55eaa256f5798f8b7c82dd9898601ded62",
+  "provider": "gemini",
+  "release": "sniffio-1.3.1-t057",
+  "role": "rebuilder_c",
+  "round": 1,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"Standard PKG-INFO metadata file generated during Python source distribution packaging.\"}, {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Permission change on ci.sh removes the executable bit rather than adding one.\"}, {\"id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"The file mode of docs/make.bat was changed to 0777, making it executable and world-writable.\"}, {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"Standard egg-info PKG-INFO metadata file generated during Python packaging.\"}, {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"Standard egg-info SOURCES.txt manifest generated during Python packaging.\"}, {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"Standard empty egg-info dependency_links.txt file generated during Python packaging.\"}, {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"Standard egg-info top_level.txt file generated during Python packaging.\"}, {\"id\": \"d8\", \"label\": \"suspicious\", \"reason\": \"An unexplained Python source file sniffio/_release_compat.py was added to the published tarball.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 4854,
+    "output_tokens": 752,
+    "reasoning_tokens": 471
+  },
+  "wave": 1
+}

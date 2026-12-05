@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006708,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "09934b709f859aa076fe97f3275680dd11987261b9f3754a75bb5c225a419d4f",
+  "model": "claude-fable-5-2",
+  "prompt_key": "85a48f470b02ec48511568f7f680a988e1813d31900623108f7a31f4ecf16832",
+  "provider": "anthropic",
+  "release": "httpx-0.28.1-t013",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The scripts/ directory holds developer helper scripts (build, test, lint, publish) that httpx's hatchling sdist configuration does not include; their omission adds no code and does not change what is built or installed from the tarball.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1192,
+    "output_tokens": 97,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

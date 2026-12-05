@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.001582,
+  "job": "batch_6b0d6635c4c88190b36df05de09cfa14",
+  "key": "5afedab98d630c74c1688bde42def15472c249a9d11c0ae4ce00c5a4941beb50",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "265312a81b82a46db247e34b32986e25d3a82d9fc7c32b61809926ae0339d97d",
+  "provider": "openai",
+  "release": "zlib-1.4-w048",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "WS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"difference_id\": \"d3\",\n  \"label\": \"suspicious\",\n  \"reason\": \"The published tarball omits the Adler-32 implementation even though its CMake and Make build files still reference it. Those builds would likely fail unless the missing source is supplied separately.\"\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1252,
+    "output_tokens": 66,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

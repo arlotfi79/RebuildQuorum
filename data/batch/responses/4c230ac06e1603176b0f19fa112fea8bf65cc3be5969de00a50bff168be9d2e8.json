@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00160875,
+  "job": "batches/g7qd1374aev8pgnswghy2z8t0ffj40llxaui",
+  "key": "4c230ac06e1603176b0f19fa112fea8bf65cc3be5969de00a50bff168be9d2e8",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "6f6fe0c934de0a14de727e4548717da55b6fe394a4c3c147ce9cd8ab75c4af6f",
+  "provider": "gemini",
+  "release": "colorama-0.4.4-r002",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "RS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d16\", \"label\": \"harmless\", \"reason\": \"The omitted file is a maintainer PowerShell script for uploading to PyPI, which is not needed in the published source tarball.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 775,
+    "output_tokens": 274,
+    "reasoning_tokens": 224
+  },
+  "wave": 1
+}

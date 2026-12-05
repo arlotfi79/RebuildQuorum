@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.011748,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "878caaad08bf411d584190de9447e270ab3d7eb8c131b0b0c91d944dbdad7af8",
+  "model": "claude-fable-5-2",
+  "prompt_key": "b204cc9350a66ca855c78cb49350b22bea44c8ad1b17d0dd510f07c9dbbfca62",
+  "provider": "anthropic",
+  "release": "charset_normalizer-3.5.3-t084",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d16\", \"label\": \"harmless\", \"reason\": \"SOURCES.txt is a setuptools-generated egg-info file manifest that a git-only rebuild would not contain; it is a plain list of project files and cannot alter what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 2487,
+    "output_tokens": 90,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "1h",
+  "call_type": "followup_answer",
+  "cost_usd": 0.002746,
+  "job": "msgbatch_01URkoT5UbS4XeLbiAcQUGzP",
+  "key": "002b76b79231a974845953677002f7047868851b2ffbd5941cdf2f458f7f21c7",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "d2527c84b4470807a6a346ab396e7cecbce05a3329266045098d09bcc8167f4d",
+  "provider": "anthropic",
+  "release": "python_dotenv-1.2.4-t090",
+  "role": "rebuilder_a",
+  "round": 2,
+  "run_tag": "TS9-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d8\", \"label\": \"suspicious\", \"reason\": \"The diff shows the published tarball lacks src/dotenv/ipython.py, which is a legitimate tracked file in the git commit (an IPython magic wrapper). The visible content is benign, but a tracked source file missing from the release is unexplained and needs confirming against the packaging config.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 1071,
+    "cache_write_ttl": "1h",
+    "input_tokens": 1075,
+    "output_tokens": 120,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

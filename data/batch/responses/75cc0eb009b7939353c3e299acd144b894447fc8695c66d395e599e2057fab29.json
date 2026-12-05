@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006948,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "75cc0eb009b7939353c3e299acd144b894447fc8695c66d395e599e2057fab29",
+  "model": "claude-fable-5-2",
+  "prompt_key": "5bdf0857514077aba9aed3f1c9ee307c488e0dfced70474e8ec34e470befdb38",
+  "provider": "anthropic",
+  "release": "jmespath-1.1.0-t019",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d13\", \"label\": \"harmless\", \"reason\": \"The perf/ directory holds only benchmark JSON cases and a standalone perf script that is not part of the installed package; omitting it from the sdist is an ordinary packaging exclusion and cannot change what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1237,
+    "output_tokens": 100,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.008456,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "f7c800a1586adb949391f338fa96a630ad03dd707a0a212df55d490e7c4533ef",
+  "model": "claude-fable-5-2",
+  "prompt_key": "e4895cfbc0494562a167f392213ac8d0ec7b125d9d0aa31cbc55766682978c32",
+  "provider": "anthropic",
+  "release": "tzdata-2026.5-t024",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d7\", \"label\": \"harmless\", \"reason\": \"update.py is a maintainer-only script for fetching IANA tzdata and regenerating the package; it is tracked in git but omitted from the published tarball, which adds nothing and cannot change what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1634,
+    "output_tokens": 96,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

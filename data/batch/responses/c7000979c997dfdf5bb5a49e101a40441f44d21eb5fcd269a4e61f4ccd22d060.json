@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001143,
+  "job": "batch_6b0e4ef49884819092de13c3d14718ad",
+  "key": "c7000979c997dfdf5bb5a49e101a40441f44d21eb5fcd269a4e61f4ccd22d060",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "ae1fbf0672fa07a4391a33aff9a162b1ea910ae096414cb9cc0048f9d359e8f8",
+  "provider": "openai",
+  "release": "pyjwt-2.15.0-t079",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"difference_id\": \"d8\",\n  \"label\": \"suspicious\",\n  \"reason\": \"This generated metadata can affect dependency resolution: it declares typing_extensions on Python versions below 3.11 and cryptography for the crypto extra. The diff alone does not establish that those requirements match the tagged commit’s packaging configuration.\"\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 773,
+    "output_tokens": 74,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

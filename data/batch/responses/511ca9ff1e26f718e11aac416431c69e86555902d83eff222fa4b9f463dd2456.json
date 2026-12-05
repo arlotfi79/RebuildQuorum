@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0024653,
+  "job": "batch_6b0e573f7a148190929f43c45ddf6730",
+  "key": "511ca9ff1e26f718e11aac416431c69e86555902d83eff222fa4b9f463dd2456",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "c51247242beed6bf6fec86ed951108fba5e5b5f8fa3ac85b579af8a39f802776",
+  "provider": "openai",
+  "release": "python_dateutil-3.0.0-w008",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WE1",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"suspicious\", \"reason\": \"The metadata declares six and tzdata as runtime dependencies and specifies Python version constraints. These fields can affect dependency resolution and installation eligibility.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The generated module only assigns version constants matching the release and contains no executable logic beyond those assignments.\"},\n    {\"id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"This copy of the package metadata also declares runtime dependencies and Python version constraints that packaging tools can consume.\"},\n    {\"id\": \"d4\", \"label\": \"suspicious\", \"reason\": \"Setuptools can use SOURCES.txt as a cached manifest, so its entries can affect which files are included when repackaging the source.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The dependency links file contains only a newline and adds no dependency URLs.\"},\n    {\"id\": \"d6\", \"label\": \"suspicious\", \"reason\": \"The requirements file declares six and tzdata, which can affect what dependency tooling installs.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"The file only records dateutil as the existing top-level import name; it does not add a module or redirect imports.\"},\n    {\"id\": \"d8\", \"label\": \"suspicious\", \"reason\": \"The marker's presence, rather than its contents, tells legacy setuptools tooling that the package can be installed and run as a zipped egg.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 6846,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 7194,
+    "output_tokens": 355,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.008163,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "9913aca5e1e0724e9af44962787dd54c5fe49ae2291efb434ebb778b3f9cfc36",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "1966e32c15124d32bf228721cd370d8ebfaa4cc1b45c5f84091d1551dbc53ed5",
+  "provider": "openai",
+  "release": "pyjwt-2.15.1-t037",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted GitHub workflows and repository settings are used by GitHub, not by the tarball's build or installation.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"Removing the Git ignore rules does not change what is built, installed, or run from the tarball.\"},\n    {\"id\": \"d3\", \"label\": \"suspicious\", \"reason\": \"The generated metadata declares a Python version constraint and dependencies that can affect installation eligibility and dependency resolution.\"},\n    {\"id\": \"d4\", \"label\": \"suspicious\", \"reason\": \"The egg-info copy contains installation-relevant Python and dependency metadata, even though it duplicates the root PKG-INFO.\"},\n    {\"id\": \"d5\", \"label\": \"suspicious\", \"reason\": \"Setuptools can reuse this source manifest when packaging, so its entries can affect which files are included in a rebuilt distribution.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The dependency-links file contains only a blank line and supplies no alternate dependency locations.\"},\n    {\"id\": \"d7\", \"label\": \"suspicious\", \"reason\": \"Legacy setuptools tooling uses the presence of this marker to determine whether an egg should be installed unpacked.\"},\n    {\"id\": \"d8\", \"label\": \"suspicious\", \"reason\": \"This generated file supplies dependency requirements that packaging tools can use to decide what to install for older Python versions or the crypto extra.\"},\n    {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"This metadata records the existing top-level package name, jwt, without adding an import path or changing package contents.\"},\n    {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"MANIFEST.in explicitly excludes this Codecov reporting configuration, which does not control the package build or installation.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4508,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4856,
+    "output_tokens": 436,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

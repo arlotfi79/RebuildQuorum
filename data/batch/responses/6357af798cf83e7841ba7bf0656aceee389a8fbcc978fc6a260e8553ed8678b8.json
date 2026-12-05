@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.03337925,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "6357af798cf83e7841ba7bf0656aceee389a8fbcc978fc6a260e8553ed8678b8",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "edb0161c78a2cf51b10d1b1de21a5e356cf491b71a12e44a89de6b394fab3e3c",
+  "provider": "openai",
+  "release": "charset_normalizer-3.5.3-t016",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Omitting the coverage configuration changes how contributors collect coverage, not how the package builds, installs, or runs.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"MANIFEST.in explicitly excludes .github/. The omitted workflows and repository administration files are not run when building or installing from the tarball.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore controls which untracked files Git reports; it does not configure the package build or installation.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted configuration defines contributor pre-commit checks, not hooks invoked by the package build or installation.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted Read the Docs configuration is for hosted documentation builds, not source package builds or installation.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted code of conduct is contributor documentation with no build or runtime role.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The omitted contribution guide does not configure the build or installed package.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The visible PKG-INFO contains matching project identity and version, descriptive text, and an optional extra with no visible dependency requirement. The truncated portion is in the changelog body.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted script compares detection results against Chardet for compatibility testing; it is not the installed CLI.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted script evaluates detection coverage against Chardet rather than building or installing the package.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted release utility merges already-built macOS wheels; nothing shown indicates that building a wheel from this tarball requires it.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted performance comparison script is a CI benchmark, not part of the installed detector or its build.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The omitted requirements export pins CI tooling, not dependencies installed by the package or its build backend.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The omission removes a repository scanner override that suppressed findings; it does not change package build or runtime behavior.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The visible egg-info PKG-INFO repeats the release metadata and documentation without adding a visible dependency requirement or executable directive. The truncation is in the changelog body.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The generated inventory lists the expected package sources, build helpers, tests, documentation, and metadata; it does not introduce new code or build commands.\"},\n    {\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The file contains only a blank line and supplies no dependency URLs.\"},\n    {\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The entry point records the documented normalizer command and targets the existing charset_normalizer.cli:cli_detect function, without redirecting execution to a new target.\"},\n    {\"id\":\"d19\",\"label\":\"harmless\",\"reason\":\"The file declares an empty unicode_backport extra, so it adds no package to install.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The generated metadata names the existing top-level charset_normalizer package and adds no module or execution hook.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 23389,
+    "cache_write_ttl": "30m",
+    "input_tokens": 23737,
+    "output_tokens": 759,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00132825,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "5b48e652922fc041346d782061fb05920ae313a45099ca239b537e0c9e39f77d",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "fa3d26da92a48e09da1165e379a8c06b22f56681105286b30f7bd241666a63c4",
+  "provider": "gemini",
+  "release": "wrapt-2.5.2-t103",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The published tarball simply omits .readthedocs.yaml, a Read the Docs configuration file commonly excluded from release archives.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 896,
+    "output_tokens": 175,
+    "reasoning_tokens": 132
+  },
+  "wave": 1
+}

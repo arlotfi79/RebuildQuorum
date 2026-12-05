@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00172275,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "c41994f4878e72c99a364408a7c3c0320d4be3703faabe88a29013b26dfe8fec",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "5a5b0229a9ef8f32a0cc5fc0b08746d60d9561dc1d40b19cb01d107f70742218",
+  "provider": "gemini",
+  "release": "annotated_doc-0.0.7-t077",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The uv.lock file is a development dependency lockfile that is commonly excluded from published Python source tarballs.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1172,
+    "output_tokens": 225,
+    "reasoning_tokens": 182
+  },
+  "wave": 1
+}

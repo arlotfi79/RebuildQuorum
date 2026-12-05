@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.00185025,
+  "job": "batches/m3o7rjsoft8eomcpac201jgprsohyhgzp8ie",
+  "key": "32c537254a919e1345a3955acd331261698b1a3b04f1e6afa6e99dbea2e293fa",
+  "model": "gemini/gemini-4-hydrogen",
+  "prompt_key": "b3ed164f72ee041d9465435385fd4df36646c30d2f4fa3bc57f154e8dcebe1cc",
+  "provider": "gemini",
+  "release": "wrapt-2.5.2-t103",
+  "role": "rebuilder_c",
+  "round": 2,
+  "run_tag": "TS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "gemini",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d15\", \"label\": \"harmless\", \"reason\": \"The pytest.ini file is a standard test configuration file commonly excluded from release tarballs and does not affect the built package.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 757,
+    "output_tokens": 342,
+    "reasoning_tokens": 295
+  },
+  "wave": 1
+}

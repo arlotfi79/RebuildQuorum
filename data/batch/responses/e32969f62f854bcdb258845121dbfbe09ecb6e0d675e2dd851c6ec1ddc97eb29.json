@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00547425,
+  "job": "batch_6b0d6456c85c81909354b774250f94d1",
+  "key": "e32969f62f854bcdb258845121dbfbe09ecb6e0d675e2dd851c6ec1ddc97eb29",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "c5a9742e9a60a6121a95967a2213e06776ff8d2883c4eba35f88f351a5fbe7e0",
+  "provider": "openai",
+  "release": "flask-3.1.3-w043",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted script is a devcontainer setup hook, not a Flask build or installation hook.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The omitted EditorConfig file controls editor formatting, not package behavior.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The omitted templates and workflows are used by GitHub in the repository and are not run from the source tarball.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The omitted Git ignore rules affect repository housekeeping, not package contents or installation.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The omitted pre-commit configuration defines contributor checks, not hooks invoked when Flask is built or installed.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The omitted configuration runs a hosted documentation build and is not used to build or install Flask.\"},\n    {\"id\": \"d7\", \"label\": \"suspicious\", \"reason\": \"The generated metadata contains dependency requirements and Python compatibility constraints that can affect installation. The diff alone does not verify that those fields match the release commit's packaging configuration.\"},\n    {\"id\": \"d8\", \"label\": \"suspicious\", \"reason\": \"The tarball omits a runtime module that defines Flask's built-in signals. Imports that depend on it can fail, including during application startup.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 2721,
+    "cache_write_ttl": "30m",
+    "input_tokens": 3069,
+    "output_tokens": 345,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

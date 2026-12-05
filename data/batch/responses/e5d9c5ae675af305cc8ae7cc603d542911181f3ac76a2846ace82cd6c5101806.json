@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.005918,
+  "job": "batch_6b0d12f460fc8190acbb696e3f92a87f",
+  "key": "e5d9c5ae675af305cc8ae7cc603d542911181f3ac76a2846ace82cd6c5101806",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "23cf5a98a3327d68a95f28294af42af1bbf9e66c27d08382b47fca254baa636a",
+  "provider": "openai",
+  "release": "six-1.17.0-r037",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "RS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub workflows configure repository CI and publishing; they are not used to build or install the distributed package.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted .gitignore only controls which untracked files Git ignores.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted CONTRIBUTORS file contains acknowledgments, not code or packaging instructions.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"This is standard generated distribution metadata for six 1.17.0; its Python requirement matches the documented support range, and it adds no dependencies or hooks.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The egg-info copy repeats the top-level package metadata without adding dependencies or hooks.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"This is a generated inventory of expected source and metadata files. It lists six.py, but that entry does not supply the module missing in d9.\"},\n    {\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The dependency-links file contains only a newline and supplies no dependency locations.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"This metadata records the expected top-level module name, six; it does not install or execute the module.\"},\n    {\"id\":\"d9\",\"label\":\"suspicious\",\"reason\":\"The published tarball omits six.py, the library's only implementation module, even though the source inventory lists it. Builds from the tarball may fail or produce a package without an importable six module.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"The omitted tox configuration defines developer test and lint environments, not the package build or installation.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 2896,
+    "cache_write_ttl": "30m",
+    "input_tokens": 3244,
+    "output_tokens": 390,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

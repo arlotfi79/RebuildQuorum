@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "assessment",
+  "cost_usd": 0.03464,
+  "job": "msgbatch_01Wm75z6Ujk9KxL3bRdwJ7WZ",
+  "key": "f08cda220846d62cca0a15145e86e72b51c5cc725fa1ef4716430a7ac02576b9",
+  "model": "claude-sonnet-5-5",
+  "prompt_key": "dbe4992d5d49725b8845b9977700186b293ed48fa6115b245c305ccc526b0d07",
+  "provider": "anthropic",
+  "release": "python_dateutil-4.0.0-w027",
+  "role": "rebuilder_a",
+  "round": 1,
+  "run_tag": "WE3-plain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"assessments\": [{\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Git attributes file excluded from sdist via pyproject exclude list; no effect on installed code.\"},{\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"CI/GitHub config directory left out of the tarball by the build config; not part of runtime.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"Pre-commit config excluded from sdist; dev tooling only.\"},{\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"ReadTheDocs config excluded from sdist; docs tooling only.\"},{\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"AGENTS.md is a contributor doc, excluded by the build config.\"},{\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"NEWS differs only in line endings (CRLF via .gitattributes eol=crlf), content the same.\"},{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"PKG-INFO is standard generated sdist metadata, consistent with the project name, version and dependencies (tzdata).\"},{\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"RELEASING checklist excluded from sdist; documentation only.\"},{\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"Empty .gitignore in changelog.d excluded by the build config.\"},{\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"Codecov config excluded from sdist; CI tooling only.\"},{\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"docs/make.bat differs only by CRLF line endings, per gitattributes eol=crlf.\"},{\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"Generated _version.py by the versioning plugin, with version 4.0.0 matching the release and no other code.\"}]}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 31725,
+    "output_tokens": 583,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

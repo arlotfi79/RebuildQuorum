@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.01678175,
+  "job": "batch_6b0e3ef644008190af07c62dd9e4dd5c",
+  "key": "8e14135ce92047ef9fa409680aa36e0399b9207ee6dd73f91d41a7e496fb36b1",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "9250f677da900ae19d2cbb32bfa7d93c87cca9ff4634a7985b724deae216089f",
+  "provider": "openai",
+  "release": "tzdata-2026.6-t095",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"Omitting .gitignore removes Git ignore rules, not package build or runtime behavior.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"PKG-INFO records the release version, declared Python compatibility, licensing, and project description; it shows no new dependency or install hook.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The visible code identifies this as a maintainer script for bumping release versions, not a script needed to build or install the already-versioned release.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file lists Sphinx and its theme for documentation builds, not dependencies of the package.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted Markdown news fragments are changelog inputs; the release still lists the consolidated NEWS.md.\"},\n    {\"id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"SOURCES.txt is a setuptools file list that can affect which files are packaged. It lists src/tzdata/__init__.py even though that file is absent from the published tarball.\"},\n    {\"id\":\"d7\",\"label\":\"suspicious\",\"reason\":\"Removing the package initializer removes the public __version__ and IANA_VERSION attributes and can change package discovery or import behavior.\"},\n    {\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The visible code identifies update.py as a maintainer tool for fetching and preparing IANA data, not a script needed to install the time-zone data already included in the release.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 11755,
+    "cache_write_ttl": "30m",
+    "input_tokens": 12103,
+    "output_tokens": 348,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

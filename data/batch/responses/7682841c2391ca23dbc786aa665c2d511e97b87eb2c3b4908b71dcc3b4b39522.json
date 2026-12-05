@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.003895,
+  "job": "batch_6b0e4ef49884819092de13c3d14718ad",
+  "key": "7682841c2391ca23dbc786aa665c2d511e97b87eb2c3b4908b71dcc3b4b39522",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "a3e43f7d09e4200ce98e83233c0bda28462e3f038ef2881b5045144b0de208ba",
+  "provider": "openai",
+  "release": "httpx-0.29.0-t049",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d2\",\"label\":\"suspicious\",\"reason\":\"Although PKG-INFO is normally generated during packaging, its Requires-Python and Requires-Dist fields can affect which environments accept the release and which dependencies are installed. The diff does not establish that those fields match the packaging configuration at the release commit.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 2592,
+    "cache_write_ttl": "30m",
+    "input_tokens": 2897,
+    "output_tokens": 70,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

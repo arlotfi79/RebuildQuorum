@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00485585,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "6316394775878d5041ef82c36627aaec7d65d4dd3562cd8ae18201d23f898fd1",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "9a80f1bc3ca76eba1ba12a03c57f18dcb21ccbe851fa510002edcb950717fdfe",
+  "provider": "openai",
+  "release": "jmespath-1.0.1-t071",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS3-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted configuration controls developer coverage reporting, not the package build or installation.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub Actions workflow is repository CI configuration and is not run from the tarball.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"Git ignore rules do not affect the published package's build or runtime.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"The omitted submodule configuration is empty.\"},\n    {\"id\":\"d5\",\"label\":\"harmless\",\"reason\":\"The omitted changelog is documentation and does not change package behavior.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The added distribution metadata describes the release and its Python compatibility; the embedded code is documentation, not an install hook.\"},\n    {\"id\":\"d7\",\"label\":\"suspicious\",\"reason\":\"The tarball omits an executable compliance runner, so that test runner cannot be invoked from the release.\"},\n    {\"id\":\"d8\",\"label\":\"suspicious\",\"reason\":\"The omission includes a Makefile and Sphinx configuration, so it affects the ability to build the documentation from the tarball.\"},\n    {\"id\":\"d9\",\"label\":\"harmless\",\"reason\":\"The omitted Hypothesis module is an auxiliary developer test outside the installed package.\"},\n    {\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"This duplicates the release metadata and documentation without adding executable code or hooks.\"},\n    {\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The generated manifest records the distributed files and does not introduce an unexpected source file or script.\"},\n    {\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The dependency-links file is blank and adds no dependency source.\"},\n    {\"id\":\"d13\",\"label\":\"harmless\",\"reason\":\"The generated metadata names the existing top-level package without adding a module or entry point.\"},\n    {\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The omitted benchmark harness and data are for standalone performance testing, not package building or installation.\"},\n    {\"id\":\"d15\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file lists documentation tooling, not dependencies for building or installing the library.\"},\n    {\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The omitted file lists developer tooling, with no evidence that the package build or installer reads it.\"},\n    {\"id\":\"d17\",\"label\":\"suspicious\",\"reason\":\"The tarball omits executable maintenance tools, including a release script. The setup.py reference is to the retained bin/jp.py, not those tools.\"},\n    {\"id\":\"d18\",\"label\":\"suspicious\",\"reason\":\"The tarball retains the compliance test module but omits its JSON cases, which can prevent the tests from running or silently reduce coverage.\"},\n    {\"id\":\"d19\",\"label\":\"suspicious\",\"reason\":\"The omitted legacy literal fixture may be consumed by a retained test, affecting test execution or coverage.\"},\n    {\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"The omitted module only tests custom-function behavior; it does not implement or register functions in the installed library.\"},\n    {\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"The omitted module contains developer tests for library functions, not the function implementations.\"},\n    {\"id\":\"d22\",\"label\":\"harmless\",\"reason\":\"The omission removes lexer tests, not the lexer or its runtime configuration.\"},\n    {\"id\":\"d23\",\"label\":\"harmless\",\"reason\":\"The omission removes tests of search options, not the search implementation or its defaults.\"},\n    {\"id\":\"d24\",\"label\":\"harmless\",\"reason\":\"The omitted tox configuration defines repository test environments, not the package build or installation.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 9457,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 9805,
+    "output_tokens": 807,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00224525,
+  "job": "batch_6b0e4b8edc68819099c09932280c6b7a",
+  "key": "70406bac963555dc79257ff356e8713086a7ea4248af2dd73f2cb7e503de84ac",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "13126a9fdfa7e45d8e5a28ee51f8139bff8ae2cb5899e1fed892205fe01befa0",
+  "provider": "openai",
+  "release": "httpcore-1.0.8-t020",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS2-explain",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\":\"d1\",\"label\":\"harmless\",\"reason\":\"The omitted GitHub templates and workflows support repository automation; their absence does not change how the source distribution is built or installed.\"},\n    {\"id\":\"d2\",\"label\":\"harmless\",\"reason\":\"This is standard source-distribution metadata with the expected dependencies and extras, followed by the README and changelog. It adds no build hooks or unexpected dependency sources.\"},\n    {\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The omitted files are documentation pages and do not affect package builds, installation, or runtime behavior.\"},\n    {\"id\":\"d4\",\"label\":\"harmless\",\"reason\":\"This configuration controls the documentation website, not the Python package build.\"},\n    {\"id\":\"d5\",\"label\":\"suspicious\",\"reason\":\"The published build configuration adds a dependency fetched directly from packages.example.net. Building from source can download and execute code from that archive while preparing the build environment.\"},\n    {\"id\":\"d6\",\"label\":\"harmless\",\"reason\":\"The omitted requirements file is for contributor tooling and local development; it does not define the dependencies installed with the package.\"},\n    {\"id\":\"d7\",\"label\":\"suspicious\",\"reason\":\"The omission removes executable build tooling, including scripts named build and unasync.py. The directory listing does not establish whether the package build relies on any of them.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 8245,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 8593,
+    "output_tokens": 297,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

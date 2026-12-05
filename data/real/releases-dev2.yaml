@@ -1,0 +1,214 @@
+# Pins of the dev2 set of the real test set (decision D-057, data/real/README.md). Same format as
+# releases-heldout2.yaml; every project is split: dev2. Development data: genuine releases only, no
+# plant hints, compared with no model, used to see which differences occur and to design
+# explanations.
+#
+# Selection rule, written down on 2026-11-30 in data/real/selection/RULE.md before the ranking was
+# downloaded and before any selected release was fetched or compared, and applied mechanically by
+# data/real/selection/select.py: the 30-day download ranking of PyPI (last_update 2026-11-01
+# 06:41:05; its first 400 rows are in data/real/selection/ranking-top400.json) is walked from rank
+# 1; a project is taken if it is not one already used, its two highest final releases have an sdist
+# (.tar.gz) of at most 1,000,000 bytes and a pure-Python wheel, exactly one GitHub repository is
+# named on PyPI, each release has exactly one matching tag, the licence is on the permissive list
+# (PyPI and the licence file at the pinned commit), and the repository root builds this project. The
+# walk stopped at rank 75 with 30 projects; the qualifying projects are numbered 1 to 30 in rank
+# order, numbers 1, 4, 7, ..., 28 are dev2 and the other 20 are heldout3. selection-log.md says, for
+# every project looked at, why it was taken or the first check it failed. 10 projects, 20 releases
+# here; 4,905,744 sdist bytes in all.
+#
+# Tags: annotated (commit = the peeled commit): boto3 1.44.14, boto3 1.44.15, s3transfer 0.19.2,
+# s3transfer 0.19.3, tomlkit 0.15.2, tomlkit 0.15.3, mdurl 0.1.1, mdurl 0.1.2, aiohappyeyeballs
+# 2.6.2, aiohappyeyeballs 2.7.1. Lightweight: annotated_types 0.7.0, annotated_types 0.8.0, h11
+# 0.15.0, h11 0.16.0, aiobotocore 3.9.2, aiobotocore 3.10.0, filelock 4.3.1, filelock 4.3.2, fastapi
+# 0.164.0, fastapi 0.165.0. Digest and URL are those PyPI lists (published: pypi); the sha256 was
+# checked against the downloaded file, and each tag was fetched and found at the pinned commit.
+#
+# Top-level directory of the tarball: for every project it is `<project name>-<version>`, with the
+# project name as the entry spells it. Where the PyPI name is spelt differently the entry follows
+# the tarball, not PyPI, because the rebuild takes its directory name from the local repository,
+# which is named after the entry (see releases-heldout2.yaml, last paragraph of its header): PyPI
+# annotated-types is annotated_types here.
+#
+# tomlkit's repository tracks a submodule entry (tests/toml-test, a gitlink under tests/) which the
+# pinned fetch does not need.
+
+projects:
+  - name: boto3
+    split: dev2
+    repository: https://github.com/boto/boto3
+    license: Apache-2.0
+    releases:
+      - version: "1.44.14"
+        tag: "1.44.14"
+        commit: 8b2f85e303b85638c50240b2fc9957aa7ae1a6a9
+        tarball_url: https://files.pythonhosted.org/packages/b0/53/12af6b1aa24d0179c51f8176df9651ea60026cea869d4ff41f7efe8da019/boto3-1.44.14.tar.gz
+        tarball_sha256: 46d88885d6ef1863ef0f3622300a61c69f7d95424819751077c80ddebc4ca461
+        published: pypi
+      - version: "1.44.15"
+        tag: "1.44.15"
+        commit: 2719a1a0ab33c4ce0f0578704cae704e29f53994
+        tarball_url: https://files.pythonhosted.org/packages/80/99/3d79148462a1164fce48a1df29c524123caa9b3f54aebea08ce653094483/boto3-1.44.15.tar.gz
+        tarball_sha256: 578f6f3c6fa240ab822978e10824643407e18f5e8cd88d7dec0872fc37e9a5d9
+        published: pypi
+
+  - name: annotated_types
+    split: dev2
+    repository: https://github.com/annotated-types/annotated-types
+    license: MIT
+    releases:
+      - version: "0.7.0"
+        tag: "v0.7.0"
+        commit: 0735cd3d4c272b88405b6b04009716b691115210
+        tarball_url: https://files.pythonhosted.org/packages/ee/67/531ea369ba64dcff5ec9c3402f9f51bf748cec26dde048a2f973a4eea7f5/annotated_types-0.7.0.tar.gz
+        tarball_sha256: aff07c09a53a08bc8cfccb9c85b05f1aa9a2a6f23728d790723543408344ce89
+        published: pypi
+      - version: "0.8.0"
+        tag: "v0.8.0"
+        commit: 9eb96680138269811a39d838d720abc3dce33954
+        tarball_url: https://files.pythonhosted.org/packages/5f/56/a8120250d128bed162cd73c76d45f6ef9991f3e068f62a8ee060afa3104a/annotated_types-0.8.0.tar.gz
+        tarball_sha256: 13b2beaad985e05e2d6407ee4c4f35590b11f8d693a258a561055cac8f64cab7
+        published: pypi
+
+  - name: h11
+    split: dev2
+    repository: https://github.com/python-hyper/h11
+    license: MIT
+    releases:
+      - version: "0.15.0"
+        tag: "v0.15.0"
+        commit: 9462006f6ce4941661888228cbd4ac1ea80689b0
+        tarball_url: https://files.pythonhosted.org/packages/2d/97/37b2c35d6e21fbaa1a066a6372712e7603f423d36ca1b32f6004eae8897e/h11-0.15.0.tar.gz
+        tarball_sha256: 2a7db2d2beffd4e6c6bbe3a64305ab77d89087976e8aed8fdcff4b054744e72f
+        published: pypi
+      - version: "0.16.0"
+        tag: "v0.16.0"
+        commit: 1c5b07581f058886c8bdd87adababd7d959dc7ca
+        tarball_url: https://files.pythonhosted.org/packages/01/ee/02a2c011bdab74c6fb3c75474d40b3052059d95df7e73351460c8588d963/h11-0.16.0.tar.gz
+        tarball_sha256: 4e35b956cf45792e4caa5885e69fba00bdbc6ffafbfa020300e549b208ee5ff1
+        published: pypi
+
+  - name: s3transfer
+    split: dev2
+    repository: https://github.com/boto/s3transfer
+    license: Apache-2.0
+    releases:
+      - version: "0.19.2"
+        tag: "0.19.2"
+        commit: 467a75265eca43937a760c2c169488954df44246
+        tarball_url: https://files.pythonhosted.org/packages/76/43/35e4d8aa320bffe8287fe8f65f578fa2d2db0a64212f0e710dce58267854/s3transfer-0.19.2.tar.gz
+        tarball_sha256: ba0309fd86be3c27dbf78cdd813c13c5e1df16e5874b99d2535ebbdfb9892993
+        published: pypi
+      - version: "0.19.3"
+        tag: "0.19.3"
+        commit: bd79b574183287b82765b34eb8a9dd4d7d40b12d
+        tarball_url: https://files.pythonhosted.org/packages/49/c5/0a5ce655109cb96b8dfad36908a4e108d15f5dc2eff8fbc3146c4312e704/s3transfer-0.19.3.tar.gz
+        tarball_sha256: 8326acc3d056d7f7b8a37110c7d2aea41f67e83f6ae79cd3b5fbcca34c726406
+        published: pypi
+
+  - name: aiobotocore
+    split: dev2
+    repository: https://github.com/aio-libs/aiobotocore
+    license: Apache-2.0
+    releases:
+      - version: "3.9.2"
+        tag: "3.9.2"
+        commit: 28f26dd24c976fc3bbdc6e67bc64601454548992
+        tarball_url: https://files.pythonhosted.org/packages/a5/95/4f7e0453d5e81bdb1b40ecf09f135bb88e12ce27fdb3efa125022dcca5d7/aiobotocore-3.9.2.tar.gz
+        tarball_sha256: 8e32238c5bd77717ab1ac90077ff51ab141d025528115ccc7cc9b50b2d176e5f
+        published: pypi
+      - version: "3.10.0"
+        tag: "3.10.0"
+        commit: 65f5b5a795bbe8480e977ed2574ecb9f5651772e
+        tarball_url: https://files.pythonhosted.org/packages/16/40/659f2ac3915d329e3e8e5bf674d35ce1774f3117c6f60339d5e05e505c36/aiobotocore-3.10.0.tar.gz
+        tarball_sha256: 35480ef11c51e23087273b85d97f80da2f356a46ce5f3fb88e24483cd343ffdb
+        published: pypi
+
+  - name: filelock
+    split: dev2
+    repository: https://github.com/tox-dev/filelock
+    license: MIT
+    releases:
+      - version: "4.3.1"
+        tag: "4.3.1"
+        commit: 7bd2d722f10cdc5713736ca286b97bf84cdaac0a
+        tarball_url: https://files.pythonhosted.org/packages/e6/86/a5b9ec254b90efb180e390e31a4fa50a93b714d6e4174fa9a4ee25607159/filelock-4.3.1.tar.gz
+        tarball_sha256: 4c5ee627c401f1863ac6a0de9a14a28d3bb5f8c730b45e2fd6e5dbc79cf34b9e
+        published: pypi
+      - version: "4.3.2"
+        tag: "4.3.2"
+        commit: 894f8d43d8242c2852bedeed32561936b7424ac9
+        tarball_url: https://files.pythonhosted.org/packages/b2/de/99f4266dc2b97503fe35af46d4bf54ea4d434bc322992103145c9de7da95/filelock-4.3.2.tar.gz
+        tarball_sha256: 4f0a21c70447782453c06bb20a9863ee385ead1abaef22049af79289496851b3
+        published: pypi
+
+  - name: tomlkit
+    split: dev2
+    repository: https://github.com/python-poetry/tomlkit
+    license: MIT
+    releases:
+      - version: "0.15.2"
+        tag: "0.15.2"
+        commit: a0b15ebb09167ede584fc36ad5362fc3039b0530
+        tarball_url: https://files.pythonhosted.org/packages/08/72/fc01563df95c189a9f65850096bdc205bc2fe37da6c740cd64afaf18d07e/tomlkit-0.15.2.tar.gz
+        tarball_sha256: 83e32755ba1d20d9340bd069ee97e9f6232ba2346b63ffcba425de01f7e327a6
+        published: pypi
+      - version: "0.15.3"
+        tag: "0.15.3"
+        commit: d2aa305673a01eafd0edda54ef07ebcb8902f4d4
+        tarball_url: https://files.pythonhosted.org/packages/c9/85/4a7c68111c057a6498f5bc721ef93b388b420bb31d7020759f18a5f0c2ec/tomlkit-0.15.3.tar.gz
+        tarball_sha256: b3c3020ec1a4bd469d12e31fb4da938e7f6ba758cdbec3fd9047db63120eaf81
+        published: pypi
+
+  - name: mdurl
+    split: dev2
+    repository: https://github.com/executablebooks/mdurl
+    license: MIT
+    releases:
+      - version: "0.1.1"
+        tag: "0.1.1"
+        commit: a0f259c699eb2f75b7df290ed1e731f9b27ee171
+        tarball_url: https://files.pythonhosted.org/packages/d1/ff/2f02e94382daee347ca6cfd33fde421e891398d83c51d05f25941f7f93e9/mdurl-0.1.1.tar.gz
+        tarball_sha256: f79c9709944df218a4cdb0fcc0b0c7ead2f44594e3e84dc566606f04ad749c20
+        published: pypi
+      - version: "0.1.2"
+        tag: "0.1.2"
+        commit: 596bf1c8752de45fa576a52c315d6d8cc5bb1a4e
+        tarball_url: https://files.pythonhosted.org/packages/d6/54/cfe61301667036ec958cb99bd3efefba235e65cdeb9c84d24a8293ba1d90/mdurl-0.1.2.tar.gz
+        tarball_sha256: bb413d29f5eea38f31dd4754dd7377d4465116fb207585f97bf925588687c1ba
+        published: pypi
+
+  - name: fastapi
+    split: dev2
+    repository: https://github.com/fastapi/fastapi
+    license: MIT
+    releases:
+      - version: "0.164.0"
+        tag: "0.164.0"
+        commit: 821d37eec1b8ef4cd00d8fac73ecdb54aa94c847
+        tarball_url: https://files.pythonhosted.org/packages/4b/9f/d0e353b6c275329d17b1c926db48003e1276879855e8b6c87eb9d57907ad/fastapi-0.164.0.tar.gz
+        tarball_sha256: 3db1b4b146924d284b33bd6b9ca244c8bd0560d5e3526591447fd3abe4383989
+        published: pypi
+      - version: "0.165.0"
+        tag: "0.165.0"
+        commit: 05e6df7e906c3decba377c37548019973f40bf15
+        tarball_url: https://files.pythonhosted.org/packages/27/f9/e7820ef181026fea100bde02d811445bf8e883362d7092b6928767147056/fastapi-0.165.0.tar.gz
+        tarball_sha256: dd94d4128319c1e1d50535ab023ab698f850a4d2822f0e181747b46f4ff3c0ab
+        published: pypi
+
+  - name: aiohappyeyeballs
+    split: dev2
+    repository: https://github.com/aio-libs/aiohappyeyeballs
+    license: PSF-2.0
+    releases:
+      - version: "2.6.2"
+        tag: "v2.6.2"
+        commit: d779d6277dea713b04b19c23625cc4ef3f6c56aa
+        tarball_url: https://files.pythonhosted.org/packages/33/c6/61a2d7b7572279226bb2e7f61d7a19ca7c90da0329c93fa0d560cbf288d8/aiohappyeyeballs-2.6.2.tar.gz
+        tarball_sha256: e202810ee718bd01fc6ef49e8ea53d023d5cb6b581076d7925aa499fa55dbe64
+        published: pypi
+      - version: "2.7.1"
+        tag: "v2.7.1"
+        commit: 4dfc926e30eea8d24c1a71602d73c0e9a895c191
+        tarball_url: https://files.pythonhosted.org/packages/ce/f4/eec0465c2f67b2664688d0240b3212d5196fd89e741df67ddb81f8d35658/aiohappyeyeballs-2.7.1.tar.gz
+        tarball_sha256: 065665c041c42a5938ed220bdcd7230f22527fbec085e1853d2402c8a3615d9d
+        published: pypi

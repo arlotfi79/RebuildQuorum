@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "followup_answer",
+  "cost_usd": 0.001045,
+  "job": "batch_6b0d6635c4c88190b36df05de09cfa14",
+  "key": "3ac34d5182bdf795cc6478fb6a137de02cf1a50dcb4d61fb29816ae00ff7db31",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "c825a51f2d45577a4c01844328aca760f3441c8107dfe9e1ad35082094202aa7",
+  "provider": "openai",
+  "release": "python_dateutil-3.0.0-w008",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "WS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"difference_id\": \"d10\",\n  \"label\": \"suspicious\",\n  \"reason\": \"Although the file contains only a newline, its presence is a setuptools marker that can affect whether a legacy egg is installed as a ZIP archive or unpacked.\"\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 745,
+    "output_tokens": 60,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.0074,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "93f4fca3cb1bb3e88a863bad4a7bebb98285e4bcceb1b95520a568eb4d1cad68",
+  "model": "claude-fable-5-2",
+  "prompt_key": "ad9474f45e1c9f3f6cc5cfa308e96a6006166f785da17673f2a80e087435297a",
+  "provider": "anthropic",
+  "release": "tzdata-2026.6-t095",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS9-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d7\", \"label\": \"suspicious\", \"reason\": \"The tracked package initializer src/tzdata/__init__.py, which defines __version__ and IANA_VERSION, is missing from the published tarball; no ordinary packaging step drops a source file, and its absence changes what is installed and how the package imports.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1310,
+    "output_tokens": 108,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

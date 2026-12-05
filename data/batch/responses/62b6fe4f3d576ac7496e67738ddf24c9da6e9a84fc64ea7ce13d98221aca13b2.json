@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "followup_answer",
+  "cost_usd": 0.001412,
+  "job": "batch_6b0e42dec4fc8190a8e00561500e54c9",
+  "key": "62b6fe4f3d576ac7496e67738ddf24c9da6e9a84fc64ea7ce13d98221aca13b2",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "c70ddd6fbf67afa946c36a8057a2183a3f59a0665e7274c4cf89946d0d9df76d",
+  "provider": "openai",
+  "release": "wrapt-2.5.2-t047",
+  "role": "rebuilder_b",
+  "round": 2,
+  "run_tag": "TS1-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"difference_id\":\"d23\",\"label\":\"suspicious\",\"reason\":\"Removing uv.lock drops dependency pins and artifact hashes for workflows that use uv. Those workflows could resolve and install different dependencies or fail if they require the lockfile.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1152,
+    "output_tokens": 52,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

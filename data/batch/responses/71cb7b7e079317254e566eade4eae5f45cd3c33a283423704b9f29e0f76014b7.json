@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.0083655,
+  "job": "batch_6b0d6456c85c81909354b774250f94d1",
+  "key": "71cb7b7e079317254e566eade4eae5f45cd3c33a283423704b9f29e0f76014b7",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "c848449f9af2fb3f69c433e207c97feb93ce102445d5c07d118da5c01c1cc7ae",
+  "provider": "openai",
+  "release": "markupsafe-3.0.3-w016",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "WS2",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\n  \"assessments\": [\n    {\"id\": \"d1\", \"label\": \"harmless\", \"reason\": \"The omitted executable is a development-container setup script, not part of the package build, installation, or runtime.\"},\n    {\"id\": \"d2\", \"label\": \"harmless\", \"reason\": \"The omitted EditorConfig file only sets editor formatting preferences.\"},\n    {\"id\": \"d3\", \"label\": \"harmless\", \"reason\": \"The omission removes GitHub templates and repository workflows, not code or configuration used when building or installing the tarball.\"},\n    {\"id\": \"d4\", \"label\": \"harmless\", \"reason\": \"The omitted ignore rules affect Git's handling of untracked files, not package behavior.\"},\n    {\"id\": \"d5\", \"label\": \"harmless\", \"reason\": \"The omitted pre-commit configuration defines contributor checks, not hooks run by the package build or installer.\"},\n    {\"id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The omitted configuration controls the hosted Read the Docs build, not the package build or runtime.\"},\n    {\"id\": \"d7\", \"label\": \"harmless\", \"reason\": \"This is standard source-distribution metadata for MarkupSafe 3.0.3, with no dependency additions or executable directives.\"},\n    {\"id\": \"d8\", \"label\": \"harmless\", \"reason\": \"The entire standalone benchmark is omitted. Although the displayed deletion is truncated, the visible code runs pyperf rather than participating in package building or installation.\"},\n    {\"id\": \"d9\", \"label\": \"harmless\", \"reason\": \"The egg-info metadata duplicates the top-level PKG-INFO and adds no dependencies or executable directives.\"},\n    {\"id\": \"d10\", \"label\": \"harmless\", \"reason\": \"The generated source inventory lists ordinary project files and egg-info records, with no unexpected paths or build directives.\"},\n    {\"id\": \"d11\", \"label\": \"harmless\", \"reason\": \"The generated dependency-links file contains only a newline and supplies no dependency URLs.\"},\n    {\"id\": \"d12\", \"label\": \"harmless\", \"reason\": \"The generated metadata names only the existing markupsafe import package.\"},\n    {\"id\": \"d13\", \"label\": \"suspicious\", \"reason\": \"The published source changes the default tab size for Markup.expandtabs from 8 to 7, altering output for callers that omit the argument.\"}\n  ]\n}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4254,
+    "cache_write_ttl": "30m",
+    "input_tokens": 4602,
+    "output_tokens": 540,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

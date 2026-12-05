@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": "30m",
+  "call_type": "assessment",
+  "cost_usd": 0.00483005,
+  "job": "batch_6b0e406cd3b0819081684a4bbb2b9f0e",
+  "key": "ff10549877a5363c4e1b452d821ee9492bdb816ad6bfee0a86b16af42eb03271",
+  "model": "openai/gpt-6.2-sol",
+  "prompt_key": "2106da9b4418f944a97746f0469baf100d623a79d044f21c57ea59b624fe0b00",
+  "provider": "openai",
+  "release": "wrapt-2.5.1-t015",
+  "role": "rebuilder_b",
+  "round": 1,
+  "run_tag": "TS1-floor-on",
+  "series": "",
+  "settings": {
+    "effort": "low",
+    "max_tokens": 8192
+  },
+  "source": "openai",
+  "stop": "end",
+  "text": "{\"assessments\":[{\"id\":\"d1\",\"label\":\"suspicious\",\"reason\":\"The omission removes an executable setup script and the configuration for running it in the development container.\"},{\"id\":\"d2\",\"label\":\"suspicious\",\"reason\":\"The omitted GitHub Actions workflow defines build, test, and release steps that cannot be run from the published tree.\"},{\"id\":\"d3\",\"label\":\"harmless\",\"reason\":\"The removed Git ignore rules affect repository housekeeping, not which files the distribution builds or installs.\"},{\"id\":\"d4\",\"label\":\"suspicious\",\"reason\":\"Without the Python 3.13 pin, version managers may select a different interpreter to build or test the package.\"},{\"id\":\"d5\",\"label\":\"suspicious\",\"reason\":\"The removed Read the Docs configuration selects the documentation build environment and specifies dependencies to install.\"},{\"id\":\"d6\",\"label\":\"suspicious\",\"reason\":\"Only the filename is shown, so it is unclear whether the removed workspace settings affect interpreter selection or test execution.\"},{\"id\":\"d7\",\"label\":\"harmless\",\"reason\":\"The removed Markdown guide describes contributor testing practices; it is not itself a test or build configuration.\"},{\"id\":\"d8\",\"label\":\"harmless\",\"reason\":\"The removed file only references a contributor guide and has no role in package installation or runtime.\"},{\"id\":\"d9\",\"label\":\"suspicious\",\"reason\":\"The omitted Justfile contains executable recipes for installing the package, building the source distribution, and running development checks.\"},{\"id\":\"d10\",\"label\":\"harmless\",\"reason\":\"This is standard source-distribution metadata; its only listed dependencies are pytest and setuptools under the optional dev extra, and the URLs are descriptive.\"},{\"id\":\"d11\",\"label\":\"harmless\",\"reason\":\"The omitted testing guide documents test conventions but does not configure or run the suite.\"},{\"id\":\"d12\",\"label\":\"harmless\",\"reason\":\"The omitted directory contains blog articles and a README, not package code or build configuration.\"},{\"id\":\"d13\",\"label\":\"suspicious\",\"reason\":\"The omission removes the documentation Makefile, Sphinx configuration, and benchmark scripts, changing what can be built or run from the archive.\"},{\"id\":\"d14\",\"label\":\"harmless\",\"reason\":\"The omitted Python files are standalone examples outside the installed package, with no shown role in its build or runtime.\"},{\"id\":\"d15\",\"label\":\"suspicious\",\"reason\":\"Removing pytest configuration can affect configuration discovery and which tests run from the source distribution.\"},{\"id\":\"d16\",\"label\":\"harmless\",\"reason\":\"The egg-info copy matches the top-level metadata and introduces no additional dependency, hook, or entry point.\"},{\"id\":\"d17\",\"label\":\"harmless\",\"reason\":\"The generated manifest inventories the shipped source, metadata, and tests without listing an unexpected payload.\"},{\"id\":\"d18\",\"label\":\"harmless\",\"reason\":\"The dependency-links file contains only a newline and adds no dependency source.\"},{\"id\":\"d19\",\"label\":\"suspicious\",\"reason\":\"Legacy setuptools tooling can use the presence of this marker to install an egg unpacked rather than as a ZIP archive.\"},{\"id\":\"d20\",\"label\":\"harmless\",\"reason\":\"This generated dependency list repeats the same optional dev requirements declared in PKG-INFO and adds no default dependency.\"},{\"id\":\"d21\",\"label\":\"harmless\",\"reason\":\"The top-level metadata records the existing wrapt and wrapt-stubs package names without adding an import hook or entry point.\"},{\"id\":\"d22\",\"label\":\"suspicious\",\"reason\":\"Without the allowlist, stubtest can report previously accepted discrepancies or fail if invoked with the missing file.\"},{\"id\":\"d23\",\"label\":\"suspicious\",\"reason\":\"Removing the uv lockfile discards pinned dependency versions and hashes, so uv may resolve and install different artifacts.\"}]}",
+  "usage": {
+    "cache_read_tokens": 10341,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 10689,
+    "output_tokens": 793,
+    "reasoning_tokens": 0
+  },
+  "wave": 2
+}

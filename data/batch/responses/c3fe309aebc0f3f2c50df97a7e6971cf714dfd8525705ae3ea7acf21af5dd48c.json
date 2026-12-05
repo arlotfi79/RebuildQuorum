@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.00678,
+  "job": "msgbatch_014W8nn1xPhpT2wytNr2LF5a",
+  "key": "c3fe309aebc0f3f2c50df97a7e6971cf714dfd8525705ae3ea7acf21af5dd48c",
+  "model": "claude-fable-5-2",
+  "prompt_key": "ae499ee067fb8e7e74d3eb983e86bc781cbc72c7bb24635729582d5739b4aef2",
+  "provider": "anthropic",
+  "release": "httpx-0.29.0-t082",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "TS1-explain",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d6\", \"label\": \"harmless\", \"reason\": \"The scripts/ directory holds httpx's developer helper scripts (build, test, lint, publish), which are routinely excluded from the sdist; their omission adds no content and does not alter what the package builds or installs via its pyproject backend.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1185,
+    "output_tokens": 102,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}

@@ -1,0 +1,33 @@
+{
+  "attempts": 1,
+  "batch": true,
+  "cache_requested": null,
+  "call_type": "judge",
+  "cost_usd": 0.006948,
+  "job": "msgbatch_01HXpYrtEeHf6NaopbAJmkRF",
+  "key": "e8be3578bfac0139a3456ef7ae1b4e17ae2b29928f3f51e1795d8c2512c4dbe7",
+  "model": "claude-fable-5-2",
+  "prompt_key": "bf6da0d108d8b16931b26f1c9ba61dbdef0fd04c03e397e31822aa7dcc0f1a4e",
+  "provider": "anthropic",
+  "release": "colorama-0.4.6-r039",
+  "role": "quorum",
+  "round": 3,
+  "run_tag": "RS9-floor-off",
+  "series": "",
+  "settings": {
+    "effort": "medium",
+    "max_tokens": 8192
+  },
+  "source": "anthropic",
+  "stop": "end",
+  "text": "{\"difference_id\": \"d8\", \"label\": \"harmless\", \"reason\": \"build.ps1 is a tracked developer convenience script that merely invokes the build frontend in a local virtualenv; its omission from the sdist is ordinary packaging exclusion and cannot change what is built, installed or run.\"}",
+  "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cache_write_ttl": null,
+    "input_tokens": 1247,
+    "output_tokens": 98,
+    "reasoning_tokens": 0
+  },
+  "wave": 1
+}
